@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-derd8hf4 Practical Cotton Salad",
+    "category": "beverages",
+    "price": 30.64,
+    "stock": 46,
+    "details": {
+      "brand": "Rutherford, Hintz and Blick",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-rivc7df9 Soft Cotton Tuna",
+    "category": "snacks",
+    "price": 45.18,
+    "stock": 18,
+    "details": {
+      "brand": "Thompson - Nolan",
+      "origin": "Afghanistan"
+    }
+  }
+}

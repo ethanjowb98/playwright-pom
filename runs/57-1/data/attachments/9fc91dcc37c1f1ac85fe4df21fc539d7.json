@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lyi47mee Tasty Cotton Pizza",
+    "category": "snacks",
+    "price": 27.73,
+    "stock": 27,
+    "details": {
+      "brand": "Hayes, Satterfield and Bahringer",
+      "origin": "Uruguay"
+    }
+  }
+}

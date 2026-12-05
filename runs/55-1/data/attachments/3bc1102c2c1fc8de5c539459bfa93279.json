@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-9oglfteb Refined Gold Computer",
+    "category": "bakery",
+    "price": 43.83,
+    "stock": 10,
+    "details": {
+      "brand": "Kerluke-Gulgowski LLC",
+      "origin": "Finland"
+    }
+  }
+}

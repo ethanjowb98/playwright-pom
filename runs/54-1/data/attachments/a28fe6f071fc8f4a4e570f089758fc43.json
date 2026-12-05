@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-o49rx0pc Modern Metal Table",
+    "category": "snacks",
+    "price": 16,
+    "stock": 40,
+    "details": {
+      "brand": "Franecki, Wintheiser and Towne",
+      "origin": "Botswana"
+    },
+    "weighted": true
+  }
+}

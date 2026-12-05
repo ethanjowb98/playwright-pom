@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1b4tm37o Gorgeous Wooden Computer",
+    "category": "bakery",
+    "price": 12.1,
+    "stock": 39,
+    "details": {
+      "brand": "Collier - Corkery",
+      "origin": "Thailand"
+    }
+  }
+}

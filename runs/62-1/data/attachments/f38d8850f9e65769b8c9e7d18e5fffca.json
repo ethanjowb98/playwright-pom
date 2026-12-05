@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-kxyxmi05 Recycled Bronze Gloves",
+    "category": "snacks",
+    "price": 39.03,
+    "stock": 39,
+    "details": {
+      "brand": "Kerluke Group",
+      "origin": "Barbados"
+    }
+  }
+}

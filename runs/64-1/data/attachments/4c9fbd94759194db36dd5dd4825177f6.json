@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-moon6mz1 Generic Granite Keyboard",
+    "category": "snacks",
+    "price": 29.75,
+    "stock": 49,
+    "details": {
+      "brand": "Barrows Group",
+      "origin": "Pitcairn Islands"
+    }
+  }
+}

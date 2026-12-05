@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0dnpwhq8 Electronic Plastic Towels",
+    "category": "dairy-eggs",
+    "price": 19.59,
+    "stock": 14,
+    "details": {
+      "brand": "Abernathy - Frami",
+      "origin": "Cyprus"
+    }
+  }
+}

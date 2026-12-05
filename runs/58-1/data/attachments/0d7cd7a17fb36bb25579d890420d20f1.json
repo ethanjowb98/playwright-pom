@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-g6x7yqki Modern Rubber Table",
+    "category": "snacks",
+    "price": 42.58,
+    "stock": 44,
+    "details": {
+      "brand": "Barton LLC",
+      "origin": "Peru"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yobwdeah Fresh Cotton Mouse",
+    "category": "bakery",
+    "price": 25.92,
+    "stock": 48,
+    "details": {
+      "brand": "Glover - West",
+      "origin": "Mayotte"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-iwnudwdj Modern Steel Chair",
+    "category": "meat-seafood",
+    "price": 34.98,
+    "stock": 19,
+    "details": {
+      "brand": "Gorczany, Schaden and Wunsch",
+      "origin": "Congo"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

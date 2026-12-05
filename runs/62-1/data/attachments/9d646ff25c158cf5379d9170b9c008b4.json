@@ -1,0 +1,19 @@
+{
+  "id": "b2d774d0-d66d-4db5-a58f-41891ace17c1",
+  "order_number": "O90485",
+  "status": "pending",
+  "total_amount": 7.3,
+  "notes": "updated",
+  "created_at": "2026-12-03T01:19:37.278789+00:00",
+  "updated_at": "2026-12-03T01:19:37.278789+00:00",
+  "items": [
+    {
+      "product_id": "c2c13469-20b8-4eb5-a1cb-e906ec58a690",
+      "product_name": "QA-1-prxbkfk2 Soft Granite Car",
+      "category": "other",
+      "quantity": 1,
+      "price": 7.3,
+      "temperature_zone": null
+    }
+  ]
+}

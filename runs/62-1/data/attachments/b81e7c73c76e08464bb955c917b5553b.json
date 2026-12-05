@@ -1,0 +1,15 @@
+{
+  "id": "0c2454b0-b847-4197-9104-4ef9fcb24f5c",
+  "product_name": "QA-1-8opc8f66 Fresh Aluminum Hat",
+  "category": "household",
+  "price": 6.86,
+  "stock": 31,
+  "details": {
+    "brand": "Tremblay Inc",
+    "origin": "Qatar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:21:26.734008+00:00"
+}

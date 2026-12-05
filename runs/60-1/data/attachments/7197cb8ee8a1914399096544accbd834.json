@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-nhr202v7 sort Charlie",
+    "category": "pantry",
+    "price": 6.98,
+    "stock": 22,
+    "details": {
+      "brand": "Steuber-Reichel Group",
+      "origin": "French Guiana"
+    }
+  }
+}

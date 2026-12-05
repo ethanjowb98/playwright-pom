@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ow8en1t8 Intelligent Rubber Table",
+    "category": "beverages",
+    "price": 37.2,
+    "stock": 22,
+    "details": {
+      "brand": "Olson-Jaskolski - Lang",
+      "origin": "Moldova"
+    }
+  }
+}

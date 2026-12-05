@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t1wssjf2 Incredible Metal Table",
+    "category": "dairy-eggs",
+    "price": 46.26,
+    "stock": 33,
+    "details": {
+      "brand": "Willms - Wuckert",
+      "origin": "Venezuela"
+    }
+  }
+}

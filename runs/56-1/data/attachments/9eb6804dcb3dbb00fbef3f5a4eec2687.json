@@ -1,0 +1,15 @@
+{
+  "id": "7c817de9-6d09-4ca3-9cb5-c7e8471b7047",
+  "product_name": "QA-1-y6y1bj19 Small Wooden Pants",
+  "category": "household",
+  "price": 20.31,
+  "stock": 11,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:46.396478+00:00"
+}

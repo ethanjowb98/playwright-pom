@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cb6uikxy Bespoke Gold Computer",
+    "category": "dairy-eggs",
+    "price": 46.35,
+    "stock": 27,
+    "details": {
+      "brand": "Powlowski Group",
+      "origin": "Grenada"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q5dmxx6o Ergonomic Silk Salad",
+    "category": "meat-seafood",
+    "price": 7.44,
+    "stock": 25,
+    "details": {
+      "brand": "Connelly, Moore and Borer",
+      "origin": "Cuba"
+    }
+  }
+}

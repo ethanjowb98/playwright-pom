@@ -1,0 +1,15 @@
+{
+  "id": "df10356a-c9f6-4c5a-9bcd-78a8043bfd56",
+  "product_name": "QA-7-gauxk3k2 sort Bravo",
+  "category": "snacks",
+  "price": 1.28,
+  "stock": 49,
+  "details": {
+    "brand": "Jacobson, Lockman and Parker",
+    "origin": "Sao Tome and Principe"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:03.574595+00:00"
+}

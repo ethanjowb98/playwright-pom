@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-7w6rfd1m Gorgeous Bronze Pants",
+    "category": "other",
+    "price": 47.72,
+    "stock": 23,
+    "details": {
+      "brand": "Jakubowski Group",
+      "origin": "Turkey"
+    },
+    "weighted": true
+  }
+}

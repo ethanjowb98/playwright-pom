@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sas9j1c1 Refined Aluminum Pizza",
+    "category": "fresh-produce",
+    "price": 22.58,
+    "stock": 39,
+    "details": {
+      "brand": "Effertz, Klein and Marvin",
+      "origin": "China"
+    }
+  }
+}

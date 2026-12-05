@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5am0zs6s Bespoke Rubber Chips",
+    "category": "beverages",
+    "price": 21.12,
+    "stock": 34,
+    "details": {
+      "brand": "Grady Inc",
+      "origin": "San Marino"
+    }
+  }
+}

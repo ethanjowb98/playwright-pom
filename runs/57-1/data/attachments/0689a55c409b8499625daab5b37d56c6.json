@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p4w5q7lk Handcrafted Bronze Fish",
+    "price": 15.86,
+    "stock": 14,
+    "details": {
+      "brand": "Wilderman - Zulauf-Schaden",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

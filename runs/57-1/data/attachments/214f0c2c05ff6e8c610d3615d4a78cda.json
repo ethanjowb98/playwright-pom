@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-of8luco4 Fantastic Bamboo Keyboard",
+    "category": "dairy-eggs",
+    "price": 46.73,
+    "stock": 43,
+    "details": {
+      "brand": "Labadie LLC",
+      "origin": "Zimbabwe"
+    }
+  }
+}

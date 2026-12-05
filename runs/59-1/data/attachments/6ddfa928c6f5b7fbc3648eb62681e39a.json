@@ -1,0 +1,15 @@
+{
+  "id": "6c98ca32-c8df-4c3f-a340-626a2055b7e1",
+  "product_name": "QA-1-mpf9d6yv Awesome Silk Car",
+  "category": "beverages",
+  "price": 13.1,
+  "stock": 34,
+  "details": {
+    "brand": "Weissnat-O'Conner, Marquardt and Schowalter",
+    "origin": "Jamaica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:18:35.745351+00:00"
+}

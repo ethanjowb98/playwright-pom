@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-izq0vx07 sort Charlie",
+    "category": "bakery",
+    "price": 39.33,
+    "stock": 21,
+    "details": {
+      "brand": "Kuvalis Group",
+      "origin": "Morocco"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-huq4dh8h Tasty Cotton Bacon",
+    "category": "fresh-produce",
+    "price": 43.62,
+    "stock": 20,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

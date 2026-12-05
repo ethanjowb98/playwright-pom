@@ -1,0 +1,19 @@
+{
+  "id": "afb5aabb-b650-4364-b553-8981a93183ce",
+  "order_number": "O85987",
+  "status": "shipped",
+  "total_amount": 4.86,
+  "notes": null,
+  "created_at": "2026-11-23T11:31:33.730108+00:00",
+  "updated_at": "2026-11-23T11:31:33.730108+00:00",
+  "items": [
+    {
+      "product_id": "fc0467df-5699-442b-873d-66e57d09425e",
+      "product_name": "QA-1-g5qgs7ke Generic Silk Tuna",
+      "category": "meat-seafood",
+      "quantity": 2,
+      "price": 2.43,
+      "temperature_zone": null
+    }
+  ]
+}

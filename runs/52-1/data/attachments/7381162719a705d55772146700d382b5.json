@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cjarkrx2 Oriental Silk Bike",
+    "category": "meat-seafood",
+    "price": 4.4,
+    "stock": 29,
+    "details": {
+      "brand": "Thompson, D'Amore and Kerluke",
+      "origin": "Moldova"
+    }
+  }
+}

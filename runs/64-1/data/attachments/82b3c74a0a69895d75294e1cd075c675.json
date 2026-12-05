@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "b401d200-00fe-4b67-b55b-7298fe0a094d",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "shipped",
+    "total_amount": 68.08,
+    "notes": null,
+    "created_at": "2026-12-05T11:22:25.008077+00:00",
+    "updated_at": "2026-12-05T11:22:25.008077+00:00",
+    "order_number": "O35240"
+  }
+}

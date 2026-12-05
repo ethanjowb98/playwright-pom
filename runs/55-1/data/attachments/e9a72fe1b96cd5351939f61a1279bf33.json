@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c1f0ce17-2704-4611-89b2-d32ea47e8572",
+    "order_number": "O91948",
+    "status": "pending",
+    "total_amount": 18.63,
+    "created_at": "2026-11-25T11:56:15.047622+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-pp3vka7n Refined Plastic Gloves",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 6.21,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

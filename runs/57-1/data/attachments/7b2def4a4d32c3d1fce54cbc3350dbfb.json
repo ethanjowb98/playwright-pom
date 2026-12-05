@@ -1,0 +1,19 @@
+{
+  "id": "8dcdb32f-bd99-4eab-aade-377d9e9d3e47",
+  "order_number": "O46070",
+  "status": "pending",
+  "total_amount": 31.04,
+  "notes": null,
+  "created_at": "2026-11-27T11:39:53.869669+00:00",
+  "updated_at": "2026-11-27T11:39:53.869669+00:00",
+  "items": [
+    {
+      "product_id": "b4bf3f78-f4f8-41a5-ae73-afe0d5ea7fb0",
+      "product_name": "QA-1-jmx1w2zr Ergonomic Plastic Pants",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 31.04,
+      "temperature_zone": null
+    }
+  ]
+}

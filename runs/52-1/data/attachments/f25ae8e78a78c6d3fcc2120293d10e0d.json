@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-4umctn9s Recycled Rubber Car",
+    "category": "frozen",
+    "price": 4.57,
+    "stock": 10,
+    "details": {
+      "brand": "Nienow - Hahn",
+      "origin": "Sweden"
+    },
+    "temperature_zone": "Hot"
+  }
+}

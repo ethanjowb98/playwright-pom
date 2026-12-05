@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "f5f73e3d-c9be-4862-8d94-a5da28530ab9",
+    "order_number": "O48385",
+    "status": "pending",
+    "total_amount": 20.74,
+    "created_at": "2026-12-03T01:21:58.94106+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-e64xgpcn Handcrafted Metal Pants",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 20.74,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

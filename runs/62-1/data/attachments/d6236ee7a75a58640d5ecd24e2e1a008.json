@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-njc9zy9k Handcrafted Plastic Bike",
+    "category": "meat-seafood",
+    "price": 21.34,
+    "stock": 47,
+    "details": {
+      "brand": "Ledner, Muller and Abshire",
+      "origin": "Georgia"
+    }
+  }
+}

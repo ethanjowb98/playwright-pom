@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "7d9e5580-17ee-4670-9e1c-b4c4e4f753fe",
+      "product_id": "29d14611-226d-4c9d-a2de-e696ba43e8e1",
+      "product_name": "QA-1-jxul3dwt Handcrafted Granite Mouse",
+      "price": 41.08,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-11-28T11:08:59.467332+00:00",
+      "updated_at": "2026-11-28T11:08:59.467332+00:00"
+    },
+    {
+      "id": "310b06af-0a73-4747-917e-2b9ef0769335",
+      "product_id": "48c36216-afd2-40e3-8a2f-146eb356e2c9",
+      "product_name": "QA-1-h5ff9bne Sleek Marble Soap",
+      "price": 38.02,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-11-28T11:08:58.885507+00:00",
+      "updated_at": "2026-11-28T11:08:58.885507+00:00"
+    }
+  ]
+}

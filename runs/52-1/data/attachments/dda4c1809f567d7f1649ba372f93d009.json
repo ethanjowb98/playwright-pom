@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-kam9n3cf Electronic Metal Towels",
+    "category": "household",
+    "price": 47.21,
+    "stock": 31,
+    "details": {
+      "brand": "Roob Group",
+      "origin": "Singapore"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2fbp4fhd sort Bravo",
+    "category": "household",
+    "price": 24.49,
+    "stock": 38,
+    "details": {
+      "brand": "Lakin Group",
+      "origin": "Nauru"
+    }
+  }
+}

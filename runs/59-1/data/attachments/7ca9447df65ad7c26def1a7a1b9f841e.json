@@ -1,0 +1,15 @@
+{
+  "id": "19efc109-df93-4620-9e24-7dfe98fadf75",
+  "product_name": "QA-1-zvurz432 Licensed Gold Chair",
+  "category": "fresh-produce",
+  "price": 4.95,
+  "stock": 36,
+  "details": {
+    "brand": "Bradtke, O'Connell and Labadie",
+    "origin": "Cambodia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:17:30.147966+00:00"
+}

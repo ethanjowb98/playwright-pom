@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8x3scq6f Fantastic Aluminum Computer",
+    "category": "snacks",
+    "price": 5.61,
+    "stock": 23,
+    "details": {
+      "brand": "Littel Inc",
+      "origin": "Slovakia"
+    }
+  }
+}

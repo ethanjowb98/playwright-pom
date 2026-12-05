@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-mdezaioj sort Alpha",
+    "category": "beverages",
+    "price": 27.95,
+    "stock": 22,
+    "details": {
+      "brand": "Von Group",
+      "origin": "Hong Kong"
+    }
+  }
+}

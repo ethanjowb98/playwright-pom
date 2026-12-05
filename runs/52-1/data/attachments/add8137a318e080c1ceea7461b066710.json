@@ -1,0 +1,15 @@
+{
+  "id": "f9b21424-6880-4fbf-b88b-e32249a9b900",
+  "product_name": "QA-1-2kdu5eg0 Fantastic Aluminum Sausages",
+  "category": "frozen",
+  "price": 39.05,
+  "stock": 16,
+  "details": {
+    "brand": "D'Amore Group",
+    "origin": "Australia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:35:36.832259+00:00"
+}

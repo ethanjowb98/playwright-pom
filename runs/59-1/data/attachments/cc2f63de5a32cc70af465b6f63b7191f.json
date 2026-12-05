@@ -1,0 +1,15 @@
+{
+  "id": "954ee3b5-e2cb-4b7a-8c1e-fa31e5038d96",
+  "product_name": "QA-1-a4z37x8i Sleek Wooden Shoes",
+  "category": "pantry",
+  "price": 7.47,
+  "stock": 31,
+  "details": {
+    "brand": "McKenzie - Daugherty",
+    "origin": "Italy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:18:42.718534+00:00"
+}

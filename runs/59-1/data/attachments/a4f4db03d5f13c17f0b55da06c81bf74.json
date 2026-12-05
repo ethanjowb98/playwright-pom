@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-s1zogpia Sleek Bamboo Chicken",
+    "category": "bakery",
+    "price": 36.2,
+    "stock": 17,
+    "details": {
+      "brand": "Stehr and Sons",
+      "origin": "Ghana"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "0c86b0a5-c557-4849-999e-76114cc7d8e0",
+    "order_number": "O98087",
+    "status": "pending",
+    "total_amount": 11.93,
+    "created_at": "2026-11-29T11:18:44.883482+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-a4z37x8i Sleek Wooden Shoes",
+        "category": "pantry",
+        "quantity": 1,
+        "price": 7.47,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-ejq481sl Small Gold Shoes",
+        "category": "beverages",
+        "quantity": 2,
+        "price": 2.23,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

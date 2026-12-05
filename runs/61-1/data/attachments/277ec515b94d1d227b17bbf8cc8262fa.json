@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "02ac4aa1-0ad0-47a8-a362-fe994784822a",
+    "order_number": "O51550",
+    "status": "pending",
+    "total_amount": 15.88,
+    "created_at": "2026-12-01T20:10:25.536484+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-iardbt6b Ergonomic Bamboo Soap",
+        "category": "pantry",
+        "quantity": 2,
+        "price": 7.94,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

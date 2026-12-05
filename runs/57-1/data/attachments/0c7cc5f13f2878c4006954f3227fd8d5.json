@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7gxnnkfa Awesome Steel Soap",
+    "category": "pantry",
+    "price": 39.61,
+    "stock": 2,
+    "details": {
+      "brand": "Cormier LLC",
+      "origin": "Antarctica"
+    }
+  }
+}

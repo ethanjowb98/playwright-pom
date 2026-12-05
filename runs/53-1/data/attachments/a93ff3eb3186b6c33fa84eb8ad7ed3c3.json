@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u8ka3qr4 Generic Granite Bacon",
+    "category": "dairy-eggs",
+    "stock": 50,
+    "details": {
+      "brand": "Greenfelder LLC",
+      "origin": "Cameroon"
+    }
+  }
+}

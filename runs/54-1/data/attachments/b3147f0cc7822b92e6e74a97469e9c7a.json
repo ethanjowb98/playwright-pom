@@ -1,0 +1,15 @@
+{
+  "id": "b9c53f00-f4be-4b0f-8d9c-da933152b194",
+  "product_name": "QA-2-8db7qbk8 Awesome Aluminum Chips",
+  "category": "frozen",
+  "price": 37.99,
+  "stock": 36,
+  "details": {
+    "brand": "White, Hyatt and Hamill",
+    "origin": "Saudi Arabia"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:50.341556+00:00"
+}

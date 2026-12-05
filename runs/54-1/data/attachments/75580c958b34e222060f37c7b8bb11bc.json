@@ -1,0 +1,15 @@
+{
+  "id": "39d9b604-192e-4946-965d-a0a38534138b",
+  "product_name": "QA-1-zvv28nlb sort Alpha",
+  "category": "meat-seafood",
+  "price": 47.55,
+  "stock": 39,
+  "details": {
+    "brand": "Kassulke - Dare",
+    "origin": "Saudi Arabia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:46.42205+00:00"
+}

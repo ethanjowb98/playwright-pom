@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-ewte58vs Awesome Gold Car",
+    "category": "beverages",
+    "price": 1.74,
+    "stock": 22,
+    "details": {
+      "brand": "Kertzmann LLC",
+      "origin": "Nicaragua"
+    },
+    "weighted": true
+  }
+}

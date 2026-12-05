@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-tcy1ewt5 Sleek Rubber Hat",
+    "price": 11.35,
+    "stock": 49,
+    "details": {
+      "brand": "Cummerata - Kulas",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

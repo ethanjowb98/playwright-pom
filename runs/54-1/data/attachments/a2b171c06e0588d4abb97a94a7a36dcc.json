@@ -1,0 +1,82 @@
+[
+  {
+    "id": "f8fadac0-631c-4e52-bb3b-2b7780c64101",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Earl Grey Loose Leaf Tea",
+    "category": "beverages",
+    "price": 3.5,
+    "details": {
+      "origin": "India",
+      "caffeinated": true,
+      "ingredients": [
+        "Black Tea",
+        "Bergamot Oil"
+      ]
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": true,
+    "stock": 10
+  },
+  {
+    "id": "a73dac64-44f6-4391-ad63-6ede616f6967",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-folnfzci Refined Metal Tuna",
+    "category": "pantry",
+    "price": 37.48,
+    "details": {
+      "brand": "Kuhn - O'Hara",
+      "origin": "Anguilla"
+    },
+    "created_at": "2026-11-24T13:04:49.781847+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 13
+  },
+  {
+    "id": "6cea978e-f6f5-45b5-8b7b-bb4c93cd125c",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-4-87dkda5h Intelligent Silk Shoes",
+    "category": "dairy-eggs",
+    "price": 20.64,
+    "details": {
+      "brand": "Smitham, Boyle and Turner",
+      "origin": "Kuwait"
+    },
+    "created_at": "2026-11-24T13:04:50.237887+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 35
+  },
+  {
+    "id": "1dd85c75-2b4b-4e24-910a-6dee69f2fa2a",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Red Onions",
+    "category": "fresh-produce",
+    "price": 1.2,
+    "details": {
+      "local": true,
+      "flavor_profile": "Sharp"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": true,
+    "stock": 10
+  },
+  {
+    "id": "08b5239e-9c3e-4683-94dd-afdd738cf77a",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Russet Potatoes (5lb)",
+    "category": "fresh-produce",
+    "price": 5.5,
+    "details": {
+      "type": "Starchy",
+      "origin": "Idaho",
+      "bag_size": "5lb"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 10
+  }
+]

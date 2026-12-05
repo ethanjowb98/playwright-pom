@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-clofa5aq Bespoke Bamboo Sausages",
+    "category": "other",
+    "price": 14.72,
+    "stock": 23,
+    "details": {
+      "brand": "Haag - Heaney",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

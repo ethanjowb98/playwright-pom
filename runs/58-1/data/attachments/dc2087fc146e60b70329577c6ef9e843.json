@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "54a19649-3a76-4a68-91da-0aaccf4038a9",
+      "product_id": "e1c745e9-2795-462a-bd50-614ebfe37fb9",
+      "product_name": "QA-1-cucjwnue Unbranded Marble Car",
+      "price": 38.29,
+      "category": "fresh-produce",
+      "quantity": 1,
+      "created_at": "2026-11-28T11:06:59.1033+00:00",
+      "updated_at": "2026-11-28T11:06:59.1033+00:00"
+    },
+    {
+      "id": "4954d312-3ef5-4463-9a71-38fc708bcc77",
+      "product_id": "f88fa671-2b24-4f35-8a97-38ee5ba7b74c",
+      "product_name": "QA-1-z4hk3m1n Luxurious Marble Bacon",
+      "price": 25.5,
+      "category": "household",
+      "quantity": 3,
+      "created_at": "2026-11-28T11:06:58.488125+00:00",
+      "updated_at": "2026-11-28T11:06:58.488125+00:00"
+    }
+  ]
+}

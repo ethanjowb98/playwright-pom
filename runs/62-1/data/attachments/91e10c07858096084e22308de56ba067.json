@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ej2l9h2v Modern Bamboo Bike",
+    "category": "other",
+    "price": 40.65,
+    "stock": 13,
+    "details": {
+      "brand": "McKenzie - Olson",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

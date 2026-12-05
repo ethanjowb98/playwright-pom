@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gx8jsovx Oriental Steel Shirt",
+    "category": "frozen",
+    "price": 45.66,
+    "stock": 43,
+    "details": {
+      "brand": "Moen - Barton",
+      "origin": "Taiwan"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

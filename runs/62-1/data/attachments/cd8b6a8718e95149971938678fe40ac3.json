@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-qppq0pl4 Elegant Wooden Pizza",
+    "category": "snacks",
+    "price": 43.19,
+    "stock": 35,
+    "details": {
+      "brand": "Satterfield LLC",
+      "origin": "Liberia"
+    }
+  }
+}

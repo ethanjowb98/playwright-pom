@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-2tj88srq Generic Ceramic Pants",
+    "category": "dairy-eggs",
+    "price": 27.85,
+    "stock": 50,
+    "details": {
+      "brand": "Schamberger - Renner",
+      "origin": "Gibraltar"
+    }
+  }
+}

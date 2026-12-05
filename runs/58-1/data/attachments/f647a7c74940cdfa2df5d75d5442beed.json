@@ -1,0 +1,15 @@
+{
+  "id": "32e472e6-cbe3-4d6a-b597-99d0dcf9cfa1",
+  "product_name": "QA-1-bu5nwzng Generic Cotton Gloves",
+  "category": "bakery",
+  "price": 4.59,
+  "stock": 32,
+  "details": {
+    "brand": "O'Connell - Farrell",
+    "origin": "Yemen"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:08:20.872835+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-psoj7b7i Awesome Steel Chips",
+    "category": "snacks",
+    "price": 45.01,
+    "stock": 15,
+    "details": {
+      "brand": "Towne - Metz",
+      "origin": "Pitcairn Islands"
+    }
+  }
+}

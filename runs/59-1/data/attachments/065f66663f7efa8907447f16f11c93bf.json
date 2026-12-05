@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w020xk4f Recycled Wooden Hat",
+    "category": "fresh-produce",
+    "price": 6.38,
+    "stock": 32,
+    "details": {
+      "brand": "Skiles LLC",
+      "origin": "Nepal"
+    }
+  }
+}

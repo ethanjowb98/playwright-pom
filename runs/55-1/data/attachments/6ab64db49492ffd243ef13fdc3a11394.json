@@ -1,0 +1,15 @@
+{
+  "id": "bcc7de08-4d6f-4971-b16d-5b299cad2b81",
+  "product_name": "QA-1-gl4ddtdm Recycled Marble Bike",
+  "category": "frozen",
+  "price": 45.1,
+  "stock": 49,
+  "details": {
+    "brand": "Miller, Bednar and Graham",
+    "origin": "Gambia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:57:02.421714+00:00"
+}

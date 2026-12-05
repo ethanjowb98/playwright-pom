@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-myp3km79 Bespoke Metal Keyboard",
+    "category": "other",
+    "stock": 25,
+    "details": {
+      "brand": "Paucek and Sons",
+      "origin": "Chile"
+    }
+  }
+}

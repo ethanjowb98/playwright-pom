@@ -1,0 +1,15 @@
+{
+  "id": "66ddeea2-5572-408e-bf02-7f25e43e9852",
+  "product_name": "QA-2-jvbk5r4q Unbranded Concrete Bike",
+  "category": "bakery",
+  "price": 40.55,
+  "stock": 23,
+  "details": {
+    "brand": "Friesen LLC",
+    "origin": "Slovakia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:31.918554+00:00"
+}

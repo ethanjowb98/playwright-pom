@@ -1,0 +1,15 @@
+{
+  "id": "dc447244-9a71-49fd-a3dd-cb7e2e0afb50",
+  "product_name": "QA-1-qxl346gg Sleek Concrete Chips",
+  "category": "frozen",
+  "price": 10.28,
+  "stock": 37,
+  "details": {
+    "brand": "Wolff - Crona",
+    "origin": "Panama"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:47:28.351896+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-nh1gh6ud Incredible Aluminum Ball",
+    "category": "fresh-produce",
+    "price": 37.87,
+    "stock": 32,
+    "details": {
+      "brand": "Schoen Group",
+      "origin": "Malaysia"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

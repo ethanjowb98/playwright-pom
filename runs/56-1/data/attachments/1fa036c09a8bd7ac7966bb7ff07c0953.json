@@ -1,0 +1,15 @@
+{
+  "id": "6689e289-9d28-46dc-a07d-759bd4937d84",
+  "product_name": "QA-3-y7bvx7a6 Rustic Silk Shirt",
+  "category": "frozen",
+  "price": 46.44,
+  "stock": 43,
+  "details": {
+    "brand": "McLaughlin-Herzog Group",
+    "origin": "Denmark"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:36.077307+00:00"
+}

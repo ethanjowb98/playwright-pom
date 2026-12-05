@@ -1,0 +1,15 @@
+{
+  "id": "c5371149-8b38-47b7-9725-a8961a30fbba",
+  "product_name": "QA-8-518ojqe3 sort Bravo",
+  "category": "household",
+  "price": 39.03,
+  "stock": 45,
+  "details": {
+    "brand": "Abbott LLC",
+    "origin": "Puerto Rico"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:09.672216+00:00"
+}

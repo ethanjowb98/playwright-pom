@@ -1,0 +1,15 @@
+{
+  "id": "e4a350bb-b619-4d00-8713-50b3868ff779",
+  "product_name": "QA-1-guvh54c9 Small Gold Chips",
+  "category": "meat-seafood",
+  "price": 5.18,
+  "stock": 39,
+  "details": {
+    "brand": "Steuber-Greenfelder, Rath and Durgan",
+    "origin": "Morocco"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:45:25.665299+00:00"
+}

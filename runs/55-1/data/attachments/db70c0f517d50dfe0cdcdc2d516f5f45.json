@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gse3wllp sort Alpha",
+    "category": "beverages",
+    "price": 45.62,
+    "stock": 26,
+    "details": {
+      "brand": "Terry - Sipes",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

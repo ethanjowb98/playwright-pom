@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4aohfs84 Tasty Concrete Chips",
+    "category": "other",
+    "price": 12.22,
+    "stock": 13,
+    "details": {
+      "brand": "Yundt Group",
+      "origin": "Italy"
+    }
+  }
+}

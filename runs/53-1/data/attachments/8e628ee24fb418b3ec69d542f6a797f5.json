@@ -1,0 +1,19 @@
+{
+  "id": "124900e0-3f3f-489a-8b7d-04761a56811d",
+  "order_number": "O68631",
+  "status": "cancelled",
+  "total_amount": 16.87,
+  "notes": null,
+  "created_at": "2026-11-23T11:31:38.763319+00:00",
+  "updated_at": "2026-11-23T11:31:38.763319+00:00",
+  "items": [
+    {
+      "product_id": "c0804eb0-1722-447b-b7e7-ebdfd56888a2",
+      "product_name": "QA-1-5pjfd5ha Rustic Silk Towels",
+      "category": "snacks",
+      "quantity": 1,
+      "price": 16.87,
+      "temperature_zone": null
+    }
+  ]
+}

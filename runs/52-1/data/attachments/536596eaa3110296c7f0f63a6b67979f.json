@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-saydc5lq Awesome Wooden Ball",
+    "category": "other",
+    "price": 35.37,
+    "stock": 23,
+    "details": {
+      "brand": "Yundt, Windler and Stamm",
+      "origin": "Ireland"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-2dwmn6gv Tasty Gold Sausages",
+    "category": "meat-seafood",
+    "price": 37.57,
+    "stock": 35,
+    "details": {
+      "brand": "Robel and Sons",
+      "origin": "Belgium"
+    },
+    "temperature_zone": "Dry"
+  }
+}

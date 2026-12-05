@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qhw9ihqf sort Charlie",
+    "category": "fresh-produce",
+    "price": 13.82,
+    "stock": 23,
+    "details": {
+      "brand": "Wehner - Torphy",
+      "origin": "Tuvalu"
+    }
+  }
+}

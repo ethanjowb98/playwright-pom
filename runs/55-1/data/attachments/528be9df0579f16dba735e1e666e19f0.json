@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hjttk7z9 Fantastic Bamboo Salad",
+    "category": "household",
+    "price": 11.65,
+    "stock": 29,
+    "details": {
+      "brand": "Cummerata and Sons",
+      "origin": "Western Sahara"
+    }
+  }
+}

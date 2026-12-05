@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9m7dtm1q Gorgeous Gold Gloves",
+    "category": "frozen",
+    "price": 36,
+    "stock": 12,
+    "details": {
+      "brand": "Bailey, Gleichner and Hintz",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

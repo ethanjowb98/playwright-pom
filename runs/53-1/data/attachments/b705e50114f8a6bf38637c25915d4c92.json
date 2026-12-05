@@ -1,0 +1,15 @@
+{
+  "id": "b25659ad-08d2-4efc-959f-82d27ad1bbab",
+  "product_name": "QA-5-s0sgrjvb Tasty Granite Computer",
+  "category": "household",
+  "price": 41.45,
+  "stock": 39,
+  "details": {
+    "brand": "Cassin - Nicolas",
+    "origin": "Central African Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:14.931819+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-6tztxzri Sleek Rubber Keyboard",
+    "category": "beverages",
+    "price": 18.29,
+    "stock": 20,
+    "details": {
+      "brand": "Becker and Sons",
+      "origin": "Benin"
+    }
+  }
+}

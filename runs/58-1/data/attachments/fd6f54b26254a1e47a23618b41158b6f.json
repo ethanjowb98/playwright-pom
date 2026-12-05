@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ludsirdo sort Alpha",
+    "category": "fresh-produce",
+    "price": 19.06,
+    "stock": 18,
+    "details": {
+      "brand": "Wuckert and Sons",
+      "origin": "Equatorial Guinea"
+    }
+  }
+}

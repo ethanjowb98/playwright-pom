@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-x81nle2t Incredible Steel Salad",
+    "category": "fresh-produce",
+    "stock": 32,
+    "details": {
+      "brand": "Armstrong, Langworth and Nienow",
+      "origin": "Austria"
+    }
+  }
+}

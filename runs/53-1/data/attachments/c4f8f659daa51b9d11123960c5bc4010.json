@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8skvuch5 Oriental Metal Fish",
+    "category": "meat-seafood",
+    "price": 15.79,
+    "stock": 42,
+    "details": {
+      "brand": "Hartmann - Heaney",
+      "origin": "Eritrea"
+    }
+  }
+}

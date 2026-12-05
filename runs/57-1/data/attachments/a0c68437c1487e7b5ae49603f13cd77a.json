@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-l4mllibk sort Bravo",
+    "category": "pantry",
+    "price": 49.02,
+    "stock": 12,
+    "details": {
+      "brand": "Collins Group",
+      "origin": "Bangladesh"
+    }
+  }
+}

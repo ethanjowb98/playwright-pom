@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cg607w40 Practical Rubber Fish",
+    "category": "frozen",
+    "price": 31.73,
+    "stock": 33,
+    "details": {
+      "brand": "Botsford and Sons",
+      "origin": "Spain"
+    }
+  }
+}

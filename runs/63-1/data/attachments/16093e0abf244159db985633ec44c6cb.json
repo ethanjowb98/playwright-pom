@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-si1l8suo sort Bravo",
+    "category": "bakery",
+    "price": 31.5,
+    "stock": 23,
+    "details": {
+      "brand": "Lebsack - Hettinger",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "1fd7e881-c76e-4ac4-924f-9bf3aef9a93e",
+  "order_number": "O67920",
+  "status": "shipped",
+  "total_amount": 35.13,
+  "notes": null,
+  "created_at": "2026-11-26T11:44:20.280862+00:00",
+  "updated_at": "2026-11-26T11:44:20.280862+00:00",
+  "items": [
+    {
+      "product_id": "14571af7-dbf9-4246-8e75-068c74417f3c",
+      "product_name": "QA-1-i46pf122 Oriental Rubber Soap",
+      "category": "meat-seafood",
+      "quantity": 1,
+      "price": 35.13,
+      "temperature_zone": null
+    }
+  ]
+}

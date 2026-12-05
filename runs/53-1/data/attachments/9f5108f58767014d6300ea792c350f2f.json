@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-lguoe2jp Generic Rubber Towels",
+    "category": "frozen",
+    "price": 21.17,
+    "stock": 14,
+    "details": {
+      "brand": "Huel - Mraz",
+      "origin": "Eswatini"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

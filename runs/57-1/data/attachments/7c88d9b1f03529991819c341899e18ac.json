@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-7tqtrjhx Incredible Bamboo Chair",
+    "category": "household",
+    "price": 11.69,
+    "stock": 36,
+    "details": {
+      "brand": "Nikolaus and Sons",
+      "origin": "Guadeloupe"
+    }
+  }
+}

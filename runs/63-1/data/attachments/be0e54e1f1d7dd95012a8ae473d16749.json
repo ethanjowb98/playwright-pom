@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-6fqnyi1y sort Bravo",
+    "category": "pantry",
+    "price": 45.8,
+    "stock": 28,
+    "details": {
+      "brand": "O'Hara - Koss",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

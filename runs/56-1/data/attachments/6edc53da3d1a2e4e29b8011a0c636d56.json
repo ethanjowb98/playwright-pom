@@ -1,0 +1,15 @@
+{
+  "id": "331f0a05-1832-44b8-92bd-b19a493a8764",
+  "product_name": "QA-8-s82bc193 sort Alpha",
+  "category": "snacks",
+  "price": 5.07,
+  "stock": 31,
+  "details": {
+    "brand": "Carroll, Hintz and Batz",
+    "origin": "Saint Vincent and the Grenadines"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:48.648205+00:00"
+}

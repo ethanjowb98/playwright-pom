@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jig3jyim Refined Metal Chips",
+    "category": "fresh-produce",
+    "price": 35.96,
+    "stock": 37,
+    "details": {
+      "brand": "McDermott, Hammes and Walsh",
+      "origin": "Malta"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ws4ykq1e Fresh Bronze Hat",
+    "category": "other",
+    "price": 10.83,
+    "stock": 50,
+    "details": {
+      "brand": "Hermiston, Parker and Cormier",
+      "origin": "Timor-Leste"
+    }
+  }
+}

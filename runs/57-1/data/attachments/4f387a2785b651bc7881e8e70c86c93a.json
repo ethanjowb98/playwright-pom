@@ -1,0 +1,15 @@
+{
+  "id": "82b1e17d-64c7-4daf-a719-45cf0bde04a8",
+  "product_name": "QA-3-8l7782jf Sleek Bronze Car",
+  "category": "other",
+  "price": 7.83,
+  "stock": 37,
+  "details": {
+    "brand": "Pollich and Sons",
+    "origin": "Kenya"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:22.996101+00:00"
+}

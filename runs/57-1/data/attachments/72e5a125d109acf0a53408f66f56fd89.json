@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xrao9wmu Oriental Wooden Mouse",
+    "category": "snacks",
+    "price": 7.33,
+    "stock": 13,
+    "details": {
+      "brand": "Stark LLC",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

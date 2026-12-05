@@ -1,0 +1,15 @@
+{
+  "id": "bd4a5c31-5022-463c-877a-d004c5ca30ab",
+  "product_name": "QA-1-o256i120 Incredible Granite Hat",
+  "category": "pantry",
+  "price": 47.08,
+  "stock": 38,
+  "details": {
+    "brand": "Walsh, Hodkiewicz and Wiza",
+    "origin": "Guinea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:32:10.400468+00:00"
+}

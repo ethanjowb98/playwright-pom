@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1a3bjhm5 Unbranded Steel Pizza",
+    "category": "snacks",
+    "price": 8.51,
+    "stock": 24,
+    "details": {
+      "brand": "Lebsack-Walker - Doyle",
+      "origin": "Iceland"
+    }
+  }
+}

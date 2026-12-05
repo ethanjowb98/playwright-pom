@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z7qdlb5f Licensed Ceramic Computer",
+    "category": "other",
+    "price": 13.12,
+    "stock": 17,
+    "details": {
+      "brand": "Dickens - Rempel",
+      "origin": "Liberia"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

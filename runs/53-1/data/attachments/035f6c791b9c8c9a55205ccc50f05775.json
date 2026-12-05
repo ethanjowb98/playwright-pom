@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kpem60oj Generic Silk Computer",
+    "category": "snacks",
+    "price": 24.81,
+    "stock": 17,
+    "details": {
+      "brand": "Toy and Sons",
+      "origin": "Congo"
+    }
+  }
+}

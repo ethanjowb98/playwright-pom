@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-7330dksc Ergonomic Marble Pants",
+    "category": "snacks",
+    "price": 39.64,
+    "stock": 19,
+    "details": {
+      "brand": "Goyette - Ledner",
+      "origin": "Bolivia"
+    }
+  }
+}

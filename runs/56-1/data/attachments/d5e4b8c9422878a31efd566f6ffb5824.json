@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p83h01oo Bespoke Granite Mouse",
+    "category": "bakery",
+    "price": 11.11,
+    "stock": 36,
+    "details": {
+      "brand": "Barrows and Sons",
+      "origin": "Sint Maarten"
+    }
+  }
+}

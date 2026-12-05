@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dtn904rw Gorgeous Bamboo Chair",
+    "category": "household",
+    "price": 32.12,
+    "stock": 21,
+    "details": {
+      "brand": "Bernhard, Bashirian and Durgan",
+      "origin": "Monaco"
+    }
+  }
+}

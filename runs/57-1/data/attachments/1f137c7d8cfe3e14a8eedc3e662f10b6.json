@@ -1,0 +1,15 @@
+{
+  "id": "5e26a4d6-1766-4498-9cd0-b205e91be532",
+  "product_name": "QA-3-17epashj Practical Ceramic Chicken",
+  "category": "beverages",
+  "price": 1.82,
+  "stock": 11,
+  "details": {
+    "brand": "Beer and Sons",
+    "origin": "Dominican Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:15.463609+00:00"
+}

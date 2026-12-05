@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-71x8916u Sleek Aluminum Table",
+    "category": "dairy-eggs",
+    "price": 19.27,
+    "stock": 12,
+    "details": {
+      "brand": "Ferry, Kunde and Hayes",
+      "origin": "Montserrat"
+    }
+  }
+}

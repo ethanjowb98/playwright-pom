@@ -1,0 +1,15 @@
+{
+  "id": "5bb3491b-c3f4-49b0-8a52-457f3c96a8ba",
+  "product_name": "QA-3-i3m4j66s Refined Gold Bacon",
+  "category": "household",
+  "price": 45.08,
+  "stock": 18,
+  "details": {
+    "brand": "Wehner, Hilpert and Welch",
+    "origin": "Democratic People's Republic of Korea"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:29:52.59531+00:00"
+}

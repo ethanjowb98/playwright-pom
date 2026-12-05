@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "61f6da57-a915-4a83-93ef-dce30e05f0bc",
+      "product_id": "ac69d339-1f7e-48f7-ba8f-ccf8b65909c0",
+      "product_name": "QA-1-b07cbc3l Elegant Silk Sausages",
+      "price": 10.67,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-12-01T20:09:33.032329+00:00",
+      "updated_at": "2026-12-01T20:09:33.032329+00:00"
+    }
+  ]
+}

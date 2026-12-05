@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-07jv0s9q Practical Metal Bike",
+    "category": "other",
+    "price": 27.57,
+    "stock": 41,
+    "details": {
+      "brand": "Mraz - Bashirian",
+      "origin": "Yemen"
+    }
+  }
+}

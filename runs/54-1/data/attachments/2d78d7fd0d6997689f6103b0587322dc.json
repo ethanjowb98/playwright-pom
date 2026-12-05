@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p968bt7s Sleek Cotton Bacon",
+    "category": "pantry",
+    "price": 42.31,
+    "stock": 15,
+    "details": {
+      "brand": "Wuckert - Padberg",
+      "origin": "Antarctica"
+    }
+  }
+}

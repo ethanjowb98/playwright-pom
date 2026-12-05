@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jxawq03i Luxurious Steel Shirt",
+    "category": "meat-seafood",
+    "price": 36.09,
+    "stock": 19,
+    "details": {
+      "brand": "Stark, Wilderman and Casper",
+      "origin": "Oman"
+    }
+  }
+}

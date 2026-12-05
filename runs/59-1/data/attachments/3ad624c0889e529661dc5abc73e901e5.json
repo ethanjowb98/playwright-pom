@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cuw12fm0 Gorgeous Bronze Shoes",
+    "category": "beverages",
+    "price": 47.41,
+    "stock": 18,
+    "details": {
+      "brand": "Haley Group",
+      "origin": "Canada"
+    }
+  }
+}

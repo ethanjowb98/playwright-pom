@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fsujuuv0 Gorgeous Concrete Bacon",
+    "category": "bakery",
+    "price": 16.95,
+    "stock": 13,
+    "details": {
+      "brand": "Beatty, Lockman and Koelpin",
+      "origin": "American Samoa"
+    }
+  }
+}

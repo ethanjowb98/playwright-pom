@@ -1,0 +1,15 @@
+{
+  "id": "bbd3c227-08c0-4208-b622-78b9a8b30e86",
+  "product_name": "QA-1-dr30x59i Fantastic Plastic Chair",
+  "category": "snacks",
+  "price": 9.65,
+  "stock": 13,
+  "details": {
+    "brand": "Wisoky - Dibbert",
+    "origin": "Luxembourg"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:46:41.451645+00:00"
+}

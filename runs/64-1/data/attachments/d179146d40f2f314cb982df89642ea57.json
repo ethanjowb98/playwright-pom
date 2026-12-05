@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-anc0uqfa Practical Aluminum Mouse",
+    "category": "dairy-eggs",
+    "price": 22.47,
+    "stock": 27,
+    "details": {
+      "brand": "Mertz and Sons",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

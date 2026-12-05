@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-03olx3gp Intelligent Rubber Table",
+    "category": "fresh-produce",
+    "price": 10.76,
+    "stock": 39,
+    "details": {
+      "brand": "Wyman - Schiller",
+      "origin": "Sao Tome and Principe"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

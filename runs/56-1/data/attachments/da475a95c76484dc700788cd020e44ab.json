@@ -1,0 +1,19 @@
+{
+  "id": "8e82907b-d8f6-47a4-bd1f-506532320e47",
+  "order_number": "O12467",
+  "status": "cancelled",
+  "total_amount": 25.48,
+  "notes": null,
+  "created_at": "2026-11-26T11:44:30.03992+00:00",
+  "updated_at": "2026-11-26T11:44:30.03992+00:00",
+  "items": [
+    {
+      "product_id": "a6574dd9-ea99-4580-931a-29f2d34873f7",
+      "product_name": "QA-1-55pq1l8t Refined Bamboo Tuna",
+      "category": "frozen",
+      "quantity": 2,
+      "price": 12.74,
+      "temperature_zone": null
+    }
+  ]
+}

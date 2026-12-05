@@ -1,0 +1,15 @@
+{
+  "id": "5fdfa8a5-7ca5-4b51-adc5-9adbbd0bf681",
+  "product_name": "QA-1-zvv28nlb sort Bravo",
+  "category": "meat-seafood",
+  "price": 17.78,
+  "stock": 47,
+  "details": {
+    "brand": "Hodkiewicz Group",
+    "origin": "Belgium"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:46.166194+00:00"
+}

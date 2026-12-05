@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-74s6xdy9 Practical Marble Bacon",
+    "category": "dairy-eggs",
+    "price": 47.5,
+    "stock": 39,
+    "details": {
+      "brand": "Jaskolski, Hartmann and Mraz",
+      "origin": "Namibia"
+    }
+  }
+}

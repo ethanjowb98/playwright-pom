@@ -1,0 +1,15 @@
+{
+  "id": "803e0171-d0dd-42b4-baec-3fbd541243b1",
+  "product_name": "QA-2-u7tt6sft Recycled Bamboo Computer",
+  "category": "beverages",
+  "price": 21.87,
+  "stock": 50,
+  "details": {
+    "brand": "Schoen Group",
+    "origin": "Tajikistan"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:54.134835+00:00"
+}

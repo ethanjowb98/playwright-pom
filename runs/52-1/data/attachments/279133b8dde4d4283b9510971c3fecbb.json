@@ -1,0 +1,15 @@
+{
+  "id": "02d3490a-9f8f-4c20-86f0-25e10f2e676a",
+  "product_name": "QA-3-iyexvhaw sort Bravo",
+  "category": "household",
+  "price": 15.18,
+  "stock": 40,
+  "details": {
+    "brand": "Kunze Inc",
+    "origin": "Papua New Guinea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:09.029178+00:00"
+}

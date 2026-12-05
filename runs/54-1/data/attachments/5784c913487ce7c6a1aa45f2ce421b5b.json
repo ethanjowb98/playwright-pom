@@ -1,0 +1,15 @@
+{
+  "id": "38a5e64c-9c0f-4692-8c19-e31200aaa0fb",
+  "product_name": "QA-2-4q58m618 Intelligent Aluminum Car",
+  "category": "snacks",
+  "price": 4.4,
+  "stock": 0,
+  "details": {
+    "brand": "Muller Inc",
+    "origin": "Lebanon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:05:13.207844+00:00"
+}

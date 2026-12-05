@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9gmssxs7 Awesome Steel Towels",
+    "category": "bakery",
+    "price": 22.45,
+    "stock": 40,
+    "details": {
+      "brand": "McGlynn and Sons",
+      "origin": "Algeria"
+    }
+  }
+}

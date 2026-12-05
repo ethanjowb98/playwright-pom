@@ -1,0 +1,19 @@
+{
+  "id": "af3dd748-5a10-4807-9070-bb4f65c8a86b",
+  "order_number": "O36963",
+  "status": "cancelled",
+  "total_amount": 19.3,
+  "notes": null,
+  "created_at": "2026-11-26T11:46:42.905841+00:00",
+  "updated_at": "2026-11-26T11:46:42.905841+00:00",
+  "items": [
+    {
+      "product_id": "bbd3c227-08c0-4208-b622-78b9a8b30e86",
+      "product_name": "QA-1-dr30x59i Fantastic Plastic Chair",
+      "category": "snacks",
+      "quantity": 2,
+      "price": 9.65,
+      "temperature_zone": null
+    }
+  ]
+}

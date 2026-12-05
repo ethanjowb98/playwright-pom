@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ej2hnuei Elegant Concrete Gloves",
+    "category": "other",
+    "price": 48.22,
+    "stock": 47,
+    "details": {
+      "brand": "Effertz - Larkin",
+      "origin": "French Polynesia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vi5v0syu Bespoke Granite Computer",
+    "category": "dairy-eggs",
+    "price": 23.27,
+    "stock": 24,
+    "details": {
+      "brand": "Davis, Mohr and Doyle",
+      "origin": "Qatar"
+    }
+  }
+}

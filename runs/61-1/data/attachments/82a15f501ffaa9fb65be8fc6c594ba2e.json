@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-k7yt8hsv Handmade Rubber Sausages",
+    "category": "other",
+    "price": 14.01,
+    "stock": 1.5,
+    "details": {
+      "brand": "Medhurst, Rolfson and Treutel",
+      "origin": "Cameroon"
+    }
+  }
+}

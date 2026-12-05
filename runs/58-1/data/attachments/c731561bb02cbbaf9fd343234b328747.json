@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-8vv3emxd Fantastic Metal Salad",
+    "category": "frozen",
+    "price": 31.23,
+    "stock": 10,
+    "details": {
+      "brand": "Parisian Group",
+      "origin": "Portugal"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

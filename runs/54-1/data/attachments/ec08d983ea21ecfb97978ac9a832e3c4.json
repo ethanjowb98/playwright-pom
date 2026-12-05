@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t8qdgslu Electronic Silk Soap",
+    "category": "snacks",
+    "price": 49.36,
+    "stock": 35,
+    "details": {
+      "brand": "Beatty and Sons",
+      "origin": "Moldova"
+    }
+  }
+}

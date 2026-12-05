@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-55pq1l8t Refined Bamboo Tuna",
+    "category": "frozen",
+    "price": 12.74,
+    "stock": 23,
+    "details": {
+      "brand": "Hane, Will and Williamson",
+      "origin": "Turks and Caicos Islands"
+    }
+  }
+}

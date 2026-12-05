@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h5ff9bne Sleek Marble Soap",
+    "category": "dairy-eggs",
+    "price": 38.02,
+    "stock": 25,
+    "details": {
+      "brand": "Lowe Group",
+      "origin": "Morocco"
+    }
+  }
+}

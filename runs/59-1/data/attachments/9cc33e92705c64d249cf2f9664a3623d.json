@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-i560qe1f Fresh Cotton Gloves",
+    "category": "pantry",
+    "price": 20.92,
+    "stock": 39,
+    "details": {
+      "brand": "Schowalter, Tremblay and Sporer",
+      "origin": "Portugal"
+    }
+  }
+}

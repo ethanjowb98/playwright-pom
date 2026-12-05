@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-j4zpfl7c Practical Bronze Salad",
+    "category": "pantry",
+    "price": 33.92,
+    "stock": 18,
+    "details": {
+      "brand": "Ernser, McGlynn and Lind",
+      "origin": "Armenia"
+    }
+  }
+}

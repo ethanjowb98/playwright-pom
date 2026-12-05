@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-le3v590i Recycled Bronze Bacon",
+    "category": "frozen",
+    "price": 10.94,
+    "stock": 32,
+    "details": {
+      "brand": "Stark and Sons",
+      "origin": "Liberia"
+    }
+  }
+}

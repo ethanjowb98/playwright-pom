@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gzi35djx Rustic Concrete Mouse",
+    "category": "dairy-eggs",
+    "price": 37.21,
+    "stock": 39,
+    "details": {
+      "brand": "Wisoky - Adams",
+      "origin": "Denmark"
+    }
+  }
+}

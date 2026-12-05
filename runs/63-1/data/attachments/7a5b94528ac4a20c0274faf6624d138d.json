@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-92zau9f7 Fantastic Granite Soap",
+    "category": "other",
+    "price": 14.45,
+    "stock": 24,
+    "details": {
+      "brand": "Yost, Hermann and Walsh",
+      "origin": "Moldova"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-tj3fttag Gorgeous Concrete Chicken",
+    "category": "bakery",
+    "price": 24.07,
+    "stock": 48,
+    "details": {
+      "brand": "Keeling - Lueilwitz",
+      "origin": "Japan"
+    }
+  }
+}

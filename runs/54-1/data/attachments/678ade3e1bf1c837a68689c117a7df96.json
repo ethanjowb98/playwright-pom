@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t3coufoc Elegant Wooden Car",
+    "category": "beverages",
+    "price": 46.81,
+    "stock": 23,
+    "details": {
+      "brand": "Heller-Conroy Group",
+      "origin": "Thailand"
+    }
+  }
+}

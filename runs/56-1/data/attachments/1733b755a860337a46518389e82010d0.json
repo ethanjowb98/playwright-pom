@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-py63bc99 Oriental Rubber Bacon",
+    "category": "frozen",
+    "price": 1.87,
+    "stock": 33,
+    "details": {
+      "brand": "Douglas Inc",
+      "origin": "French Guiana"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

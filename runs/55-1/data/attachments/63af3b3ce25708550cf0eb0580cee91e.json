@@ -1,0 +1,15 @@
+{
+  "id": "f9c39ac6-e590-4dd1-a35d-c0100ff81795",
+  "product_name": "QA-1-wfdwlu8q Frozen Silk Pants",
+  "category": "household",
+  "price": 36.29,
+  "stock": 23,
+  "details": {
+    "brand": "Turner LLC",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:56:58.662908+00:00"
+}

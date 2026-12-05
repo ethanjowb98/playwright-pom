@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-3xrgymrd Sleek Cotton Hat",
+    "category": "snacks",
+    "price": 10.28,
+    "stock": 16,
+    "details": {
+      "brand": "Cummings - Bernhard",
+      "origin": "Tonga"
+    }
+  }
+}

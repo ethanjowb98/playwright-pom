@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-7m0ygrj2 Rustic Wooden Pizza",
+    "category": "snacks",
+    "price": 22.97,
+    "stock": 41,
+    "details": {
+      "brand": "Orn, Deckow and Bernier",
+      "origin": "Iran"
+    }
+  }
+}

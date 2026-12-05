@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "0a007637-faec-45fb-8c91-59a54cc31f7c",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "processing",
+    "total_amount": 4.79,
+    "notes": null,
+    "created_at": "2026-11-22T10:33:06.244724+00:00",
+    "updated_at": "2026-11-22T10:33:06.244724+00:00",
+    "order_number": "O13935"
+  }
+}

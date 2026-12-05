@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-n4v1049u Refined Ceramic Car",
+    "category": "frozen",
+    "price": 37.01,
+    "stock": 15,
+    "details": {
+      "brand": "Leuschke, Marvin and Swaniawski",
+      "origin": "Bahrain"
+    }
+  }
+}

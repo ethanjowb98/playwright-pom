@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-gauxk3k2 sort Bravo",
+    "category": "snacks",
+    "price": 1.28,
+    "stock": 49,
+    "details": {
+      "brand": "Jacobson, Lockman and Parker",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-xfd1epoj Licensed Concrete Shirt",
+    "category": "other",
+    "price": 32.5,
+    "stock": 38,
+    "details": {
+      "brand": "Ferry Group",
+      "origin": "Sri Lanka"
+    }
+  }
+}

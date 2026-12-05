@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-xv7j53u1 Rustic Ceramic Chair",
+    "category": "meat-seafood",
+    "price": 25.37,
+    "stock": 32,
+    "details": {
+      "brand": "Nienow, Howe and Stanton",
+      "origin": "Antigua and Barbuda"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "cfb5e57b-5c5d-492b-aab2-535ddad9c0a4",
+    "order_number": "O52134",
+    "status": "pending",
+    "total_amount": 6.62,
+    "created_at": "2026-11-23T11:34:07.693194+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-36heyet2 Generic Marble Car",
+        "category": "other",
+        "quantity": 1,
+        "price": 6.62,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

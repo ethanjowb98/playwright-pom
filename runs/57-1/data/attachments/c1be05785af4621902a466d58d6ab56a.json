@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-rxyqkqwg sort Charlie",
+    "category": "household",
+    "price": 25.17,
+    "stock": 23,
+    "details": {
+      "brand": "Adams Inc",
+      "origin": "Malaysia"
+    }
+  }
+}

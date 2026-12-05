@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jjkrpskp Ergonomic Wooden Computer",
+    "category": "household",
+    "price": 16.61,
+    "stock": 37,
+    "details": {
+      "brand": "Kuphal LLC",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

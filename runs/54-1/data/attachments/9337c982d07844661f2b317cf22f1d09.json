@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-folnfzci Refined Metal Tuna",
+    "category": "pantry",
+    "price": 37.48,
+    "stock": 13,
+    "details": {
+      "brand": "Kuhn - O'Hara",
+      "origin": "Anguilla"
+    },
+    "temperature_zone": "Dry"
+  }
+}

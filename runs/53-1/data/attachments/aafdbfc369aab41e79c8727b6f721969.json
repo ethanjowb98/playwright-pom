@@ -1,0 +1,19 @@
+{
+  "id": "22c7567e-88d9-497f-a150-225e8cea89a9",
+  "order_number": "O13883",
+  "status": "delivered",
+  "total_amount": 64.35,
+  "notes": null,
+  "created_at": "2026-11-23T11:31:53.348049+00:00",
+  "updated_at": "2026-11-23T11:31:53.348049+00:00",
+  "items": [
+    {
+      "product_id": "9602b1b3-ade6-47ba-9dee-965b7fe7fbd0",
+      "product_name": "QA-1-ykrt1mzf Oriental Concrete Shirt",
+      "category": "household",
+      "quantity": 3,
+      "price": 21.45,
+      "temperature_zone": null
+    }
+  ]
+}

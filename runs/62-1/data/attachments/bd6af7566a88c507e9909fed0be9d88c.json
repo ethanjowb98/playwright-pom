@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i3g1nqw5 Incredible Wooden Hat",
+    "category": "frozen",
+    "price": 27.83,
+    "stock": 47,
+    "details": {
+      "brand": "Bashirian - Sporer",
+      "origin": "Sudan"
+    }
+  }
+}

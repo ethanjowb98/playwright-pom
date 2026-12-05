@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-01i0wszh Fantastic Plastic Table",
+    "category": "bakery",
+    "price": 3.36,
+    "stock": 44,
+    "details": {
+      "brand": "Kuphal, Block and Bauch",
+      "origin": "Tuvalu"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g6wxxqv4 Bespoke Metal Salad",
+    "category": "frozen",
+    "price": 28.11,
+    "stock": 16,
+    "details": {
+      "brand": "Rodriguez - Cartwright",
+      "origin": "Zimbabwe"
+    }
+  }
+}

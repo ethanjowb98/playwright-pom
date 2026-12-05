@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-gauxk3k2 sort Alpha",
+    "category": "dairy-eggs",
+    "price": 1.42,
+    "stock": 44,
+    "details": {
+      "brand": "Stracke Group",
+      "origin": "Chad"
+    }
+  }
+}

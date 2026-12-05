@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-trrr9l6a Soft Aluminum Shoes",
+    "category": "household",
+    "price": 1.32,
+    "stock": 28,
+    "details": {
+      "brand": "Zieme - Kuhlman",
+      "origin": "Cayman Islands"
+    }
+  }
+}

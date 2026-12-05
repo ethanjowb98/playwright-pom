@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-22zv7pa0 Licensed Silk Sausages",
+    "category": "meat-seafood",
+    "price": 39.68,
+    "stock": 22,
+    "details": {
+      "brand": "Stark Inc",
+      "origin": "Sierra Leone"
+    }
+  }
+}

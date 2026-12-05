@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-1t08jwo1 Sleek Aluminum Hat",
+    "category": "snacks",
+    "price": 31.82,
+    "stock": 23,
+    "details": {
+      "brand": "Denesik - Considine",
+      "origin": "Jersey"
+    }
+  }
+}

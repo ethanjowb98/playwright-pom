@@ -1,0 +1,15 @@
+{
+  "id": "7d4458b3-9ab3-42c8-af79-a77921aff2b0",
+  "product_name": "QA-1-y9ehx4q9 Soft Plastic Hat",
+  "category": "fresh-produce",
+  "price": 42.3,
+  "stock": 45,
+  "details": {
+    "brand": "Grant Group",
+    "origin": "Faroe Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:29.614956+00:00"
+}

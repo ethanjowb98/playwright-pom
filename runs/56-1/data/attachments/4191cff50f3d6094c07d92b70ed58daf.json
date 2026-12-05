@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-0v90kxyn Fantastic Silk Bacon",
+    "category": "bakery",
+    "price": 37.55,
+    "stock": 28,
+    "details": {
+      "brand": "Kunde Group",
+      "origin": "Mozambique"
+    }
+  }
+}

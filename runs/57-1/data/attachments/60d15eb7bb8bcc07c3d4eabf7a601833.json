@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "93eef5bf-acb3-450c-949d-d7dd2be9c3a3",
+    "order_number": "O54125",
+    "status": "pending",
+    "total_amount": 31.29,
+    "created_at": "2026-11-27T11:36:53.914237+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-kbfwh8qx Soft Gold Pizza",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 31.29,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

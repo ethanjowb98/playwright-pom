@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-rrrobwt2 Rustic Cotton Salad",
+    "category": "snacks",
+    "price": 21.36,
+    "stock": 25,
+    "details": {
+      "brand": "Olson, O'Reilly and Nicolas",
+      "origin": "Germany"
+    }
+  }
+}

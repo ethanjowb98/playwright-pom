@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-za61zn7y Elegant Metal Pizza",
+    "category": "household",
+    "price": 31.07,
+    "stock": 23,
+    "details": {
+      "brand": "Lang, Gutmann and Lang",
+      "origin": "Kazakhstan"
+    }
+  }
+}

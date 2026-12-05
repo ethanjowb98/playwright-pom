@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "a14f2f02-bbd1-4503-a02c-89250eb623d5",
+    "order_number": "O95659",
+    "status": "pending",
+    "total_amount": 6.9,
+    "created_at": "2026-12-05T11:21:49.881402+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-8phzwoa2 Frozen Plastic Tuna",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 2.3,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

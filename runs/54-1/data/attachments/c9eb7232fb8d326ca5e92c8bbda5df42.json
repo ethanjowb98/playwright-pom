@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "26e9d8af-7613-4d73-8ed5-1c2c083afc22",
+    "order_number": "O76399",
+    "status": "pending",
+    "total_amount": 197.09,
+    "created_at": "2026-11-24T13:06:01.493521+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-rvd5r0zz Fresh Metal Chicken",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 1.63,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-ukv8k8dr Licensed Aluminum Car",
+        "category": "other",
+        "quantity": 2,
+        "price": 22.85,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-mouf82p9 Refined Steel Towels",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 49.92,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

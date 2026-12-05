@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-q627i959 Soft Silk Car",
+    "category": "pantry",
+    "price": 4.82,
+    "stock": 29,
+    "details": {
+      "brand": "Bosco Group",
+      "origin": "Monaco"
+    }
+  }
+}

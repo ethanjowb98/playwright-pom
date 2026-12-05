@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-owdsq5dk Luxurious Steel Bike",
+    "category": "beverages",
+    "price": 43.04,
+    "stock": 12,
+    "details": {
+      "brand": "Bergnaum LLC",
+      "origin": "Gabon"
+    }
+  }
+}

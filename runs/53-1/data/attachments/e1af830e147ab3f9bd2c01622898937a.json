@@ -1,0 +1,15 @@
+{
+  "id": "9f0ef0f3-4135-4a58-ac75-ac208ce1695d",
+  "product_name": "QA-1-cd5m9b0j Oriental Rubber Cheese",
+  "category": "beverages",
+  "price": 49.99,
+  "stock": 34,
+  "details": {
+    "brand": "Kuhn - Corkery",
+    "origin": "Holy See (Vatican City State)"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:32:58.993831+00:00"
+}

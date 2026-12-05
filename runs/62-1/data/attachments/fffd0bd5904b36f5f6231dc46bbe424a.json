@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o2pvhjl6 Fresh Ceramic Gloves",
+    "category": "other",
+    "price": 30.31,
+    "stock": 22,
+    "details": {
+      "brand": "Shields-Rosenbaum, Hills and Skiles-Okuneva",
+      "origin": "South Africa"
+    }
+  }
+}

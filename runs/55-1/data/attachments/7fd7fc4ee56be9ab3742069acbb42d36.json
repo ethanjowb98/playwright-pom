@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-7couephy sort Bravo",
+    "category": "other",
+    "price": 12.47,
+    "stock": 27,
+    "details": {
+      "brand": "Von and Sons",
+      "origin": "Antarctica"
+    }
+  }
+}

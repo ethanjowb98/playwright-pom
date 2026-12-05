@@ -1,0 +1,15 @@
+{
+  "id": "16f32ae1-e453-4f0a-938a-d909e72ef482",
+  "product_name": "QA-3-erm5zi5y Modern Gold Mouse",
+  "category": "meat-seafood",
+  "price": 27.22,
+  "stock": 30,
+  "details": {
+    "brand": "Frami-Medhurst, Runte and Schowalter",
+    "origin": "Tanzania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:16.434871+00:00"
+}

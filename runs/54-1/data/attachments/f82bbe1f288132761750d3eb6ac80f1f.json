@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-kmuktsvj Elegant Plastic Hat",
+    "category": "dairy-eggs",
+    "price": "abc",
+    "stock": 30,
+    "details": {
+      "brand": "Lind Group",
+      "origin": "Malawi"
+    }
+  }
+}

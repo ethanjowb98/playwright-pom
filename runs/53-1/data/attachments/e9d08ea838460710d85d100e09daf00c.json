@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-sa1nx1xa Oriental Steel Hat",
+    "category": "frozen",
+    "price": 16.09,
+    "stock": 47,
+    "details": {
+      "brand": "Howe, Hessel and Jacobs",
+      "origin": "Vietnam"
+    }
+  }
+}

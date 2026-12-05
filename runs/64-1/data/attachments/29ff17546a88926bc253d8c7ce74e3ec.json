@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-i4fqartd Refined Granite Keyboard",
+    "category": "other",
+    "price": 36.54,
+    "stock": 49,
+    "details": {
+      "brand": "Powlowski Inc",
+      "origin": "Sweden"
+    },
+    "weighted": false
+  }
+}

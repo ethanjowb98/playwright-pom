@@ -1,0 +1,15 @@
+{
+  "id": "c37517e8-5821-42d0-8199-d01c5d007986",
+  "product_name": "QA-5-qvkj1wsn Rustic Aluminum Chicken",
+  "category": "frozen",
+  "price": 9.34,
+  "stock": 14,
+  "details": {
+    "brand": "Hackett-Powlowski and Sons",
+    "origin": "Peru"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:57.110086+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-79h8nax5 Handcrafted Cotton Soap",
+    "category": "frozen",
+    "price": 49.76,
+    "stock": 11,
+    "details": {
+      "brand": "Murphy, Torphy and Cummerata",
+      "origin": "Yemen"
+    }
+  }
+}

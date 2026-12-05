@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-2tcldic9 Electronic Marble Gloves",
+    "category": "household",
+    "price": 18.14,
+    "stock": 20,
+    "details": {
+      "brand": "Wilderman, Trantow and Pollich",
+      "origin": "South Sudan"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

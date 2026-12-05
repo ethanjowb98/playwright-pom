@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-i4pcxb1s Licensed Rubber Chair",
+    "category": "meat-seafood",
+    "price": 43.86,
+    "stock": 39,
+    "details": {
+      "brand": "Hilpert and Sons",
+      "origin": "Uganda"
+    },
+    "weighted": true
+  }
+}

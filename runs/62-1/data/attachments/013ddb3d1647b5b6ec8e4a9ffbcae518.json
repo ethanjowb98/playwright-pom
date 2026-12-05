@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5fdfrng7 Fresh Cotton Ball",
+    "category": "frozen",
+    "price": 22.4,
+    "stock": 42,
+    "details": {
+      "brand": "Altenwerth, Ryan and Franecki",
+      "origin": "Netherlands"
+    }
+  }
+}

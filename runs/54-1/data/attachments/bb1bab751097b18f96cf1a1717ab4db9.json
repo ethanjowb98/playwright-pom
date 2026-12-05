@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bog0rnn3 Gorgeous Bamboo Chips",
+    "category": "snacks",
+    "price": 30.97,
+    "stock": 37,
+    "details": {
+      "brand": "Oberbrunner - Sipes",
+      "origin": "Somalia"
+    }
+  }
+}

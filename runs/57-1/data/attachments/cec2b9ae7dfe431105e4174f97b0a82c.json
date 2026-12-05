@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-8l7782jf Sleek Bronze Car",
+    "category": "other",
+    "price": 7.83,
+    "stock": 37,
+    "details": {
+      "brand": "Pollich and Sons",
+      "origin": "Kenya"
+    }
+  }
+}

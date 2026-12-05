@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ansnigdr Rustic Gold Table",
+    "category": "pantry",
+    "price": 25.73,
+    "stock": 28,
+    "details": {
+      "brand": "Mante - Kuvalis",
+      "origin": "Kenya"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-opn96v6v Small Metal Chips",
+    "category": "fresh-produce",
+    "price": 40.78,
+    "stock": 19,
+    "details": {
+      "brand": "Collins Group",
+      "origin": "Switzerland"
+    }
+  }
+}

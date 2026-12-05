@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yp39takn Refined Steel Shoes",
+    "category": "frozen",
+    "price": 5.73,
+    "stock": 43,
+    "details": {
+      "brand": "Sawayn - Cronin",
+      "origin": "Comoros"
+    }
+  }
+}

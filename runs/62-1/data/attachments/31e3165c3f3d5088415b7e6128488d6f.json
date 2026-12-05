@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-pdbihvsa Elegant Granite Soap",
+    "category": "other",
+    "price": 2.29,
+    "stock": 28,
+    "details": {
+      "brand": "Upton Group",
+      "origin": "Bahamas"
+    }
+  }
+}

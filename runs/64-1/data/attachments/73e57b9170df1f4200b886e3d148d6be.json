@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oomy1lu1 Awesome Ceramic Keyboard",
+    "category": "meat-seafood",
+    "price": 42.66,
+    "stock": 50,
+    "details": {
+      "brand": "Schaden - Johns",
+      "origin": "Kuwait"
+    }
+  }
+}

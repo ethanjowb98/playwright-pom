@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "b40b601e-fcfc-4edf-b4e0-3128f428a47a",
+    "order_number": "O60370",
+    "status": "pending",
+    "total_amount": 95.42,
+    "created_at": "2026-11-27T11:39:47.128703+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-sgz8k821 Awesome Bronze Hat",
+        "category": "frozen",
+        "quantity": 2,
+        "price": 47.71,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

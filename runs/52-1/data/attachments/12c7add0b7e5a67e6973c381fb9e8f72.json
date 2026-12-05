@@ -1,0 +1,15 @@
+{
+  "id": "f728da41-179f-4450-b786-49d7fc2b8923",
+  "product_name": "QA-6-jfkketp6 Electronic Cotton Fish",
+  "category": "bakery",
+  "price": 34.02,
+  "stock": 10,
+  "details": {
+    "brand": "Howe LLC",
+    "origin": "Heard Island and McDonald Islands"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:04.545796+00:00"
+}

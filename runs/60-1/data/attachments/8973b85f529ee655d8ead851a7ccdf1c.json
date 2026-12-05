@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-op3j3h72 Generic Silk Table",
+    "category": "pantry",
+    "price": 30.75,
+    "stock": 25,
+    "details": {
+      "brand": "Little, Schuster and Moore",
+      "origin": "Guinea"
+    }
+  }
+}

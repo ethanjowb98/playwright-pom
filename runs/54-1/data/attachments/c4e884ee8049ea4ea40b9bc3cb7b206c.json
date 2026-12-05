@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3ghdmu6n Oriental Rubber Pants",
+    "category": "pantry",
+    "price": 3.62,
+    "stock": 17,
+    "details": {
+      "brand": "Wiza, Williamson-Osinski and Spencer",
+      "origin": "Morocco"
+    }
+  }
+}

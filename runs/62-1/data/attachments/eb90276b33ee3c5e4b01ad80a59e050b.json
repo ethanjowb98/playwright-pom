@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cbks5jb4 sort Alpha",
+    "category": "bakery",
+    "price": 42.35,
+    "stock": 30,
+    "details": {
+      "brand": "Price - Lesch",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

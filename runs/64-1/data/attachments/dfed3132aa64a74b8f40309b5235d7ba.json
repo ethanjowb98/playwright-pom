@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "0bb8ebdf-790a-491e-9978-ed3f7b09e91a",
+      "product_id": "a90c3b07-6df9-4465-8b4d-8fd4fd54f624",
+      "product_name": "QA-1-jxhs4yeo Refined Aluminum Salad",
+      "price": 14.76,
+      "category": "beverages",
+      "quantity": 2,
+      "created_at": "2026-12-05T11:24:13.438273+00:00",
+      "updated_at": "2026-12-05T11:24:13.438273+00:00"
+    },
+    {
+      "id": "cb18856f-7fa3-40dc-82de-6cb739e6cc40",
+      "product_id": "414894b1-69d5-45d9-9eff-0c0f95dd13c5",
+      "product_name": "QA-1-0d7fsegm Fresh Metal Pants",
+      "price": 23.22,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-05T11:24:14.035256+00:00",
+      "updated_at": "2026-12-05T11:24:14.035256+00:00"
+    }
+  ]
+}

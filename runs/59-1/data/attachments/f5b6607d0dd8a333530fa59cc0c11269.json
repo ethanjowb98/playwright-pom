@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y8s4ojt1 Fantastic Gold Pizza",
+    "category": "frozen",
+    "price": 37.73,
+    "stock": 31,
+    "details": {
+      "brand": "Nikolaus - Jacobi",
+      "origin": "United States of America"
+    }
+  }
+}

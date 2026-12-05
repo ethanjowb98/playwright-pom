@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qu2uzgic Oriental Ceramic Pizza",
+    "category": "other",
+    "price": 3.09,
+    "stock": 28,
+    "details": {
+      "brand": "Sporer Inc",
+      "origin": "Morocco"
+    }
+  }
+}

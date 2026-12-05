@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "d5826997-1a16-4054-a431-26ea8d27b8d1",
+    "order_number": "O59267",
+    "status": "pending",
+    "total_amount": 15.69,
+    "created_at": "2026-11-28T11:07:44.056069+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-i10bzk4g Elegant Cotton Shirt",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 5.23,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

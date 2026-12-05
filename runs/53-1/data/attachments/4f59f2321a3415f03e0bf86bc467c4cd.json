@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ymho2twv Small Granite Soap",
+    "category": "beverages",
+    "price": 5,
+    "stock": -5,
+    "details": {
+      "brand": "Watsica LLC",
+      "origin": "Antarctica"
+    }
+  }
+}

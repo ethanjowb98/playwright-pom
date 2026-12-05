@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ax7s4vr8 Luxurious Concrete Chips",
+    "category": "frozen",
+    "price": 5.48,
+    "stock": 46,
+    "details": {
+      "brand": "Grant - Koss",
+      "origin": "Cuba"
+    }
+  }
+}

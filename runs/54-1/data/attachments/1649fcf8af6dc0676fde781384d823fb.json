@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qqqo5qe8 Frozen Aluminum Fish",
+    "category": "snacks",
+    "price": 22.28,
+    "stock": 38,
+    "details": {
+      "brand": "Tromp - Volkman",
+      "origin": "Turkey"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3cb633ee-f757-4ee5-8612-8e9e198f2831",
+  "product_name": "QA-1-uk1747gd Tasty Rubber Chair",
+  "category": "fresh-produce",
+  "price": 17.89,
+  "stock": 27,
+  "details": {
+    "brand": "Ortiz - Jerde",
+    "origin": "Guam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:46:30.496086+00:00"
+}

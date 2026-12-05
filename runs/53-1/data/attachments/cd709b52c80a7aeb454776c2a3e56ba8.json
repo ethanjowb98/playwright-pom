@@ -1,0 +1,15 @@
+{
+  "id": "d090ff01-fe24-4780-ab76-23bab3f344c2",
+  "product_name": "QA-1-0qbmo5zt Awesome Bronze Table",
+  "category": "snacks",
+  "price": 13.96,
+  "stock": 14,
+  "details": {
+    "brand": "Bauch - Stracke",
+    "origin": "American Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:29:54.808882+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-6wbs8ksa Incredible Concrete Pants",
+    "category": "beverages",
+    "price": 31.84,
+    "stock": 26,
+    "details": {
+      "brand": "McDermott - Lesch",
+      "origin": "Armenia"
+    }
+  }
+}

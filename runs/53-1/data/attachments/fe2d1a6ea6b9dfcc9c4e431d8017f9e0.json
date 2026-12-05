@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-kqvc0or1 Electronic Ceramic Soap",
+    "category": "other",
+    "price": 4.45,
+    "stock": 16,
+    "details": {
+      "brand": "Legros - Harris",
+      "origin": "Pitcairn Islands"
+    }
+  }
+}

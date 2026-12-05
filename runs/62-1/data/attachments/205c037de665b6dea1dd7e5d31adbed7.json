@@ -1,0 +1,15 @@
+{
+  "id": "c080d15d-e27d-4c88-99d0-c1faa0cce049",
+  "product_name": "QA-4-0ufxdy0a sort Bravo",
+  "category": "meat-seafood",
+  "price": 4.04,
+  "stock": 31,
+  "details": {
+    "brand": "Orn and Sons",
+    "origin": "Martinique"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:00.986126+00:00"
+}

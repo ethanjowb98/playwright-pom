@@ -1,0 +1,15 @@
+{
+  "id": "fc78e37e-9b74-4cfe-8e23-4b3c1be8a9be",
+  "product_name": "QA-1-5nhjodhe sort Charlie",
+  "category": "snacks",
+  "price": 34.65,
+  "stock": 31,
+  "details": {
+    "brand": "Bogan, Predovic and Considine",
+    "origin": "Turks and Caicos Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:31.910149+00:00"
+}

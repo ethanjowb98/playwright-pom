@@ -1,0 +1,15 @@
+{
+  "id": "de019c1c-2079-4e59-9de1-30ab20ff22fd",
+  "product_name": "QA-1-wrhwuu3g Recycled Silk Chicken",
+  "category": "household",
+  "price": 26.18,
+  "stock": 45,
+  "details": {
+    "brand": "Towne and Sons",
+    "origin": "Djibouti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:19:04.536371+00:00"
+}

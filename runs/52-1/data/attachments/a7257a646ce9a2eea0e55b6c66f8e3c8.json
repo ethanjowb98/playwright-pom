@@ -1,0 +1,15 @@
+{
+  "id": "8b91a836-7744-494d-8f4a-dfa01b859b50",
+  "product_name": "QA-1-68koi6n0 Tasty Metal Chicken",
+  "category": "other",
+  "price": 16.46,
+  "stock": 31,
+  "details": {
+    "brand": "Gibson, Glover and Waelchi",
+    "origin": "Bahamas"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:33:39.86985+00:00"
+}

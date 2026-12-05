@@ -1,0 +1,15 @@
+{
+  "id": "042335a8-ead3-4828-a8b3-adcbca1d110b",
+  "product_name": "QA-1-7qfgk5qb Frozen Gold Pants",
+  "category": "frozen",
+  "price": 6.95,
+  "stock": 49,
+  "details": {
+    "brand": "Christiansen LLC",
+    "origin": "Bhutan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:06:42.050552+00:00"
+}

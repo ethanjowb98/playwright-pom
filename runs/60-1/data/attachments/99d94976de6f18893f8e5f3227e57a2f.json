@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0mg7dlnj Modern Plastic Bike",
+    "category": "household",
+    "price": 27.94,
+    "stock": 38,
+    "details": {
+      "brand": "Sawayn-Spencer and Sons",
+      "origin": "Venezuela"
+    }
+  }
+}

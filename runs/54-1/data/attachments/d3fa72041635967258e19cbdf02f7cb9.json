@@ -1,0 +1,15 @@
+{
+  "id": "789f29a9-e137-4a90-aad1-103dea69e1e5",
+  "product_name": "QA-3-cqi17l3g Soft Bronze Bacon",
+  "category": "pantry",
+  "price": 46.33,
+  "stock": 43,
+  "details": {
+    "brand": "Rodriguez Inc",
+    "origin": "Argentina"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:50.358291+00:00"
+}

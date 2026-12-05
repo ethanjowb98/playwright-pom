@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-3cvxsecp sort Charlie",
+    "category": "meat-seafood",
+    "price": 30.96,
+    "stock": 49,
+    "details": {
+      "brand": "Lowe - Carter",
+      "origin": "Guam"
+    }
+  }
+}

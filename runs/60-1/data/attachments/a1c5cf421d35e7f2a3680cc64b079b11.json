@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-f4zro3fp sort Alpha",
+    "category": "snacks",
+    "price": 33.51,
+    "stock": 33,
+    "details": {
+      "brand": "Brekke - Gutmann",
+      "origin": "Timor-Leste"
+    }
+  }
+}

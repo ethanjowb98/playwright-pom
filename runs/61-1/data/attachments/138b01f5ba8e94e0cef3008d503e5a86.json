@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-w2j42mu1 Awesome Concrete Computer",
+    "category": "other",
+    "price": 41.89,
+    "stock": 50,
+    "details": {
+      "brand": "Denesik, Keeling and Batz-Fadel",
+      "origin": "Norfolk Island"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "b5a62d9e-9f94-4d24-8418-ab5c05213077",
+  "product_name": "QA-1-7aoj0v4a Licensed Concrete Chicken",
+  "category": "pantry",
+  "price": 45.28,
+  "stock": 18,
+  "details": {
+    "brand": "Langosh - Cremin",
+    "origin": "Estonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:55:20.447416+00:00"
+}

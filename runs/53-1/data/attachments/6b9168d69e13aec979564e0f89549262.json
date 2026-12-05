@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "2d2afc46-f7dd-4d2f-8c4a-04bfd4083bba",
+    "order_number": "O13958",
+    "status": "pending",
+    "total_amount": 40.2,
+    "created_at": "2026-11-23T11:31:17.394138+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-lea43vvz Fantastic Bamboo Salad",
+        "category": "household",
+        "quantity": 1,
+        "price": 37.39,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-64ag8qnm Soft Bronze Chips",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 2.81,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

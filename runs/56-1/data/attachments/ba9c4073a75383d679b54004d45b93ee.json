@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-47brjr6s Ergonomic Aluminum Bacon",
+    "category": "fresh-produce",
+    "price": 45.54,
+    "stock": 50,
+    "details": {
+      "brand": "Toy-Johns, Hartmann and Steuber",
+      "origin": "Mexico"
+    }
+  }
+}

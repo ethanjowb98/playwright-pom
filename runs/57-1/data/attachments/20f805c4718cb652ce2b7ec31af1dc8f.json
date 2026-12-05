@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3gbdqpz7 Fresh Plastic Fish",
+    "category": "beverages",
+    "price": 39.38,
+    "stock": 13,
+    "details": {
+      "brand": "Torp, Anderson and Lindgren",
+      "origin": "Zimbabwe"
+    }
+  }
+}

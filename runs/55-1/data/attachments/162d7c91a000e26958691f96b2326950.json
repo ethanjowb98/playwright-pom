@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fiwq6etm Gorgeous Ceramic Chicken",
+    "category": "snacks",
+    "price": 2.74,
+    "stock": 25,
+    "details": {
+      "brand": "Schinner - Hoeger",
+      "origin": "French Guiana"
+    }
+  }
+}

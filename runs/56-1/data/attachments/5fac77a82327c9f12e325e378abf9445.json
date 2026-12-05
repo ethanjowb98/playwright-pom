@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "9665a460-ce52-4ef0-b61d-7695c9317c40",
+    "order_number": "O49663",
+    "status": "pending",
+    "total_amount": 25.28,
+    "created_at": "2026-11-26T11:44:47.293109+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-1tu5t7f2 Generic Bamboo Soap",
+        "category": "other",
+        "quantity": 1,
+        "price": 25.28,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-n1wi5wji Ergonomic Wooden Computer",
+    "category": "other",
+    "price": 37.46,
+    "stock": -5,
+    "details": {
+      "brand": "Muller - Wintheiser",
+      "origin": "Kuwait"
+    }
+  }
+}

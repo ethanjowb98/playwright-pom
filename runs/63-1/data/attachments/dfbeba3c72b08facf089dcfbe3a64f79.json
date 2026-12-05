@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jd8jrkl5 Sleek Ceramic Chicken",
+    "category": "snacks",
+    "price": 49.96,
+    "stock": 38,
+    "details": {
+      "brand": "Mertz - Hilll",
+      "origin": "Kuwait"
+    }
+  }
+}

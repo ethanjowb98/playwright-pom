@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "e5e6eef3-82cf-4374-a72f-86f4869820c1",
+      "product_id": "e69cbea7-2b76-410f-851e-2914cf8c1ab3",
+      "product_name": "QA-1-3dk658ni Tasty Metal Salad",
+      "price": 22.19,
+      "category": "household",
+      "quantity": 3,
+      "created_at": "2026-11-25T11:56:50.513658+00:00",
+      "updated_at": "2026-11-25T11:56:52.309916+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-0xmg87gp Electronic Wooden Shirt",
+    "category": "meat-seafood",
+    "price": 8.27,
+    "stock": "x",
+    "details": {
+      "brand": "Flatley and Sons",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

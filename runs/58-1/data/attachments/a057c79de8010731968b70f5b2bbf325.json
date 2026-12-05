@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-yfn06u4z Practical Bamboo Fish",
+    "category": "snacks",
+    "price": 30.93,
+    "stock": 23,
+    "details": {
+      "brand": "Bergnaum, Botsford and Labadie",
+      "origin": "Hungary"
+    }
+  }
+}

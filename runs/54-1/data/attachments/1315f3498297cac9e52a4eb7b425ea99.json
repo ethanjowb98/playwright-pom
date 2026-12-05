@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "2071d444-416b-4f4e-b549-e6b537d1be33",
+    "order_number": "O42576",
+    "status": "pending",
+    "total_amount": 9.37,
+    "created_at": "2026-11-24T13:06:52.278246+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ucfey8bn Soft Granite Shirt",
+        "category": "household",
+        "quantity": 1,
+        "price": 9.37,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

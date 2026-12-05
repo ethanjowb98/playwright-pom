@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-p8l6sazh Modern Silk Soap",
+    "category": "bakery",
+    "price": 11.07,
+    "stock": 24,
+    "details": {
+      "brand": "Wisoky and Sons",
+      "origin": "Barbados"
+    }
+  }
+}

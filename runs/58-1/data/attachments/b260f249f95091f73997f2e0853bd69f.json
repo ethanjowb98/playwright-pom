@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ik3xulzu sort Bravo",
+    "category": "beverages",
+    "price": 40.47,
+    "stock": 43,
+    "details": {
+      "brand": "Fritsch - Dooley",
+      "origin": "Republic of Korea"
+    }
+  }
+}

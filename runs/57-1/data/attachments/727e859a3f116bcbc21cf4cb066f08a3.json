@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4z6hew19 Practical Bamboo Hat",
+    "category": "dairy-eggs",
+    "price": 19.09,
+    "stock": 43,
+    "details": {
+      "brand": "Lang, Bergstrom and Heaney",
+      "origin": "Dominican Republic"
+    }
+  }
+}

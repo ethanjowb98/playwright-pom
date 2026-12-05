@@ -1,0 +1,15 @@
+{
+  "id": "c36e0db8-3ae9-4ff4-84f5-71de459a5908",
+  "product_name": "QA-1-l95pj3a9 Refined Steel Bacon",
+  "category": "fresh-produce",
+  "price": 7.7,
+  "stock": 14,
+  "details": {
+    "brand": "Goodwin LLC",
+    "origin": "Moldova"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:45:18.974846+00:00"
+}

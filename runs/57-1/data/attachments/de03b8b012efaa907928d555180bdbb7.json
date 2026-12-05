@@ -1,0 +1,15 @@
+{
+  "id": "d775b940-0858-45cc-a9e5-6533738e1362",
+  "product_name": "QA-1-qxo4y5h5 Frozen Silk Bike",
+  "category": "snacks",
+  "price": 12.17,
+  "stock": 26,
+  "details": {
+    "brand": "Hoeger - Senger",
+    "origin": "Djibouti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:36:21.615737+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ejp745ds Electronic Metal Shoes",
+    "category": "frozen",
+    "price": 13.5,
+    "stock": 13,
+    "details": {
+      "brand": "Rogahn LLC",
+      "origin": "Gambia"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

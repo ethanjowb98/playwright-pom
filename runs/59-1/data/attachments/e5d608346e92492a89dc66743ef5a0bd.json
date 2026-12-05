@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-9azwjtjz sort Bravo",
+    "category": "pantry",
+    "price": 48.88,
+    "stock": 26,
+    "details": {
+      "brand": "Reinger Group",
+      "origin": "Mayotte"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ggq1rhts Frozen Bronze Bike",
+    "category": "beverages",
+    "price": 19.06,
+    "stock": 39,
+    "details": {
+      "brand": "Nolan - Bashirian",
+      "origin": "Mali"
+    }
+  }
+}

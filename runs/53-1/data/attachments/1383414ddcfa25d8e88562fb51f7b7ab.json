@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d94x9rpw Oriental Rubber Bike",
+    "category": "pantry",
+    "price": 5.1,
+    "stock": 2,
+    "details": {
+      "brand": "Luettgen - Konopelski",
+      "origin": "Iceland"
+    }
+  }
+}

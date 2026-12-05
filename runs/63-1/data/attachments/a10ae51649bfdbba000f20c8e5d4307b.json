@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xdiq6rgg Incredible Marble Ball",
+    "category": "pantry",
+    "price": 5.04,
+    "stock": 29,
+    "details": {
+      "brand": "Zemlak - DuBuque",
+      "origin": "Turkey"
+    }
+  }
+}

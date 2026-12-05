@@ -1,0 +1,15 @@
+{
+  "id": "c3434f2c-9433-4bfe-963e-b35ec9945be0",
+  "product_name": "QA-2-panlpqtb Bespoke Silk Tuna",
+  "category": "frozen",
+  "price": 11.88,
+  "stock": 17,
+  "details": {
+    "brand": "Murray - Connelly",
+    "origin": "Cook Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:21.937464+00:00"
+}

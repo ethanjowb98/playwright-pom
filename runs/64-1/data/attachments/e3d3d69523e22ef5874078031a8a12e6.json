@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-d7ymljon Small Bronze Salad",
+    "category": "bakery",
+    "price": 41.91,
+    "stock": 39,
+    "details": {
+      "brand": "Orn, Kris and Lakin",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

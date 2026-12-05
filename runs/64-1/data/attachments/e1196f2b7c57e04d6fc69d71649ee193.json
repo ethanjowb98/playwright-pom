@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "d0bcdf93-93c2-4c7b-b4e1-6296d3ee081c",
+      "order_number": "O53765",
+      "status": "pending",
+      "total_amount": 45.21,
+      "notes": null,
+      "created_at": "2026-12-05T11:24:29.907157+00:00",
+      "updated_at": "2026-12-05T11:24:29.907157+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-dx6xaxo4 Licensed Marble Chair",
+          "category": "frozen",
+          "quantity": 1,
+          "price": 45.21,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

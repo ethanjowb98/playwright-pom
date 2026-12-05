@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6xa78yvc Practical Concrete Keyboard",
+    "category": "fresh-produce",
+    "price": 49.07,
+    "stock": 41,
+    "details": {
+      "brand": "Torphy Inc",
+      "origin": "Burkina Faso"
+    }
+  }
+}

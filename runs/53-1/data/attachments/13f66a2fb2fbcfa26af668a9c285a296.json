@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2p17nmwy Handmade Bronze Chips",
+    "category": "frozen",
+    "price": 10.97,
+    "stock": 13,
+    "details": {
+      "brand": "Crist - Kassulke",
+      "origin": "San Marino"
+    }
+  }
+}

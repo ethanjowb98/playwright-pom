@@ -1,0 +1,15 @@
+{
+  "id": "7f58ea55-841d-4454-8721-1fc51c9126af",
+  "product_name": "QA-3-1q4rg1rz Sleek Metal Shirt",
+  "category": "beverages",
+  "price": 24.06,
+  "stock": 18,
+  "details": {
+    "brand": "Shields - Runolfsdottir",
+    "origin": "Lebanon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:31.547902+00:00"
+}

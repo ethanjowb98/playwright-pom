@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-wkpd5zd1 Elegant Metal Tuna",
+    "category": "fresh-produce",
+    "price": 48.61,
+    "stock": 12,
+    "details": {
+      "batch": "QA-6-k3d9oyop batch"
+    }
+  }
+}

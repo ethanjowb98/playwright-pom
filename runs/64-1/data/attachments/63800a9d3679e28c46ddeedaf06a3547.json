@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-37n0q7h8 Sleek Steel Shirt",
+    "category": "fresh-produce",
+    "price": 9.07,
+    "stock": 23,
+    "details": {
+      "brand": "Kling LLC",
+      "origin": "Costa Rica"
+    }
+  }
+}

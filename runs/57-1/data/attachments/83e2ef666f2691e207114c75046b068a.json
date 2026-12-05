@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-5m66o72f Awesome Metal Ball",
+    "category": "pantry",
+    "price": 15.38,
+    "stock": 41,
+    "details": {
+      "brand": "Hegmann - Collier",
+      "origin": "Netherlands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-623mo2gr Licensed Granite Gloves",
+    "category": "dairy-eggs",
+    "price": 5.38,
+    "stock": 39,
+    "details": {
+      "brand": "Douglas - Yundt",
+      "origin": "Latvia"
+    }
+  }
+}

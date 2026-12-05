@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3gn7rsbd Fantastic Concrete Computer",
+    "category": "frozen",
+    "price": 16.69,
+    "stock": 15,
+    "details": {
+      "brand": "Padberg-Kirlin and Sons",
+      "origin": "China"
+    }
+  }
+}

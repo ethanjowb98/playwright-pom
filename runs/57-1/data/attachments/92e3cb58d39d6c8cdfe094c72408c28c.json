@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ts3ej85r Awesome Steel Tuna",
+    "category": "meat-seafood",
+    "price": 23.59,
+    "stock": 42,
+    "details": {
+      "brand": "Barton, Bergstrom and Pollich",
+      "origin": "Indonesia"
+    }
+  }
+}

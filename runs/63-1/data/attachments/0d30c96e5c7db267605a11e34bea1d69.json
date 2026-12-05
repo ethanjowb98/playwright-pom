@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-avrfd1k2 Tasty Ceramic Mouse",
+    "category": "bakery",
+    "price": 14.88,
+    "stock": 16,
+    "details": {
+      "brand": "Ledner, Beahan and Wilkinson",
+      "origin": "Taiwan"
+    },
+    "weighted": false
+  }
+}

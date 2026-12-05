@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m7ujh1j4 Generic Silk Bike",
+    "category": "dairy-eggs",
+    "price": 23.04,
+    "stock": 43,
+    "details": {
+      "brand": "Pouros - Crona",
+      "origin": "Republic of Korea"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-v3k36kbt Sleek Rubber Towels",
+    "category": "bakery",
+    "price": 40.78,
+    "stock": 15,
+    "details": {
+      "brand": "Jacobi, Klein and Kris",
+      "origin": "San Marino"
+    },
+    "weighted": true
+  }
+}

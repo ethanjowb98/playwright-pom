@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-n1dly6hw Awesome Gold Tuna",
+    "category": "snacks",
+    "price": 9.87,
+    "stock": 41,
+    "details": {
+      "brand": "Smith and Sons",
+      "origin": "Egypt"
+    }
+  }
+}

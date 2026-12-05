@@ -1,0 +1,15 @@
+{
+  "id": "11b46ad1-ee2d-41ea-af70-7980add5b7ea",
+  "product_name": "QA-1-d376l54c sort Charlie",
+  "category": "frozen",
+  "price": 40.8,
+  "stock": 25,
+  "details": {
+    "brand": "Conn, Moore and Bradtke",
+    "origin": "Angola"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:09.278289+00:00"
+}

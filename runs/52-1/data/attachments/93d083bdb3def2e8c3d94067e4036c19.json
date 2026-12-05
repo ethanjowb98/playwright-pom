@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "snacks",
+    "price": 11.77,
+    "stock": 46,
+    "details": {
+      "brand": "Halvorson, Fisher and Nicolas",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

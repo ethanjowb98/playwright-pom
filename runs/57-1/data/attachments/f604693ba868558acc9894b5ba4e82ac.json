@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gry2rkpf Handcrafted Granite Hat",
+    "category": "beverages",
+    "price": 34.69,
+    "stock": 13,
+    "details": {
+      "brand": "Wehner and Sons",
+      "origin": "Montserrat"
+    }
+  }
+}

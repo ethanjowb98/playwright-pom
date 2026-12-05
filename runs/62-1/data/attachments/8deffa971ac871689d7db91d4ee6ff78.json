@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-0ufxdy0a sort Charlie",
+    "category": "beverages",
+    "price": 45.38,
+    "stock": 22,
+    "details": {
+      "brand": "Nitzsche LLC",
+      "origin": "Guadeloupe"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "0a7d1edc-0e43-41ef-ac7b-fa3a0a9e64ad",
+  "product_name": "QA-8-v59i0a5c sort Charlie",
+  "category": "bakery",
+  "price": 43.8,
+  "stock": 19,
+  "details": {
+    "brand": "Bogisich Inc",
+    "origin": "Sudan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:51.885854+00:00"
+}

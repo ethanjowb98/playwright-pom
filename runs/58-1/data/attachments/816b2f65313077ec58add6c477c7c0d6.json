@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-4c1kfrj0 Fantastic Metal Chips",
+    "category": "snacks",
+    "price": 23.78,
+    "stock": 27,
+    "details": {
+      "brand": "Flatley - Weimann",
+      "origin": "Bangladesh"
+    }
+  }
+}

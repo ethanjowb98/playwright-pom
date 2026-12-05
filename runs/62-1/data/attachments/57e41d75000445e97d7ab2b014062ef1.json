@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8bsk7yhu Fresh Steel Chair",
+    "category": "bakery",
+    "price": 8.93,
+    "stock": 26,
+    "details": {
+      "brand": "Heaney-Witting - Lehner",
+      "origin": "Anguilla"
+    }
+  }
+}

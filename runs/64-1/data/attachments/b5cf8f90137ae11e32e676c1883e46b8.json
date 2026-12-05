@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-47yp0yls sort Charlie",
+    "category": "snacks",
+    "price": 39.98,
+    "stock": 22,
+    "details": {
+      "brand": "Macejkovic, Carter and Lemke",
+      "origin": "New Zealand"
+    }
+  }
+}

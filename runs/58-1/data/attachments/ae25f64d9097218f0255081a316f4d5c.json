@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "f79aca5e-0dbe-4d85-8e1c-4eee8e10cd42",
+    "order_number": "O23650",
+    "status": "pending",
+    "total_amount": 115.54,
+    "created_at": "2026-11-28T11:09:21.16132+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-m7ujh1j4 Generic Silk Bike",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 23.04,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-fyd2oc66 Handmade Granite Chicken",
+        "category": "other",
+        "quantity": 2,
+        "price": 46.25,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

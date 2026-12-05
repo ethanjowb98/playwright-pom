@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-93nziisx Recycled Bamboo Chair",
+    "category": "frozen",
+    "stock": 27,
+    "details": {
+      "brand": "Bauch - Prosacco",
+      "origin": "Somalia"
+    }
+  }
+}

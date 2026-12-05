@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gppgm6dn Soft Aluminum Table",
+    "category": "pantry",
+    "price": 33.5,
+    "stock": 35,
+    "details": {
+      "brand": "O'Kon, Batz and Ledner",
+      "origin": "Jamaica"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-x44hr1da Fresh Plastic Fish",
+    "category": "snacks",
+    "price": 22.19,
+    "stock": 28,
+    "details": {
+      "brand": "Parker LLC",
+      "origin": "Oman"
+    }
+  }
+}

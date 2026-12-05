@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-npednwv2 Generic Ceramic Table",
+    "category": "household",
+    "price": 40.59,
+    "stock": 25,
+    "details": {
+      "brand": "Koelpin, Turner and Abshire",
+      "origin": "Portugal"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

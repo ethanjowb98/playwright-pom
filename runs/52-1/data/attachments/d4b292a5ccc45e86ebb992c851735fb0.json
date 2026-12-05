@@ -1,0 +1,15 @@
+{
+  "id": "373693a7-fcf8-4aa6-a79a-c69b0062eabf",
+  "product_name": "QA-1-x8oqfhkq Handmade Steel Salad",
+  "category": "meat-seafood",
+  "price": 43.08,
+  "stock": 12,
+  "details": {
+    "brand": "Ritchie - Kuhlman",
+    "origin": "South Africa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:16.893461+00:00"
+}

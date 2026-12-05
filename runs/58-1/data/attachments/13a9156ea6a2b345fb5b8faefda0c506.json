@@ -1,0 +1,19 @@
+{
+  "id": "1628fe23-6708-4d84-a70f-d964ed247fb0",
+  "order_number": "O24373",
+  "status": "shipped",
+  "total_amount": 49.68,
+  "notes": null,
+  "created_at": "2026-11-28T11:07:32.756715+00:00",
+  "updated_at": "2026-11-28T11:07:32.756715+00:00",
+  "items": [
+    {
+      "product_id": "219a2dfc-7479-485e-ac68-7fe24fe752d0",
+      "product_name": "QA-1-v6kl2a8f Modern Plastic Soap",
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "price": 49.68,
+      "temperature_zone": null
+    }
+  ]
+}

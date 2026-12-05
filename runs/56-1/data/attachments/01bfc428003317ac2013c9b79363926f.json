@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1tu5t7f2 Generic Bamboo Soap",
+    "category": "other",
+    "price": 25.28,
+    "stock": 30,
+    "details": {
+      "brand": "Cummerata - Lindgren",
+      "origin": "Cameroon"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "bffc6752-f019-481e-881b-2565526e6ce5",
+  "product_name": "QA-1-uj4dbafo Oriental Bamboo Chair",
+  "category": "dairy-eggs",
+  "price": 36.48,
+  "stock": 18,
+  "details": {
+    "brand": "Adams and Sons",
+    "origin": "Togo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:56.551414+00:00"
+}

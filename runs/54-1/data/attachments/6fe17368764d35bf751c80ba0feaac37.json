@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zvv28nlb sort Alpha",
+    "category": "meat-seafood",
+    "price": 47.55,
+    "stock": 39,
+    "details": {
+      "brand": "Kassulke - Dare",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o6jrm9iu Oriental Cotton Pizza",
+    "category": "household",
+    "price": 4.21,
+    "stock": 10,
+    "details": {
+      "brand": "Cormier Group",
+      "origin": "Qatar"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-5jsji0s2 Small Cotton Chair",
+    "category": "snacks",
+    "price": 31.17,
+    "stock": 13,
+    "details": {
+      "brand": "Kozey, Pfeffer and Boyle",
+      "origin": "Guinea"
+    }
+  }
+}

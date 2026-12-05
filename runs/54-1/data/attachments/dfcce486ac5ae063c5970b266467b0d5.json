@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-qggltuoj Soft Rubber Mouse",
+    "category": "bakery",
+    "price": 28.85,
+    "stock": 20,
+    "details": {
+      "brand": "Ledner - Collier-Steuber",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "158df936-b2e1-4be6-87cf-952d8cf2d4d1",
+  "product_name": "QA-8-wnleqc1b sort Charlie",
+  "category": "pantry",
+  "price": 33.29,
+  "stock": 12,
+  "details": {
+    "brand": "Grady Group",
+    "origin": "Vanuatu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:14.774318+00:00"
+}

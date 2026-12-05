@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hioebcap Electronic Wooden Soap",
+    "category": "household",
+    "price": 6.11,
+    "stock": 27,
+    "details": {
+      "brand": "Gleichner - Smith-Borer",
+      "origin": "Liberia"
+    }
+  }
+}

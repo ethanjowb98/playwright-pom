@@ -1,0 +1,15 @@
+{
+  "id": "d100f441-16aa-41f5-ad07-ba0727da7b4c",
+  "product_name": "QA-1-f7n1d7r6 Generic Steel Shoes",
+  "category": "household",
+  "price": 2.79,
+  "stock": 32,
+  "details": {
+    "brand": "Walsh and Sons",
+    "origin": "Kiribati"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:34.145352+00:00"
+}

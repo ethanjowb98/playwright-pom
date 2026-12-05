@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kw9yn51p Soft Aluminum Table",
+    "category": "bakery",
+    "price": 45.8,
+    "stock": 43,
+    "details": {
+      "brand": "Auer Group",
+      "origin": "North Macedonia"
+    }
+  }
+}

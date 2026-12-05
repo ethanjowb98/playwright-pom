@@ -1,0 +1,15 @@
+{
+  "id": "1e71a8c1-2eb9-42c1-8810-a6d93a69c245",
+  "product_name": "QA-1-56c729vl Gorgeous Cotton Pizza",
+  "category": "bakery",
+  "price": 49.82,
+  "stock": 35,
+  "details": {
+    "brand": "Dooley LLC",
+    "origin": "Somalia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:39:31.601505+00:00"
+}

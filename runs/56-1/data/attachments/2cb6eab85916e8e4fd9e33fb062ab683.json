@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vx26ih9f Electronic Metal Tuna",
+    "category": "fresh-produce",
+    "price": 10.02,
+    "stock": 33,
+    "details": {
+      "brand": "Schmeler - Hirthe",
+      "origin": "Cyprus"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g3x6e5kr Fantastic Aluminum Pizza",
+    "category": "frozen",
+    "price": 40.47,
+    "stock": 18,
+    "details": {
+      "brand": "Gottlieb, Haag and Donnelly",
+      "origin": "Bhutan"
+    }
+  }
+}

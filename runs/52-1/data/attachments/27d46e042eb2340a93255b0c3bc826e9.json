@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-km8tekd8 Gorgeous Gold Shirt",
+    "category": "fresh-produce",
+    "price": 10.91,
+    "stock": 14,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

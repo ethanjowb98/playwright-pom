@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a8gh8qcp Ergonomic Steel Car",
+    "category": "bakery",
+    "price": 14.36,
+    "stock": 34,
+    "details": {
+      "brand": "Kozey, Robel and Pollich",
+      "origin": "Seychelles"
+    }
+  }
+}

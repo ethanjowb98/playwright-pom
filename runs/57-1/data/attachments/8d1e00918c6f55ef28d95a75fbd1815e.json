@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-6ssd32ua Practical Granite Shirt",
+    "category": "pantry",
+    "price": 37.27,
+    "stock": 25,
+    "details": {
+      "brand": "Franecki, Steuber-Denesik and Mills",
+      "origin": "Tunisia"
+    },
+    "weighted": false
+  }
+}

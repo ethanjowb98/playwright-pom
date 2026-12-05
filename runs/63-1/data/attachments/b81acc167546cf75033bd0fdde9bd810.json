@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-57fyhwz8 sort Bravo",
+    "category": "beverages",
+    "price": 18.86,
+    "stock": 23,
+    "details": {
+      "brand": "Raynor, Purdy and Zieme",
+      "origin": "Russian Federation"
+    }
+  }
+}

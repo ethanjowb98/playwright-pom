@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2xububl6 Frozen Marble Pants",
+    "category": "dairy-eggs",
+    "price": 30.23,
+    "stock": 38,
+    "details": {
+      "brand": "Cremin and Sons",
+      "origin": "Barbados"
+    }
+  }
+}

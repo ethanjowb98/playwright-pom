@@ -1,0 +1,32 @@
+[
+  {
+    "id": "56e2e795-6367-4add-9f83-d51de473a6ff",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-gse3wllp sort Bravo",
+    "category": "snacks",
+    "price": 11.92,
+    "details": {
+      "brand": "Turcotte and Sons",
+      "origin": "Lebanon"
+    },
+    "created_at": "2026-11-25T11:54:03.901465+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 19
+  },
+  {
+    "id": "f0392fea-5f7e-4cef-aacb-32a3612791a2",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-n1dly6hw Awesome Gold Tuna",
+    "category": "snacks",
+    "price": 9.87,
+    "details": {
+      "brand": "Smith and Sons",
+      "origin": "Egypt"
+    },
+    "created_at": "2026-11-25T11:54:04.11156+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 41
+  }
+]

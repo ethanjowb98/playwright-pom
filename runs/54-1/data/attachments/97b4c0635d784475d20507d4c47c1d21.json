@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-j9lj2ak9 Soft Concrete Bacon",
+    "category": "fresh-produce",
+    "price": 25.71,
+    "stock": 44,
+    "details": {
+      "batch": "QA-6-kiyzkmjx batch"
+    }
+  }
+}

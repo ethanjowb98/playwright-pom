@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-61t30pm1 Frozen Granite Shirt",
+    "category": "snacks",
+    "price": 21.22,
+    "stock": 41,
+    "details": {
+      "brand": "Lang and Sons",
+      "origin": "Aruba"
+    }
+  }
+}

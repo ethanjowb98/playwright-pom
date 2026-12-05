@@ -1,0 +1,15 @@
+{
+  "id": "1d84fe20-9fe5-4035-9e69-ebf22f55ed62",
+  "product_name": "QA-1-ybmt6s7i Oriental Plastic Computer",
+  "category": "fresh-produce",
+  "price": 18.03,
+  "stock": 41,
+  "details": {
+    "brand": "Durgan, Koch-Spinka and Waelchi",
+    "origin": "American Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:47:06.874342+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-518ojqe3 sort Alpha",
+    "category": "meat-seafood",
+    "price": 18.76,
+    "stock": 20,
+    "details": {
+      "brand": "Ritchie - Tillman",
+      "origin": "Finland"
+    }
+  }
+}

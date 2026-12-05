@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sgz8k821 Awesome Bronze Hat",
+    "category": "frozen",
+    "price": 47.71,
+    "stock": 20,
+    "details": {
+      "brand": "Hermiston, Terry and Kreiger",
+      "origin": "Saint Lucia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "08cee0e9-bca8-447f-9b55-d163e4b6a127",
+  "product_name": "QA-1-d59xgzp9 Recycled Bamboo Hat",
+  "category": "household",
+  "price": 25.9,
+  "stock": 19,
+  "details": {
+    "brand": "Hackett, Ebert and Auer",
+    "origin": "Sudan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:58.160577+00:00"
+}

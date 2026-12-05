@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-84yagopy Intelligent Rubber Ball",
+    "category": "household",
+    "price": 31.25,
+    "stock": 23,
+    "details": {
+      "brand": "Christiansen-Bogan - Spinka",
+      "origin": "Guam"
+    }
+  }
+}

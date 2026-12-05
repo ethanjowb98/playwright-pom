@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vx9rv11e Bespoke Bamboo Car",
+    "category": "fresh-produce",
+    "price": 36.56,
+    "stock": 34,
+    "details": {
+      "brand": "Sporer Group",
+      "origin": "Greenland"
+    }
+  }
+}

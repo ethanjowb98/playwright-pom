@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5874b628-8628-40a2-af59-acef68a3982e",
+    "order_number": "O62386",
+    "status": "pending",
+    "total_amount": 11.44,
+    "created_at": "2026-11-29T11:15:28.892764+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-hnf58rd8 Gorgeous Granite Soap",
+        "category": "snacks",
+        "quantity": 2,
+        "price": 5.72,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

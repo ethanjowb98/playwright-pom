@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rt7svziv Bespoke Marble Chair",
+    "category": "pantry",
+    "price": 44.74,
+    "stock": 26,
+    "details": {
+      "brand": "Smitham, Harris and Kreiger",
+      "origin": "Guatemala"
+    }
+  }
+}

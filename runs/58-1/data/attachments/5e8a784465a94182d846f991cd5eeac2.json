@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-5q20mwdb Handmade Ceramic Car",
+    "category": "fresh-produce",
+    "price": 18.56,
+    "stock": 42,
+    "details": {
+      "brand": "Upton, Dooley and Steuber",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

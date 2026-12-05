@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-zuw9hboe Refined Bronze Mouse",
+    "category": "snacks",
+    "price": 33.09,
+    "stock": 29,
+    "details": {
+      "brand": "Heidenreich Inc",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

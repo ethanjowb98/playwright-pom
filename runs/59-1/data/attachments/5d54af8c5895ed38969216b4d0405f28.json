@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zmkbp5jf Recycled Bamboo Bacon",
+    "category": "bakery",
+    "price": 31.75,
+    "stock": 39,
+    "details": {
+      "brand": "Morissette LLC",
+      "origin": "Peru"
+    }
+  }
+}

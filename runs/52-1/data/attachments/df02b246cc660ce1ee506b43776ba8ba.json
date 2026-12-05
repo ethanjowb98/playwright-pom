@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-h3wiahuf sort Charlie",
+    "category": "meat-seafood",
+    "price": 27.78,
+    "stock": 36,
+    "details": {
+      "brand": "Christiansen, Littel and Leannon",
+      "origin": "Denmark"
+    }
+  }
+}

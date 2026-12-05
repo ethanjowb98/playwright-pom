@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-u6ql7oac Fresh Steel Pizza",
+    "category": "bakery",
+    "price": 27.55,
+    "stock": 41,
+    "details": {
+      "brand": "Wilkinson and Sons",
+      "origin": "United States of America"
+    },
+    "weighted": false
+  }
+}

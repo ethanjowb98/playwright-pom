@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g7pohcou Rustic Steel Table",
+    "category": "frozen",
+    "price": 48.87,
+    "stock": 21,
+    "details": {
+      "brand": "Johns Inc",
+      "origin": "Kuwait"
+    }
+  }
+}

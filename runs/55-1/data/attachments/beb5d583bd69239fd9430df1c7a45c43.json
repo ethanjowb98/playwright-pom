@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u59k1vhi Soft Steel Pizza",
+    "category": "dairy-eggs",
+    "price": 20.05,
+    "stock": 17,
+    "details": {
+      "brand": "McClure, Vandervort and Schroeder",
+      "origin": "Haiti"
+    }
+  }
+}

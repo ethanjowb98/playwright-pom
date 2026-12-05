@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l0qbgjrg Licensed Metal Sausages",
+    "category": "bakery",
+    "price": 19.94,
+    "stock": 49,
+    "details": {
+      "brand": "Bruen, Rogahn and Connelly",
+      "origin": "Faroe Islands"
+    }
+  }
+}

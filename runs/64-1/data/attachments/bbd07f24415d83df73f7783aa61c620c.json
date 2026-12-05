@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hmusrsk3 Practical Plastic Cheese",
+    "category": "pantry",
+    "price": 30.76,
+    "stock": 44,
+    "details": {
+      "brand": "Prohaska - Ferry",
+      "origin": "Hong Kong"
+    }
+  }
+}

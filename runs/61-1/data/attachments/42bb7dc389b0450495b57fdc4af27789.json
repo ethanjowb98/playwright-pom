@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z66czorj Unbranded Marble Ball",
+    "category": "dairy-eggs",
+    "price": 28.5,
+    "stock": 39,
+    "details": {
+      "brand": "O'Connell, Klein and Watsica",
+      "origin": "Curaçao"
+    }
+  }
+}

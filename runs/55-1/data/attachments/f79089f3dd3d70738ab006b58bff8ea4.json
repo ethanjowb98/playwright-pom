@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bgrwyoi5 Electronic Rubber Fish",
+    "category": "other",
+    "price": 23.26,
+    "stock": 41,
+    "details": {
+      "brand": "Stroman - Konopelski",
+      "origin": "Romania"
+    }
+  }
+}

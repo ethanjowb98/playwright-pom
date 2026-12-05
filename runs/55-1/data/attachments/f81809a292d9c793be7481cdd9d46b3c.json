@@ -1,0 +1,15 @@
+{
+  "id": "4e43c2cf-a079-4e6e-aef1-98d465f2aae6",
+  "product_name": "QA-5-ys9vz82y Fresh Bamboo Shirt",
+  "category": "bakery",
+  "price": 46.77,
+  "stock": 23,
+  "details": {
+    "brand": "Metz - Gorczany",
+    "origin": "United Arab Emirates"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:15.752782+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "c504c242-7712-4127-8b44-4673f3fca610",
+  "order_number": "O97621",
+  "status": "pending",
+  "total_amount": 123.81,
+  "notes": null,
+  "created_at": "2026-11-22T10:35:47.683048+00:00",
+  "updated_at": "2026-11-22T10:35:47.683048+00:00",
+  "items": [
+    {
+      "product_id": "0d5281b4-678a-4b1a-bd8f-b22268e2f283",
+      "product_name": "QA-1-eles7z7c Frozen Wooden Hat",
+      "category": "meat-seafood",
+      "quantity": 3,
+      "price": 41.27,
+      "temperature_zone": null
+    }
+  ]
+}

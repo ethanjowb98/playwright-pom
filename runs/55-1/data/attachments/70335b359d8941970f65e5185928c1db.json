@@ -1,0 +1,15 @@
+{
+  "id": "2a888630-2037-415d-aebd-c6f54933df3d",
+  "product_name": "QA-1-p8v50qbs Bespoke Bronze Ball",
+  "category": "bakery",
+  "price": 9.89,
+  "stock": 25,
+  "details": {
+    "brand": "Schultz Inc",
+    "origin": "Christmas Island"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:24.100403+00:00"
+}

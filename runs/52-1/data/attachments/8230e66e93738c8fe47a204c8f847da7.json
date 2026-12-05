@@ -1,0 +1,15 @@
+{
+  "id": "d15843f6-e8db-4135-8394-440b4ab0ed0a",
+  "product_name": "QA-3-v3yr2btk Licensed Metal Chicken",
+  "category": "snacks",
+  "price": 35.64,
+  "stock": 41,
+  "details": {
+    "brand": "Hills, Davis and Cassin",
+    "origin": "Benin"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:11.397336+00:00"
+}

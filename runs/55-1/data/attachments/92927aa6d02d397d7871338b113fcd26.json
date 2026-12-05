@@ -1,0 +1,27 @@
+{
+  "id": "a9047093-d143-4c23-8c60-7d36e5251592",
+  "order_number": "O68990",
+  "status": "pending",
+  "total_amount": 44.45,
+  "notes": null,
+  "created_at": "2026-11-25T11:57:18.954945+00:00",
+  "updated_at": "2026-11-25T11:57:18.954945+00:00",
+  "items": [
+    {
+      "product_id": "8ae57461-686c-46bb-8247-66a2a504c840",
+      "product_name": "QA-1-j0mze7cf Fresh Rubber Table",
+      "category": "pantry",
+      "quantity": 1,
+      "price": 25.46,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "e6c799d4-9aa1-481f-8d0a-487d9ab0e2e1",
+      "product_name": "QA-1-b57ehyww Oriental Steel Mouse",
+      "category": "beverages",
+      "quantity": 3,
+      "price": 6.33,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8o2j309y Small Silk Tuna",
+    "category": "beverages",
+    "price": 48.09,
+    "stock": 22,
+    "details": {
+      "brand": "Hayes Inc",
+      "origin": "Armenia"
+    }
+  }
+}

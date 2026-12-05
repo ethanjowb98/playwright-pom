@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-3cvxsecp sort Bravo",
+    "category": "fresh-produce",
+    "price": 39.27,
+    "stock": 27,
+    "details": {
+      "brand": "Morissette - Lowe",
+      "origin": "Czechia"
+    }
+  }
+}

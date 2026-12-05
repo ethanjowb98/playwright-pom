@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-apjutypl Handcrafted Marble Ball",
+    "category": "beverages",
+    "price": 9.51,
+    "stock": 29,
+    "details": {
+      "brand": "Beahan - Bayer",
+      "origin": "French Polynesia"
+    }
+  }
+}

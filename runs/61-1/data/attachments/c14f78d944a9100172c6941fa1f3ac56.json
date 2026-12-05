@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d59xgzp9 Recycled Bamboo Hat",
+    "category": "household",
+    "price": 25.9,
+    "stock": 19,
+    "details": {
+      "brand": "Hackett, Ebert and Auer",
+      "origin": "Sudan"
+    }
+  }
+}

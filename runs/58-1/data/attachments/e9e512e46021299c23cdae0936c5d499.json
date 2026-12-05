@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b0jrgf9j Bespoke Aluminum Car",
+    "category": "meat-seafood",
+    "price": 4.87,
+    "stock": 13,
+    "details": {
+      "brand": "Kuhlman, Toy and Schaefer",
+      "origin": "Jordan"
+    }
+  }
+}

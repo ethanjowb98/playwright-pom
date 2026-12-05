@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-5ip125kk Handcrafted Rubber Pizza",
+    "category": "snacks",
+    "price": 37.79,
+    "stock": 45,
+    "details": {
+      "brand": "Konopelski - Cummerata",
+      "origin": "Equatorial Guinea"
+    }
+  }
+}

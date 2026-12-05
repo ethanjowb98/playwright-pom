@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p9xddpv4 Luxurious Cotton Chips",
+    "category": "fresh-produce",
+    "price": 45.96,
+    "stock": 10,
+    "details": {
+      "brand": "Little - Hickle",
+      "origin": "Azerbaijan"
+    }
+  }
+}

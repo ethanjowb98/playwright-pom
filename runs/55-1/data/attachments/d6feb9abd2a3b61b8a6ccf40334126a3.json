@@ -1,0 +1,15 @@
+{
+  "id": "bf4d7501-1d38-4ff2-ab8f-f1f8328f69df",
+  "product_name": "QA-1-r0x3shy3 Rustic Cotton Shirt",
+  "category": "dairy-eggs",
+  "price": 28.65,
+  "stock": 2,
+  "details": {
+    "brand": "Cole LLC",
+    "origin": "Ethiopia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:34.545115+00:00"
+}

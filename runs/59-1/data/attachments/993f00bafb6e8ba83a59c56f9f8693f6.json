@@ -1,0 +1,7 @@
+{
+  "method": "PUT",
+  "path": "/api/orders/fee83a30-c482-4008-84f6-9dd8d5848f23",
+  "body": {
+    "status": "lost"
+  }
+}

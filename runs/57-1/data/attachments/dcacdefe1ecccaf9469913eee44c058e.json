@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cwgodo57 Handmade Wooden Ball",
+    "category": "household",
+    "price": 44.26,
+    "stock": 11,
+    "details": {
+      "brand": "Howell - Hammes",
+      "origin": "Tokelau"
+    }
+  }
+}

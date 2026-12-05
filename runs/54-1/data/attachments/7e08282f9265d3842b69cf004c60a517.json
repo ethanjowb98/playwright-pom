@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3b8ydwbz Refined Bronze Table",
+    "category": "beverages",
+    "price": 32.25,
+    "stock": 29,
+    "details": {
+      "brand": "Halvorson-Tillman - Hammes",
+      "origin": "Finland"
+    }
+  }
+}

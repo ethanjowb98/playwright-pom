@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6dfducfd Bespoke Ceramic Soap",
+    "category": "dairy-eggs",
+    "price": 19.4,
+    "stock": 28,
+    "details": {
+      "brand": "Zulauf, Romaguera and Lueilwitz",
+      "origin": "Republic of Korea"
+    }
+  }
+}

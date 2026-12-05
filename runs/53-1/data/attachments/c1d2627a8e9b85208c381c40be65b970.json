@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "95d181ba-7cca-4938-a942-7195b52567ab",
+      "order_number": "O28563",
+      "status": "pending",
+      "total_amount": 32.35,
+      "notes": null,
+      "created_at": "2026-11-23T11:33:30.825314+00:00",
+      "updated_at": "2026-11-23T11:33:30.825314+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-3gkapn60 Unbranded Metal Ball",
+          "category": "frozen",
+          "quantity": 1,
+          "price": 32.35,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

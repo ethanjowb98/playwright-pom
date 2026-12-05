@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-pqc5udir Practical Rubber Bacon",
+    "category": "household",
+    "price": 21.11,
+    "stock": 43,
+    "details": {
+      "brand": "Howell-Schaefer, Kerluke and Wisozk",
+      "origin": "Greece"
+    }
+  }
+}

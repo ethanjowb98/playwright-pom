@@ -1,0 +1,15 @@
+{
+  "id": "6f31c38e-3b7c-4c5d-8ce5-463d5c6dc387",
+  "product_name": "QA-7-7efgngmr Modern Granite Shoes",
+  "category": "pantry",
+  "price": 47.57,
+  "stock": 39,
+  "details": {
+    "brand": "Abbott Inc",
+    "origin": "Montenegro"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:52.489448+00:00"
+}

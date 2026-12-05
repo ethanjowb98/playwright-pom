@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-dizfzwse Oriental Concrete Gloves",
+    "category": "pantry",
+    "price": 21.5,
+    "stock": 10,
+    "details": {
+      "brand": "Conn, Jast and Kertzmann",
+      "origin": "Antarctica"
+    }
+  }
+}

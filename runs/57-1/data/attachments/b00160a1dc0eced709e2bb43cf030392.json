@@ -1,0 +1,19 @@
+{
+  "id": "bff8575c-be36-490e-aa5a-07460902d934",
+  "order_number": "O10101",
+  "status": "cancelled",
+  "total_amount": 41.15,
+  "notes": null,
+  "created_at": "2026-11-27T11:39:26.426834+00:00",
+  "updated_at": "2026-11-27T11:39:26.426834+00:00",
+  "items": [
+    {
+      "product_id": "636be9c0-1e03-4aa9-a161-06f1f50a43da",
+      "product_name": "QA-1-oj904326 Small Bamboo Chair",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 41.15,
+      "temperature_zone": null
+    }
+  ]
+}

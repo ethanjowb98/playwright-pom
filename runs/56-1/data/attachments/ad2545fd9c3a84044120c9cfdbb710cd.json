@@ -1,0 +1,15 @@
+{
+  "id": "30bfa778-80d4-4b22-a507-134b8b25763b",
+  "product_name": "QA-1-kj5og6fi Luxurious Granite Pizza",
+  "category": "other",
+  "price": 26.5,
+  "stock": 46,
+  "details": {
+    "brand": "Breitenberg, Moen and Vandervort",
+    "origin": "Ethiopia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:45:28.728302+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z4hk3m1n Luxurious Marble Bacon",
+    "category": "household",
+    "price": 25.5,
+    "stock": 26,
+    "details": {
+      "brand": "Stroman LLC",
+      "origin": "Germany"
+    }
+  }
+}

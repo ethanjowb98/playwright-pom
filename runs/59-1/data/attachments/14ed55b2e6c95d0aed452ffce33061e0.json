@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-dvotrdp1 Generic Silk Shoes",
+    "category": "household",
+    "price": 17.52,
+    "stock": 22,
+    "details": {
+      "brand": "Zboncak, Daniel and Crooks",
+      "origin": "Saint Martin"
+    }
+  }
+}

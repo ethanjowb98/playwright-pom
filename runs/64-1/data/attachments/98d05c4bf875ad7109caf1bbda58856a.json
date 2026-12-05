@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x85d37gh Electronic Metal Mouse",
+    "category": "household",
+    "price": 1.82,
+    "stock": 42,
+    "details": {
+      "brand": "McCullough - MacGyver",
+      "origin": "Niger"
+    }
+  }
+}

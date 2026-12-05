@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ngmpgbwt Unbranded Cotton Pizza",
+    "category": "dairy-eggs",
+    "price": 2.54,
+    "stock": 27,
+    "details": {
+      "brand": "Shields, Kutch-Dickinson and Bahringer",
+      "origin": "Finland"
+    }
+  }
+}

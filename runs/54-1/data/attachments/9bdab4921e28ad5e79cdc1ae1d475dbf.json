@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5euk7op0 Elegant Aluminum Pants",
+    "category": "beverages",
+    "price": 37.65,
+    "stock": 34,
+    "details": {
+      "brand": "Durgan, Harris and Mayer",
+      "origin": "Finland"
+    }
+  }
+}

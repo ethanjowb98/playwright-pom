@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-popre2e0 Handmade Bronze Keyboard",
+    "category": "fresh-produce",
+    "price": 24.97,
+    "stock": 49,
+    "details": {
+      "brand": "Sipes and Sons",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

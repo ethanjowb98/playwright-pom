@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r1klf9gg Incredible Plastic Sausages",
+    "category": "pantry",
+    "price": 5.89,
+    "stock": 32,
+    "details": {
+      "brand": "Kihn - Reynolds",
+      "origin": "France"
+    }
+  }
+}

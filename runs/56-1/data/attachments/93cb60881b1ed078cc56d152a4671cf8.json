@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "7f5fcb6d-9f8c-4bf6-ba16-9235be2761b8",
+      "product_id": "70706590-f71e-45b5-b27c-91a7dbb26a66",
+      "product_name": "QA-1-g998xd7i Intelligent Wooden Chips",
+      "price": 3.64,
+      "category": "fresh-produce",
+      "quantity": 1,
+      "created_at": "2026-11-26T11:45:59.226745+00:00",
+      "updated_at": "2026-11-26T11:45:59.226745+00:00"
+    },
+    {
+      "id": "08a895c1-c371-4dba-92d1-ee5efee42f96",
+      "product_id": "26087d92-02f7-4a64-83a8-b87342df9061",
+      "product_name": "QA-1-5tcq1x4n Intelligent Marble Bacon",
+      "price": 3.9,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-11-26T11:45:59.875588+00:00",
+      "updated_at": "2026-11-26T11:45:59.875588+00:00"
+    }
+  ]
+}

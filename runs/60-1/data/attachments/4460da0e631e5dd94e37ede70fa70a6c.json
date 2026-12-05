@@ -1,0 +1,19 @@
+{
+  "id": "fec64deb-814d-429a-bd5a-d903b1ca10bf",
+  "order_number": "O14911",
+  "status": "shipped",
+  "total_amount": 2.61,
+  "notes": null,
+  "created_at": "2026-11-30T12:39:04.262968+00:00",
+  "updated_at": "2026-11-30T12:39:04.262968+00:00",
+  "items": [
+    {
+      "product_id": "4138fd0d-2825-4049-aa80-bf1a1beab456",
+      "product_name": "QA-1-k7szlqrj Practical Cotton Computer",
+      "category": "snacks",
+      "quantity": 1,
+      "price": 2.61,
+      "temperature_zone": null
+    }
+  ]
+}

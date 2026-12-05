@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rb7kr1ou Handmade Steel Sausages",
+    "category": "frozen",
+    "price": 33.29,
+    "stock": 33,
+    "details": {
+      "brand": "Goldner - Ondricka",
+      "origin": "Burkina Faso"
+    }
+  }
+}

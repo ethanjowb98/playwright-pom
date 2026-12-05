@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "snacks",
+    "price": 41.84,
+    "stock": 15,
+    "details": {
+      "brand": "Rodriguez LLC",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

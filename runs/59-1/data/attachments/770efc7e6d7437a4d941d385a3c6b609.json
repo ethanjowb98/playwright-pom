@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-kquvhf08 Fantastic Metal Bacon",
+    "category": "household",
+    "price": 33.33,
+    "stock": 39,
+    "details": {
+      "brand": "Dickinson - Sanford",
+      "origin": "South Africa"
+    }
+  }
+}

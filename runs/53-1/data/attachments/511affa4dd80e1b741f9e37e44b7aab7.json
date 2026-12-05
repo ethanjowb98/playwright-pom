@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qefnltpo Fresh Ceramic Cheese",
+    "category": "fresh-produce",
+    "price": 3.69,
+    "stock": 42,
+    "details": {
+      "brand": "Boyle - Schumm",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

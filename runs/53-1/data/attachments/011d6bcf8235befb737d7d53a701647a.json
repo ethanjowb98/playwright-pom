@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "other",
+    "price": 9.23,
+    "stock": 36,
+    "details": {
+      "brand": "Daugherty - Beier",
+      "origin": "Central African Republic"
+    }
+  }
+}

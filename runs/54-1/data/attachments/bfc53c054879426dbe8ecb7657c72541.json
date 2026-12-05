@@ -1,0 +1,15 @@
+{
+  "id": "c31074da-a68d-4a92-9a79-debcca3500ed",
+  "product_name": "QA-1-4aohfs84 Tasty Concrete Chips",
+  "category": "other",
+  "price": 12.22,
+  "stock": 13,
+  "details": {
+    "brand": "Yundt Group",
+    "origin": "Italy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:05:00.636376+00:00"
+}

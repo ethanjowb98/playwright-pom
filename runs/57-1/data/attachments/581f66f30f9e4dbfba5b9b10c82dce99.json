@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ethz511t Small Steel Gloves",
+    "category": "fresh-produce",
+    "price": 20.38,
+    "stock": 31,
+    "details": {
+      "brand": "Lemke - VonRueden",
+      "origin": "Marshall Islands"
+    }
+  }
+}

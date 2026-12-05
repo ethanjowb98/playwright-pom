@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-b90oh2ba Practical Wooden Computer",
+    "category": "snacks",
+    "price": 3.26,
+    "stock": 44,
+    "details": {
+      "brand": "Heaney - Hilpert",
+      "origin": "Bahamas"
+    }
+  }
+}

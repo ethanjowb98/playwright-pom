@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-kfde6q58 sort Bravo",
+    "category": "dairy-eggs",
+    "price": 37.2,
+    "stock": 28,
+    "details": {
+      "brand": "Price Inc",
+      "origin": "Belarus"
+    }
+  }
+}

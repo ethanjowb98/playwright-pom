@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hxt03qql Generic Bamboo Hat",
+    "category": "other",
+    "price": 44.2,
+    "stock": 28,
+    "details": {
+      "brand": "Waelchi - Deckow",
+      "origin": "Ghana"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c533de8e-4709-4b0f-8c76-f5e7c71bdecd",
+    "order_number": "O81912",
+    "status": "pending",
+    "total_amount": 38.54,
+    "created_at": "2026-12-05T11:24:36.31786+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-9zgccaf1 Electronic Plastic Car",
+        "category": "bakery",
+        "quantity": 2,
+        "price": 4.35,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-c9g7ofpt Recycled Cotton Tuna",
+        "category": "dairy-eggs",
+        "quantity": 2,
+        "price": 14.92,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-na1zw7w7 Small Steel Shoes",
+    "category": "pantry",
+    "price": 1.73,
+    "stock": 15,
+    "details": {
+      "brand": "Ernser, Waelchi and Ullrich",
+      "origin": "Czechia"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

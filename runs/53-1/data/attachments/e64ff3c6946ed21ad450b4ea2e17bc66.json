@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-qo3nof2s Luxurious Gold Cheese",
+    "category": "beverages",
+    "price": 17.82,
+    "stock": 47,
+    "details": {
+      "brand": "Spinka and Sons",
+      "origin": "Western Sahara"
+    }
+  }
+}

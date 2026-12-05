@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hers0o23 Recycled Metal Pizza",
+    "category": "other",
+    "price": 8.09,
+    "stock": 36,
+    "details": {
+      "brand": "Franecki, Jacobson-Langosh and Maggio",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

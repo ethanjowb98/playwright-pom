@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yg7suldx Small Granite Car",
+    "category": "meat-seafood",
+    "price": 31.3,
+    "stock": 24,
+    "details": {
+      "brand": "Miller, Wiegand and Jones",
+      "origin": "Greece"
+    }
+  }
+}

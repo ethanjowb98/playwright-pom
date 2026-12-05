@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-7d9xqewt Modern Bamboo Chicken",
+    "category": "fresh-produce",
+    "price": 30.28,
+    "stock": 20,
+    "details": {
+      "brand": "Sipes and Sons",
+      "origin": "Saint Martin"
+    },
+    "temperature_zone": "Hot"
+  }
+}

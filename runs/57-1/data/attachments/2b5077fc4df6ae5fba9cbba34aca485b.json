@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r0m8gmw4 Frozen Metal Fish",
+    "category": "household",
+    "price": 21.4,
+    "stock": 36,
+    "details": {
+      "brand": "Corkery - Beahan",
+      "origin": "Niger"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vi1g1vk8 Awesome Bronze Soap",
+    "category": "bakery",
+    "price": 36.75,
+    "stock": 28,
+    "details": {
+      "brand": "Sipes and Sons",
+      "origin": "Micronesia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b5yl0yw6 Electronic Metal Pants",
+    "category": "dairy-eggs",
+    "price": 13.94,
+    "stock": 18,
+    "details": {
+      "brand": "Mills - Rutherford",
+      "origin": "Slovakia"
+    }
+  }
+}

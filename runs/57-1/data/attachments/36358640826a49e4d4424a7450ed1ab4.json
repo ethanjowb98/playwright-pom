@@ -1,0 +1,15 @@
+{
+  "id": "52af590b-1af1-42a4-b0ce-46ad7b0ee42b",
+  "product_name": "QA-7-hfpuhwec Handcrafted Plastic Towels",
+  "category": "dairy-eggs",
+  "price": 42.67,
+  "stock": 33,
+  "details": {
+    "brand": "Jakubowski, Stokes and Treutel-Pacocha",
+    "origin": "Nepal"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:32.260343+00:00"
+}

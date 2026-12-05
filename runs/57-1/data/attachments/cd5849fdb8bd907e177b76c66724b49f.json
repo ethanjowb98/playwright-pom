@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-u36wcw9u Small Steel Shoes",
+    "category": "bakery",
+    "price": 41.64,
+    "stock": 38,
+    "details": {
+      "brand": "Kling, Kilback and Marks",
+      "origin": "Republic of Korea"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

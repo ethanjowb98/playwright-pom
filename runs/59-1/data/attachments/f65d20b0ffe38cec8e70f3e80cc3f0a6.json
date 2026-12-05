@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-14kqhiha Elegant Plastic Table",
+    "category": "beverages",
+    "price": 42.1,
+    "stock": 29,
+    "details": {
+      "brand": "Wisozk, Bogisich and Ruecker",
+      "origin": "Bermuda"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

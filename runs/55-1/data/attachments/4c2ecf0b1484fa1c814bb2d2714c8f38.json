@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r0x3shy3 Rustic Cotton Shirt",
+    "category": "dairy-eggs",
+    "price": 28.65,
+    "stock": 2,
+    "details": {
+      "brand": "Cole LLC",
+      "origin": "Ethiopia"
+    }
+  }
+}

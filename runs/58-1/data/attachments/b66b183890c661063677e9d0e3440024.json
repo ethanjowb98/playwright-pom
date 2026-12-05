@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oqoiii5e Ergonomic Gold Pizza",
+    "category": "meat-seafood",
+    "price": 18.66,
+    "stock": 43,
+    "details": {
+      "brand": "Schroeder, Cruickshank and Anderson",
+      "origin": "Ireland"
+    }
+  }
+}

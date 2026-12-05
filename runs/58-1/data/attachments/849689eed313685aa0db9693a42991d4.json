@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "ebd43143-9430-4066-bfc0-a3135e85b5b5",
+    "order_number": "O32349",
+    "status": "pending",
+    "total_amount": 166.65,
+    "created_at": "2026-11-28T11:09:45.76017+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-74s6xdy9 Practical Marble Bacon",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 47.5,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-f44ai7tp Refined Cotton Chips",
+        "category": "household",
+        "quantity": 1,
+        "price": 24.15,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

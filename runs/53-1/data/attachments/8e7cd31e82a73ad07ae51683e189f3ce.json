@@ -1,0 +1,15 @@
+{
+  "id": "4c54fc32-9b54-4949-bcc7-91ec8bcba5c9",
+  "product_name": "QA-1-36heyet2 Generic Marble Car",
+  "category": "other",
+  "price": 6.62,
+  "stock": 37,
+  "details": {
+    "brand": "Sporer LLC",
+    "origin": "United Arab Emirates"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:34:06.230394+00:00"
+}

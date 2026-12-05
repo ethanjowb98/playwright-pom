@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-s82bc193 sort Charlie",
+    "category": "snacks",
+    "price": 24.98,
+    "stock": 18,
+    "details": {
+      "brand": "Murphy, Wilkinson and Dooley",
+      "origin": "Tonga"
+    }
+  }
+}

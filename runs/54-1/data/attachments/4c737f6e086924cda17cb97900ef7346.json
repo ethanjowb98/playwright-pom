@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "ca9405e0-945b-4e66-abea-46a90e98cb51",
+    "order_number": "O12138",
+    "status": "pending",
+    "total_amount": 70.49,
+    "created_at": "2026-11-24T13:06:25.902223+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-jxv22h8p Fresh Concrete Computer",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 41.01,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-ruqkwp8o Frozen Gold Car",
+        "category": "fresh-produce",
+        "quantity": 2,
+        "price": 14.74,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

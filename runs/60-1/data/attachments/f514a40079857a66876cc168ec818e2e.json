@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-1ccxw6gx Elegant Plastic Hat",
+    "category": "snacks",
+    "price": 14.14,
+    "stock": 21,
+    "details": {
+      "brand": "Renner, Nienow and Mayert",
+      "origin": "Guinea"
+    }
+  }
+}

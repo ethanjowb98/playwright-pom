@@ -1,0 +1,15 @@
+{
+  "id": "6d98f3c2-ac40-405e-8251-d436a1078a2c",
+  "product_name": "QA-3-1063bwdv Licensed Silk Car",
+  "category": "other",
+  "price": 22.04,
+  "stock": 36,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:31.376547+00:00"
+}

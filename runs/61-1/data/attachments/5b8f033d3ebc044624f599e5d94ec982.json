@@ -1,0 +1,19 @@
+{
+  "id": "f26c705f-3578-4ebd-8c31-11b408da5ad3",
+  "order_number": "O16350",
+  "status": "processing",
+  "total_amount": 19.32,
+  "notes": null,
+  "created_at": "2026-12-01T20:09:44.843363+00:00",
+  "updated_at": "2026-12-01T20:09:44.843363+00:00",
+  "items": [
+    {
+      "product_id": "ff24afc0-3dd0-4af6-b114-44d11e436017",
+      "product_name": "QA-1-z8near7f Modern Aluminum Towels",
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "price": 19.32,
+      "temperature_zone": null
+    }
+  ]
+}

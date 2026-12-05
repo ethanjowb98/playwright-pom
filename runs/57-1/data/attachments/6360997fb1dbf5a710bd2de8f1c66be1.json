@@ -1,0 +1,15 @@
+{
+  "id": "c621fe3b-b721-4a39-b2a8-20628e1d9fb6",
+  "product_name": "QA-1-4z6hew19 Practical Bamboo Hat",
+  "category": "dairy-eggs",
+  "price": 19.09,
+  "stock": 43,
+  "details": {
+    "brand": "Lang, Bergstrom and Heaney",
+    "origin": "Dominican Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:37:07.448477+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "155c562b-9e88-4b2a-86f8-839cb5606d68",
+  "product_name": "QA-3-c51mdu67 Recycled Marble Shoes",
+  "category": "fresh-produce",
+  "price": 30.23,
+  "stock": 16,
+  "details": {
+    "brand": "Feeney, Howell and Tremblay",
+    "origin": "Pakistan"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:34.232682+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-hqly9py9 Small Bamboo Bike",
+    "category": "beverages",
+    "price": 18.09,
+    "stock": 39,
+    "details": {
+      "brand": "Ratke and Sons",
+      "origin": "Liberia"
+    },
+    "temperature_zone": "Dry"
+  }
+}

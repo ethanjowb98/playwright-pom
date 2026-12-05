@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rmbbwgz4 Oriental Silk Salad",
+    "category": "dairy-eggs",
+    "price": 5.63,
+    "stock": 29,
+    "details": {
+      "brand": "Hackett LLC",
+      "origin": "Egypt"
+    }
+  }
+}

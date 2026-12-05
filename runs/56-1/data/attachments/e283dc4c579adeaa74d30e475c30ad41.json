@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i6ay1g0s Rustic Bamboo Mouse",
+    "category": "frozen",
+    "price": 15.51,
+    "stock": 30,
+    "details": {
+      "brand": "Prohaska, Ankunding and Daugherty",
+      "origin": "Marshall Islands"
+    }
+  }
+}

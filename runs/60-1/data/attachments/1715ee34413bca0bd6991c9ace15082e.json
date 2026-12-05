@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-zvsz9ikz sort Charlie",
+    "category": "snacks",
+    "price": 1.22,
+    "stock": 25,
+    "details": {
+      "brand": "Hills and Sons",
+      "origin": "Liechtenstein"
+    }
+  }
+}

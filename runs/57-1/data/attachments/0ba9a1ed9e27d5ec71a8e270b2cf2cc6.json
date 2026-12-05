@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2b1xwfym Electronic Ceramic Keyboard",
+    "category": "snacks",
+    "price": 18.03,
+    "stock": 42,
+    "details": {
+      "brand": "Feil Inc",
+      "origin": "Morocco"
+    }
+  }
+}

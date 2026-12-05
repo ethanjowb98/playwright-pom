@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-znm9fss4 Refined Ceramic Shirt",
+    "category": "bakery",
+    "price": 1.46,
+    "stock": 50,
+    "details": {
+      "brand": "Wilkinson - Gleason",
+      "origin": "New Caledonia"
+    }
+  }
+}

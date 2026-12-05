@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-iva4yytr Small Metal Chips",
+    "category": "snacks",
+    "price": 18.22,
+    "stock": 47,
+    "details": {
+      "brand": "Harber - Ruecker",
+      "origin": "Saint Martin"
+    }
+  }
+}

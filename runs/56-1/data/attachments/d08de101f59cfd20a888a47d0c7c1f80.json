@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "668a334f-e610-4f69-a221-0289d9576745",
+    "order_number": "O10708",
+    "status": "pending",
+    "total_amount": 85.45,
+    "created_at": "2026-11-26T11:43:56.088406+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ikb8efu3 Rustic Aluminum Cheese",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 38.92,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-i6ay1g0s Rustic Bamboo Mouse",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 15.51,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

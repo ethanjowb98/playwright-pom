@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wb43tbl4 Intelligent Ceramic Gloves",
+    "category": "other",
+    "price": 1.5,
+    "stock": 26,
+    "details": {
+      "brand": "Leffler LLC",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

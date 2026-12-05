@@ -1,0 +1,15 @@
+{
+  "id": "25195946-ff7c-4b76-9721-018ff40ee164",
+  "product_name": "QA-8-v59i0a5c sort Alpha",
+  "category": "beverages",
+  "price": 36.01,
+  "stock": 24,
+  "details": {
+    "brand": "Treutel - Crist",
+    "origin": "Palau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:51.684618+00:00"
+}

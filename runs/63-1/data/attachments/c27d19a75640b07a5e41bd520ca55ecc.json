@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "meat-seafood",
+    "price": 33.09,
+    "stock": 44,
+    "details": {
+      "brand": "Osinski - Rice",
+      "origin": "Palau"
+    }
+  }
+}

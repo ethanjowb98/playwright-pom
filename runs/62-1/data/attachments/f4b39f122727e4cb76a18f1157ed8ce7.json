@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-67l5j8bx Electronic Bronze Bacon",
+    "category": "frozen",
+    "price": 31.05,
+    "stock": 18,
+    "details": {
+      "brand": "Price - Franey",
+      "origin": "Virgin Islands, U.S."
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

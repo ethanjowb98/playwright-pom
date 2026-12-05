@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-rkvz4ywe Elegant Steel Keyboard",
+    "category": "bakery",
+    "price": 15.44,
+    "stock": 47,
+    "details": {
+      "brand": "Kovacek - Wiegand",
+      "origin": "Botswana"
+    }
+  }
+}

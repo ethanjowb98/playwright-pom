@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pp3vka7n Refined Plastic Gloves",
+    "category": "meat-seafood",
+    "price": 6.21,
+    "stock": 40,
+    "details": {
+      "brand": "Runolfsdottir and Sons",
+      "origin": "Senegal"
+    }
+  }
+}

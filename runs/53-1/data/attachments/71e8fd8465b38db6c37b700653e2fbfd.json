@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-he2zc9i1 Sleek Granite Towels",
+    "category": "bakery",
+    "price": 23.36,
+    "stock": 23,
+    "details": {
+      "brand": "Ritchie - Hintz",
+      "origin": "Argentina"
+    }
+  }
+}

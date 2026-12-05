@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kw5peesg Incredible Wooden Shoes",
+    "category": "household",
+    "price": 49.79,
+    "stock": 2,
+    "details": {
+      "brand": "Becker - Fay",
+      "origin": "Timor-Leste"
+    }
+  }
+}

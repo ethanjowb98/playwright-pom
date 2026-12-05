@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-0uhd5os5 Elegant Cotton Keyboard",
+    "category": "fresh-produce",
+    "price": 16.29,
+    "stock": 33,
+    "details": {
+      "brand": "Jast, Beatty and Murazik",
+      "origin": "Puerto Rico"
+    }
+  }
+}

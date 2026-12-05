@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d4ogw5zr sort Bravo",
+    "category": "pantry",
+    "price": 38.47,
+    "stock": 26,
+    "details": {
+      "brand": "Jast, Smith and Yundt",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

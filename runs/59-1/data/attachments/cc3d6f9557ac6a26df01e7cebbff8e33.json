@@ -1,0 +1,19 @@
+{
+  "id": "74582e62-9668-405a-9b9a-5bd04e60f759",
+  "order_number": "O46375",
+  "status": "processing",
+  "total_amount": 26.35,
+  "notes": null,
+  "created_at": "2026-11-29T11:15:54.262194+00:00",
+  "updated_at": "2026-11-29T11:15:54.262194+00:00",
+  "items": [
+    {
+      "product_id": "b799909f-8fe0-4eb2-b444-e5ce3a4d967a",
+      "product_name": "QA-1-ma65tsbl Sleek Rubber Hat",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 26.35,
+      "temperature_zone": null
+    }
+  ]
+}

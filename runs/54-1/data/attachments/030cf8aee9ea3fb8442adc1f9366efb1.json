@@ -1,0 +1,15 @@
+{
+  "id": "9a345cde-82e6-4bba-b190-4cf53e77556d",
+  "product_name": "QA-2-1css2h4d Small Steel Shirt",
+  "category": "frozen",
+  "price": 20,
+  "stock": 40,
+  "details": {
+    "brand": "Schimmel and Sons",
+    "origin": "Yemen"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:50.355059+00:00"
+}

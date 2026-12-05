@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0bu2qcmc Tasty Silk Car",
+    "category": "household",
+    "price": 2.6,
+    "stock": 48,
+    "details": {
+      "brand": "Cruickshank - Gerlach",
+      "origin": "Bahamas"
+    }
+  }
+}

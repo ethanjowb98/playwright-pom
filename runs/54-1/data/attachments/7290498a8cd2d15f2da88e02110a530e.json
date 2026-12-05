@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l653ec4y Bespoke Bamboo Sausages",
+    "category": "other",
+    "price": 44.21,
+    "stock": 29,
+    "details": {
+      "brand": "Schiller LLC",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

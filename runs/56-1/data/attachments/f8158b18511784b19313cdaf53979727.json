@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "c200d899-295a-4f79-adb7-ac15591e17c2",
+      "product_id": "c8e1f167-bf63-48c7-93de-ffeb257d40e5",
+      "product_name": "QA-1-tghb8gty Incredible Silk Sausages",
+      "price": 19.59,
+      "category": "household",
+      "quantity": 2,
+      "created_at": "2026-11-26T11:46:47.932592+00:00",
+      "updated_at": "2026-11-26T11:46:47.932592+00:00"
+    },
+    {
+      "id": "1b087560-c4d1-4ad9-9675-1a3233fef85e",
+      "product_id": "197101a9-9d86-4ca4-bc18-9d8137be02d8",
+      "product_name": "QA-1-v9sz34l1 Licensed Rubber Gloves",
+      "price": 11.94,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-11-26T11:46:48.493096+00:00",
+      "updated_at": "2026-11-26T11:46:48.493096+00:00"
+    }
+  ]
+}

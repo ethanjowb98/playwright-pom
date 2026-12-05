@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ofwd2eh8 Refined Ceramic Mouse",
+    "category": "meat-seafood",
+    "price": 33.01,
+    "stock": 36,
+    "details": {
+      "brand": "Barton, Jast and Hagenes",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-occnmosb Elegant Steel Table",
+    "category": "other",
+    "price": 1.12,
+    "stock": 26,
+    "details": {
+      "brand": "O'Conner, Bernier and Macejkovic",
+      "origin": "Cook Islands"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "caa9783e-bcf2-440f-93fa-d33d9a13a123",
+  "order_number": "O33820",
+  "status": "pending",
+  "total_amount": 62.06,
+  "notes": "Leave at the door",
+  "created_at": "2026-11-22T10:32:33.834686+00:00",
+  "updated_at": "2026-11-22T10:32:33.834686+00:00",
+  "items": [
+    {
+      "product_id": "7b5b0010-4dbb-42b6-8f8a-d84502744978",
+      "product_name": "QA-1-v0s5iwnd Intelligent Metal Towels",
+      "category": "household",
+      "quantity": 3,
+      "price": 6.62,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "83ad5c22-6cc4-4dea-bbb8-edd532ceeced",
+      "product_name": "QA-1-31d3m8u1 Oriental Steel Pizza",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 42.2,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "b9c34cba-78bd-4452-bd07-744ab8cc13f7",
+  "product_name": "QA-3-hovkkkx2 Sleek Metal Keyboard",
+  "category": "frozen",
+  "price": 4.86,
+  "stock": 17,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:33.412238+00:00"
+}

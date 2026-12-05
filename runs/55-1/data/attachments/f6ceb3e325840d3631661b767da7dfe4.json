@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kiasdxvx Elegant Silk Shoes",
+    "category": "frozen",
+    "price": 29.15,
+    "stock": 2,
+    "details": {
+      "brand": "Feil LLC",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p03dulz4 Sleek Bamboo Pants",
+    "category": "fresh-produce",
+    "price": 43.8,
+    "stock": 22,
+    "details": {
+      "brand": "Rogahn Group",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

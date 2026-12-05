@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c28b6aed-c1a1-4776-95d4-7a9a8ff15423",
+    "order_number": "O23717",
+    "status": "pending",
+    "total_amount": 45.14,
+    "created_at": "2026-11-22T10:32:23.793628+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-qapgxp6u Handcrafted Wooden Pizza",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 45.14,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

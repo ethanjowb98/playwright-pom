@@ -1,0 +1,15 @@
+{
+  "id": "0e94ecbc-7aab-4a59-84c7-447bdb0c1a86",
+  "product_name": "QA-3-mew2gi1h Small Cotton Salad",
+  "category": "dairy-eggs",
+  "price": 8.95,
+  "stock": 38,
+  "details": {
+    "brand": "Von - Champlin",
+    "origin": "Uruguay"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:54.382212+00:00"
+}

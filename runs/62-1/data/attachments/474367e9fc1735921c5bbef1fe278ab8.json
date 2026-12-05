@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "ddd81a38-26d4-4584-bf0b-bb3053f84dac",
+    "order_number": "O28034",
+    "status": "pending",
+    "total_amount": 13.58,
+    "created_at": "2026-12-03T01:18:50.72554+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-24f0nsh9 Tasty Marble Ball",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 13.58,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "fd178fc6-1a29-4718-8abd-678b3294b23b",
+    "order_number": "O41443",
+    "status": "pending",
+    "total_amount": 116.04,
+    "created_at": "2026-12-03T01:21:22.868383+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-8bsk7yhu Fresh Steel Chair",
+        "category": "bakery",
+        "quantity": 2,
+        "price": 8.93,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-9yxpfnzl Handcrafted Silk Gloves",
+        "category": "fresh-produce",
+        "quantity": 2,
+        "price": 49.09,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

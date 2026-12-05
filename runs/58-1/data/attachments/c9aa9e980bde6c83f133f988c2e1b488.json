@@ -1,0 +1,15 @@
+{
+  "id": "d6803115-9130-41eb-91bc-7769da1121a9",
+  "product_name": "QA-1-026gf1qb Awesome Bamboo Chicken",
+  "category": "household",
+  "price": 44.91,
+  "stock": 19,
+  "details": {
+    "brand": "Stiedemann Group",
+    "origin": "Thailand"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:07:16.126057+00:00"
+}

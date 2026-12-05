@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k4ygan7k Unbranded Aluminum Sausages",
+    "category": "dairy-eggs",
+    "price": 26.04,
+    "stock": 36,
+    "details": {
+      "brand": "Breitenberg-Windler and Sons",
+      "origin": "Guam"
+    }
+  }
+}

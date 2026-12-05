@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xapzpizv Modern Concrete Car",
+    "category": "dairy-eggs",
+    "price": 23.24,
+    "stock": 40,
+    "details": {
+      "brand": "Jones LLC",
+      "origin": "Pakistan"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

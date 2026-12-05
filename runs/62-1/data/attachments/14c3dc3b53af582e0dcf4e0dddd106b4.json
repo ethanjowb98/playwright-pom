@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-24f0nsh9 Tasty Marble Ball",
+    "category": "fresh-produce",
+    "price": 13.58,
+    "stock": 28,
+    "details": {
+      "brand": "Marquardt, Yost and Dietrich",
+      "origin": "Senegal"
+    }
+  }
+}

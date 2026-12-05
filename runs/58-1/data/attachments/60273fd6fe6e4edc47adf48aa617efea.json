@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-owor2wq8 Fantastic Bronze Soap",
+    "category": "household",
+    "price": 43.07,
+    "stock": 22,
+    "details": {
+      "brand": "Lowe - Haley",
+      "origin": "Dominican Republic"
+    }
+  }
+}

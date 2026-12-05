@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-129wpeys Modern Ceramic Shoes",
+    "category": "snacks",
+    "price": 1.47,
+    "stock": 44,
+    "details": {
+      "brand": "Schmidt and Sons",
+      "origin": "Nepal"
+    }
+  }
+}

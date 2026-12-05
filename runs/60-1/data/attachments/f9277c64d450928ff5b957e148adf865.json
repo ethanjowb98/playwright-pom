@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "b1ffc800-ef56-4bcb-81d0-65f1eb0a0009",
+      "product_id": "668600f4-18f0-4d52-ab55-bfad27ddbfcf",
+      "product_name": "QA-1-ovtcn257 Handmade Ceramic Mouse",
+      "price": 21.83,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-11-30T12:40:38.818509+00:00",
+      "updated_at": "2026-11-30T12:40:38.818509+00:00"
+    },
+    {
+      "id": "30134e05-1001-4c75-beda-638c5d824c20",
+      "product_id": "ff883c2a-643d-48fa-bb27-ca5570f18750",
+      "product_name": "QA-1-b8zlw2r0 Modern Granite Chair",
+      "price": 26.77,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-11-30T12:40:38.133677+00:00",
+      "updated_at": "2026-11-30T12:40:38.133677+00:00"
+    }
+  ]
+}

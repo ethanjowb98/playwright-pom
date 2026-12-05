@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j62rp0px Luxurious Bronze Ball",
+    "category": "fresh-produce",
+    "price": 45.99,
+    "stock": 23,
+    "details": {
+      "brand": "Hintz, Sipes and Rolfson",
+      "origin": "Benin"
+    }
+  }
+}

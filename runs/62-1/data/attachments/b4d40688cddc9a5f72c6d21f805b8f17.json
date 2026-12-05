@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-veqmp028 Unbranded Wooden Cheese",
+    "category": "snacks",
+    "price": 11.34,
+    "stock": 44,
+    "details": {
+      "brand": "Kertzmann LLC",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

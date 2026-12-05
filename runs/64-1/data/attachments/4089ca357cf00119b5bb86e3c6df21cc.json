@@ -1,0 +1,15 @@
+{
+  "id": "c153d057-b856-4bd4-85f6-4d89250fa1a7",
+  "product_name": "QA-4-p5sy7g7u Refined Plastic Pizza",
+  "category": "dairy-eggs",
+  "price": 48.97,
+  "stock": 13,
+  "details": {
+    "brand": "Smith, Oberbrunner and Brekke",
+    "origin": "Slovakia"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:39.450264+00:00"
+}

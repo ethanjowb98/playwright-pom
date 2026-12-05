@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3m9u0l9y Handcrafted Silk Fish",
+    "category": "dairy-eggs",
+    "price": 49.06,
+    "stock": 11,
+    "details": {
+      "brand": "Gulgowski, Leuschke and Boyer",
+      "origin": "Ecuador"
+    }
+  }
+}

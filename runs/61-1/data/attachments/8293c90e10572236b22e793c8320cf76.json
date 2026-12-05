@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-92huzky3 sort Charlie",
+    "category": "dairy-eggs",
+    "price": 3.3,
+    "stock": 43,
+    "details": {
+      "brand": "Witting - Price",
+      "origin": "Egypt"
+    }
+  }
+}

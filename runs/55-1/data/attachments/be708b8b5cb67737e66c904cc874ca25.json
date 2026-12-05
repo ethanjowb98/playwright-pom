@@ -1,0 +1,15 @@
+{
+  "id": "12682c45-e87c-43e8-88cb-ab228f2e2bb8",
+  "product_name": "QA-1-xewszq4q Refined Aluminum Pizza",
+  "category": "beverages",
+  "price": 21.4,
+  "stock": 10,
+  "details": {
+    "brand": "Larson LLC",
+    "origin": "Sierra Leone"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:56:40.488548+00:00"
+}

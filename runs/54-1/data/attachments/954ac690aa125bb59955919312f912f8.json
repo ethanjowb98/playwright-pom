@@ -1,0 +1,15 @@
+{
+  "id": "0a2abd78-397b-4b04-a4c3-8c358ee92320",
+  "product_name": "QA-1-zua2t9ne Awesome Granite Bacon",
+  "category": "household",
+  "price": 33.66,
+  "stock": 23,
+  "details": {
+    "brand": "Leuschke - Franecki",
+    "origin": "Palestine"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:58.703329+00:00"
+}

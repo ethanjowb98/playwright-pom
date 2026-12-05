@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ikb8efu3 Rustic Aluminum Cheese",
+    "category": "meat-seafood",
+    "price": 38.92,
+    "stock": 27,
+    "details": {
+      "brand": "West - Williamson",
+      "origin": "Finland"
+    }
+  }
+}

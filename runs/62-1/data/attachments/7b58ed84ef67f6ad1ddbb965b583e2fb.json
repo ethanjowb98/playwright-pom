@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-1063bwdv Licensed Silk Car",
+    "category": "other",
+    "price": 22.04,
+    "stock": 36,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

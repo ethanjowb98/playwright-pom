@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ymprc13b Rustic Plastic Towels",
+    "category": "household",
+    "price": 43.51,
+    "stock": 49,
+    "details": {
+      "brand": "Glover - Cronin",
+      "origin": "Gambia"
+    }
+  }
+}

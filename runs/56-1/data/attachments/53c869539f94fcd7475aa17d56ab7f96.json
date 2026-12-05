@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o97t77oh Awesome Bronze Towels",
+    "category": "beverages",
+    "price": 9.2,
+    "stock": 35,
+    "details": {
+      "brand": "Block - Schuppe",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zn909rqe Handmade Bronze Shirt",
+    "category": "pantry",
+    "price": 19.1,
+    "stock": 50,
+    "details": {
+      "brand": "Welch Inc",
+      "origin": "Georgia"
+    }
+  }
+}

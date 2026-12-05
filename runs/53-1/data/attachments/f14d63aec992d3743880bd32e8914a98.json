@@ -1,0 +1,19 @@
+{
+  "id": "8a413534-f2af-4ef6-94c2-036549308d2d",
+  "order_number": "O34156",
+  "status": "cancelled",
+  "total_amount": 63.63,
+  "notes": null,
+  "created_at": "2026-11-23T11:31:59.156585+00:00",
+  "updated_at": "2026-11-23T11:31:59.156585+00:00",
+  "items": [
+    {
+      "product_id": "8ab2329b-fb39-464d-af03-04f895ea1cc9",
+      "product_name": "QA-1-356e7xmm Refined Aluminum Towels",
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "price": 21.21,
+      "temperature_zone": null
+    }
+  ]
+}

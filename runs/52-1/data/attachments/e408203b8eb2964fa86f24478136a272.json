@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cf7ahglw Practical Metal Shoes",
+    "category": "frozen",
+    "price": 14.07,
+    "stock": 50,
+    "details": {
+      "brand": "Wilderman, Heller and Quitzon",
+      "origin": "Tokelau"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

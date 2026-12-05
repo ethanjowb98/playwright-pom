@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "d8a012e0-3e04-4396-93a1-59cd92137fcb",
+    "order_number": "O90378",
+    "status": "pending",
+    "total_amount": 18.26,
+    "created_at": "2026-12-04T03:47:57.34633+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-0jp3teiy Sleek Plastic Computer",
+        "category": "frozen",
+        "quantity": 2,
+        "price": 9.13,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

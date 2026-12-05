@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-zalx31lm Bespoke Granite Salad",
+    "category": "fresh-produce",
+    "price": 28.48,
+    "stock": 16,
+    "details": {
+      "brand": "Padberg - Huels",
+      "origin": "Macao"
+    },
+    "temperature_zone": "Dry"
+  }
+}

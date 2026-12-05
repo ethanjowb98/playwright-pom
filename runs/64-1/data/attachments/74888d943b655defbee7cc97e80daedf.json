@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0rj3eq6d Intelligent Metal Pizza",
+    "category": "frozen",
+    "price": 39.94,
+    "stock": 34,
+    "details": {
+      "brand": "Ferry - Labadie",
+      "origin": "Western Sahara"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "97cfc51e-cdc7-4bcd-923f-d87a362be750",
+    "order_number": "O14318",
+    "status": "pending",
+    "total_amount": 4.56,
+    "created_at": "2026-11-28T11:07:38.195532+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-404q1yxh Handmade Granite Pants",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 1.52,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

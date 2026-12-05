@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a0bhm0dt Oriental Concrete Gloves",
+    "category": "household",
+    "price": 44.39,
+    "stock": 22,
+    "details": {
+      "brand": "Beer - Mitchell",
+      "origin": "Republic of Korea"
+    }
+  }
+}

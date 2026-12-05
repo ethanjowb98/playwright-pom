@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-q98ymprg Practical Aluminum Tuna",
+    "category": "bakery",
+    "price": 31.18,
+    "stock": 25,
+    "details": {
+      "brand": "Cronin, Bins and Conn",
+      "origin": "Guatemala"
+    }
+  }
+}

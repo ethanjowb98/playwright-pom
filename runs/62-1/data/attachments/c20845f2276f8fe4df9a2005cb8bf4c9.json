@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-apo3vnls Electronic Concrete Chips",
+    "category": "other",
+    "price": 10.74,
+    "stock": 15,
+    "details": {
+      "brand": "Barton, Friesen and Dach",
+      "origin": "Ukraine"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

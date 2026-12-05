@@ -1,0 +1,19 @@
+{
+  "id": "c5bd6dc6-da82-4b9a-b033-b692325ed769",
+  "order_number": "O18920",
+  "status": "processing",
+  "total_amount": 51.6,
+  "notes": null,
+  "created_at": "2026-12-01T20:12:28.967341+00:00",
+  "updated_at": "2026-12-01T20:12:28.967341+00:00",
+  "items": [
+    {
+      "product_id": "94742efe-13f7-4929-a8dd-9f041092e995",
+      "product_name": "QA-2-iskcoouo Modern Metal Table",
+      "category": "bakery",
+      "quantity": 3,
+      "price": 17.2,
+      "temperature_zone": null
+    }
+  ]
+}

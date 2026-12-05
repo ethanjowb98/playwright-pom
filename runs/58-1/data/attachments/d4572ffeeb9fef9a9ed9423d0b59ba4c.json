@@ -1,0 +1,15 @@
+{
+  "id": "38568021-c4f7-4533-bf15-ff14d0b82b0c",
+  "product_name": "QA-5-ik3xulzu sort Alpha",
+  "category": "pantry",
+  "price": 44.13,
+  "stock": 47,
+  "details": {
+    "brand": "Ryan, Koepp and Flatley",
+    "origin": "Switzerland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:53.994142+00:00"
+}

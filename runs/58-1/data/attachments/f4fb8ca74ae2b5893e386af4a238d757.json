@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ab4fhqqn Frozen Bamboo Shirt",
+    "category": "other",
+    "price": 34.85,
+    "stock": 35,
+    "details": {
+      "brand": "Wolf Group",
+      "origin": "Malta"
+    }
+  }
+}

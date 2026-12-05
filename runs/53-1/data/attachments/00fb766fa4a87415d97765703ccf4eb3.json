@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-fepdk0ao sort Charlie",
+    "category": "beverages",
+    "price": 35.75,
+    "stock": 33,
+    "details": {
+      "brand": "Lakin LLC",
+      "origin": "Equatorial Guinea"
+    }
+  }
+}

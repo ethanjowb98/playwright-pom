@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-pt5a4h36 sort Bravo",
+    "category": "fresh-produce",
+    "price": 17.73,
+    "stock": 18,
+    "details": {
+      "brand": "Windler LLC",
+      "origin": "Oman"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1pcw1ga5 Tasty Steel Tuna",
+    "category": "other",
+    "price": 40.65,
+    "stock": 32,
+    "details": {
+      "brand": "Rutherford - Bayer",
+      "origin": "Ghana"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "a42d15a0-ba6a-497f-a36b-000594c71325",
+  "product_name": "QA-1-jysac9nl Small Granite Gloves",
+  "category": "bakery",
+  "price": 3.78,
+  "stock": 34,
+  "details": {
+    "brand": "Smith - Schmitt",
+    "origin": "Croatia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:18:27.805748+00:00"
+}

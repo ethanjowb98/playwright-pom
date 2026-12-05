@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-u84stlrg Fantastic Silk Keyboard",
+    "category": "beverages",
+    "price": 9.23,
+    "stock": 35,
+    "details": {
+      "brand": "Wyman and Sons",
+      "origin": "Gibraltar"
+    },
+    "weighted": false
+  }
+}

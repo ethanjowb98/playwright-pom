@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-15fwuru0 Soft Plastic Car",
+    "category": "frozen",
+    "price": 44.74,
+    "stock": 17,
+    "details": {
+      "brand": "Reichel - Bernhard",
+      "origin": "Mauritania"
+    }
+  }
+}

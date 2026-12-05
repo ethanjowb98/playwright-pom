@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cucjwnue Unbranded Marble Car",
+    "category": "fresh-produce",
+    "price": 38.29,
+    "stock": 44,
+    "details": {
+      "brand": "Murphy Inc",
+      "origin": "Nicaragua"
+    }
+  }
+}

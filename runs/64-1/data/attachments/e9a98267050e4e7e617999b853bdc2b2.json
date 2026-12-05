@@ -1,0 +1,15 @@
+{
+  "id": "523b0987-727a-407d-9e7c-eb06bcb225aa",
+  "product_name": "QA-1-lznws8wq Awesome Gold Chair",
+  "category": "frozen",
+  "price": 29.05,
+  "stock": 27,
+  "details": {
+    "brand": "Paucek - Harvey",
+    "origin": "Saint Barthélemy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:24:00.272953+00:00"
+}

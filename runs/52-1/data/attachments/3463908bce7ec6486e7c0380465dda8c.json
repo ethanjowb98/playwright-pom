@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-lpsrkdsf Bespoke Bamboo Shoes",
+    "category": "meat-seafood",
+    "price": 20,
+    "stock": 30,
+    "details": {
+      "brand": "D'Amore - Torp",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

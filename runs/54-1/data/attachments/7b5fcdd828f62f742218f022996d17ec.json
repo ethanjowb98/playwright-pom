@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yjbwuynw Practical Metal Salad",
+    "category": "beverages",
+    "price": 9.74,
+    "stock": 19,
+    "details": {
+      "brand": "Wisoky Inc",
+      "origin": "Djibouti"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "451f047d-8472-4cae-a952-96f2edda32b6",
+    "order_number": "O87592",
+    "status": "pending",
+    "total_amount": 28.11,
+    "created_at": "2026-11-22T10:32:47.756035+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-g6wxxqv4 Bespoke Metal Salad",
+        "category": "frozen",
+        "quantity": 1,
+        "price": 28.11,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

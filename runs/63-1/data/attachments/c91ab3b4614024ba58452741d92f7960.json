@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vxixhmev Recycled Steel Tuna",
+    "category": "household",
+    "price": 2.87,
+    "stock": 47,
+    "details": {
+      "brand": "Herman Inc",
+      "origin": "Niue"
+    }
+  }
+}

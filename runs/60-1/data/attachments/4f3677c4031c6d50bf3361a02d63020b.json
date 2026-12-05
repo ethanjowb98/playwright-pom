@@ -1,0 +1,15 @@
+{
+  "id": "f58a2bc9-29cd-44a1-88a9-65dab0778247",
+  "product_name": "QA-3-j268p96w Practical Bronze Salad",
+  "category": "fresh-produce",
+  "price": 7.85,
+  "stock": 37,
+  "details": {
+    "brand": "O'Kon - Bauch-Swaniawski",
+    "origin": "Afghanistan"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-30T12:37:19.478216+00:00"
+}

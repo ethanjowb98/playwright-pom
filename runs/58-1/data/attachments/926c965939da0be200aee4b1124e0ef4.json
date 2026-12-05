@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ytyrxawy Modern Plastic Chicken",
+    "category": "frozen",
+    "price": 25.53,
+    "stock": 39,
+    "details": {
+      "brand": "Jaskolski, Christiansen and Murphy-Deckow",
+      "origin": "Cuba"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

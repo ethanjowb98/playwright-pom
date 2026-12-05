@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gpwgvsey Soft Wooden Sausages",
+    "category": "dairy-eggs",
+    "price": 32.12,
+    "stock": 30,
+    "details": {
+      "brand": "Marquardt - Kohler",
+      "origin": "Serbia"
+    }
+  }
+}

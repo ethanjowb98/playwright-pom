@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-74ubruse Ergonomic Bamboo Keyboard",
+    "category": "snacks",
+    "price": 10.68,
+    "stock": 30,
+    "details": {
+      "brand": "Conn-Kuvalis, Schimmel and Cormier",
+      "origin": "Georgia"
+    }
+  }
+}

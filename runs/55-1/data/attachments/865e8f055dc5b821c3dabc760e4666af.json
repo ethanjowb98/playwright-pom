@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ayugw99d Gorgeous Gold Bacon",
+    "category": "household",
+    "price": 42.96,
+    "stock": 28,
+    "details": {
+      "brand": "Runolfsson - Raynor",
+      "origin": "Liberia"
+    }
+  }
+}

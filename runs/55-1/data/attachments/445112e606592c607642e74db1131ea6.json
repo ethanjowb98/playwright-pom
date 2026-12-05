@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n2i0pl2l Ergonomic Steel Cheese",
+    "category": "dairy-eggs",
+    "price": 31.24,
+    "stock": 22,
+    "details": {
+      "brand": "Jerde LLC",
+      "origin": "Denmark"
+    }
+  }
+}

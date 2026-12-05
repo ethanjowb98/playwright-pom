@@ -1,0 +1,15 @@
+{
+  "id": "6f3e2193-59c5-4d0f-810f-5a91f9ed91e6",
+  "product_name": "QA-1-ethz511t Small Steel Gloves",
+  "category": "fresh-produce",
+  "price": 20.38,
+  "stock": 31,
+  "details": {
+    "brand": "Lemke - VonRueden",
+    "origin": "Marshall Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:37:01.814942+00:00"
+}

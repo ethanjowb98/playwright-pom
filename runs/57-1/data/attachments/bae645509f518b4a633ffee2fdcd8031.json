@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-3hhtfj73 Oriental Bronze Tuna",
+    "category": "dairy-eggs",
+    "price": 35.53,
+    "stock": "x",
+    "details": {
+      "brand": "Rosenbaum and Sons",
+      "origin": "Italy"
+    }
+  }
+}

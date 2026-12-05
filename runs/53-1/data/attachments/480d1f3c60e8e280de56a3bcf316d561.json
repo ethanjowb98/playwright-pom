@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-14gx67mg Bespoke Metal Shoes",
+    "category": "beverages",
+    "price": 11.64,
+    "stock": 25,
+    "details": {
+      "brand": "Schaefer LLC",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

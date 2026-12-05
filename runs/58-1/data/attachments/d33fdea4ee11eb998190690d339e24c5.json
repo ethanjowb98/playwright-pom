@@ -1,0 +1,15 @@
+{
+  "id": "c6f92779-3f74-4749-9efa-dda8af271a92",
+  "product_name": "QA-2-ckzhh92a Fresh Aluminum Towels",
+  "category": "bakery",
+  "price": 25.02,
+  "stock": 37,
+  "details": {
+    "brand": "Connelly Inc",
+    "origin": "Italy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:38.800381+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-fgojtkup Soft Ceramic Fish",
+    "category": "pantry",
+    "price": "abc",
+    "stock": 30,
+    "details": {
+      "brand": "Douglas LLC",
+      "origin": "Jersey"
+    }
+  }
+}

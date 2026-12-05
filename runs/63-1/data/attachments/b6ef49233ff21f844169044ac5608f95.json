@@ -1,0 +1,15 @@
+{
+  "id": "d93dcaf3-5481-44a7-aab8-1acfe79be7a0",
+  "product_name": "QA-5-rxu8m0sn Rustic Marble Computer",
+  "category": "bakery",
+  "price": 48.98,
+  "stock": 50,
+  "details": {
+    "brand": "Schiller LLC",
+    "origin": "Réunion"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:48.51415+00:00"
+}

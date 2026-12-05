@@ -1,0 +1,15 @@
+{
+  "id": "3dd9a485-8d4f-43c0-b1e6-d52d4a06d853",
+  "product_name": "QA-1-d4czx4qe Small Bronze Table",
+  "category": "pantry",
+  "price": 3.64,
+  "stock": 40,
+  "details": {
+    "brand": "Schamberger Inc",
+    "origin": "Taiwan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:22:28.48621+00:00"
+}

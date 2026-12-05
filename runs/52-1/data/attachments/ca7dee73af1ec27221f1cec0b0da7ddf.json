@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-27mdyzo5 Fresh Aluminum Fish",
+    "category": "pantry",
+    "price": 38.3,
+    "stock": 33,
+    "details": {
+      "brand": "Strosin LLC",
+      "origin": "Suriname"
+    }
+  }
+}

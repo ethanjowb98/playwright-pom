@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fzfbn272 Handcrafted Bamboo Shirt",
+    "category": "pantry",
+    "price": 7.94,
+    "stock": 1.5,
+    "details": {
+      "brand": "MacGyver Inc",
+      "origin": "Timor-Leste"
+    }
+  }
+}

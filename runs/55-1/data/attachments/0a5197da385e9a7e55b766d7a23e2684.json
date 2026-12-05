@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nw6qya7o Oriental Rubber Pizza",
+    "category": "meat-seafood",
+    "price": 45.85,
+    "stock": 31,
+    "details": {
+      "brand": "Bode, Schuster and Lebsack",
+      "origin": "Somalia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ik3xulzu sort Charlie",
+    "category": "snacks",
+    "price": 30.37,
+    "stock": 40,
+    "details": {
+      "brand": "Yundt - Pfeffer",
+      "origin": "Faroe Islands"
+    }
+  }
+}

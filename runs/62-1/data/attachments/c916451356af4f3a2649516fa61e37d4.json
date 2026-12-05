@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wjlc19zg Recycled Ceramic Computer",
+    "category": "pantry",
+    "price": 45.59,
+    "stock": 11,
+    "details": {
+      "brand": "Skiles - Ondricka",
+      "origin": "Isle of Man"
+    }
+  }
+}

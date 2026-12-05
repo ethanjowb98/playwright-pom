@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-jgtg89di Generic Metal Gloves",
+    "category": "bakery",
+    "price": 41.89,
+    "stock": 34,
+    "details": {
+      "brand": "Will, Blanda and Fadel",
+      "origin": "Angola"
+    }
+  }
+}

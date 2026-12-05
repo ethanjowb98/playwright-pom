@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8opc8f66 Fresh Aluminum Hat",
+    "category": "household",
+    "price": 6.86,
+    "stock": 31,
+    "details": {
+      "brand": "Tremblay Inc",
+      "origin": "Qatar"
+    }
+  }
+}

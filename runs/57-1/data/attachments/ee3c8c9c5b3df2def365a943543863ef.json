@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-lc1kg6zv Electronic Metal Shirt",
+    "category": "beverages",
+    "price": 26.54,
+    "stock": 46,
+    "details": {
+      "brand": "Hills - Kiehn",
+      "origin": "Uruguay"
+    }
+  }
+}

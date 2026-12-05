@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l234njv2 Practical Plastic Car",
+    "category": "frozen",
+    "price": 35.39,
+    "stock": 31,
+    "details": {
+      "brand": "DuBuque and Sons",
+      "origin": "Somalia"
+    }
+  }
+}

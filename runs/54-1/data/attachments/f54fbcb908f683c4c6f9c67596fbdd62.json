@@ -1,0 +1,15 @@
+{
+  "id": "609e02ad-4520-47f7-985e-3c37c1ae3aed",
+  "product_name": "QA-3-q8q2cpkk Refined Rubber Car",
+  "category": "bakery",
+  "price": 20.17,
+  "stock": 36,
+  "details": {
+    "brand": "Collier, Grant and Nader",
+    "origin": "Palau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:46.279693+00:00"
+}

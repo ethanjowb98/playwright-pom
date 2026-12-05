@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l1obrxqr Frozen Cotton Tuna",
+    "category": "fresh-produce",
+    "price": 14.58,
+    "stock": 18,
+    "details": {
+      "brand": "Ruecker - Nienow",
+      "origin": "Timor-Leste"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y8zrc447 Frozen Aluminum Keyboard",
+    "category": "snacks",
+    "price": 29.72,
+    "stock": 11,
+    "details": {
+      "brand": "Feeney, Abbott and Ryan",
+      "origin": "Réunion"
+    }
+  }
+}

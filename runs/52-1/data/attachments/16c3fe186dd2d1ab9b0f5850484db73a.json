@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-90zxhtp2 Tasty Concrete Bacon",
+    "category": "beverages",
+    "price": 16.67,
+    "stock": 36,
+    "details": {
+      "brand": "Raynor, Kozey and Homenick-Mayer",
+      "origin": "Indonesia"
+    }
+  }
+}

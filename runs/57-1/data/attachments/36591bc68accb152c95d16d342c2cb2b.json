@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "949951f6-fa64-4529-bd2a-22ed29374a7a",
+    "order_number": "O18948",
+    "status": "pending",
+    "total_amount": 140.19,
+    "created_at": "2026-11-27T11:39:41.78761+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-of8luco4 Fantastic Bamboo Keyboard",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 46.73,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

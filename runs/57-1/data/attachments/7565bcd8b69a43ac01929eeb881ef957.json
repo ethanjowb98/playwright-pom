@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-uecaujfd sort Charlie",
+    "category": "household",
+    "price": 38.7,
+    "stock": 32,
+    "details": {
+      "brand": "Gottlieb - Dare",
+      "origin": "Eswatini"
+    }
+  }
+}

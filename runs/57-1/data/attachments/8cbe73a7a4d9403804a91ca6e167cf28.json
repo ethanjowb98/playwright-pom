@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-022funj7 Fresh Bamboo Shoes",
+    "category": "snacks",
+    "price": 1.68,
+    "stock": 26,
+    "details": {
+      "brand": "Fritsch, Will and Paucek",
+      "origin": "Mauritius"
+    }
+  }
+}

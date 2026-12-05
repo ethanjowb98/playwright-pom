@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-2byu2qkv Awesome Steel Chips",
+    "category": "other",
+    "price": 25.69,
+    "stock": 24,
+    "details": {
+      "brand": "Emmerich-Klein, Powlowski and Witting",
+      "origin": "Finland"
+    },
+    "weighted": true
+  }
+}

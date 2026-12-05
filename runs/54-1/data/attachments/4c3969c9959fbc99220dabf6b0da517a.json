@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7kj0z7gi Handmade Ceramic Pants",
+    "category": "beverages",
+    "price": 7.17,
+    "stock": 41,
+    "details": {
+      "brand": "Gislason, Bins and Walter",
+      "origin": "Vietnam"
+    },
+    "temperature_zone": "Hot"
+  }
+}

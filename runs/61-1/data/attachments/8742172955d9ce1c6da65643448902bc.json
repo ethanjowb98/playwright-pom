@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9dkaf5t6 Electronic Ceramic Mouse",
+    "category": "fresh-produce",
+    "price": 34.78,
+    "stock": 17,
+    "details": {
+      "brand": "Swift, Williamson and Ferry",
+      "origin": "Panama"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

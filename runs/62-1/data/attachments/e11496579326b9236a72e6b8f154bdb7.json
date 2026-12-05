@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bu4ix4cb Ergonomic Wooden Chicken",
+    "category": "snacks",
+    "price": 19.03,
+    "stock": 30,
+    "details": {
+      "brand": "Bins and Sons",
+      "origin": "Kazakhstan"
+    }
+  }
+}

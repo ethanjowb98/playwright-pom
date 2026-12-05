@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jwo5an64 Modern Concrete Pants",
+    "category": "pantry",
+    "price": 43.54,
+    "stock": 23,
+    "details": {
+      "brand": "Turner - Frami",
+      "origin": "Portugal"
+    }
+  }
+}

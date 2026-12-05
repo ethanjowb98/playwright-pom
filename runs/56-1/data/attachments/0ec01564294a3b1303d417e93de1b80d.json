@@ -1,0 +1,15 @@
+{
+  "id": "bdaa8275-d30f-4a8a-9d9a-01e88242d8cb",
+  "product_name": "QA-2-te69qgj2 Refined Marble Pants",
+  "category": "bakery",
+  "price": 36.12,
+  "stock": 23,
+  "details": {
+    "brand": "Schultz Group",
+    "origin": "Dominica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:36.412533+00:00"
+}

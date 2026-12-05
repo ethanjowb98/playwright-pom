@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-jvbk5r4q Unbranded Concrete Bike",
+    "category": "bakery",
+    "price": 40.55,
+    "stock": 23,
+    "details": {
+      "brand": "Friesen LLC",
+      "origin": "Slovakia"
+    }
+  }
+}

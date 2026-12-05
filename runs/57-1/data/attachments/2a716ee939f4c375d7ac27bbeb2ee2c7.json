@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ys2okpcw Oriental Plastic Shirt",
+    "category": "household",
+    "price": 10.33,
+    "stock": 14,
+    "details": {
+      "brand": "Donnelly, Funk and O'Keefe",
+      "origin": "Denmark"
+    }
+  }
+}

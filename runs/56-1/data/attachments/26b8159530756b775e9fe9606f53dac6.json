@@ -1,0 +1,15 @@
+{
+  "id": "3f19fc47-91bf-4495-aaa2-f14fc9ba2efe",
+  "product_name": "QA-1-e2rvcswz Small Bamboo Ball",
+  "category": "snacks",
+  "price": 25.97,
+  "stock": 33,
+  "details": {
+    "brand": "Howe, Brekke and Parker",
+    "origin": "Honduras"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:44:00.321435+00:00"
+}

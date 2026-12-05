@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-byna38ch Soft Bamboo Bike",
+    "category": "household",
+    "price": 20.4,
+    "stock": 49,
+    "details": {
+      "brand": "Romaguera and Sons",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "a0c615b9-fa36-48c0-beac-cefbe1080f87",
+  "product_name": "QA-5-zoyuaiux Small Aluminum Sausages",
+  "category": "snacks",
+  "price": 10.9,
+  "stock": 24,
+  "details": {
+    "brand": "Stamm, Ullrich and Ratke",
+    "origin": "Togo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:51.058836+00:00"
+}

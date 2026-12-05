@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-phyox03j Refined Ceramic Ball",
+    "category": "bakery",
+    "price": 49.43,
+    "stock": 49,
+    "details": {
+      "brand": "Haag and Sons",
+      "origin": "Rwanda"
+    }
+  }
+}

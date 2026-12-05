@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "ea4059e9-0ad6-4528-8faf-d1c4b1468fa9",
+      "order_number": "O63894",
+      "status": "pending",
+      "total_amount": 59.85,
+      "notes": null,
+      "created_at": "2026-11-22T10:35:03.968203+00:00",
+      "updated_at": "2026-11-22T10:35:03.968203+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-tapf1yga Handmade Bamboo Towels",
+          "category": "beverages",
+          "quantity": 3,
+          "price": 19.95,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

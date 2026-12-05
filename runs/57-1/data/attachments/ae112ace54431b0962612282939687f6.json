@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-uy3g3d5c Tasty Wooden Ball",
+    "category": "pantry",
+    "price": 5.16,
+    "stock": 38,
+    "details": {
+      "brand": "Schmeler and Sons",
+      "origin": "Peru"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-39odntj7 Modern Ceramic Sausages",
+    "category": "pantry",
+    "price": 24,
+    "stock": 46,
+    "details": {
+      "brand": "Keeling - Hermiston",
+      "origin": "Saint Martin"
+    }
+  }
+}

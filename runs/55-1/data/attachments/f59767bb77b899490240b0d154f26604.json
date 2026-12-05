@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-47c41him Small Aluminum Fish",
+    "category": "bakery",
+    "price": 47.67,
+    "stock": 26,
+    "details": {
+      "brand": "Brekke, Ebert-Torphy and Simonis",
+      "origin": "Estonia"
+    }
+  }
+}

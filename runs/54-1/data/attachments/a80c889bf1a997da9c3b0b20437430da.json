@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7rmylp58 Frozen Ceramic Pants",
+    "category": "dairy-eggs",
+    "price": 6.87,
+    "stock": 40,
+    "details": {
+      "brand": "Donnelly Group",
+      "origin": "Kiribati"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0e7fpf53 Practical Bamboo Bike",
+    "category": "pantry",
+    "price": 22.47,
+    "stock": 37,
+    "details": {
+      "brand": "Dicki - Toy",
+      "origin": "Greenland"
+    }
+  }
+}

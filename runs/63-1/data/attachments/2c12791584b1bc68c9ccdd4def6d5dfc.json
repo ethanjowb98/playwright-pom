@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-svljcb0p Electronic Cotton Shirt",
+    "category": "dairy-eggs",
+    "price": 37.62,
+    "stock": 47,
+    "details": {
+      "brand": "Rau LLC",
+      "origin": "Montserrat"
+    }
+  }
+}

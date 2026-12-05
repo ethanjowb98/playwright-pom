@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4qeeomtq Refined Concrete Tuna",
+    "category": "bakery",
+    "price": 28.11,
+    "stock": 31,
+    "details": {
+      "brand": "Hermiston - Jakubowski",
+      "origin": "Mexico"
+    },
+    "temperature_zone": "Hot"
+  }
+}

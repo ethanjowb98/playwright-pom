@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fyd2oc66 Handmade Granite Chicken",
+    "category": "other",
+    "price": 46.25,
+    "stock": 21,
+    "details": {
+      "brand": "Reynolds-Beier - Strosin",
+      "origin": "Croatia"
+    }
+  }
+}

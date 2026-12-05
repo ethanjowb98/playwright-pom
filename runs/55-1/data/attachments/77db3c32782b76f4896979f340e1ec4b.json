@@ -1,0 +1,15 @@
+{
+  "id": "ec0ad965-ef28-4843-92e8-0284d720159e",
+  "product_name": "QA-1-3j4vitr2 Tasty Plastic Cheese",
+  "category": "beverages",
+  "price": 43.69,
+  "stock": 35,
+  "details": {
+    "brand": "Kunde - Reichel",
+    "origin": "Sierra Leone"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:57:12.227084+00:00"
+}

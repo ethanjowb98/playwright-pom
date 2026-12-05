@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "cf8d4e98-1750-4471-bc08-30e4784b5290",
+    "order_number": "O67907",
+    "status": "pending",
+    "total_amount": 80.3,
+    "created_at": "2026-11-25T11:55:31.054122+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-r1wvmka7 Refined Rubber Shirt",
+        "category": "snacks",
+        "quantity": 2,
+        "price": 40.15,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

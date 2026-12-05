@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-pivjho65 Handcrafted Gold Computer",
+    "category": "household",
+    "price": 34.49,
+    "stock": 11,
+    "details": {
+      "brand": "Zulauf, Williamson and Fritsch",
+      "origin": "Oman"
+    }
+  }
+}

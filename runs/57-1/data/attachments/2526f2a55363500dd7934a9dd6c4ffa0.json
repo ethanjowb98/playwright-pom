@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-rx4v4nfz Practical Wooden Pants",
+    "category": "snacks",
+    "price": 29.25,
+    "stock": 1.5,
+    "details": {
+      "brand": "Abshire - Gusikowski",
+      "origin": "Azerbaijan"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "707f5b11-74c1-4523-9cd8-bb105c46f301",
+  "product_name": "QA-1-rck65z9f Oriental Concrete Chair",
+  "category": "frozen",
+  "price": 15.75,
+  "stock": 44,
+  "details": {
+    "brand": "Hagenes - Swift",
+    "origin": "Zimbabwe"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:33:46.38237+00:00"
+}

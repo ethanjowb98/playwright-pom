@@ -1,0 +1,15 @@
+{
+  "id": "ab5d5ef8-998a-4e47-89ea-2a5d4c021098",
+  "product_name": "QA-4-2hc5uedw Sleek Bamboo Towels",
+  "category": "bakery",
+  "price": 33.54,
+  "stock": 49,
+  "details": {
+    "brand": "Schumm, Corwin and Erdman",
+    "origin": "Cook Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-30T12:37:17.830751+00:00"
+}

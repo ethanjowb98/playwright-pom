@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-v59i0a5c sort Charlie",
+    "category": "bakery",
+    "price": 43.8,
+    "stock": 19,
+    "details": {
+      "brand": "Bogisich Inc",
+      "origin": "Sudan"
+    }
+  }
+}

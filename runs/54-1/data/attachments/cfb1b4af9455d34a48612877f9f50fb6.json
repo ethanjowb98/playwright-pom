@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-36cnhc1h Handcrafted Rubber Shoes",
+    "category": "fresh-produce",
+    "price": 45.85,
+    "stock": 14,
+    "details": {
+      "brand": "Williamson - Kihn",
+      "origin": "Western Sahara"
+    }
+  }
+}

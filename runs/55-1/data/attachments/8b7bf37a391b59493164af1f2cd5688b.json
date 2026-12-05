@@ -1,0 +1,15 @@
+{
+  "id": "22a90128-53e9-472d-b2be-f64e64b7ea71",
+  "product_name": "QA-1-8o2j309y Small Silk Tuna",
+  "category": "beverages",
+  "price": 48.09,
+  "stock": 22,
+  "details": {
+    "brand": "Hayes Inc",
+    "origin": "Armenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:38.306273+00:00"
+}

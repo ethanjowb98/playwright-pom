@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-qv6bo0cw Awesome Cotton Tuna",
+    "category": "other",
+    "price": 2.44,
+    "stock": 41,
+    "details": {
+      "brand": "Rodriguez - MacGyver",
+      "origin": "Nigeria"
+    }
+  }
+}

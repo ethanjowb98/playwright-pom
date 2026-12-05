@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7n3dcyhg Rustic Ceramic Bacon",
+    "category": "bakery",
+    "price": 37.9,
+    "stock": 31,
+    "details": {
+      "brand": "Olson Inc",
+      "origin": "Solomon Islands"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

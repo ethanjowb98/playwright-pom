@@ -1,0 +1,19 @@
+{
+  "id": "9ef490f5-e420-4cc4-a55b-360b6cbe885f",
+  "order_number": "O27048",
+  "status": "cancelled",
+  "total_amount": 137.88,
+  "notes": null,
+  "created_at": "2026-11-24T13:09:05.288859+00:00",
+  "updated_at": "2026-11-24T13:09:05.288859+00:00",
+  "items": [
+    {
+      "product_id": "bbd074cf-3cdd-4509-ba4a-c245fda6c602",
+      "product_name": "QA-1-p9xddpv4 Luxurious Cotton Chips",
+      "category": "fresh-produce",
+      "quantity": 3,
+      "price": 45.96,
+      "temperature_zone": null
+    }
+  ]
+}

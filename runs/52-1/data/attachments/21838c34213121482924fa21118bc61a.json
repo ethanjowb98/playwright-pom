@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-iyexvhaw sort Charlie",
+    "category": "snacks",
+    "price": 26.66,
+    "stock": 19,
+    "details": {
+      "brand": "Stoltenberg Group",
+      "origin": "Turkmenistan"
+    }
+  }
+}

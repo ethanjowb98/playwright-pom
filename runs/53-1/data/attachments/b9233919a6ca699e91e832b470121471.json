@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-2ywc2jyl Electronic Plastic Tuna",
+    "category": "beverages",
+    "price": 47.52,
+    "stock": "x",
+    "details": {
+      "brand": "Cummerata, Little and Wilkinson",
+      "origin": "Palestine"
+    }
+  }
+}

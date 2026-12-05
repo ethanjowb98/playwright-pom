@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-juirgs73 Handcrafted Ceramic Computer",
+    "category": "household",
+    "price": 32.71,
+    "stock": 2,
+    "details": {
+      "brand": "Rau, Thiel and Homenick",
+      "origin": "Nigeria"
+    }
+  }
+}

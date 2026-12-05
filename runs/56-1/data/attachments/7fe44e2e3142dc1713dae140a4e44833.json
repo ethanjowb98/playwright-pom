@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9skqmpbx Ergonomic Bronze Pants",
+    "category": "dairy-eggs",
+    "price": 45.2,
+    "stock": 11,
+    "details": {
+      "brand": "Abernathy - Gottlieb",
+      "origin": "Zambia"
+    }
+  }
+}

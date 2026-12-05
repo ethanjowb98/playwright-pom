@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6j7afqj3 Gorgeous Concrete Table",
+    "category": "beverages",
+    "price": 45.67,
+    "stock": 25,
+    "details": {
+      "brand": "Pouros Inc",
+      "origin": "Jamaica"
+    }
+  }
+}

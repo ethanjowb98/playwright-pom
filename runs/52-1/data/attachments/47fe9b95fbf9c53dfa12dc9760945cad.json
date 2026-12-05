@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-yll116m5 Practical Plastic Pants",
+    "category": "snacks",
+    "price": 40.96,
+    "stock": 11,
+    "details": {
+      "brand": "Treutel, Mayert and Pouros",
+      "origin": "Cook Islands"
+    },
+    "temperature_zone": "Dry"
+  }
+}

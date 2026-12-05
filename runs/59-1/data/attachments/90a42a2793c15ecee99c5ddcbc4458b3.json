@@ -1,0 +1,19 @@
+{
+  "id": "b75ebd6f-0e51-4a08-86b7-d9ee69adb3ed",
+  "order_number": "O27085",
+  "status": "delivered",
+  "total_amount": 49.68,
+  "notes": null,
+  "created_at": "2026-11-29T11:18:29.720861+00:00",
+  "updated_at": "2026-11-29T11:18:29.720861+00:00",
+  "items": [
+    {
+      "product_id": "bb38dfce-08a0-46b3-a9b8-71e3eb1c7c84",
+      "product_name": "QA-1-2dwgqwrt Fantastic Granite Ball",
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "price": 49.68,
+      "temperature_zone": null
+    }
+  ]
+}

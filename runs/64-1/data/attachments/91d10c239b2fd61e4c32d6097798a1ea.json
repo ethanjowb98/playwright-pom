@@ -1,0 +1,15 @@
+{
+  "id": "26e1bc48-5711-4b8f-9c25-1b37465d128e",
+  "product_name": "QA-6-oyhq0b9h Recycled Bamboo Computer",
+  "category": "beverages",
+  "price": 10.34,
+  "stock": 35,
+  "details": {
+    "brand": "Krajcik-Lakin, Durgan-Huel and Krajcik",
+    "origin": "Christmas Island"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:55.854763+00:00"
+}

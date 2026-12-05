@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-l0nxofq3 sort Bravo",
+    "category": "dairy-eggs",
+    "price": 4.97,
+    "stock": 30,
+    "details": {
+      "brand": "Swift Group",
+      "origin": "Dominica"
+    }
+  }
+}

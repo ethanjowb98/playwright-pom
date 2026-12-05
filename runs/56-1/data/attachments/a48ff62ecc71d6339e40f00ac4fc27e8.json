@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fc78e37e-9b74-4cfe-8e23-4b3c1be8a9be",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-5nhjodhe sort Charlie",
+    "category": "snacks",
+    "price": 34.65,
+    "details": {
+      "brand": "Bogan, Predovic and Considine",
+      "origin": "Turks and Caicos Islands"
+    },
+    "created_at": "2026-11-26T11:42:31.910149+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 31
+  },
+  {
+    "id": "f18a5fad-e9d4-423a-aa53-a70606092abd",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-b05rm84o Recycled Bronze Table",
+    "category": "snacks",
+    "price": 11.19,
+    "details": {
+      "brand": "Macejkovic - Collins",
+      "origin": "Norfolk Island"
+    },
+    "created_at": "2026-11-26T11:42:31.93644+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 10
+  }
+]

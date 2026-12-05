@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mrjn6gme Awesome Metal Ball",
+    "category": "other",
+    "price": 21.16,
+    "stock": 26,
+    "details": {
+      "brand": "Okuneva and Sons",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

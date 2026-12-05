@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-4d1rjxrw Gorgeous Metal Towels",
+    "category": "meat-seafood",
+    "price": 37.92,
+    "stock": 41,
+    "details": {
+      "brand": "Padberg LLC",
+      "origin": "Qatar"
+    },
+    "weighted": false
+  }
+}

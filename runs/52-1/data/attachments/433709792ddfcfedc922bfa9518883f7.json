@@ -1,0 +1,62 @@
+[
+  {
+    "id": "af53caed-d202-4e4a-9bfb-4e2b27967d95",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-iyexvhaw sort Charlie",
+    "category": "snacks",
+    "price": 26.66,
+    "details": {
+      "brand": "Stoltenberg Group",
+      "origin": "Turkmenistan"
+    },
+    "created_at": "2026-11-22T10:31:08.882256+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 19
+  },
+  {
+    "id": "bd557746-fc6f-4e2a-b8e2-6d4d749dbcde",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-4-rivc7df9 Soft Cotton Tuna",
+    "category": "snacks",
+    "price": 45.18,
+    "details": {
+      "brand": "Thompson - Nolan",
+      "origin": "Afghanistan"
+    },
+    "created_at": "2026-11-22T10:31:09.165433+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 18
+  },
+  {
+    "id": "ea4c4716-3628-44cf-a447-f7cc3f2d202b",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-6-r53l7q52 Practical Ceramic Hat",
+    "category": "snacks",
+    "price": 32.92,
+    "details": {
+      "brand": "Stokes, Spinka and Cummings",
+      "origin": "Mozambique"
+    },
+    "created_at": "2026-11-22T10:31:07.838139+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 18
+  },
+  {
+    "id": "3caf4e1d-1fcb-436d-a4a6-5d1875a8b32f",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-7-4po8qvir Sleek Gold Hat",
+    "category": "snacks",
+    "price": 5.06,
+    "details": {
+      "brand": "Zulauf - Medhurst",
+      "origin": "Réunion"
+    },
+    "created_at": "2026-11-22T10:31:07.272777+00:00",
+    "temperature_zone": null,
+    "weighted": true,
+    "stock": 42
+  }
+]

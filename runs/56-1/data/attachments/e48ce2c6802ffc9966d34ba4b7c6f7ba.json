@@ -1,0 +1,15 @@
+{
+  "id": "0ea97c06-ca3b-4e2a-92f4-06a27c689b89",
+  "product_name": "QA-1-mgorcspd Gorgeous Ceramic Hat",
+  "category": "household",
+  "price": 15.75,
+  "stock": 25,
+  "details": {
+    "brand": "Marvin, Pfeffer and Emard",
+    "origin": "Lithuania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:45:20.056389+00:00"
+}

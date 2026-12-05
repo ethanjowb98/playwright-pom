@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-feafy0pd Elegant Gold Shoes",
+    "category": "pantry",
+    "price": 30.15,
+    "stock": 2,
+    "details": {
+      "brand": "Bogisich Group",
+      "origin": "Bulgaria"
+    }
+  }
+}

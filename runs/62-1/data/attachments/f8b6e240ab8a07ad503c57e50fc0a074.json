@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-81279ydn Rustic Plastic Bacon",
+    "category": "frozen",
+    "price": 47.66,
+    "stock": 31,
+    "details": {
+      "brand": "Hahn Group",
+      "origin": "Antarctica"
+    },
+    "weighted": false
+  }
+}

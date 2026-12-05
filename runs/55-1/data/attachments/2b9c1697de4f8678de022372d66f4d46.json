@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "3df1b022-d6e9-494e-9fa4-fea64b36ca23",
+      "product_id": "8ab5ae16-91b0-42e1-bfac-99bfcf722efb",
+      "product_name": "QA-1-55xeufl9 Tasty Marble Keyboard",
+      "price": 18.35,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-11-25T11:57:31.464769+00:00",
+      "updated_at": "2026-11-25T11:57:31.464769+00:00"
+    },
+    {
+      "id": "08e3a464-cdd0-40f0-9090-a4e92144322f",
+      "product_id": "3fb29105-c639-4747-ad6c-5fe784bdacc2",
+      "product_name": "QA-1-t4afenoc Intelligent Silk Fish",
+      "price": 21.53,
+      "category": "frozen",
+      "quantity": 3,
+      "created_at": "2026-11-25T11:57:32.050151+00:00",
+      "updated_at": "2026-11-25T11:57:32.050151+00:00"
+    }
+  ]
+}

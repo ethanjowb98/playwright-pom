@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9pfod4kd Elegant Rubber Cheese",
+    "category": "fresh-produce",
+    "price": 33,
+    "stock": 17,
+    "details": {
+      "brand": "Skiles Group",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

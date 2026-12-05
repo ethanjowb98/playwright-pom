@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vcm8wg5x Soft Bamboo Bike",
+    "category": "household",
+    "price": 11.14,
+    "stock": 48,
+    "details": {
+      "brand": "Von - Sanford",
+      "origin": "Norway"
+    }
+  }
+}

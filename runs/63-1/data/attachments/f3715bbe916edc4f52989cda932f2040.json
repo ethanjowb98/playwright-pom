@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dij6uayd Bespoke Bronze Tuna",
+    "category": "frozen",
+    "price": 42.15,
+    "stock": 35,
+    "details": {
+      "brand": "Parisian, Herzog and Mayert",
+      "origin": "Equatorial Guinea"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "68d2cc14-826e-40e1-9aba-b3cc9a636797",
+  "product_name": "QA-5-qo3nof2s Luxurious Gold Cheese",
+  "category": "beverages",
+  "price": 17.82,
+  "stock": 47,
+  "details": {
+    "brand": "Spinka and Sons",
+    "origin": "Western Sahara"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:07.519569+00:00"
+}

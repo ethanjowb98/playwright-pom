@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "9845cb76-10b1-4868-b3f0-9e0adea96b57",
+    "order_number": "O85453",
+    "status": "pending",
+    "total_amount": 61.98,
+    "created_at": "2026-11-24T13:07:10.518448+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-kl3i5ckr Ergonomic Marble Computer",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 20.66,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

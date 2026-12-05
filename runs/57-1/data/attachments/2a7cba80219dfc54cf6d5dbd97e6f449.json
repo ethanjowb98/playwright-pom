@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "93e9421b-4d98-4e48-8eff-0809126d85a9",
+    "order_number": "O65117",
+    "status": "pending",
+    "total_amount": 63.26,
+    "created_at": "2026-11-27T11:36:39.947163+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-xrao9wmu Oriental Wooden Mouse",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 7.33,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-w2zgdtmw Gorgeous Concrete Salad",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 41.27,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

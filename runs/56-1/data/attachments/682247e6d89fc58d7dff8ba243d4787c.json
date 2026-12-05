@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wwaz2rbn Fantastic Steel Mouse",
+    "category": "fresh-produce",
+    "price": 32.98,
+    "stock": 16,
+    "details": {
+      "brand": "Hermann - Powlowski",
+      "origin": "Canada"
+    }
+  }
+}

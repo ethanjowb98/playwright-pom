@@ -1,0 +1,15 @@
+{
+  "id": "80e09329-575d-4e2f-8487-bcf75537d9e7",
+  "product_name": "QA-5-0mba23tl Oriental Marble Mouse",
+  "category": "dairy-eggs",
+  "price": 45.75,
+  "stock": 50,
+  "details": {
+    "brand": "Brown, Conroy and Larkin",
+    "origin": "Guam"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:19.531201+00:00"
+}

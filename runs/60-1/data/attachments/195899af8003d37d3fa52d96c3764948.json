@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-726jbnhz Tasty Steel Bike",
+    "category": "beverages",
+    "price": 4.51,
+    "stock": 29,
+    "details": {
+      "brand": "Zboncak - Kuhlman",
+      "origin": "Svalbard & Jan Mayen Islands"
+    },
+    "weighted": false
+  }
+}

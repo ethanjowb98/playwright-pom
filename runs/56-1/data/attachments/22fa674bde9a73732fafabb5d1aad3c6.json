@@ -1,0 +1,15 @@
+{
+  "id": "74bc8016-0e79-4f8e-9e22-c9da197d32e7",
+  "product_name": "QA-3-b6d8d5xp Sleek Marble Gloves",
+  "category": "bakery",
+  "price": 13.73,
+  "stock": 45,
+  "details": {
+    "brand": "Graham-Doyle and Sons",
+    "origin": "Bangladesh"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:34.188677+00:00"
+}

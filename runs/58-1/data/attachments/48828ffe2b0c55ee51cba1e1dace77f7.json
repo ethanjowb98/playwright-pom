@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3yluo4iv Fantastic Cotton Table",
+    "category": "pantry",
+    "price": 5.32,
+    "stock": 16,
+    "details": {
+      "brand": "Jacobi - Conroy-Pacocha",
+      "origin": "Netherlands"
+    }
+  }
+}

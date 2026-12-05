@@ -1,0 +1,15 @@
+{
+  "id": "bace896a-0444-4b9c-95db-7c25d7c02ee2",
+  "product_name": "QA-8-byj3cnjm Refined Bronze Mouse",
+  "category": "beverages",
+  "price": 38.89,
+  "stock": 29,
+  "details": {
+    "brand": "Torphy, Nader and Kessler",
+    "origin": "Mongolia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:52.109218+00:00"
+}

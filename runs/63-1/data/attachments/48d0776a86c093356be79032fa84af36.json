@@ -1,0 +1,19 @@
+{
+  "id": "866d87f0-607e-43b7-8bc8-562d6e0608d3",
+  "order_number": "O89419",
+  "status": "delivered",
+  "total_amount": 12.22,
+  "notes": null,
+  "created_at": "2026-12-04T03:48:04.306171+00:00",
+  "updated_at": "2026-12-04T03:48:04.306171+00:00",
+  "items": [
+    {
+      "product_id": "1ec89c13-0518-4b4a-a731-f76230b7b13f",
+      "product_name": "QA-1-hioebcap Electronic Wooden Soap",
+      "category": "household",
+      "quantity": 2,
+      "price": 6.11,
+      "temperature_zone": null
+    }
+  ]
+}

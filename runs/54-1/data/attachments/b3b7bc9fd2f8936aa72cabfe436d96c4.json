@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8w6kkrmx Incredible Rubber Tuna",
+    "category": "snacks",
+    "price": 22.89,
+    "stock": 12,
+    "details": {
+      "brand": "Wintheiser, Sanford and McKenzie",
+      "origin": "Mauritius"
+    }
+  }
+}

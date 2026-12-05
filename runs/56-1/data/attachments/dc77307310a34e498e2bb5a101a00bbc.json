@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6lq7p4js Handcrafted Silk Cheese",
+    "category": "household",
+    "price": 11.12,
+    "stock": 26,
+    "details": {
+      "brand": "Koss - Blanda",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

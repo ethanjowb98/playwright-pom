@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i3ig6zxm Fantastic Steel Pizza",
+    "category": "bakery",
+    "price": 37.45,
+    "stock": 20,
+    "details": {
+      "brand": "Dietrich, Nicolas and Weber-Willms",
+      "origin": "Cambodia"
+    }
+  }
+}

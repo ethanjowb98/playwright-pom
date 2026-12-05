@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ho7jka8a Fresh Silk Chair",
+    "category": "household",
+    "price": 19.54,
+    "stock": 18,
+    "details": {
+      "brand": "Casper and Sons",
+      "origin": "Bahamas"
+    }
+  }
+}

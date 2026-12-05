@@ -1,0 +1,15 @@
+{
+  "id": "3c048c3c-815b-4e5e-9843-ec5c258df4e2",
+  "product_name": "QA-8-pzmqgxg4 Ergonomic Concrete Computer",
+  "category": "fresh-produce",
+  "price": 1.42,
+  "stock": 47,
+  "details": {
+    "brand": "Hickle Inc",
+    "origin": "Moldova"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:57.710247+00:00"
+}

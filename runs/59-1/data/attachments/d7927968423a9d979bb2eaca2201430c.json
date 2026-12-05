@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2fbp4fhd sort Alpha",
+    "category": "bakery",
+    "price": 46.16,
+    "stock": 12,
+    "details": {
+      "brand": "Pollich and Sons",
+      "origin": "Mauritania"
+    }
+  }
+}

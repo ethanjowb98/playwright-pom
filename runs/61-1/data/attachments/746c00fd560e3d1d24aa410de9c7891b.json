@@ -1,0 +1,15 @@
+{
+  "id": "f28b7dbd-4d74-4fb5-89eb-f77b39b1b892",
+  "product_name": "QA-1-g0v300l0 Oriental Gold Chicken",
+  "category": "other",
+  "price": 27.71,
+  "stock": 29,
+  "details": {
+    "brand": "Hartmann, Gottlieb and Goldner",
+    "origin": "Paraguay"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:35.469546+00:00"
+}

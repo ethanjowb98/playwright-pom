@@ -1,0 +1,19 @@
+{
+  "id": "8b97b744-bc30-4645-b844-4bfed50849c5",
+  "order_number": "O24966",
+  "status": "cancelled",
+  "total_amount": 19.09,
+  "notes": null,
+  "created_at": "2026-11-27T11:37:09.05464+00:00",
+  "updated_at": "2026-11-27T11:37:09.05464+00:00",
+  "items": [
+    {
+      "product_id": "c621fe3b-b721-4a39-b2a8-20628e1d9fb6",
+      "product_name": "QA-1-4z6hew19 Practical Bamboo Hat",
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "price": 19.09,
+      "temperature_zone": null
+    }
+  ]
+}

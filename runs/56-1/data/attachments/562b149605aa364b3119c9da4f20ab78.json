@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "baa227d8-8c1c-4767-83fe-59541d18f6bf",
+    "order_number": "O31359",
+    "status": "pending",
+    "total_amount": 30.06,
+    "created_at": "2026-11-26T11:47:02.377935+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-vx26ih9f Electronic Metal Tuna",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 10.02,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

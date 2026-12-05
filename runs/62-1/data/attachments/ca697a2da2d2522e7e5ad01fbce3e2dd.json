@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lmtaqz2h Soft Steel Chicken",
+    "category": "beverages",
+    "price": "abc",
+    "stock": 47,
+    "details": {
+      "brand": "Kris, Schoen and Gulgowski",
+      "origin": "Croatia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-njyr8uxr Intelligent Bronze Table",
+    "category": "meat-seafood",
+    "price": 36.21,
+    "stock": 29,
+    "details": {
+      "brand": "Kuhlman and Sons",
+      "origin": "Eswatini"
+    }
+  }
+}

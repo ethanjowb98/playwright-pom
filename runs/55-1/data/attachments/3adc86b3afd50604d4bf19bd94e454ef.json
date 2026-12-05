@@ -1,0 +1,19 @@
+{
+  "id": "94d24a6d-7297-4878-ba39-d72f8131ba80",
+  "order_number": "O71993",
+  "status": "processing",
+  "total_amount": 45,
+  "notes": null,
+  "created_at": "2026-11-25T11:57:37.575925+00:00",
+  "updated_at": "2026-11-25T11:57:37.575925+00:00",
+  "items": [
+    {
+      "product_id": "e4dff481-db4e-49d7-a9b5-33aee09adb7d",
+      "product_name": "QA-1-nusfhek6 Fresh Concrete Salad",
+      "category": "pantry",
+      "quantity": 3,
+      "price": 15,
+      "temperature_zone": null
+    }
+  ]
+}

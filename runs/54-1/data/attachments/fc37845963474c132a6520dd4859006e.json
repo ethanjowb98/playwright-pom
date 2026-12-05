@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hmnorro2 Refined Granite Gloves",
+    "category": "pantry",
+    "price": 35.79,
+    "stock": 42,
+    "details": {
+      "brand": "Hamill, Langosh and Harber",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

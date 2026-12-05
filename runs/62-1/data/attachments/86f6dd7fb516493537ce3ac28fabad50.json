@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-305stvoz Bespoke Rubber Hat",
+    "category": "fresh-produce",
+    "price": 9.48,
+    "stock": 15,
+    "details": {
+      "brand": "Casper - Brekke",
+      "origin": "Turkmenistan"
+    },
+    "weighted": true
+  }
+}

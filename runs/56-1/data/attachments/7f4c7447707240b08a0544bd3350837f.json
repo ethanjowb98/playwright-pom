@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "0401210d-f466-4c79-b245-c17604e113be",
+    "order_number": "O92133",
+    "status": "pending",
+    "total_amount": 133.14,
+    "created_at": "2026-11-26T11:45:01.889427+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-jdv60j01 Modern Rubber Towels",
+        "category": "beverages",
+        "quantity": 3,
+        "price": 44.38,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

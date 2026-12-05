@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "c192a46d-d5de-4695-b439-95cf1396cbd9",
+      "product_id": "1d0e911c-38cc-4e54-b935-2cfd37dede7b",
+      "product_name": "QA-1-tbv71elj Frozen Wooden Keyboard",
+      "price": 39.63,
+      "category": "pantry",
+      "quantity": 3,
+      "created_at": "2026-12-03T01:20:51.916208+00:00",
+      "updated_at": "2026-12-03T01:20:51.916208+00:00"
+    },
+    {
+      "id": "aa3b364e-c6ca-48ad-8349-8d7554810460",
+      "product_id": "7152d91d-4ecd-45d6-9241-76a2eb83d847",
+      "product_name": "QA-1-sgl3a7ux Elegant Granite Pants",
+      "price": 6.26,
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "created_at": "2026-12-03T01:20:52.545849+00:00",
+      "updated_at": "2026-12-03T01:20:52.545849+00:00"
+    }
+  ]
+}

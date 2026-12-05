@@ -1,0 +1,15 @@
+{
+  "id": "48c5bd91-29b5-48de-bfe5-c9f793483c04",
+  "product_name": "QA-2-irpmi93c Generic Steel Cheese",
+  "category": "beverages",
+  "price": 11.05,
+  "stock": 42,
+  "details": {
+    "brand": "Dickens, Jenkins and Rodriguez",
+    "origin": "Namibia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:44.694171+00:00"
+}

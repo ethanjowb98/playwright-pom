@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m44a63lq Fresh Bamboo Chair",
+    "category": "meat-seafood",
+    "price": 1.59,
+    "stock": 35,
+    "details": {
+      "brand": "Stracke - Steuber",
+      "origin": "Guinea"
+    }
+  }
+}

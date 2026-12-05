@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-nauzwxf6 Fantastic Marble Towels",
+    "category": "bakery",
+    "price": 19.55,
+    "stock": 42,
+    "details": {
+      "brand": "Jast, Goyette and Schimmel",
+      "origin": "Djibouti"
+    }
+  }
+}

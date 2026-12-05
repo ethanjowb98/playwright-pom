@@ -1,0 +1,15 @@
+{
+  "id": "fc68ef30-a70d-44a3-bebf-57c0d093b4b3",
+  "product_name": "QA-1-qu2uzgic Oriental Ceramic Pizza",
+  "category": "other",
+  "price": 3.09,
+  "stock": 28,
+  "details": {
+    "brand": "Sporer Inc",
+    "origin": "Morocco"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:41.111683+00:00"
+}

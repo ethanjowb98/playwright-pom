@@ -1,0 +1,19 @@
+{
+  "id": "184251e6-20ef-41e8-9818-122fed0a3a7b",
+  "order_number": "O38154",
+  "status": "cancelled",
+  "total_amount": 20.33,
+  "notes": null,
+  "created_at": "2026-12-01T20:09:39.895454+00:00",
+  "updated_at": "2026-12-01T20:09:39.895454+00:00",
+  "items": [
+    {
+      "product_id": "638d7ea9-82a3-4931-bf4b-a470a13ab4a8",
+      "product_name": "QA-1-ivls8uxh Small Rubber Towels",
+      "category": "snacks",
+      "quantity": 1,
+      "price": 20.33,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "b492a4e1-7338-4f66-a467-893ccbec03fc",
+  "product_name": "QA-1-jpaj6d8t Tasty Ceramic Soap",
+  "category": "bakery",
+  "price": 48.24,
+  "stock": 22,
+  "details": {
+    "brand": "Mante LLC",
+    "origin": "Equatorial Guinea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:52.122013+00:00"
+}

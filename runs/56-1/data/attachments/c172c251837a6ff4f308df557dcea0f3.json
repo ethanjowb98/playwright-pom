@@ -1,0 +1,15 @@
+{
+  "id": "0e76135b-9ef5-4b08-b874-d0d407ef2b42",
+  "product_name": "QA-2-bg17ovui Licensed Bronze Salad",
+  "category": "bakery",
+  "price": 8.17,
+  "stock": 11,
+  "details": {
+    "brand": "Lakin - Schoen",
+    "origin": "Virgin Islands, U.S."
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:44.153549+00:00"
+}

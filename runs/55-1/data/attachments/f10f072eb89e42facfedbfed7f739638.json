@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-abnci1zu Generic Silk Hat",
+    "category": "pantry",
+    "price": 32.46,
+    "stock": 1.5,
+    "details": {
+      "brand": "Ward, Crist and Cole",
+      "origin": "Oman"
+    }
+  }
+}

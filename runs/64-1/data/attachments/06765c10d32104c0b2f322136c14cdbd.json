@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "fa11042a-dcfd-4e65-9acd-d8981c49a0f3",
+    "order_number": "O26352",
+    "status": "pending",
+    "total_amount": 28.74,
+    "created_at": "2026-12-05T11:22:19.714251+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-27b8r9p4 Soft Marble Cheese",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 28.74,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

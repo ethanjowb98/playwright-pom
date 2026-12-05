@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-s8nzou9o Awesome Rubber Cheese",
+    "category": "dairy-eggs",
+    "price": 46.81,
+    "stock": 49,
+    "details": {
+      "brand": "Johnston, Frami and Mohr",
+      "origin": "Liberia"
+    }
+  }
+}

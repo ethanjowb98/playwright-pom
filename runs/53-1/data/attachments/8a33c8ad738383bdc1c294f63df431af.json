@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9zam5ffl Fresh Marble Hat",
+    "category": "meat-seafood",
+    "price": 37.47,
+    "stock": 28,
+    "details": {
+      "brand": "Renner, O'Conner and Fisher",
+      "origin": "Pitcairn Islands"
+    }
+  }
+}

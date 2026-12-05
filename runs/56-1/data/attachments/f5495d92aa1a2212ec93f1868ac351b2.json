@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b3p7l9bm Frozen Wooden Pants",
+    "category": "other",
+    "price": 20.12,
+    "stock": 40,
+    "details": {
+      "brand": "Borer - Dach",
+      "origin": "Central African Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b57ehyww Oriental Steel Mouse",
+    "category": "beverages",
+    "price": 6.33,
+    "stock": 31,
+    "details": {
+      "brand": "Heathcote, Lind-Reichel and Turner",
+      "origin": "Belize"
+    }
+  }
+}

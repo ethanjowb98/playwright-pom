@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zroaiq3i Ergonomic Bamboo Cheese",
+    "category": "dairy-eggs",
+    "price": 15.09,
+    "stock": 13,
+    "details": {
+      "brand": "Herzog Group",
+      "origin": "Sierra Leone"
+    }
+  }
+}

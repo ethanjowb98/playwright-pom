@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7c66ij4h Rustic Rubber Computer",
+    "category": "snacks",
+    "price": 12.21,
+    "stock": 11,
+    "details": {
+      "brand": "Grimes Inc",
+      "origin": "Russian Federation"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e5336o04 Handcrafted Bronze Tuna",
+    "category": "beverages",
+    "price": 25.41,
+    "stock": 32,
+    "details": {
+      "brand": "Ziemann-Moore, Hermann and Beer",
+      "origin": "Slovakia"
+    }
+  }
+}

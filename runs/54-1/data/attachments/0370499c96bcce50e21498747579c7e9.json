@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-srelh44u Frozen Metal Towels",
+    "category": "bakery",
+    "price": 39.56,
+    "stock": 44,
+    "details": {
+      "brand": "Gulgowski Inc",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

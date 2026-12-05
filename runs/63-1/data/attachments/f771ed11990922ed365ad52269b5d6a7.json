@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-guvh54c9 Small Gold Chips",
+    "category": "meat-seafood",
+    "price": 5.18,
+    "stock": 39,
+    "details": {
+      "brand": "Steuber-Greenfelder, Rath and Durgan",
+      "origin": "Morocco"
+    }
+  }
+}

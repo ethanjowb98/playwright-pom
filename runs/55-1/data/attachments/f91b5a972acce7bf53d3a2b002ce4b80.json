@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-owy7vlto Intelligent Metal Cheese",
+    "category": "snacks",
+    "price": 19.54,
+    "stock": 2,
+    "details": {
+      "brand": "Lesch, Huel and Strosin",
+      "origin": "Belgium"
+    }
+  }
+}

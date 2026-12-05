@@ -1,0 +1,15 @@
+{
+  "id": "e8bed1f1-b4a7-49bd-85da-d20abfccf26b",
+  "product_name": "QA-1-r0jrsl4f Incredible Bamboo Bacon",
+  "category": "meat-seafood",
+  "price": 8.09,
+  "stock": 44,
+  "details": {
+    "brand": "Funk LLC",
+    "origin": "Lithuania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:46.146235+00:00"
+}

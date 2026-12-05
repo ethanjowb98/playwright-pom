@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-xo3l042f Small Bronze Mouse",
+    "category": "household",
+    "price": 15.65,
+    "stock": 33,
+    "details": {
+      "brand": "Thiel, Torp and McKenzie",
+      "origin": "Guyana"
+    }
+  }
+}

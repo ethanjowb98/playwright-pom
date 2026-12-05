@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3kwyqvd1 Awesome Silk Computer",
+    "category": "beverages",
+    "price": 3.49,
+    "stock": 49,
+    "details": {
+      "brand": "Gleason - Beahan",
+      "origin": "Lesotho"
+    }
+  }
+}

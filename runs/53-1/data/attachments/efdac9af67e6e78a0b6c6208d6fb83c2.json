@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fnyggasv Recycled Aluminum Towels",
+    "category": "dairy-eggs",
+    "price": 5.39,
+    "stock": 24,
+    "details": {
+      "brand": "Wolf and Sons",
+      "origin": "Bouvet Island"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jzhxjipi Incredible Bronze Car",
+    "category": "household",
+    "price": 20.21,
+    "stock": 2,
+    "details": {
+      "brand": "Quigley, Kulas-Reilly and McKenzie",
+      "origin": "Niue"
+    }
+  }
+}

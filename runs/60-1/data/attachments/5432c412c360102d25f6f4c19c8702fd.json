@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9nnxk2q7 Handmade Bamboo Ball",
+    "category": "fresh-produce",
+    "price": 35.1,
+    "stock": 17,
+    "details": {
+      "brand": "O'Hara - Buckridge",
+      "origin": "Ethiopia"
+    }
+  }
+}

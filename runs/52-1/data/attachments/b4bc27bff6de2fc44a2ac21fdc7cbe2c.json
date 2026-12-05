@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-omuhpa22 Refined Steel Chair",
+    "category": "frozen",
+    "price": 4.79,
+    "stock": 47,
+    "details": {
+      "brand": "Gorczany-Roberts Inc",
+      "origin": "Sierra Leone"
+    }
+  }
+}

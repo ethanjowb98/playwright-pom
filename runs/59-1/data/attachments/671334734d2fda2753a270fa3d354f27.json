@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-19y2cfey Incredible Ceramic Mouse",
+    "category": "beverages",
+    "price": 47.9,
+    "stock": 41,
+    "details": {
+      "brand": "Jenkins - Howe-Bradtke",
+      "origin": "Slovakia"
+    }
+  }
+}

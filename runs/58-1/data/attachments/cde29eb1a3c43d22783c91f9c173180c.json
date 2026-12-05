@@ -1,0 +1,15 @@
+{
+  "id": "58c30c3b-f19b-4ad9-be8d-3bae8ab1b166",
+  "product_name": "QA-1-yn5ozujf Licensed Bronze Car",
+  "category": "beverages",
+  "price": 45.78,
+  "stock": 40,
+  "details": {
+    "brand": "O'Reilly, Ritchie and Gleason",
+    "origin": "Egypt"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:07:21.527636+00:00"
+}

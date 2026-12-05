@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-kk6x8yj3 Handmade Wooden Cheese",
+    "category": "household",
+    "price": 45.35,
+    "stock": 12,
+    "details": {
+      "brand": "Halvorson LLC",
+      "origin": "Timor-Leste"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

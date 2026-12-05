@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pohd5ev9 Licensed Silk Soap",
+    "category": "fresh-produce",
+    "price": 9.93,
+    "stock": 13,
+    "details": {
+      "brand": "Kshlerin LLC",
+      "origin": "Bolivia"
+    }
+  }
+}

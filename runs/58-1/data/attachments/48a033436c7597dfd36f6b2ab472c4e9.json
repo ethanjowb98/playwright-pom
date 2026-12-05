@@ -1,0 +1,15 @@
+{
+  "id": "a2b1c819-9079-492b-aa6d-afdf85dd48cf",
+  "product_name": "QA-1-nqu7gdp6 Fresh Gold Fish",
+  "category": "other",
+  "price": 9.32,
+  "stock": 43,
+  "details": {
+    "brand": "Miller Group",
+    "origin": "Grenada"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:08:29.014275+00:00"
+}

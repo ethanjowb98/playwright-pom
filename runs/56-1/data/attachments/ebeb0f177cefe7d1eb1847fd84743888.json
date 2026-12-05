@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "bb4a4725-668b-4e33-bc4d-2c781506d87b",
+    "order_number": "O66359",
+    "status": "pending",
+    "total_amount": 75.58,
+    "created_at": "2026-11-26T11:43:51.413193+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ohfs6po1 Gorgeous Wooden Bike",
+        "category": "household",
+        "quantity": 1,
+        "price": 28.67,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-dhg9s1dm Frozen Granite Bacon",
+        "category": "pantry",
+        "quantity": 1,
+        "price": 46.91,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

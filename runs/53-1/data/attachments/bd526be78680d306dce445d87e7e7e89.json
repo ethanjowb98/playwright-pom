@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cd5m9b0j Oriental Rubber Cheese",
+    "category": "beverages",
+    "price": 49.99,
+    "stock": 34,
+    "details": {
+      "brand": "Kuhn - Corkery",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lam4rfrz Intelligent Gold Bacon",
+    "category": "beverages",
+    "price": 3.95,
+    "stock": 2,
+    "details": {
+      "brand": "Bins Inc",
+      "origin": "Faroe Islands"
+    }
+  }
+}

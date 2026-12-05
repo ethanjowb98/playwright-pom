@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3gkapn60 Unbranded Metal Ball",
+    "category": "frozen",
+    "price": 32.35,
+    "stock": 50,
+    "details": {
+      "brand": "Hoeger - Hauck",
+      "origin": "Mexico"
+    }
+  }
+}

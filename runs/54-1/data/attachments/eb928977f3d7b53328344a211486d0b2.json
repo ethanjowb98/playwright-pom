@@ -1,0 +1,15 @@
+{
+  "id": "5806aff8-e003-4270-8a5e-14f59924cddd",
+  "product_name": "QA-1-zvv28nlb sort Charlie",
+  "category": "beverages",
+  "price": 9.09,
+  "stock": 19,
+  "details": {
+    "brand": "Glover Group",
+    "origin": "Mayotte"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:46.373541+00:00"
+}

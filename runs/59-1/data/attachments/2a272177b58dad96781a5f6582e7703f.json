@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bt4tbmxe Modern Granite Towels",
+    "category": "beverages",
+    "price": 40.23,
+    "stock": 17,
+    "details": {
+      "brand": "Kautzer and Sons",
+      "origin": "Mali"
+    }
+  }
+}

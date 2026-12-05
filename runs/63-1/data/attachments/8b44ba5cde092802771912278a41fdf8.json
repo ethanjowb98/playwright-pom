@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uuvbufry Unbranded Gold Salad",
+    "category": "meat-seafood",
+    "price": 37.06,
+    "stock": 1.5,
+    "details": {
+      "brand": "Carter, Koss and Renner",
+      "origin": "Macao"
+    }
+  }
+}

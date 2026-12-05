@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-m1ybebcc Elegant Silk Bacon",
+    "category": "frozen",
+    "price": 22.42,
+    "stock": 40,
+    "details": {
+      "brand": "Mohr Inc",
+      "origin": "Taiwan"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

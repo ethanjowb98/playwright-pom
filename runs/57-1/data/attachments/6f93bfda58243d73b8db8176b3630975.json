@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-frqzlfrn Sleek Concrete Pizza",
+    "category": "bakery",
+    "price": 31.84,
+    "stock": 40,
+    "details": {
+      "brand": "Olson - Bogan",
+      "origin": "Maldives"
+    }
+  }
+}

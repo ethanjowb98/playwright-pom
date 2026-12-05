@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-smr8kwq5 Modern Ceramic Keyboard",
+    "category": "bakery",
+    "price": 35.15,
+    "stock": 32,
+    "details": {
+      "brand": "Walker, Bernhard and West",
+      "origin": "North Macedonia"
+    }
+  }
+}

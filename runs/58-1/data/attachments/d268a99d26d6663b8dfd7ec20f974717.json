@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wabeiwm5 Incredible Aluminum Ball",
+    "category": "bakery",
+    "price": 39.61,
+    "stock": 27,
+    "details": {
+      "brand": "Green - Casper",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "76fa75e0-883f-4be9-bfb5-78255d67f925",
+  "product_name": "QA-2-gse3wllp sort Alpha",
+  "category": "beverages",
+  "price": 45.62,
+  "stock": 26,
+  "details": {
+    "brand": "Terry - Sipes",
+    "origin": "Saudi Arabia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:03.71044+00:00"
+}

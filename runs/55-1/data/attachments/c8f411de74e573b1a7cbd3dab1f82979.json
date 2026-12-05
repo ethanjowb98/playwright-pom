@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-noug59cr Handcrafted Plastic Gloves",
+    "category": "fresh-produce",
+    "price": 31.12,
+    "stock": 15,
+    "details": {
+      "brand": "Stehr - Rolfson",
+      "origin": "Tokelau"
+    }
+  }
+}

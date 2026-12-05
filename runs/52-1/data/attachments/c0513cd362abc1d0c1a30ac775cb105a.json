@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-ay7m6mu1 Unbranded Bronze Salad",
+    "category": "other",
+    "price": 17.37,
+    "stock": 24,
+    "details": {
+      "brand": "Glover-Padberg, Kunze and Boyer",
+      "origin": "Sudan"
+    },
+    "weighted": true
+  }
+}

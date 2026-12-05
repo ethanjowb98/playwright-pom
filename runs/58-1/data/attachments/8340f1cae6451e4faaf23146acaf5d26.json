@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yn5ozujf Licensed Bronze Car",
+    "category": "beverages",
+    "price": 45.78,
+    "stock": 40,
+    "details": {
+      "brand": "O'Reilly, Ritchie and Gleason",
+      "origin": "Egypt"
+    }
+  }
+}

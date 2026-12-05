@@ -1,0 +1,15 @@
+{
+  "id": "26087d92-02f7-4a64-83a8-b87342df9061",
+  "product_name": "QA-1-5tcq1x4n Intelligent Marble Bacon",
+  "category": "fresh-produce",
+  "price": 3.9,
+  "stock": 45,
+  "details": {
+    "brand": "Barton and Sons",
+    "origin": "Guinea-Bissau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:45:58.611035+00:00"
+}

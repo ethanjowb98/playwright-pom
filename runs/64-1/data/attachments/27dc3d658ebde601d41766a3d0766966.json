@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l9sljhtp Oriental Bamboo Salad",
+    "category": "other",
+    "price": 33.59,
+    "stock": 30,
+    "details": {
+      "brand": "Bartoletti - Denesik",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

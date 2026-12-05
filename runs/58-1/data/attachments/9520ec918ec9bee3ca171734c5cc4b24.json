@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-guzzzkcn Gorgeous Metal Soap",
+    "price": 15.67,
+    "stock": 34,
+    "details": {
+      "brand": "Pacocha-Ratke, Harris and Bailey",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-55xeufl9 Tasty Marble Keyboard",
+    "category": "bakery",
+    "price": 18.35,
+    "stock": 10,
+    "details": {
+      "brand": "Volkman - West",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

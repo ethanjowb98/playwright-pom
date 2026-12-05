@@ -1,0 +1,15 @@
+{
+  "id": "2237b1ea-08e9-4024-90fc-8fd26daa0ac8",
+  "product_name": "QA-2-snohfw9n Modern Marble Bike",
+  "category": "fresh-produce",
+  "price": 35.94,
+  "stock": 40,
+  "details": {
+    "brand": "Reichel, Connelly and Casper",
+    "origin": "South Africa"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:08.324215+00:00"
+}

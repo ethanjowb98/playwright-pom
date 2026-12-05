@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mouf82p9 Refined Steel Towels",
+    "category": "fresh-produce",
+    "price": 49.92,
+    "stock": 19,
+    "details": {
+      "brand": "Ondricka and Sons",
+      "origin": "Norfolk Island"
+    }
+  }
+}

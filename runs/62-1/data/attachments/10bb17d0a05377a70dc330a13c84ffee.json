@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ik5e7vrm Luxurious Steel Fish",
+    "category": "meat-seafood",
+    "price": 36.7,
+    "stock": 14,
+    "details": {
+      "brand": "Simonis and Sons",
+      "origin": "Kenya"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "bb123004-ca4c-414b-a184-fe34ec19d4be",
+    "order_number": "O30486",
+    "status": "pending",
+    "total_amount": 43.12,
+    "created_at": "2026-12-04T03:48:33.148128+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-btfrjjqm Luxurious Aluminum Soap",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 43.12,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

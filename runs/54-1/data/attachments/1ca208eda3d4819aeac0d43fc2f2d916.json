@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ef1d630u Handmade Ceramic Towels",
+    "category": "pantry",
+    "price": 45.86,
+    "stock": 23,
+    "details": {
+      "brand": "Sanford - Mosciski",
+      "origin": "United Kingdom"
+    }
+  }
+}

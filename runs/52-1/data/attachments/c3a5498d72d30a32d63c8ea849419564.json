@@ -1,0 +1,15 @@
+{
+  "id": "323ad59c-fc05-40c0-9cf9-4a8c48193809",
+  "product_name": "QA-8-87akigff Intelligent Bronze Bacon",
+  "category": "fresh-produce",
+  "price": 29.49,
+  "stock": 30,
+  "details": {
+    "brand": "Larson - Jacobi",
+    "origin": "Estonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:06.941057+00:00"
+}

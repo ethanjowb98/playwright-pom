@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8piuorlw Unbranded Wooden Sausages",
+    "category": "household",
+    "price": 6.91,
+    "stock": 23,
+    "details": {
+      "brand": "McDermott Inc",
+      "origin": "Botswana"
+    }
+  }
+}

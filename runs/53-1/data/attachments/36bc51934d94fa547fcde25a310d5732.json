@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v4ninv1g Handmade Ceramic Chicken",
+    "category": "household",
+    "price": 11.24,
+    "stock": 50,
+    "details": {
+      "brand": "Miller - Ritchie",
+      "origin": "Argentina"
+    }
+  }
+}

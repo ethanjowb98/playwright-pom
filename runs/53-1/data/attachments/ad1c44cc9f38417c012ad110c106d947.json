@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-3hpq1ylh Ergonomic Aluminum Gloves",
+    "category": "fresh-produce",
+    "price": 43.83,
+    "stock": 28,
+    "details": {
+      "brand": "Aufderhar - Williamson",
+      "origin": "Uruguay"
+    },
+    "weighted": true
+  }
+}

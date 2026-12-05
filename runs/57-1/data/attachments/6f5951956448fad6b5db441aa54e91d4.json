@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ua4rbmkl Bespoke Metal Pants",
+    "category": "snacks",
+    "price": 49.02,
+    "stock": 43,
+    "details": {
+      "brand": "Stanton and Sons",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

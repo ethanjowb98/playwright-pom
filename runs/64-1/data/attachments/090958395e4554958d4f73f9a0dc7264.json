@@ -1,0 +1,15 @@
+{
+  "id": "d23d56ec-ddc1-453a-b36d-6867869d5c87",
+  "product_name": "QA-1-3n0v2xcz sort Alpha",
+  "category": "bakery",
+  "price": 20.43,
+  "stock": 24,
+  "details": {
+    "brand": "Champlin - Huel",
+    "origin": "Norfolk Island"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:34.630931+00:00"
+}

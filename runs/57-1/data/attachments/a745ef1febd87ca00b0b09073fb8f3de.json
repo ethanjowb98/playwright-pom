@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xrjcqoex Intelligent Plastic Bacon",
+    "category": "frozen",
+    "price": 28.63,
+    "stock": 50,
+    "details": {
+      "brand": "Jenkins, Bode-Orn and Borer",
+      "origin": "Israel"
+    }
+  }
+}

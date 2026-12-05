@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "ef34be92-02b9-4ff4-9d77-635cefdfa613",
+      "product_id": "6786c66b-8fd1-47b8-832c-8e9bd4c68ede",
+      "product_name": "QA-1-8rkk68hy Fresh Silk Pants",
+      "price": 19.95,
+      "category": "fresh-produce",
+      "quantity": 1,
+      "created_at": "2026-11-29T11:17:04.454407+00:00",
+      "updated_at": "2026-11-29T11:17:04.454407+00:00"
+    }
+  ]
+}

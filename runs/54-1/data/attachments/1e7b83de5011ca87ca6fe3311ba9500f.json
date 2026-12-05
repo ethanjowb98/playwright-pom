@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-cqi17l3g Soft Bronze Bacon",
+    "category": "pantry",
+    "price": 46.33,
+    "stock": 43,
+    "details": {
+      "brand": "Rodriguez Inc",
+      "origin": "Argentina"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-kchyesdx sort Charlie",
+    "category": "other",
+    "price": 34.58,
+    "stock": 26,
+    "details": {
+      "brand": "Howell - Hills",
+      "origin": "Andorra"
+    }
+  }
+}

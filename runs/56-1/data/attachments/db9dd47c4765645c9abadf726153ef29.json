@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8wkwcuhp Practical Silk Cheese",
+    "category": "household",
+    "price": 13.88,
+    "stock": 16,
+    "details": {
+      "brand": "Huel Inc",
+      "origin": "Thailand"
+    }
+  }
+}

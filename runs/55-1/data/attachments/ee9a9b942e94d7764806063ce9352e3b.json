@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w8ykcql1 Licensed Ceramic Hat",
+    "category": "other",
+    "price": 41.2,
+    "stock": 29,
+    "details": {
+      "brand": "Yost - Schneider",
+      "origin": "Grenada"
+    }
+  }
+}

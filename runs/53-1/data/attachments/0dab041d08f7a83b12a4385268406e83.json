@@ -1,0 +1,19 @@
+{
+  "id": "2ff31d21-df8b-4a33-81e3-7502b4c37b44",
+  "order_number": "O35653",
+  "status": "delivered",
+  "total_amount": 47.25,
+  "notes": null,
+  "created_at": "2026-11-23T11:33:47.847191+00:00",
+  "updated_at": "2026-11-23T11:33:47.847191+00:00",
+  "items": [
+    {
+      "product_id": "707f5b11-74c1-4523-9cd8-bb105c46f301",
+      "product_name": "QA-1-rck65z9f Oriental Concrete Chair",
+      "category": "frozen",
+      "quantity": 3,
+      "price": 15.75,
+      "temperature_zone": null
+    }
+  ]
+}

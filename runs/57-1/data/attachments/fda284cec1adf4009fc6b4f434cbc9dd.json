@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v1rs4jqp Recycled Plastic Bike",
+    "category": "beverages",
+    "price": 49.97,
+    "stock": 44,
+    "details": {
+      "brand": "Beer Group",
+      "origin": "Yemen"
+    }
+  }
+}

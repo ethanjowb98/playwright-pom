@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-8ja5ue1x Oriental Metal Shoes",
+    "category": "household",
+    "price": 9.12,
+    "stock": 38,
+    "details": {
+      "brand": "Stehr Inc",
+      "origin": "Andorra"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "611c277c-34c8-4e3b-a61e-c3be78da4c80",
+  "product_name": "QA-1-cuqt1dmy Licensed Plastic Car",
+  "category": "meat-seafood",
+  "price": 6.62,
+  "stock": 46,
+  "details": {
+    "brand": "Greenholt - Turcotte",
+    "origin": "Greece"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:55.710757+00:00"
+}

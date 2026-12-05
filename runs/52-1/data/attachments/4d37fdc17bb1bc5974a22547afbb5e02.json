@@ -1,0 +1,15 @@
+{
+  "id": "f795bbfb-5dd9-41da-96d1-700f641c2b3e",
+  "product_name": "QA-1-yctcp7ak Fresh Wooden Computer",
+  "category": "household",
+  "price": 45.22,
+  "stock": 42,
+  "details": {
+    "brand": "Kovacek - Bechtelar",
+    "origin": "Kenya"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:35:51.732732+00:00"
+}

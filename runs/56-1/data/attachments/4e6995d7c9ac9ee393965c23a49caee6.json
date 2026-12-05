@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-k8jd9mu5 Handcrafted Aluminum Chips",
+    "category": "snacks",
+    "price": 42.28,
+    "stock": 49,
+    "details": {
+      "brand": "Kris, Conroy and Daugherty",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

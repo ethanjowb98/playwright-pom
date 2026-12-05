@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "02cfa34e-4d42-473d-a83c-b3a72c63d35b",
+    "order_number": "O28007",
+    "status": "pending",
+    "total_amount": 70.32,
+    "created_at": "2026-11-24T13:06:33.66477+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-y627tyt7 Handmade Marble Keyboard",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 23.44,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "636be9c0-1e03-4aa9-a161-06f1f50a43da",
+  "product_name": "QA-1-oj904326 Small Bamboo Chair",
+  "category": "frozen",
+  "price": 41.15,
+  "stock": 37,
+  "details": {
+    "brand": "Bednar - Towne",
+    "origin": "India"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:39:24.94579+00:00"
+}

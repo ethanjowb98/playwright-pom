@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-356e7xmm Refined Aluminum Towels",
+    "category": "dairy-eggs",
+    "price": 21.21,
+    "stock": 30,
+    "details": {
+      "brand": "Mayer, McKenzie and Bogisich",
+      "origin": "Croatia"
+    }
+  }
+}

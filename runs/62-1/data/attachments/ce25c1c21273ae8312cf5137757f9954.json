@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-28kxqqpd Rustic Steel Hat",
+    "category": "bakery",
+    "price": 32.12,
+    "stock": 16,
+    "details": {
+      "brand": "Price LLC",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

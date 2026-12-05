@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-jwfy5p53 sort Charlie",
+    "category": "bakery",
+    "price": 31.8,
+    "stock": 48,
+    "details": {
+      "brand": "MacGyver - Champlin",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

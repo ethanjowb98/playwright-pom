@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2h0ayiu1 Bespoke Ceramic Computer",
+    "category": "snacks",
+    "price": 8.12,
+    "stock": 23,
+    "details": {
+      "brand": "Donnelly-Heidenreich, Koelpin and Douglas",
+      "origin": "Russian Federation"
+    }
+  }
+}

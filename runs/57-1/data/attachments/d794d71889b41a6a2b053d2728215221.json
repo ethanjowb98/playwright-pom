@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "637f89cc-83b2-472f-863b-87d0b18625b1",
+      "product_id": "1a499243-3219-4939-9a8c-5a5beffadba2",
+      "product_name": "QA-1-9iib1nce Awesome Steel Cheese",
+      "price": 17.96,
+      "category": "pantry",
+      "quantity": 2,
+      "created_at": "2026-11-27T11:37:53.624633+00:00",
+      "updated_at": "2026-11-27T11:37:53.624633+00:00"
+    },
+    {
+      "id": "c924ce80-f66b-4ac4-bef5-dfbc8093c4aa",
+      "product_id": "b1b24325-f152-430a-8ae5-2a25a2a77e6e",
+      "product_name": "QA-1-3gbdqpz7 Fresh Plastic Fish",
+      "price": 39.38,
+      "category": "beverages",
+      "quantity": 2,
+      "created_at": "2026-11-27T11:37:53.016881+00:00",
+      "updated_at": "2026-11-27T11:37:53.016881+00:00"
+    }
+  ]
+}

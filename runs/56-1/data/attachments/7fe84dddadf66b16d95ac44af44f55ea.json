@@ -1,0 +1,15 @@
+{
+  "id": "79ec0817-473e-46ff-aefe-429a424d21af",
+  "product_name": "QA-2-ex6yhb8s Tasty Plastic Pizza",
+  "category": "pantry",
+  "price": 44.14,
+  "stock": 15,
+  "details": {
+    "brand": "Kris - Hayes",
+    "origin": "Guernsey"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:41.218472+00:00"
+}

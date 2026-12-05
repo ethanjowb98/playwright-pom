@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w2zgdtmw Gorgeous Concrete Salad",
+    "category": "meat-seafood",
+    "price": 41.27,
+    "stock": 13,
+    "details": {
+      "brand": "Lemke Group",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

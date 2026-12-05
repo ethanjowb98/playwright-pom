@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r3116plm Sleek Aluminum Tuna",
+    "category": "other",
+    "price": 35.64,
+    "stock": 41,
+    "details": {
+      "brand": "Hilpert, Schmitt and Prohaska",
+      "origin": "Montserrat"
+    }
+  }
+}

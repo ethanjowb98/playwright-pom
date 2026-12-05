@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1ftkq5vh Practical Aluminum Shoes",
+    "category": "other",
+    "price": 1.31,
+    "stock": 25,
+    "details": {
+      "brand": "Torphy - Berge",
+      "origin": "Netherlands"
+    }
+  }
+}

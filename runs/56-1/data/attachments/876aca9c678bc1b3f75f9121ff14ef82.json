@@ -1,0 +1,19 @@
+{
+  "id": "b3f0f3fb-e2cf-426e-9475-f19dc099d4cb",
+  "order_number": "O99240",
+  "status": "pending",
+  "total_amount": 111.48,
+  "notes": null,
+  "created_at": "2026-11-26T11:44:57.953841+00:00",
+  "updated_at": "2026-11-26T11:44:57.953841+00:00",
+  "items": [
+    {
+      "product_id": "5094013b-05e4-45ff-bc69-b50bc57feb3e",
+      "product_name": "QA-1-vdujctlk Intelligent Bronze Computer",
+      "category": "beverages",
+      "quantity": 3,
+      "price": 37.16,
+      "temperature_zone": null
+    }
+  ]
+}

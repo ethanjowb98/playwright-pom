@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-dgj4nqem Soft Cotton Mouse",
+    "category": "other",
+    "price": 35.94,
+    "stock": 31,
+    "details": {
+      "brand": "Thompson Group",
+      "origin": "Poland"
+    },
+    "weighted": false
+  }
+}

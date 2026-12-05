@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-lnf3dlrh Tasty Ceramic Sausages",
+    "category": "snacks",
+    "price": 31.84,
+    "stock": 34,
+    "details": {
+      "brand": "Monahan, Von and Steuber-Mayer",
+      "origin": "Colombia"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

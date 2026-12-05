@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-7tdkqz2y Licensed Granite Hat",
+    "category": "fresh-produce",
+    "price": 6.83,
+    "stock": 43,
+    "details": {
+      "brand": "Corkery LLC",
+      "origin": "South Africa"
+    },
+    "weighted": true
+  }
+}

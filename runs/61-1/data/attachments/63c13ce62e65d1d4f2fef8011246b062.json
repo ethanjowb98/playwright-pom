@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-xu69x55v Oriental Gold Hat",
+    "category": "household",
+    "price": 36.24,
+    "stock": 35,
+    "details": {
+      "brand": "McClure, Botsford and Williamson",
+      "origin": "Seychelles"
+    }
+  }
+}

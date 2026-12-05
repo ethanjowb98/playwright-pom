@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ebhmepsf Oriental Metal Fish",
+    "category": "dairy-eggs",
+    "price": 21.23,
+    "stock": 45,
+    "details": {
+      "brand": "Fadel, Daugherty and Treutel",
+      "origin": "Argentina"
+    }
+  }
+}

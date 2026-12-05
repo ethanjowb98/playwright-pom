@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b07cbc3l Elegant Silk Sausages",
+    "category": "dairy-eggs",
+    "price": 10.67,
+    "stock": 21,
+    "details": {
+      "brand": "Bailey-Gulgowski, Borer and Mohr",
+      "origin": "Spain"
+    }
+  }
+}

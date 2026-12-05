@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3xjqm8l0 Awesome Marble Computer",
+    "category": "other",
+    "price": 5.67,
+    "stock": 2,
+    "details": {
+      "brand": "Fisher Inc",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pctc6n73 Electronic Bamboo Pants",
+    "category": "fresh-produce",
+    "price": 42.55,
+    "stock": 13,
+    "details": {
+      "brand": "Hilll and Sons",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

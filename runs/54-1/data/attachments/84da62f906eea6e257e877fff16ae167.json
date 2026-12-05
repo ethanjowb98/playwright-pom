@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-pkgqfqyb Oriental Rubber Towels",
+    "category": "snacks",
+    "price": 34.93,
+    "stock": 48,
+    "details": {
+      "brand": "Hoeger - Wisozk",
+      "origin": "Myanmar"
+    }
+  }
+}

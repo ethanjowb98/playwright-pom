@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g998xd7i Intelligent Wooden Chips",
+    "category": "fresh-produce",
+    "price": 3.64,
+    "stock": 24,
+    "details": {
+      "brand": "Harvey and Sons",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-f4zro3fp sort Bravo",
+    "category": "pantry",
+    "price": 41.54,
+    "stock": 20,
+    "details": {
+      "brand": "Goyette, Brekke and Morar",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "b7d13dd3-d70e-4a4c-9a67-b0bc3c7c2e57",
+  "product_name": "QA-1-yjbwuynw Practical Metal Salad",
+  "category": "beverages",
+  "price": 9.74,
+  "stock": 19,
+  "details": {
+    "brand": "Wisoky Inc",
+    "origin": "Djibouti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:06:56.064071+00:00"
+}

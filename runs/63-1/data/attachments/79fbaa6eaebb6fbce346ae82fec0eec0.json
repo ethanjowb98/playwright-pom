@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-7545mgmx Bespoke Aluminum Cheese",
+    "category": "pantry",
+    "price": 39.92,
+    "stock": 46,
+    "details": {
+      "brand": "Haag and Sons",
+      "origin": "Libyan Arab Jamahiriya"
+    },
+    "weighted": true
+  }
+}

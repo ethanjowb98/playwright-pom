@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-243883un Fantastic Plastic Mouse",
+    "category": "dairy-eggs",
+    "price": 16.54,
+    "stock": 17,
+    "details": {
+      "brand": "Glover and Sons",
+      "origin": "Indonesia"
+    }
+  }
+}

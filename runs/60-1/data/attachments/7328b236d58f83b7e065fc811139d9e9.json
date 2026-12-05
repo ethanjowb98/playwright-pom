@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-8469uiax Electronic Marble Chips",
+    "category": "pantry",
+    "price": 35.62,
+    "stock": 32,
+    "details": {
+      "brand": "Walker, Krajcik and Marquardt",
+      "origin": "Mongolia"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ey18umwk Unbranded Wooden Tuna",
+    "category": "pantry",
+    "price": 19.27,
+    "stock": 16,
+    "details": {
+      "brand": "Ledner-Russel Group",
+      "origin": "Saint Lucia"
+    }
+  }
+}

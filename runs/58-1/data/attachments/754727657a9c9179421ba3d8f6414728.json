@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-faz94md9 Elegant Wooden Mouse",
+    "category": "beverages",
+    "price": 2.9,
+    "stock": 33,
+    "details": {
+      "brand": "Toy Inc",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

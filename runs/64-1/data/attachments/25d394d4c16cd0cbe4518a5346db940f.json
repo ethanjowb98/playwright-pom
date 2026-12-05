@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1jb7s98j Rustic Bronze Chair",
+    "category": "pantry",
+    "price": 30.51,
+    "stock": 48,
+    "details": {
+      "brand": "Hegmann - Kutch",
+      "origin": "Mali"
+    }
+  }
+}

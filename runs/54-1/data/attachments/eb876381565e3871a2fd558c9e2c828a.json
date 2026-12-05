@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7l4cdkny Refined Metal Sausages",
+    "category": "bakery",
+    "price": 26.56,
+    "stock": 16,
+    "details": {
+      "brand": "Heaney, Hintz and Hackett",
+      "origin": "Mali"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c6d46bfe-9593-4781-b026-0cee7f7e8657",
+    "order_number": "O17333",
+    "status": "pending",
+    "total_amount": 50.85,
+    "created_at": "2026-11-23T11:34:13.274716+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-fsujuuv0 Gorgeous Concrete Bacon",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 16.95,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

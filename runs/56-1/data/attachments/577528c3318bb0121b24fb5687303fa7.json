@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-te69qgj2 Refined Marble Pants",
+    "category": "bakery",
+    "price": 36.12,
+    "stock": 23,
+    "details": {
+      "brand": "Schultz Group",
+      "origin": "Dominica"
+    }
+  }
+}

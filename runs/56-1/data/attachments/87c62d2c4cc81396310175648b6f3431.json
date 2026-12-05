@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5nhjodhe sort Alpha",
+    "category": "frozen",
+    "price": 31.88,
+    "stock": 16,
+    "details": {
+      "brand": "Mueller - D'Amore",
+      "origin": "Malaysia"
+    }
+  }
+}

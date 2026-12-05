@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gse3wllp sort Charlie",
+    "category": "pantry",
+    "price": 19,
+    "stock": 32,
+    "details": {
+      "brand": "Mitchell - Langosh",
+      "origin": "Myanmar"
+    }
+  }
+}

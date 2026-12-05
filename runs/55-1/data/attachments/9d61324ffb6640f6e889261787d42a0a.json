@@ -1,0 +1,15 @@
+{
+  "id": "07d4ce76-b311-4a70-ad76-4072f036095c",
+  "product_name": "QA-1-fkq3o6x3 Refined Gold Cheese",
+  "category": "bakery",
+  "price": 14.95,
+  "stock": 37,
+  "details": {
+    "brand": "Stiedemann, Rogahn and Ferry",
+    "origin": "Tokelau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:15.179149+00:00"
+}

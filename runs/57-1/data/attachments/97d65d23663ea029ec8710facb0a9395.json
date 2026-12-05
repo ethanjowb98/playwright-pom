@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-uecaujfd sort Alpha",
+    "category": "other",
+    "price": 45.26,
+    "stock": 36,
+    "details": {
+      "brand": "Zemlak-Hudson, Lueilwitz and Wolff",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

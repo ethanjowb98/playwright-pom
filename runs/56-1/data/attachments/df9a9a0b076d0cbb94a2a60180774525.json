@@ -1,0 +1,15 @@
+{
+  "id": "889f7100-fb1a-405c-a2fb-a66ca5fd25ca",
+  "product_name": "QA-1-vanuzhia Gorgeous Cotton Pants",
+  "category": "beverages",
+  "price": 14.19,
+  "stock": 47,
+  "details": {
+    "brand": "Breitenberg, Hegmann and Wiegand",
+    "origin": "Papua New Guinea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:44:00.358185+00:00"
+}

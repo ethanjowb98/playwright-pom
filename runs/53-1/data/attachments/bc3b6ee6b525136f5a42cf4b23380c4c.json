@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c36084ff-9be4-40df-a9e2-d2a6af291f3f",
+    "order_number": "O52407",
+    "status": "pending",
+    "total_amount": 82.71,
+    "created_at": "2026-11-23T11:32:13.142026+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-07jv0s9q Practical Metal Bike",
+        "category": "other",
+        "quantity": 3,
+        "price": 27.57,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

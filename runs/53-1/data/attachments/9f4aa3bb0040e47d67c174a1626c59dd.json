@@ -1,0 +1,14 @@
+{
+  "id": "e7ee3bd6-ca1a-4b83-badc-e9bbbabfe62e",
+  "product_name": "QA-6-4nckillz Sleek Wooden Chicken",
+  "category": "meat-seafood",
+  "price": 44.35,
+  "stock": 16,
+  "details": {
+    "batch": "QA-6-q79bzp89 batch"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:07.948132+00:00"
+}

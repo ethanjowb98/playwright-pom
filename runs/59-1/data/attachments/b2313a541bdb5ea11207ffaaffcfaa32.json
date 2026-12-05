@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d4ogw5zr sort Charlie",
+    "category": "bakery",
+    "price": 7.01,
+    "stock": 18,
+    "details": {
+      "brand": "West, Stehr and Russel",
+      "origin": "Uganda"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "bbe6ec8a-2416-408c-972d-08f35dcd1843",
+  "product_name": "QA-3-b9rffb13 Unbranded Aluminum Tuna",
+  "category": "bakery",
+  "price": 37.73,
+  "stock": 11,
+  "details": {
+    "brand": "Tremblay, Smith and Deckow",
+    "origin": "Armenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:28.216862+00:00"
+}

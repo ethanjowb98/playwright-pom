@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-zx50prx3 sort Alpha",
+    "category": "beverages",
+    "price": 31.84,
+    "stock": 36,
+    "details": {
+      "brand": "Hauck and Sons",
+      "origin": "Burkina Faso"
+    }
+  }
+}

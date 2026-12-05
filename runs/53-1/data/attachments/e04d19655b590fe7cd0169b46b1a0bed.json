@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jx4ziie3 Intelligent Bronze Salad",
+    "category": "meat-seafood",
+    "price": 2.95,
+    "stock": 41,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

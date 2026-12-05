@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c4ma9mmh Generic Gold Towels",
+    "category": "snacks",
+    "price": 34.96,
+    "stock": 17,
+    "details": {
+      "brand": "Beahan, Kihn and Lemke",
+      "origin": "Argentina"
+    }
+  }
+}

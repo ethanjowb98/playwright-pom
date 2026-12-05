@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-27b8r9p4 Soft Marble Cheese",
+    "category": "meat-seafood",
+    "price": 28.74,
+    "stock": 30,
+    "details": {
+      "brand": "Walter - Krajcik",
+      "origin": "Yemen"
+    }
+  }
+}

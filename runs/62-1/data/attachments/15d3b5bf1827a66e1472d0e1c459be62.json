@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t4kfr6fw Luxurious Wooden Table",
+    "category": "meat-seafood",
+    "price": 21.05,
+    "stock": 44,
+    "details": {
+      "brand": "Sauer LLC",
+      "origin": "Réunion"
+    }
+  }
+}

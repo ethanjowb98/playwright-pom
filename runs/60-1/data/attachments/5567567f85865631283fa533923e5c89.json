@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zzbm5mdd Gorgeous Metal Shoes",
+    "category": "pantry",
+    "price": 14.15,
+    "stock": 31,
+    "details": {
+      "brand": "Nienow - Zboncak",
+      "origin": "Poland"
+    }
+  }
+}

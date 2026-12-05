@@ -1,0 +1,15 @@
+{
+  "id": "c6b94fa3-2689-4534-b7ba-a5eab28c769b",
+  "product_name": "QA-1-jxv22h8p Fresh Concrete Computer",
+  "category": "meat-seafood",
+  "price": 41.01,
+  "stock": 11,
+  "details": {
+    "brand": "Leannon, Douglas and Lind",
+    "origin": "Pitcairn Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:06:23.784281+00:00"
+}

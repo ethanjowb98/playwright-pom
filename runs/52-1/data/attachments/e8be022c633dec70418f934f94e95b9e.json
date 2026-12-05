@@ -1,0 +1,15 @@
+{
+  "id": "9539082b-d2b2-4bdf-b07d-e9f159f8ae00",
+  "product_name": "QA-1-nkqrapqh Luxurious Marble Pizza",
+  "category": "household",
+  "price": 23.27,
+  "stock": 35,
+  "details": {
+    "brand": "Wyman and Sons",
+    "origin": "Brunei Darussalam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:41.966784+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-iyexvhaw sort Bravo",
+    "category": "household",
+    "price": 15.18,
+    "stock": 40,
+    "details": {
+      "brand": "Kunze Inc",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

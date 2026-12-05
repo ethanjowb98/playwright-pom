@@ -1,0 +1,15 @@
+{
+  "id": "1feaac93-e103-497c-9e64-c18e2f91821a",
+  "product_name": "QA-2-bxnoudbw Intelligent Steel Chicken",
+  "category": "bakery",
+  "price": 6.35,
+  "stock": 47,
+  "details": {
+    "brand": "Ryan LLC",
+    "origin": "United States of America"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:19.288411+00:00"
+}

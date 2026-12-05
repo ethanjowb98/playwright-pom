@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "a294181d-0756-4a8c-a14f-ca11c6c1d41d",
+    "order_number": "O31421",
+    "status": "pending",
+    "total_amount": 129.61,
+    "created_at": "2026-11-28T11:06:37.728762+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-whw5h76v Rustic Concrete Pizza",
+        "category": "pantry",
+        "quantity": 2,
+        "price": 28.26,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-v9gxkgqp Gorgeous Silk Tuna",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 48.19,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-dukx3dbo Small Wooden Chips",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 24.9,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

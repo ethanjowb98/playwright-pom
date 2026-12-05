@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b2ig1k1r Elegant Metal Tuna",
+    "category": "dairy-eggs",
+    "price": 39.15,
+    "stock": 38,
+    "details": {
+      "brand": "Tillman and Sons",
+      "origin": "Honduras"
+    }
+  }
+}

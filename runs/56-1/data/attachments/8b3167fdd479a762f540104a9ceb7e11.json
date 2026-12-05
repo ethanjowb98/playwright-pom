@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1e8iggf7 Tasty Metal Bike",
+    "category": "meat-seafood",
+    "price": 16.28,
+    "stock": 2,
+    "details": {
+      "brand": "Lowe, Wolff and Towne-Kiehn",
+      "origin": "Germany"
+    }
+  }
+}

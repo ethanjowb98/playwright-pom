@@ -1,0 +1,15 @@
+{
+  "id": "ea2ff6c3-315f-47d5-b496-5968709896cf",
+  "product_name": "QA-1-6xmoxn4q Luxurious Ceramic Fish",
+  "category": "fresh-produce",
+  "price": 1.05,
+  "stock": 18,
+  "details": {
+    "brand": "Lebsack, Turcotte and Quigley",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:57:07.105821+00:00"
+}

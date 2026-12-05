@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "5707ade3-211d-4dfe-b1f0-218a4f7d1948",
+      "product_id": "c1ebeabc-48e7-46ce-a37b-f6acab5eaadb",
+      "product_name": "QA-1-enuw3rht Rustic Plastic Mouse",
+      "price": 40.94,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-12-05T11:25:01.946355+00:00",
+      "updated_at": "2026-12-05T11:25:01.946355+00:00"
+    },
+    {
+      "id": "409f7ca5-5356-4f27-9e8f-2d150ef240fd",
+      "product_id": "5b142e05-5ce2-49d0-8923-5b671c785f2d",
+      "product_name": "QA-1-so4bb4lf Luxurious Wooden Sausages",
+      "price": 12.03,
+      "category": "meat-seafood",
+      "quantity": 1,
+      "created_at": "2026-12-05T11:25:01.307466+00:00",
+      "updated_at": "2026-12-05T11:25:01.307466+00:00"
+    }
+  ]
+}

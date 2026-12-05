@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7jusf7xh Generic Steel Ball",
+    "category": "other",
+    "price": 48.09,
+    "stock": 32,
+    "details": {
+      "brand": "Kshlerin Group",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

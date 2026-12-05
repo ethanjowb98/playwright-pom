@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s2awa3g5 Electronic Wooden Shirt",
+    "category": "pantry",
+    "price": 38.56,
+    "stock": 14,
+    "details": {
+      "brand": "Wiegand, Kutch and Hammes",
+      "origin": "Heard Island and McDonald Islands"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

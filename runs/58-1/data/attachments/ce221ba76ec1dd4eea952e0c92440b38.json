@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-olt0zgwl Fantastic Rubber Pizza",
+    "category": "dairy-eggs",
+    "price": 34.17,
+    "stock": 37,
+    "details": {
+      "brand": "Bartell, Casper and Franey",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

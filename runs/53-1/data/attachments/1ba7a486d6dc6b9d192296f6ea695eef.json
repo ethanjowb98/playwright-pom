@@ -1,0 +1,15 @@
+{
+  "id": "bce7f089-84f3-4f08-9345-2838540d4be6",
+  "product_name": "QA-1-hy8n7ruz Modern Rubber Fish",
+  "category": "fresh-produce",
+  "price": 3.46,
+  "stock": 46,
+  "details": {
+    "brand": "Wiza - Schoen",
+    "origin": "Botswana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:53.06824+00:00"
+}

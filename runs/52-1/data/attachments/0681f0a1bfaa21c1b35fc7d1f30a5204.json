@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j9b2e0zm Fantastic Concrete Pizza",
+    "category": "pantry",
+    "price": 43.42,
+    "stock": 33,
+    "details": {
+      "brand": "Lockman - Vandervort",
+      "origin": "Chad"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-eo0ez3eo Licensed Plastic Bacon",
+    "category": "household",
+    "price": 37.74,
+    "stock": 18,
+    "details": {
+      "brand": "Hills, Lebsack and Blanda",
+      "origin": "North Macedonia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fg06er9l Recycled Cotton Salad",
+    "category": "bakery",
+    "price": 30.61,
+    "stock": 43,
+    "details": {
+      "brand": "Mills Inc",
+      "origin": "San Marino"
+    },
+    "temperature_zone": "Hot"
+  }
+}

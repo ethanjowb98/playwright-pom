@@ -1,0 +1,15 @@
+{
+  "id": "3c4ef7ba-7327-4272-9c01-ea369f15c4df",
+  "product_name": "QA-3-iyexvhaw sort Alpha",
+  "category": "pantry",
+  "price": 3.04,
+  "stock": 43,
+  "details": {
+    "brand": "Kozey, Swift and Schaefer",
+    "origin": "France"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:08.85715+00:00"
+}

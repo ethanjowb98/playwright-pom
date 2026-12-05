@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-652pzq9y Recycled Concrete Soap",
+    "category": "bakery",
+    "price": 30.75,
+    "stock": 33,
+    "details": {
+      "brand": "Walsh, Hilpert and Spinka-Roob",
+      "origin": "Sierra Leone"
+    }
+  }
+}

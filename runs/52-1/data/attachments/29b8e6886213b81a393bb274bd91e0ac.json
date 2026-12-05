@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "id": "59b177ff-37ed-40de-9ce8-f455bd593470",
+      "order_number": "O63174",
+      "status": "pending",
+      "total_amount": 62.53,
+      "notes": null,
+      "created_at": "2026-11-22T10:34:52.98896+00:00",
+      "updated_at": "2026-11-22T10:34:52.98896+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-of9naunl Ergonomic Ceramic Salad",
+          "category": "pantry",
+          "quantity": 1,
+          "price": 32.16,
+          "temperature_zone": null
+        },
+        {
+          "product_name": "QA-1-qf49sw32 Small Rubber Gloves",
+          "category": "fresh-produce",
+          "quantity": 1,
+          "price": 30.37,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

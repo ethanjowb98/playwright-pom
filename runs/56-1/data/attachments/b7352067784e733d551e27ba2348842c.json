@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jbaeihtt Soft Steel Computer",
+    "category": "frozen",
+    "price": 13.46,
+    "stock": 39,
+    "details": {
+      "brand": "Oberbrunner, Kertzmann and Becker",
+      "origin": "Malaysia"
+    }
+  }
+}

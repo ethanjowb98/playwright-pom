@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7qfgk5qb Frozen Gold Pants",
+    "category": "frozen",
+    "price": 6.95,
+    "stock": 49,
+    "details": {
+      "brand": "Christiansen LLC",
+      "origin": "Bhutan"
+    }
+  }
+}

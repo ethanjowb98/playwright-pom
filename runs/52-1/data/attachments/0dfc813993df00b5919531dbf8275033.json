@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kcwdq7jy Bespoke Ceramic Towels",
+    "category": "bakery",
+    "price": 44.36,
+    "stock": 20,
+    "details": {
+      "brand": "Kautzer, Hirthe and Koepp",
+      "origin": "Dominica"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-pnlghvc4 Fantastic Granite Salad",
+    "category": "meat-seafood",
+    "price": 35.53,
+    "stock": 25,
+    "details": {
+      "brand": "Lakin and Sons",
+      "origin": "Niger"
+    }
+  }
+}

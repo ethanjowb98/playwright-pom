@@ -1,0 +1,15 @@
+{
+  "id": "9296027b-dfa5-4a1a-95e5-08ba4af43487",
+  "product_name": "QA-5-q6jmk9mk Tasty Aluminum Bike",
+  "category": "household",
+  "price": 29.26,
+  "stock": 23,
+  "details": {
+    "brand": "Turcotte and Sons",
+    "origin": "Cyprus"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:52.950768+00:00"
+}

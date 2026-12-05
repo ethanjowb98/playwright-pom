@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-a4ysm4ee Ergonomic Rubber Tuna",
+    "category": "bakery",
+    "price": 2.23,
+    "stock": 27,
+    "details": {
+      "brand": "Bartell Group",
+      "origin": "Thailand"
+    }
+  }
+}

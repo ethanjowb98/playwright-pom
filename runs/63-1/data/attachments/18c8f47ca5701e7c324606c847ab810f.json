@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-0c62qw06 Rustic Bronze Chips",
+    "category": "pantry",
+    "price": 39.99,
+    "stock": "x",
+    "details": {
+      "brand": "Reilly Group",
+      "origin": "Paraguay"
+    }
+  }
+}

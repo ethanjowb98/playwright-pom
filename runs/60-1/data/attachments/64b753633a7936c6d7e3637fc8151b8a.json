@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-txrglok0 Ergonomic Metal Chicken",
+    "category": "beverages",
+    "price": 26.02,
+    "stock": 50,
+    "details": {
+      "brand": "Mann, Lesch and Rowe",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

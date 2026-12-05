@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1cf449c4-8eb1-4024-a701-1e275dee1653",
+    "order_number": "O11476",
+    "status": "pending",
+    "total_amount": 128.88,
+    "created_at": "2026-11-25T11:58:02.376852+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ayugw99d Gorgeous Gold Bacon",
+        "category": "household",
+        "quantity": 3,
+        "price": 42.96,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

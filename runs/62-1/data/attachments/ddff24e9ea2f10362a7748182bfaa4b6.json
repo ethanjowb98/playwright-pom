@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9evct3ok Luxurious Concrete Soap",
+    "category": "snacks",
+    "price": 26.39,
+    "stock": 15,
+    "details": {
+      "brand": "Pollich, Keebler and Schumm",
+      "origin": "Uzbekistan"
+    }
+  }
+}

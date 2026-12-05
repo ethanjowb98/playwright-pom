@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ug9xq7jr Ergonomic Gold Ball",
+    "category": "pantry",
+    "price": 39.3,
+    "stock": 45,
+    "details": {
+      "brand": "Davis and Sons",
+      "origin": "Thailand"
+    }
+  }
+}

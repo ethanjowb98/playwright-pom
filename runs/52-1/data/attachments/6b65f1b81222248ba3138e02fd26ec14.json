@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-kwbl7z04 Sleek Ceramic Chips",
+    "category": "bakery",
+    "price": 47.05,
+    "stock": 24,
+    "details": {
+      "brand": "Franey LLC",
+      "origin": "Liberia"
+    }
+  }
+}

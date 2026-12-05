@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q30gyd90 Fantastic Metal Cheese",
+    "category": "dairy-eggs",
+    "price": 46.65,
+    "stock": 26,
+    "details": {
+      "brand": "Kemmer, Moen and Bosco",
+      "origin": "Palau"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-3ebglt0j sort Charlie",
+    "category": "frozen",
+    "price": 41.05,
+    "stock": 12,
+    "details": {
+      "brand": "Stroman Inc",
+      "origin": "Paraguay"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vpocy9nb Intelligent Metal Salad",
+    "category": "other",
+    "price": 12.32,
+    "stock": 12,
+    "details": {
+      "brand": "Considine LLC",
+      "origin": "Belize"
+    }
+  }
+}

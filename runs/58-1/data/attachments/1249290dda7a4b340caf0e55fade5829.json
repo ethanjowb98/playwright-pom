@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0ks7b0ix Soft Bamboo Bike",
+    "category": "other",
+    "price": 18.37,
+    "stock": 39,
+    "details": {
+      "brand": "Hickle, Mitchell-Yost and Sawayn",
+      "origin": "China"
+    }
+  }
+}

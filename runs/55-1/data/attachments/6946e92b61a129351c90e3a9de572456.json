@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "4ccf2aba-7719-4368-abc8-b665590897cb",
+    "order_number": "O51851",
+    "status": "pending",
+    "total_amount": 48.81,
+    "created_at": "2026-11-25T11:58:07.323446+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-g1x3bfrh Handcrafted Gold Shirt",
+        "category": "household",
+        "quantity": 3,
+        "price": 16.27,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

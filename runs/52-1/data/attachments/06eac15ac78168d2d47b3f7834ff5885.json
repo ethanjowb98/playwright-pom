@@ -1,0 +1,15 @@
+{
+  "id": "c456ec77-f051-4d92-969e-d3227e3ea18a",
+  "product_name": "QA-5-b90oh2ba Practical Wooden Computer",
+  "category": "snacks",
+  "price": 3.26,
+  "stock": 44,
+  "details": {
+    "brand": "Heaney - Hilpert",
+    "origin": "Bahamas"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:00.832175+00:00"
+}

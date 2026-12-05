@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jvq90ven Small Metal Keyboard",
+    "category": "beverages",
+    "price": 24.41,
+    "stock": 29,
+    "details": {
+      "brand": "McDermott - Adams",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

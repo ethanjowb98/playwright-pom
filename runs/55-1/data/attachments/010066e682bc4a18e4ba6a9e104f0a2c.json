@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ffdmagsp Recycled Plastic Pizza",
+    "category": "pantry",
+    "price": 22.27,
+    "stock": 44,
+    "details": {
+      "brand": "Herman - Kuvalis",
+      "origin": "Saint Lucia"
+    }
+  }
+}

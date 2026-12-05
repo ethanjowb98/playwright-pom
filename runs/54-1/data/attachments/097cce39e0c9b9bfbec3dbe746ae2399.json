@@ -1,0 +1,15 @@
+{
+  "id": "22e9d11d-75a4-4cd8-bae8-1c78b4608294",
+  "product_name": "QA-1-0xfbhodh Small Aluminum Sausages",
+  "category": "other",
+  "price": 26.76,
+  "stock": 35,
+  "details": {
+    "brand": "Hilpert - Brown",
+    "origin": "Saint Martin"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:06:17.06771+00:00"
+}

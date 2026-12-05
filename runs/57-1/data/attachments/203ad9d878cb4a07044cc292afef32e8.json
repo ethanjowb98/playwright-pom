@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p0g1u1uh Soft Concrete Pizza",
+    "category": "bakery",
+    "price": 30.69,
+    "stock": 15,
+    "details": {
+      "brand": "Wyman - Marvin",
+      "origin": "Austria"
+    }
+  }
+}

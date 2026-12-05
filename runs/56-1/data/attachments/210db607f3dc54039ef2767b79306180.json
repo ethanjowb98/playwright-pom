@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rnljvjn9 Intelligent Marble Towels",
+    "category": "bakery",
+    "price": 8.68,
+    "stock": 41,
+    "details": {
+      "brand": "Crooks, Tromp-Stokes and Legros",
+      "origin": "Lao People's Democratic Republic"
+    },
+    "temperature_zone": "Dry"
+  }
+}

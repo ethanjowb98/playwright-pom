@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0ujkvykq Luxurious Plastic Chicken",
+    "category": "fresh-produce",
+    "price": 27.2,
+    "stock": 48,
+    "details": {
+      "brand": "Dooley Inc",
+      "origin": "Djibouti"
+    }
+  }
+}

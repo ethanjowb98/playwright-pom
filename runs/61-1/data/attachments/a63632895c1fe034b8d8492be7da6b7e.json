@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h4jdd9ap Tasty Aluminum Chair",
+    "category": "household",
+    "price": 17.91,
+    "stock": 18,
+    "details": {
+      "brand": "Wiegand - Shields",
+      "origin": "Israel"
+    }
+  }
+}

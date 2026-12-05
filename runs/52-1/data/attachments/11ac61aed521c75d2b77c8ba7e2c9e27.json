@@ -1,0 +1,19 @@
+{
+  "id": "35c510ef-887d-469f-9b3b-79978fce81d0",
+  "order_number": "O32421",
+  "status": "delivered",
+  "total_amount": 5.63,
+  "notes": null,
+  "created_at": "2026-11-22T10:33:17.216438+00:00",
+  "updated_at": "2026-11-22T10:33:17.216438+00:00",
+  "items": [
+    {
+      "product_id": "b72fb411-0c92-4980-a66e-7cf9755af34d",
+      "product_name": "QA-1-wo4deg4y Gorgeous Steel Pizza",
+      "category": "fresh-produce",
+      "quantity": 1,
+      "price": 5.63,
+      "temperature_zone": null
+    }
+  ]
+}

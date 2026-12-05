@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-s82bc193 sort Alpha",
+    "category": "snacks",
+    "price": 5.07,
+    "stock": 31,
+    "details": {
+      "brand": "Carroll, Hintz and Batz",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h3y2hfho Recycled Steel Chicken",
+    "category": "fresh-produce",
+    "price": 17.77,
+    "stock": 38,
+    "details": {
+      "brand": "Boyle, Thompson and Schmeler",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

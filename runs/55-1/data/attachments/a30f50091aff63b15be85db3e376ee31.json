@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-d5r3te8f Recycled Metal Ball",
+    "category": "bakery",
+    "price": 40.17,
+    "stock": 33,
+    "details": {
+      "brand": "Ondricka and Sons",
+      "origin": "Liberia"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

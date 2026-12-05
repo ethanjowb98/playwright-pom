@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-joh8b8t5 Small Aluminum Ball",
+    "category": "meat-seafood",
+    "price": "abc",
+    "stock": 30,
+    "details": {
+      "brand": "Stoltenberg - Doyle",
+      "origin": "Thailand"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8kv35la4 Incredible Cotton Soap",
+    "category": "household",
+    "price": 8.03,
+    "stock": 10,
+    "details": {
+      "brand": "Gulgowski, Mosciski and Rippin-Fisher",
+      "origin": "Norway"
+    },
+    "temperature_zone": "Dry"
+  }
+}

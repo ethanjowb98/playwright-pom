@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dukx3dbo Small Wooden Chips",
+    "category": "beverages",
+    "price": 24.9,
+    "stock": 18,
+    "details": {
+      "brand": "Crona, Schoen and Grant",
+      "origin": "Solomon Islands"
+    }
+  }
+}

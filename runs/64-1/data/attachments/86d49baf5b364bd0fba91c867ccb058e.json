@@ -1,0 +1,19 @@
+{
+  "id": "fa11042a-dcfd-4e65-9acd-d8981c49a0f3",
+  "order_number": "O26352",
+  "status": "shipped",
+  "total_amount": 28.74,
+  "notes": null,
+  "created_at": "2026-12-05T11:22:19.714251+00:00",
+  "updated_at": "2026-12-05T11:22:19.714251+00:00",
+  "items": [
+    {
+      "product_id": "6a36088c-caba-494d-9d81-7cca35160682",
+      "product_name": "QA-1-27b8r9p4 Soft Marble Cheese",
+      "category": "meat-seafood",
+      "quantity": 1,
+      "price": 28.74,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-xd8i68eh Fresh Aluminum Keyboard",
+    "category": "pantry",
+    "price": 4.03,
+    "stock": 17,
+    "details": {
+      "brand": "Cartwright Group",
+      "origin": "Norway"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

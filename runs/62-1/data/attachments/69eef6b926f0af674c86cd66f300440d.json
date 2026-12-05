@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-85nvyf4v Licensed Steel Chips",
+    "category": "bakery",
+    "price": 3.11,
+    "stock": 20,
+    "details": {
+      "brand": "Wolff Inc",
+      "origin": "Jersey"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "7e3295dd-00e3-4c33-8821-2749d5a502b7",
+  "product_name": "QA-1-8amo23kz Bespoke Plastic Bike",
+  "category": "pantry",
+  "price": 4.26,
+  "stock": 19,
+  "details": {
+    "brand": "Ratke, Lynch and Hauck",
+    "origin": "Australia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:37:58.742741+00:00"
+}

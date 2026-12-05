@@ -1,0 +1,15 @@
+{
+  "id": "05f53f82-96e2-40e7-b088-ea92179ce265",
+  "product_name": "QA-3-wx62luet Practical Bronze Shirt",
+  "category": "dairy-eggs",
+  "price": 39.53,
+  "stock": 33,
+  "details": {
+    "brand": "Quigley, McClure and Murazik",
+    "origin": "Czechia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:42.483641+00:00"
+}

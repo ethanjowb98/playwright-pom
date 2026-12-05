@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-fp8lag8j Awesome Wooden Shoes",
+    "category": "household",
+    "price": 5.61,
+    "stock": 19,
+    "details": {
+      "brand": "Greenholt - Mills",
+      "origin": "Thailand"
+    }
+  }
+}

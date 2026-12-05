@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s8600w68 Practical Marble Fish",
+    "category": "other",
+    "price": 3.86,
+    "stock": 30,
+    "details": {
+      "brand": "Cronin - McDermott",
+      "origin": "Saudi Arabia"
+    },
+    "weighted": false
+  }
+}

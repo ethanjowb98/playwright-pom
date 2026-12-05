@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "921abf43-8215-41fa-8b3f-57607f5d9d39",
+    "order_number": "O12688",
+    "status": "pending",
+    "total_amount": 65.66,
+    "created_at": "2026-11-24T13:07:25.404122+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-d52gw610 Fresh Granite Soap",
+        "category": "dairy-eggs",
+        "quantity": 2,
+        "price": 32.83,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

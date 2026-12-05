@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o15xnsco Small Cotton Soap",
+    "category": "frozen",
+    "price": 23.88,
+    "stock": 41,
+    "details": {
+      "brand": "Roob, Block and Bogan",
+      "origin": "Haiti"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

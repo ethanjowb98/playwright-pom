@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ipqbswgx Incredible Granite Pants",
+    "category": "frozen",
+    "price": 47.76,
+    "stock": 17,
+    "details": {
+      "brand": "Wolf Group",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

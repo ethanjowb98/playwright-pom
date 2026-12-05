@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vme5v14y Gorgeous Cotton Salad",
+    "category": "pantry",
+    "price": 25.33,
+    "stock": 26,
+    "details": {
+      "brand": "Stokes, Padberg and Beer",
+      "origin": "Ukraine"
+    }
+  }
+}

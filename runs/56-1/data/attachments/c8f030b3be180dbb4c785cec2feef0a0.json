@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uylm4w33 Rustic Bronze Tuna",
+    "category": "fresh-produce",
+    "price": 23.19,
+    "stock": 2,
+    "details": {
+      "brand": "Jacobs - Kovacek",
+      "origin": "Ecuador"
+    }
+  }
+}

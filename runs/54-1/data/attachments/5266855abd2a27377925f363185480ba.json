@@ -1,0 +1,15 @@
+{
+  "id": "a4e98098-9ce3-449e-8cae-a7b46ae7b13e",
+  "product_name": "QA-2-hhfndm51 Electronic Bronze Sausages",
+  "category": "snacks",
+  "price": 22.76,
+  "stock": 22,
+  "details": {
+    "brand": "Grimes, Mueller and Heathcote",
+    "origin": "Mexico"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:05:06.195519+00:00"
+}

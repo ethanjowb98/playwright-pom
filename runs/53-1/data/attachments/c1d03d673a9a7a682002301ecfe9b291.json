@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gfyh7na8 Sleek Rubber Car",
+    "category": "other",
+    "price": 48.14,
+    "stock": 29,
+    "details": {
+      "brand": "Wehner Inc",
+      "origin": "Honduras"
+    }
+  }
+}

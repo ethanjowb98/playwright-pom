@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nuhax9d2 Generic Bamboo Car",
+    "category": "other",
+    "price": 47.16,
+    "stock": 46,
+    "details": {
+      "brand": "Grant Group",
+      "origin": "Madagascar"
+    }
+  }
+}

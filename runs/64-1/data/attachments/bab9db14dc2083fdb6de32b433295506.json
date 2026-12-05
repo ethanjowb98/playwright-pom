@@ -1,0 +1,15 @@
+{
+  "id": "805ef43d-007f-483b-938e-1b6f15c4dfa8",
+  "product_name": "QA-1-x2g9p6fp Bespoke Rubber Fish",
+  "category": "bakery",
+  "price": 11.11,
+  "stock": 32,
+  "details": {
+    "brand": "Mosciski and Sons",
+    "origin": "Montserrat"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:21:41.711719+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d538c346-5dbb-462c-8c73-4a0bfb50f055",
+  "product_name": "QA-1-brsmtrbs Fresh Ceramic Hat",
+  "category": "meat-seafood",
+  "price": 40.17,
+  "stock": 40,
+  "details": {
+    "brand": "Denesik, Lockman and Homenick",
+    "origin": "Jersey"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:05:21.782502+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-mdezaioj sort Charlie",
+    "category": "snacks",
+    "price": 26.77,
+    "stock": 35,
+    "details": {
+      "brand": "Lebsack, Hahn and Aufderhar",
+      "origin": "Western Sahara"
+    }
+  }
+}

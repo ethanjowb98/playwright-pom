@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-hooq14q3 Frozen Aluminum Hat",
+    "category": "other",
+    "price": 41.41,
+    "stock": 12,
+    "details": {
+      "brand": "Yundt - Vandervort",
+      "origin": "Nigeria"
+    }
+  }
+}

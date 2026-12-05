@@ -1,0 +1,15 @@
+{
+  "id": "bb300747-6f3e-4b07-bf8e-6b664f797185",
+  "product_name": "QA-3-k1fy6wn6 Unbranded Metal Shirt",
+  "category": "household",
+  "price": 42.28,
+  "stock": 17,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:46.233986+00:00"
+}

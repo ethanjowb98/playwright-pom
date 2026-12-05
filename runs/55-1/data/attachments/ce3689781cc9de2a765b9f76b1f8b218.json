@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "ca5b57c4-7db6-4d10-99dd-4ef47b7544c7",
+    "order_number": "O16547",
+    "status": "pending",
+    "total_amount": 57.19,
+    "created_at": "2026-11-25T11:57:55.41086+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ov9v0syd Electronic Gold Pants",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 24.19,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-9pfod4kd Elegant Rubber Cheese",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 33,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-rxyqkqwg sort Alpha",
+    "category": "meat-seafood",
+    "price": 47.44,
+    "stock": 38,
+    "details": {
+      "brand": "Lynch-Littel Inc",
+      "origin": "Indonesia"
+    }
+  }
+}

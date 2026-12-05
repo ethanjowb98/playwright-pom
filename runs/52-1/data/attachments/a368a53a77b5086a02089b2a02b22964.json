@@ -1,0 +1,15 @@
+{
+  "id": "e30f01e0-5212-447c-8bf9-6d1833cd8bb2",
+  "product_name": "QA-1-d847fqw1 Bespoke Granite Shoes",
+  "category": "snacks",
+  "price": 2.96,
+  "stock": 39,
+  "details": {
+    "brand": "Bosco - Daniel",
+    "origin": "Vanuatu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:13.099534+00:00"
+}

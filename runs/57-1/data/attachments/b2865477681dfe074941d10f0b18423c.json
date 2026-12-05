@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-mod0z2r5 Electronic Cotton Pizza",
+    "category": "bakery",
+    "price": 8.91,
+    "stock": 12,
+    "details": {
+      "brand": "Jacobson - Bradtke",
+      "origin": "Pakistan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-57fyhwz8 sort Alpha",
+    "category": "other",
+    "price": 14.21,
+    "stock": 25,
+    "details": {
+      "brand": "Nikolaus, Schumm and Reichel",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

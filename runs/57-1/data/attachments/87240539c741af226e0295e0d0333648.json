@@ -1,0 +1,15 @@
+{
+  "id": "3cbddd63-95b9-4402-a5e0-1066b310518e",
+  "product_name": "QA-1-bpba0g5y Frozen Marble Car",
+  "category": "dairy-eggs",
+  "price": 28.86,
+  "stock": 49,
+  "details": {
+    "brand": "Carter - Collier-Hagenes",
+    "origin": "Italy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:38:37.48769+00:00"
+}

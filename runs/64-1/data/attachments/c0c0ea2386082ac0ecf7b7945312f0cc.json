@@ -1,0 +1,15 @@
+{
+  "id": "f9abb38c-9df5-4b12-9d80-eb57ff8cc1b6",
+  "product_name": "QA-1-anqmst1m Frozen Rubber Chips",
+  "category": "dairy-eggs",
+  "price": 30.78,
+  "stock": 20,
+  "details": {
+    "brand": "Legros, Mertz and Jenkins",
+    "origin": "United States Minor Outlying Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:21:05.983985+00:00"
+}

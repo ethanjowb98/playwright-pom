@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vwefa0qr Licensed Rubber Pants",
+    "category": "fresh-produce",
+    "price": 19.13,
+    "stock": 48,
+    "details": {
+      "brand": "Hansen, Rodriguez and Kreiger",
+      "origin": "Italy"
+    }
+  }
+}

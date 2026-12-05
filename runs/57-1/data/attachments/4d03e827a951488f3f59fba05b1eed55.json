@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h5u284o1 Electronic Silk Sausages",
+    "category": "pantry",
+    "price": 6.15,
+    "stock": 2,
+    "details": {
+      "brand": "Kautzer-Green, Goldner-Haag and Wyman",
+      "origin": "Åland Islands"
+    }
+  }
+}

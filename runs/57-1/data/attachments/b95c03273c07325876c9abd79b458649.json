@@ -1,0 +1,19 @@
+{
+  "id": "75f23fcd-baa8-4ab7-b279-3af5b410a7aa",
+  "order_number": "O65013",
+  "status": "delivered",
+  "total_amount": 111.63,
+  "notes": null,
+  "created_at": "2026-11-27T11:37:24.258161+00:00",
+  "updated_at": "2026-11-27T11:37:24.258161+00:00",
+  "items": [
+    {
+      "product_id": "8902a45c-94c5-4566-9e70-ed630c351f34",
+      "product_name": "QA-1-d97c6bxc Luxurious Ceramic Pizza",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 37.21,
+      "temperature_zone": null
+    }
+  ]
+}

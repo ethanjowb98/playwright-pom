@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-lrvox936 Licensed Concrete Pizza",
+    "category": "pantry",
+    "price": 10.35,
+    "stock": 13,
+    "details": {
+      "brand": "Goldner Inc",
+      "origin": "Slovenia"
+    }
+  }
+}

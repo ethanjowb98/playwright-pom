@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-il4iakcr Handmade Concrete Gloves",
+    "category": "fresh-produce",
+    "price": 12.81,
+    "stock": 11,
+    "details": {
+      "brand": "Wuckert LLC",
+      "origin": "Philippines"
+    }
+  }
+}

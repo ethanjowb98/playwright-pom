@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "dairy-eggs",
+    "price": 37.08,
+    "stock": 26,
+    "details": {
+      "brand": "Gottlieb LLC",
+      "origin": "Nepal"
+    }
+  }
+}

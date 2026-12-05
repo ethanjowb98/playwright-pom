@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zb4qehzm sort Bravo",
+    "category": "beverages",
+    "price": 11.94,
+    "stock": 28,
+    "details": {
+      "brand": "Hermiston, Romaguera and Pfannerstill",
+      "origin": "Guatemala"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ksdub0nk Intelligent Metal Computer",
+    "category": "pantry",
+    "price": 38.36,
+    "stock": 26,
+    "details": {
+      "brand": "Harvey LLC",
+      "origin": "Fiji"
+    }
+  }
+}

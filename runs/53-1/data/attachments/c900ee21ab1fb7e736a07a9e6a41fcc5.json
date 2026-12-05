@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0b6tfhal Electronic Concrete Chips",
+    "category": "household",
+    "price": 6.6,
+    "stock": 10,
+    "details": {
+      "brand": "Gislason, Mueller and Prohaska",
+      "origin": "Malaysia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uu9w5oge Frozen Granite Towels",
+    "category": "other",
+    "price": 23.23,
+    "stock": 16,
+    "details": {
+      "brand": "Herzog - O'Hara-Bradtke",
+      "origin": "Åland Islands"
+    }
+  }
+}

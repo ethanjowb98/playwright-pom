@@ -1,0 +1,15 @@
+{
+  "id": "d3469738-e63b-4890-8a57-85b878f7c8e5",
+  "product_name": "QA-1-q51ob78e Handcrafted Bronze Car",
+  "category": "beverages",
+  "price": 8.57,
+  "stock": 31,
+  "details": {
+    "brand": "Dooley and Sons",
+    "origin": "Guadeloupe"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:54.845131+00:00"
+}

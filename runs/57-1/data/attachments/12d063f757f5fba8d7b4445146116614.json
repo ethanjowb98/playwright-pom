@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yjev6loa Licensed Bamboo Shirt",
+    "category": "pantry",
+    "price": 14.35,
+    "stock": 50,
+    "details": {
+      "brand": "Huel and Sons",
+      "origin": "Monaco"
+    }
+  }
+}

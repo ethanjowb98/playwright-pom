@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-pbszz6f1 Fresh Marble Pizza",
+    "category": "snacks",
+    "price": 10.82,
+    "stock": 21,
+    "details": {
+      "brand": "Little LLC",
+      "origin": "Bermuda"
+    }
+  }
+}

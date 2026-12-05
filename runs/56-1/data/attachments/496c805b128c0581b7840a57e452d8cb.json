@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-va3xx0bg Tasty Silk Fish",
+    "category": "snacks",
+    "price": 17.46,
+    "stock": 50,
+    "details": {
+      "brand": "Kessler Inc",
+      "origin": "Bhutan"
+    }
+  }
+}

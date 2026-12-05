@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-3cvxsecp sort Alpha",
+    "category": "snacks",
+    "price": 11.02,
+    "stock": 12,
+    "details": {
+      "brand": "Schultz-Paucek, Dach and Dibbert",
+      "origin": "Jordan"
+    }
+  }
+}

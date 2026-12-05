@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-gj4l20ke Rustic Aluminum Fish",
+    "category": "frozen",
+    "price": 6.48,
+    "stock": 46,
+    "details": {
+      "brand": "Carroll and Sons",
+      "origin": "Malaysia"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

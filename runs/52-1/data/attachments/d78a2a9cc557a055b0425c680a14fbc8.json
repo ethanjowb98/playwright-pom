@@ -1,0 +1,15 @@
+{
+  "id": "bd4edb9d-996e-443a-a8a7-aff32b94a21d",
+  "product_name": "QA-1-4cytdq6r Tasty Bamboo Shirt",
+  "category": "bakery",
+  "price": 3.44,
+  "stock": 33,
+  "details": {
+    "brand": "Schumm - Altenwerth",
+    "origin": "Isle of Man"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:34:31.933002+00:00"
+}
