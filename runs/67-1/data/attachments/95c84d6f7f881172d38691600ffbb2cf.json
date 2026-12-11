@@ -1,0 +1,15 @@
+{
+  "id": "0ddc2452-9ba9-4c66-b099-dc991876c4b1",
+  "product_name": "QA-1-791z9i9n Refined Steel Bike",
+  "category": "frozen",
+  "price": 14.36,
+  "stock": 13,
+  "details": {
+    "brand": "Hilpert and Sons",
+    "origin": "Belize"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:51:14.876157+00:00"
+}

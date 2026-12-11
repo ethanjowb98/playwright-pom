@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ko3gx5rs Incredible Metal Soap",
+    "category": "fresh-produce",
+    "price": 39.65,
+    "stock": 10,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

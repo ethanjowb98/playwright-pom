@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-88iovgp7 Incredible Metal Table",
+    "category": "pantry",
+    "price": 17.62,
+    "stock": 22,
+    "details": {
+      "brand": "Mitchell and Sons",
+      "origin": "French Polynesia"
+    }
+  }
+}

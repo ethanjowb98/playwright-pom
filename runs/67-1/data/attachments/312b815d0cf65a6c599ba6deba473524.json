@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "f8070533-42af-4979-9a44-18f2473f1b69",
+      "product_id": "ddc5f848-9a39-4bfc-84b8-8cc80ece924c",
+      "product_name": "QA-1-p38pkz20 Small Cotton Fish",
+      "price": 4.14,
+      "category": "beverages",
+      "quantity": 2,
+      "created_at": "2026-12-08T13:51:24.632606+00:00",
+      "updated_at": "2026-12-08T13:51:24.632606+00:00"
+    },
+    {
+      "id": "793ae218-8f89-400a-9a57-ee887991c34d",
+      "product_id": "e4f5a8d0-1a6e-4e0f-963e-16204df10f82",
+      "product_name": "QA-1-695ondz0 Generic Marble Gloves",
+      "price": 47.76,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-08T13:51:23.94952+00:00",
+      "updated_at": "2026-12-08T13:51:23.94952+00:00"
+    }
+  ]
+}

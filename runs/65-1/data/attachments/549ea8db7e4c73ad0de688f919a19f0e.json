@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fy4bsgj7 Bespoke Rubber Chair",
+    "category": "meat-seafood",
+    "price": 29.83,
+    "stock": 50,
+    "details": {
+      "brand": "Tremblay - Carroll",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

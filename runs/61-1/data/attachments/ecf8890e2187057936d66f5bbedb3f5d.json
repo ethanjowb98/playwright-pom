@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9todey6b Handmade Concrete Tuna",
+    "category": "household",
+    "price": 12.82,
+    "stock": 27,
+    "details": {
+      "brand": "Kulas Group",
+      "origin": "Malta"
+    }
+  }
+}

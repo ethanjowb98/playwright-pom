@@ -1,0 +1,19 @@
+{
+  "id": "16f8d3c2-e7fd-42a5-9086-d19710803333",
+  "order_number": "O10956",
+  "status": "delivered",
+  "total_amount": 43.93,
+  "notes": null,
+  "created_at": "2026-12-11T18:54:18.723545+00:00",
+  "updated_at": "2026-12-11T18:54:18.723545+00:00",
+  "items": [
+    {
+      "product_id": "7ddb1c6e-0a80-419b-ad9e-02e31b0b63a7",
+      "product_name": "QA-1-5r9y49hy Luxurious Cotton Gloves",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 43.93,
+      "temperature_zone": null
+    }
+  ]
+}

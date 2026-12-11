@@ -1,0 +1,19 @@
+{
+  "id": "e006d24e-6d76-4c65-ad68-67917891396f",
+  "order_number": "O18115",
+  "status": "processing",
+  "total_amount": 57.48,
+  "notes": null,
+  "created_at": "2026-11-29T11:16:14.179357+00:00",
+  "updated_at": "2026-11-29T11:16:14.179357+00:00",
+  "items": [
+    {
+      "product_id": "d0688bff-c568-4258-90dd-be4acf752686",
+      "product_name": "QA-1-6gh7i2ge Gorgeous Silk Mouse",
+      "category": "household",
+      "quantity": 2,
+      "price": 28.74,
+      "temperature_zone": null
+    }
+  ]
+}

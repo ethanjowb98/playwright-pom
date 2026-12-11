@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-3ului04k Bespoke Ceramic Towels",
+    "category": "pantry",
+    "price": 30.94,
+    "stock": 12,
+    "details": {
+      "batch": "QA-6-zkyz54c6 batch"
+    }
+  }
+}

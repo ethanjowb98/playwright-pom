@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gwh0vto7 Oriental Granite Table",
+    "category": "household",
+    "price": 39.92,
+    "stock": 32,
+    "details": {
+      "brand": "Konopelski, MacGyver and Pouros-Schinner",
+      "origin": "New Zealand"
+    }
+  }
+}

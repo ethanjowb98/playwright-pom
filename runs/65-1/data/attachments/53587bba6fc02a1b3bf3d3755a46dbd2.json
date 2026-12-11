@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-2et2savu Handmade Granite Towels",
+    "category": "snacks",
+    "price": 8.99,
+    "stock": 36,
+    "details": {
+      "brand": "Leuschke - Leannon",
+      "origin": "Bahrain"
+    }
+  }
+}

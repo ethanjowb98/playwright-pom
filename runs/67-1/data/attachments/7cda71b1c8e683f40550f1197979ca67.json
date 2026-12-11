@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4h47x04g Fantastic Marble Bacon",
+    "category": "dairy-eggs",
+    "price": 3.64,
+    "stock": 45,
+    "details": {
+      "brand": "Okuneva, Collier and Hessel",
+      "origin": "Burkina Faso"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-wz3gw1j9 Practical Wooden Ball",
+    "category": "bakery",
+    "price": 40.33,
+    "stock": 28,
+    "details": {
+      "brand": "Feil and Sons",
+      "origin": "Qatar"
+    }
+  }
+}

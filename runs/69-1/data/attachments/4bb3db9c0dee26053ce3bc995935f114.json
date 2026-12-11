@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-qwnuhwok Soft Concrete Table",
+    "category": "household",
+    "price": 3.98,
+    "stock": 41,
+    "details": {
+      "brand": "Dibbert Group",
+      "origin": "Zimbabwe"
+    },
+    "weighted": true
+  }
+}

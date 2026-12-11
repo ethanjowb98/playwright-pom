@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wafeg0jq Intelligent Granite Fish",
+    "category": "pantry",
+    "price": 6.14,
+    "stock": 27,
+    "details": {
+      "brand": "Rolfson - Ledner",
+      "origin": "Afghanistan"
+    }
+  }
+}

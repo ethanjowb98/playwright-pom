@@ -1,0 +1,15 @@
+{
+  "id": "663d62a5-b78b-4596-8aaf-eadfbd4cbc22",
+  "product_name": "QA-1-9qkepgw7 Sleek Metal Gloves",
+  "category": "fresh-produce",
+  "price": 23.95,
+  "stock": 21,
+  "details": {
+    "brand": "Runolfsdottir Group",
+    "origin": "Greece"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:22:04.815415+00:00"
+}

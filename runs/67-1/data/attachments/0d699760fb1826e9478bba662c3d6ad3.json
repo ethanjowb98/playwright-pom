@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-4zim2rek Incredible Cotton Ball",
+    "category": "beverages",
+    "price": 20.42,
+    "stock": -5,
+    "details": {
+      "brand": "Bednar - Hodkiewicz",
+      "origin": "Togo"
+    }
+  }
+}

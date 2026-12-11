@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c6d0m9b4 Ergonomic Cotton Keyboard",
+    "category": "snacks",
+    "price": 16.33,
+    "stock": 31,
+    "details": {
+      "brand": "Schamberger - Bartoletti",
+      "origin": "Dominica"
+    }
+  }
+}

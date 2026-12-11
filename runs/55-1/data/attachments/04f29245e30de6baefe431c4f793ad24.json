@@ -1,0 +1,15 @@
+{
+  "id": "18a923bf-df79-4a7e-a616-5ab6b2f0d918",
+  "product_name": "QA-1-r44xyjw7 Frozen Wooden Gloves",
+  "category": "meat-seafood",
+  "price": 30.75,
+  "stock": 41,
+  "details": {
+    "brand": "Collins, Wyman and Kertzmann",
+    "origin": "Timor-Leste"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:56:57.685153+00:00"
+}

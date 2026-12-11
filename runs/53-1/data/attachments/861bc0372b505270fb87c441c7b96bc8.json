@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-hh7kypzj Gorgeous Silk Pizza",
+    "category": "meat-seafood",
+    "price": 1.97,
+    "stock": 10,
+    "details": {
+      "brand": "McClure, Jacobi and Kautzer",
+      "origin": "French Polynesia"
+    }
+  }
+}

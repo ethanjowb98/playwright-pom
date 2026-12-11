@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-g6p0zikm Handmade Aluminum Pants",
+    "category": "bakery",
+    "price": 13.34,
+    "stock": 12,
+    "details": {
+      "brand": "Romaguera Inc",
+      "origin": "Hong Kong"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

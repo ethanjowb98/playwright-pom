@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-h8guvpbt Practical Ceramic Soap",
+    "category": "household",
+    "price": 25.37,
+    "stock": 31,
+    "details": {
+      "brand": "Schuppe LLC",
+      "origin": "Belgium"
+    }
+  }
+}

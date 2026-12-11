@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1guqoafq Licensed Gold Table",
+    "category": "household",
+    "price": 16.56,
+    "stock": 50,
+    "details": {
+      "brand": "Wolf and Sons",
+      "origin": "Slovenia"
+    }
+  }
+}

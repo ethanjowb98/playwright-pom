@@ -1,0 +1,19 @@
+{
+  "id": "3bf4ef54-efb6-4e76-b564-d5c68a07955f",
+  "order_number": "O86735",
+  "status": "processing",
+  "total_amount": 8.19,
+  "notes": null,
+  "created_at": "2026-12-07T12:23:56.362301+00:00",
+  "updated_at": "2026-12-07T12:23:56.362301+00:00",
+  "items": [
+    {
+      "product_id": "3fc24783-af55-4711-821d-3a777da93dbb",
+      "product_name": "QA-1-a24txqus Modern Wooden Chips",
+      "category": "meat-seafood",
+      "quantity": 3,
+      "price": 2.73,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wsrdytrd Fantastic Ceramic Soap",
+    "category": "dairy-eggs",
+    "price": 35.13,
+    "stock": 40,
+    "details": {
+      "brand": "Kunde - Mosciski",
+      "origin": "Estonia"
+    }
+  }
+}

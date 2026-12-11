@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-eyh4838v Elegant Steel Sausages",
+    "category": "snacks",
+    "price": 42.1,
+    "stock": 25,
+    "details": {
+      "brand": "Hauck - Welch-Greenholt",
+      "origin": "Tonga"
+    }
+  }
+}

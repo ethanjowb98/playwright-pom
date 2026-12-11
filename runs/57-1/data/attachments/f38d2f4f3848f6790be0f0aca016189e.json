@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cw70yd5l Refined Aluminum Towels",
+    "category": "snacks",
+    "price": 22.41,
+    "stock": 26,
+    "details": {
+      "brand": "Heidenreich LLC",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

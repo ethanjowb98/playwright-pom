@@ -1,0 +1,15 @@
+{
+  "id": "bc117110-962c-4dce-b031-c4bab80b4b0b",
+  "product_name": "QA-3-j0j2au14 Fresh Marble Cheese",
+  "category": "fresh-produce",
+  "price": 13.6,
+  "stock": 32,
+  "details": {
+    "brand": "Ruecker, Welch and Predovic",
+    "origin": "Bosnia and Herzegovina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:26.961596+00:00"
+}

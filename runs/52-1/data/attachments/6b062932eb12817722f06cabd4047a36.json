@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d96d2v5u Ergonomic Steel Pants",
+    "category": "fresh-produce",
+    "price": 24.06,
+    "stock": 26,
+    "details": {
+      "brand": "Harvey - Huel",
+      "origin": "Hungary"
+    }
+  }
+}

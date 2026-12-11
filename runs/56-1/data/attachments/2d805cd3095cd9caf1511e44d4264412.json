@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-n8za05bs Gorgeous Ceramic Hat",
+    "category": "household",
+    "price": "abc",
+    "stock": 26,
+    "details": {
+      "brand": "Steuber, Hane and Keeling",
+      "origin": "Faroe Islands"
+    }
+  }
+}

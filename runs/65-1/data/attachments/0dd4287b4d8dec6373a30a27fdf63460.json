@@ -1,0 +1,15 @@
+{
+  "id": "a5ba9151-aa3e-4b58-9820-925dd5ca5a9e",
+  "product_name": "QA-1-jsc1j5l5 Elegant Rubber Bike",
+  "category": "other",
+  "price": 20.24,
+  "stock": 28,
+  "details": {
+    "brand": "McDermott LLC",
+    "origin": "Georgia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:09:32.453708+00:00"
+}

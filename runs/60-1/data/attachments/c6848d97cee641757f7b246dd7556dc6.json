@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nw64hh5f Handcrafted Plastic Cheese",
+    "category": "pantry",
+    "price": 31.48,
+    "stock": 42,
+    "details": {
+      "brand": "Quitzon, Boyle and Osinski",
+      "origin": "Botswana"
+    }
+  }
+}

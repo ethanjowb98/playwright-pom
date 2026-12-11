@@ -1,0 +1,15 @@
+{
+  "id": "03899d83-95f4-42da-a5c4-edc6ec5ac1c7",
+  "product_name": "QA-3-lqms4tbm Generic Marble Table",
+  "category": "bakery",
+  "price": 16.94,
+  "stock": 22,
+  "details": {
+    "brand": "Kemmer, Zboncak and Mraz",
+    "origin": "Lithuania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:35.116692+00:00"
+}

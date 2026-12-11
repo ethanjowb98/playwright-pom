@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-h3wiahuf sort Bravo",
+    "category": "meat-seafood",
+    "price": 12.3,
+    "stock": 42,
+    "details": {
+      "brand": "Kuphal - Ullrich",
+      "origin": "Pakistan"
+    }
+  }
+}

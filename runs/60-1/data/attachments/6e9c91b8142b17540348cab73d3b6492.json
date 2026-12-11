@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nbdnmoej Modern Cotton Ball",
+    "category": "bakery",
+    "price": 16.65,
+    "stock": 17,
+    "details": {
+      "brand": "Hoppe and Sons",
+      "origin": "French Polynesia"
+    }
+  }
+}

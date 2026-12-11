@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3os79l96 Fresh Plastic Car",
+    "category": "beverages",
+    "price": 34.31,
+    "stock": 12,
+    "details": {
+      "brand": "Breitenberg - Zemlak",
+      "origin": "Tunisia"
+    }
+  }
+}

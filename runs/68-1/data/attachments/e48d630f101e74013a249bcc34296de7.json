@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "eea30352-9f56-4563-a5ca-8d48835bebfd",
+    "order_number": "O67574",
+    "status": "pending",
+    "total_amount": 173.66,
+    "created_at": "2026-12-09T15:48:24.363363+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-mg0zo6ef Sleek Ceramic Chicken",
+        "category": "meat-seafood",
+        "quantity": 2,
+        "price": 39.98,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-6p670c8c Handcrafted Steel Shoes",
+        "category": "household",
+        "quantity": 2,
+        "price": 46.85,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

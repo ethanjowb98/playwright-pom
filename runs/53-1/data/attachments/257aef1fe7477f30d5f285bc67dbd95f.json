@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-92aeosv6 Licensed Rubber Soap",
+    "category": "snacks",
+    "price": 44.11,
+    "stock": 2,
+    "details": {
+      "brand": "Blick - Pollich",
+      "origin": "Japan"
+    }
+  }
+}

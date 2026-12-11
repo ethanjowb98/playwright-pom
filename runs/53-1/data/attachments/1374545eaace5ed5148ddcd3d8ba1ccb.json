@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-doyinywr Bespoke Wooden Shirt",
+    "category": "fresh-produce",
+    "price": 34.5,
+    "stock": 11,
+    "details": {
+      "brand": "Stiedemann Inc",
+      "origin": "Colombia"
+    }
+  }
+}

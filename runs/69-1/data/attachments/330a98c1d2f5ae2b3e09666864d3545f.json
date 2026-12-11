@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-4wsatmkx Small Rubber Chair",
+    "price": 32.18,
+    "stock": 22,
+    "details": {
+      "brand": "Russel Group",
+      "origin": "Lesotho"
+    }
+  }
+}

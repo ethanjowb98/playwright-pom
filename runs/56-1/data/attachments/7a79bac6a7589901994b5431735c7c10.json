@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "e0098d97-9d62-48d6-9d15-7cad34a3615a",
+    "order_number": "O81783",
+    "status": "pending",
+    "total_amount": 88,
+    "created_at": "2026-11-26T11:44:10.439852+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-79zvj1kj Elegant Plastic Gloves",
+        "category": "bakery",
+        "quantity": 2,
+        "price": 44,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

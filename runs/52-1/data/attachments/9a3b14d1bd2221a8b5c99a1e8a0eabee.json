@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kke1tsw0 Incredible Concrete Fish",
+    "category": "dairy-eggs",
+    "price": 1.36,
+    "stock": 2,
+    "details": {
+      "brand": "Romaguera and Sons",
+      "origin": "Australia"
+    }
+  }
+}

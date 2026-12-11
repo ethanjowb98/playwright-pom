@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sj95fq97 sort Alpha",
+    "category": "pantry",
+    "price": 39.44,
+    "stock": 49,
+    "details": {
+      "brand": "Gleason LLC",
+      "origin": "Tanzania"
+    }
+  }
+}

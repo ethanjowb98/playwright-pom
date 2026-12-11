@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d4fk52y6 Rustic Cotton Tuna",
+    "category": "household",
+    "price": 13.51,
+    "stock": 32,
+    "details": {
+      "brand": "Shields and Sons",
+      "origin": "Aruba"
+    }
+  }
+}

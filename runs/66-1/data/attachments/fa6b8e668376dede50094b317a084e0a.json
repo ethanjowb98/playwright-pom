@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2gtrtj8k Modern Granite Chicken",
+    "category": "pantry",
+    "price": 42.25,
+    "stock": 2,
+    "details": {
+      "brand": "Hirthe LLC",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

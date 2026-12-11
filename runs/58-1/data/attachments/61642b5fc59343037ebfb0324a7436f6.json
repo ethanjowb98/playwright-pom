@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o2o3i4qq Luxurious Ceramic Table",
+    "category": "pantry",
+    "price": 19.08,
+    "stock": 14,
+    "details": {
+      "brand": "Stroman - Davis",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

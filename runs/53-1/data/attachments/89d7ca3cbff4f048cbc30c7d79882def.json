@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ty90gsys Incredible Rubber Bike",
+    "category": "meat-seafood",
+    "price": 32.94,
+    "stock": 23,
+    "details": {
+      "brand": "Walsh Group",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

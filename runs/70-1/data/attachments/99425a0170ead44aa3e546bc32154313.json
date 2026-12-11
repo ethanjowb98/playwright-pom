@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9zxy0yuw Licensed Ceramic Mouse",
+    "category": "snacks",
+    "price": 2.27,
+    "stock": 39,
+    "details": {
+      "brand": "Berge - Lynch",
+      "origin": "Palau"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nuh7ks27 Elegant Wooden Shirt",
+    "category": "beverages",
+    "price": 4.42,
+    "stock": 11,
+    "details": {
+      "brand": "Ritchie, Christiansen and Thiel",
+      "origin": "Sweden"
+    }
+  }
+}

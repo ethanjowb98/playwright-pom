@@ -1,0 +1,15 @@
+{
+  "id": "b84b4f45-8d79-47b3-856d-7b368045bc78",
+  "product_name": "QA-1-dfi8pnkm Tasty Granite Sausages",
+  "category": "frozen",
+  "price": 32.58,
+  "stock": 13,
+  "details": {
+    "brand": "Langworth LLC",
+    "origin": "Portugal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:49:52.665702+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xzzi55ww Modern Metal Salad",
+    "category": "other",
+    "price": 4.65,
+    "stock": 43,
+    "details": {
+      "brand": "Jacobs - Swift",
+      "origin": "Antarctica"
+    }
+  }
+}

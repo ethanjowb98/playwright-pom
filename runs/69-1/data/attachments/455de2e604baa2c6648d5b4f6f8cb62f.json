@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-z9eim2ff Oriental Plastic Chicken",
+    "category": "pantry",
+    "price": 44.79,
+    "stock": 10,
+    "details": {
+      "brand": "Metz, Rempel and Koss",
+      "origin": "Mozambique"
+    }
+  }
+}

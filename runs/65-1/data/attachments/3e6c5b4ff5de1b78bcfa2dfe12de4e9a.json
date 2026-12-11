@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-fya8wqi7 Recycled Ceramic Pants",
+    "category": "fresh-produce",
+    "price": 41.47,
+    "stock": 29,
+    "details": {
+      "brand": "Cormier LLC",
+      "origin": "Guinea-Bissau"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "625763aa-48da-464c-a9dc-5c5b1184c0ef",
+      "product_id": "c8a2bc64-6f40-49ab-8793-eaf2270a40d5",
+      "product_name": "QA-1-j3rsc7iu Sleek Aluminum Chips",
+      "price": 7.3,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-07T12:25:41.312781+00:00",
+      "updated_at": "2026-12-07T12:25:41.312781+00:00"
+    },
+    {
+      "id": "8fa21dff-c7b6-45c9-aec5-f0cc50bc9b7c",
+      "product_id": "e9534b21-e911-4d94-b8d7-0c0dbb5ec69d",
+      "product_name": "QA-1-j0jo4t5p Awesome Cotton Ball",
+      "price": 32.14,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-12-07T12:25:41.901359+00:00",
+      "updated_at": "2026-12-07T12:25:41.901359+00:00"
+    }
+  ]
+}

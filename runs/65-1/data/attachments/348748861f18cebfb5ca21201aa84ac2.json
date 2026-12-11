@@ -1,0 +1,15 @@
+{
+  "id": "4535d3fd-f144-4805-a755-41607b6922e0",
+  "product_name": "QA-1-wcjw4qvr Awesome Silk Salad",
+  "category": "dairy-eggs",
+  "price": 37.09,
+  "stock": 20,
+  "details": {
+    "brand": "Cassin, Watsica and Yost",
+    "origin": "Central African Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:12:00.078397+00:00"
+}

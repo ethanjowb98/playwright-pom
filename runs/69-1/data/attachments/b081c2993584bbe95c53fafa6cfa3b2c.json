@@ -1,0 +1,14 @@
+{
+  "id": "79de5ae7-c127-41c6-a486-0038d2ba9ea7",
+  "product_name": "QA-6-divjfs9n Fantastic Gold Pizza",
+  "category": "frozen",
+  "price": 25.8,
+  "stock": 17,
+  "details": {
+    "batch": "QA-6-k8u1i1wo batch"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:12.003727+00:00"
+}

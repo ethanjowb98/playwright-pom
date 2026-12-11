@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mp71k50v Refined Aluminum Table",
+    "category": "dairy-eggs",
+    "price": 44.73,
+    "stock": 18,
+    "details": {
+      "brand": "Lesch Group",
+      "origin": "Bahrain"
+    }
+  }
+}

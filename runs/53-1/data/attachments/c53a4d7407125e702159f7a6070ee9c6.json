@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qhw9ihqf sort Bravo",
+    "category": "snacks",
+    "price": 1.64,
+    "stock": 32,
+    "details": {
+      "brand": "Hane - Gorczany",
+      "origin": "Thailand"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-s7s1y3z5 Handmade Bronze Bike",
+    "category": "bakery",
+    "price": 10.64,
+    "stock": 21,
+    "details": {
+      "brand": "Runolfsdottir LLC",
+      "origin": "Myanmar"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "43b593b4-424e-4dc2-bf56-af5e88527580",
+  "product_name": "QA-8-3cvxsecp sort Bravo",
+  "category": "fresh-produce",
+  "price": 39.27,
+  "stock": 27,
+  "details": {
+    "brand": "Morissette - Lowe",
+    "origin": "Czechia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:54.034727+00:00"
+}

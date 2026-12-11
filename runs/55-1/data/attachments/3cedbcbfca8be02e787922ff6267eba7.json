@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-7couephy sort Charlie",
+    "category": "bakery",
+    "price": 7.96,
+    "stock": 12,
+    "details": {
+      "brand": "Wunsch - Purdy",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

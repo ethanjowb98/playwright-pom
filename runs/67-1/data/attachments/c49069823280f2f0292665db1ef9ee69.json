@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-92np84kr Tasty Plastic Chips",
+    "category": "frozen",
+    "price": 22.4,
+    "stock": 26,
+    "details": {
+      "brand": "Becker Inc",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

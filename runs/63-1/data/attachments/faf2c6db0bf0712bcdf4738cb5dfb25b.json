@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2poh27yo Gorgeous Plastic Gloves",
+    "category": "beverages",
+    "price": 47.05,
+    "stock": 20,
+    "details": {
+      "brand": "Mraz-Klocko, Fahey and Moore",
+      "origin": "Botswana"
+    }
+  }
+}

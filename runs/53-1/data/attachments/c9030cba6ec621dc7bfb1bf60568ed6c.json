@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fpyn3vms Frozen Ceramic Tuna",
+    "category": "fresh-produce",
+    "price": 31.49,
+    "stock": 10,
+    "details": {
+      "brand": "Padberg Inc",
+      "origin": "Burkina Faso"
+    }
+  }
+}

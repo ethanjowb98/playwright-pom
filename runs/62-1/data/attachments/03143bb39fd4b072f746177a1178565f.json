@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-r2xtuqft Fresh Gold Towels",
+    "category": "household",
+    "price": 41.75,
+    "stock": 46,
+    "details": {
+      "brand": "Haley, Labadie and Renner",
+      "origin": "Trinidad and Tobago"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

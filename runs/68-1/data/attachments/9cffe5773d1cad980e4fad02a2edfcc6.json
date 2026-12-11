@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "fresh-produce",
+    "price": 20.64,
+    "stock": 41,
+    "details": {
+      "brand": "Mayert, Haag and Luettgen",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

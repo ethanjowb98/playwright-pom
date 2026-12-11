@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lhz8qy5n Soft Silk Hat",
+    "category": "frozen",
+    "price": 7.65,
+    "stock": 47,
+    "details": {
+      "brand": "Collins, King and Little",
+      "origin": "Grenada"
+    }
+  }
+}

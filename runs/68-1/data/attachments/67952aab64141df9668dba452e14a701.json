@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-cbwdhs5a Fresh Silk Tuna",
+    "category": "household",
+    "price": 24.83,
+    "stock": 37,
+    "details": {
+      "brand": "Huel, Krajcik and Cummerata",
+      "origin": "Senegal"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

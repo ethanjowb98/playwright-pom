@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-yq0qzji6 Fantastic Steel Salad",
+    "category": "other",
+    "price": 49.91,
+    "stock": 22,
+    "details": {
+      "brand": "Walsh Inc",
+      "origin": "Niue"
+    }
+  }
+}

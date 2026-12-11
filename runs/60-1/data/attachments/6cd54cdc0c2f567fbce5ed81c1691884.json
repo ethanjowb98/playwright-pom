@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cpw8s02h Fresh Bronze Keyboard",
+    "category": "meat-seafood",
+    "price": 34.59,
+    "stock": 40,
+    "details": {
+      "brand": "Brakus Group",
+      "origin": "Mexico"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jhueiyx0 Generic Metal Car",
+    "category": "frozen",
+    "price": 23.62,
+    "stock": 2,
+    "details": {
+      "brand": "Shields Group",
+      "origin": "Luxembourg"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-w4xy1xn6 Sleek Gold Car",
+    "category": "fresh-produce",
+    "price": 43.35,
+    "stock": "x",
+    "details": {
+      "brand": "O'Conner, Volkman and Wilkinson",
+      "origin": "Tanzania"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-jdrh14ez Awesome Aluminum Keyboard",
+    "category": "dairy-eggs",
+    "price": 3.4,
+    "stock": 25,
+    "details": {
+      "brand": "Wolff - Metz",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fs818oq2 Intelligent Concrete Hat",
+    "category": "meat-seafood",
+    "price": 10.63,
+    "stock": 32,
+    "details": {
+      "brand": "Kuphal, Stark and MacGyver",
+      "origin": "Afghanistan"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "0b1d66ab-9fcc-4004-8b63-79e5d0413f3a",
+  "product_name": "QA-1-qqqo5qe8 Frozen Aluminum Fish",
+  "category": "snacks",
+  "price": 22.28,
+  "stock": 38,
+  "details": {
+    "brand": "Tromp - Volkman",
+    "origin": "Turkey"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:08:11.523667+00:00"
+}

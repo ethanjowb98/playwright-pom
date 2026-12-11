@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4cf3czdz Unbranded Bronze Soap",
+    "category": "household",
+    "price": 28.72,
+    "stock": 14,
+    "details": {
+      "brand": "Murray, Emard and Okuneva",
+      "origin": "Ecuador"
+    }
+  }
+}

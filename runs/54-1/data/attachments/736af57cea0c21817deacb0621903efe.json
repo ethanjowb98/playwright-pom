@@ -1,0 +1,15 @@
+{
+  "id": "ea1ed2cb-c0ad-4ae8-bd95-1392b8c15d57",
+  "product_name": "QA-3-19gmwtbi Modern Ceramic Table",
+  "category": "dairy-eggs",
+  "price": 36.7,
+  "stock": 36,
+  "details": {
+    "brand": "Ratke - Bergstrom",
+    "origin": "Sudan"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:50.340129+00:00"
+}

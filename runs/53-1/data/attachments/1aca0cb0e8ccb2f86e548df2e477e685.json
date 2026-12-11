@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i1jkglfb Recycled Concrete Salad",
+    "category": "bakery",
+    "price": 30.85,
+    "stock": 44,
+    "details": {
+      "brand": "Hermiston LLC",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

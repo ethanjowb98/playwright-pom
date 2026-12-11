@@ -1,0 +1,15 @@
+{
+  "id": "384501a1-96e1-4424-8b1d-9a8b2dae1a38",
+  "product_name": "QA-1-9tdt2e3s Rustic Cotton Chips",
+  "category": "dairy-eggs",
+  "price": 34.5,
+  "stock": 2,
+  "details": {
+    "brand": "Willms, Osinski and Weimann",
+    "origin": "Norfolk Island"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:14:47.837435+00:00"
+}

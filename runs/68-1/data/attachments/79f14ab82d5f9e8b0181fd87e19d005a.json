@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9sslmkwk Generic Granite Soap",
+    "category": "snacks",
+    "price": 13.65,
+    "stock": 26,
+    "details": {
+      "brand": "Deckow, Rippin-Leffler and Kulas",
+      "origin": "Kenya"
+    }
+  }
+}

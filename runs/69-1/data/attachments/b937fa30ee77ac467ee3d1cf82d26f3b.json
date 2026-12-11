@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ti7q3786 Handcrafted Ceramic Salad",
+    "category": "household",
+    "price": 13.87,
+    "stock": 31,
+    "details": {
+      "brand": "Kerluke - Sipes",
+      "origin": "Serbia"
+    }
+  }
+}

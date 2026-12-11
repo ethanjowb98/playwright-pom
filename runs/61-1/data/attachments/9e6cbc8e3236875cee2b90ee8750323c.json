@@ -1,0 +1,15 @@
+{
+  "id": "1cd3081e-0f8f-480c-86f2-cc7aca86b695",
+  "product_name": "QA-1-gw5zgnte Oriental Concrete Chips",
+  "category": "fresh-produce",
+  "price": 16.67,
+  "stock": 15,
+  "details": {
+    "brand": "Cassin, Considine-Bahringer and Stroman",
+    "origin": "Ireland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:28.938994+00:00"
+}

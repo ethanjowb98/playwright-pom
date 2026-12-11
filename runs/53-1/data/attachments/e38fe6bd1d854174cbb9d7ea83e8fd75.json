@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-eow53zsx Small Silk Soap",
+    "category": "household",
+    "price": 35.71,
+    "stock": 12,
+    "details": {
+      "brand": "Swaniawski, Jaskolski and Kunze",
+      "origin": "Marshall Islands"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4c057175-0c36-4768-8515-dacb78660cb5",
+  "product_name": "QA-2-xn2vzmhh Electronic Plastic Chicken",
+  "category": "meat-seafood",
+  "price": 26.7,
+  "stock": 15,
+  "details": {
+    "brand": "Koss - Treutel",
+    "origin": "Togo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:26.128773+00:00"
+}

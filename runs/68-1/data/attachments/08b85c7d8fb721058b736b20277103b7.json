@@ -1,0 +1,15 @@
+{
+  "id": "efd8b779-1348-4272-8e9e-38820665d38b",
+  "product_name": "QA-1-8ujk2bfb Luxurious Granite Salad",
+  "category": "fresh-produce",
+  "price": 18.38,
+  "stock": 15,
+  "details": {
+    "brand": "Stoltenberg, Beier and Greenfelder",
+    "origin": "Haiti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:45:41.779168+00:00"
+}

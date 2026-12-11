@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1rezkb5i Intelligent Bamboo Shoes",
+    "category": "frozen",
+    "price": 38.76,
+    "stock": 27,
+    "details": {
+      "brand": "Strosin - Hegmann-Volkman",
+      "origin": "North Macedonia"
+    }
+  }
+}

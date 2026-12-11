@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1axika50 Frozen Aluminum Hat",
+    "category": "fresh-produce",
+    "price": 16.52,
+    "stock": 36,
+    "details": {
+      "brand": "Koelpin, Lesch and Feest",
+      "origin": "Congo"
+    }
+  }
+}

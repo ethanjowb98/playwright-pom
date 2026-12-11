@@ -1,0 +1,15 @@
+{
+  "id": "ebd8951d-3be6-4a21-96bc-a6b10777c66c",
+  "product_name": "QA-2-shth5hlc Rustic Rubber Shoes",
+  "category": "snacks",
+  "price": 37.64,
+  "stock": 33,
+  "details": {
+    "brand": "Konopelski Inc",
+    "origin": "Mongolia"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:50.949765+00:00"
+}

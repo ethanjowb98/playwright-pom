@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-nkrac6w5 Elegant Ceramic Tuna",
+    "category": "household",
+    "price": 10.07,
+    "stock": 19,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

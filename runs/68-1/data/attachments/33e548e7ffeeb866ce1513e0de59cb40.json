@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-1ucq6eyg Handcrafted Gold Bacon",
+    "category": "bakery",
+    "price": 48.43,
+    "stock": 36,
+    "details": {
+      "brand": "Marks, Nader and Hessel",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

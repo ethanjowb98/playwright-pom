@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "2f2d9e7e-c1d9-4a18-9c1c-75bc69521bcd",
+      "product_id": "be7ef7a6-e18f-4429-a321-aa9dcb721cb7",
+      "product_name": "QA-1-2uhup01l Licensed Gold Tuna",
+      "price": 33.3,
+      "category": "pantry",
+      "quantity": 3,
+      "created_at": "2026-11-25T11:54:52.061946+00:00",
+      "updated_at": "2026-11-25T11:54:52.82+00:00"
+    }
+  ]
+}

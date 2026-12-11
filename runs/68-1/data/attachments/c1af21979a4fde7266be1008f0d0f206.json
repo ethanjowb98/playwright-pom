@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-doz665zw Intelligent Silk Ball",
+    "category": "pantry",
+    "price": 27.87,
+    "stock": 12,
+    "details": {
+      "brand": "Ryan Inc",
+      "origin": "Norway"
+    },
+    "temperature_zone": "Dry"
+  }
+}

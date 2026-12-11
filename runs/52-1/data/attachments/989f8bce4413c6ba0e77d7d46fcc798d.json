@@ -1,0 +1,15 @@
+{
+  "id": "ae3849ab-da17-434f-b192-2594e6b2493f",
+  "product_name": "QA-1-tapf1yga Handmade Bamboo Towels",
+  "category": "beverages",
+  "price": 19.95,
+  "stock": 33,
+  "details": {
+    "brand": "Kemmer LLC",
+    "origin": "Seychelles"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:35:01.048518+00:00"
+}

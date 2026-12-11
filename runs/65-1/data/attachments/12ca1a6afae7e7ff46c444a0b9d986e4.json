@@ -1,0 +1,15 @@
+{
+  "id": "97b7002b-3279-4714-b5d5-2e8839a66ef1",
+  "product_name": "QA-1-02h2yfry Soft Granite Salad",
+  "category": "beverages",
+  "price": 38.59,
+  "stock": 24,
+  "details": {
+    "brand": "Altenwerth Inc",
+    "origin": "Congo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:11:38.991454+00:00"
+}

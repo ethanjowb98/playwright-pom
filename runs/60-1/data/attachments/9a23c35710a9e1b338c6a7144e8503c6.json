@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-mprlmjvk Recycled Gold Table",
+    "category": "beverages",
+    "price": "abc",
+    "stock": 50,
+    "details": {
+      "brand": "Kozey - Hansen",
+      "origin": "Bolivia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6m8xd1kn Practical Steel Bike",
+    "category": "fresh-produce",
+    "price": 40.95,
+    "stock": 31,
+    "details": {
+      "brand": "Will and Sons",
+      "origin": "Somalia"
+    }
+  }
+}

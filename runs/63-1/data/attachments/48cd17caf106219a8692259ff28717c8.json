@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sgzkx3of Awesome Bamboo Gloves",
+    "category": "bakery",
+    "price": 32.9,
+    "stock": 13,
+    "details": {
+      "brand": "King - Lindgren",
+      "origin": "Philippines"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7lb2031o Oriental Bamboo Car",
+    "category": "meat-seafood",
+    "price": 40.11,
+    "stock": 11,
+    "details": {
+      "brand": "Erdman, Bogan and Wunsch",
+      "origin": "Cyprus"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

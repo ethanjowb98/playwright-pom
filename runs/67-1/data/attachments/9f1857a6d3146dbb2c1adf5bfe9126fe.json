@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x1mawepc Electronic Granite Fish",
+    "category": "frozen",
+    "price": 11.66,
+    "stock": 23,
+    "details": {
+      "brand": "Shanahan, Kutch and Douglas",
+      "origin": "Kazakhstan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d376l54c sort Charlie",
+    "category": "frozen",
+    "price": 40.8,
+    "stock": 25,
+    "details": {
+      "brand": "Conn, Moore and Bradtke",
+      "origin": "Angola"
+    }
+  }
+}

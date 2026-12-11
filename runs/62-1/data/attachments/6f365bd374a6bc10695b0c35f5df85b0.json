@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-1gxjt5yk Intelligent Bamboo Chips",
+    "category": "household",
+    "price": 45.18,
+    "stock": 19,
+    "details": {
+      "brand": "Strosin, Ledner and Mills",
+      "origin": "Colombia"
+    },
+    "temperature_zone": "Dry"
+  }
+}

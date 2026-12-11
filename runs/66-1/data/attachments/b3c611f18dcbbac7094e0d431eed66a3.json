@@ -1,0 +1,15 @@
+{
+  "id": "3eebca87-6804-4458-8a06-5636de950977",
+  "product_name": "QA-1-6nv10zoa Unbranded Rubber Car",
+  "category": "fresh-produce",
+  "price": 9.69,
+  "stock": 48,
+  "details": {
+    "brand": "Hegmann, Stracke and Wisozk",
+    "origin": "Tanzania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:23:26.250524+00:00"
+}

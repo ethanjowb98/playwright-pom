@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "e45fa774-ccdf-4c40-92c0-f625ffe62aea",
+      "product_id": "bbd3c227-08c0-4208-b622-78b9a8b30e86",
+      "product_name": "QA-1-dr30x59i Fantastic Plastic Chair",
+      "price": 9.65,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-11-26T11:46:42.01288+00:00",
+      "updated_at": "2026-11-26T11:46:42.01288+00:00"
+    }
+  ]
+}

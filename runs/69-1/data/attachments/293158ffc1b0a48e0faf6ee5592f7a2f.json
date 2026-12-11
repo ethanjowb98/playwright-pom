@@ -1,0 +1,15 @@
+{
+  "id": "a08a9d6f-f3e3-4da6-a6c2-68bee94ff5fe",
+  "product_name": "QA-8-r91nrdi6 sort Alpha",
+  "category": "frozen",
+  "price": 18.09,
+  "stock": 10,
+  "details": {
+    "brand": "Heathcote Group",
+    "origin": "Romania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:14.372855+00:00"
+}

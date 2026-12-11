@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-10e8zxss Handcrafted Concrete Salad",
+    "category": "snacks",
+    "price": 3.36,
+    "stock": 29,
+    "details": {
+      "brand": "Stoltenberg - Treutel",
+      "origin": "Georgia"
+    }
+  }
+}

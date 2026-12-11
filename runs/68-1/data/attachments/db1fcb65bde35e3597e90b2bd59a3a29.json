@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v3l7s52y Awesome Metal Bacon",
+    "category": "dairy-eggs",
+    "price": 20.41,
+    "stock": 21,
+    "details": {
+      "brand": "Abbott, Dickens and Gleichner",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ugvn57hl Fresh Gold Soap",
+    "category": "pantry",
+    "price": 17.62,
+    "stock": 28,
+    "details": {
+      "brand": "Bartoletti, Price and Corwin",
+      "origin": "Turkmenistan"
+    }
+  }
+}

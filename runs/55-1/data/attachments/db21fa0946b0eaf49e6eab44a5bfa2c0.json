@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-os08rh6w Licensed Rubber Keyboard",
+    "category": "other",
+    "price": 1.31,
+    "stock": 24,
+    "details": {
+      "brand": "Runolfsdottir - Bernier",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

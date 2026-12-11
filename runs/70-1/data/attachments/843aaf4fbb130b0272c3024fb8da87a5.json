@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0pco1w0y Luxurious Steel Bacon",
+    "category": "fresh-produce",
+    "price": 17.67,
+    "stock": 35,
+    "details": {
+      "brand": "Ziemann - Borer",
+      "origin": "Thailand"
+    }
+  }
+}

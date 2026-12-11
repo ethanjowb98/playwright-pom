@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-j052cfft Soft Bronze Gloves",
+    "category": "fresh-produce",
+    "price": 9.5,
+    "stock": 24,
+    "details": {
+      "brand": "Volkman and Sons",
+      "origin": "Oman"
+    }
+  }
+}

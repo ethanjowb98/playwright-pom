@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "other",
+    "price": 38.83,
+    "stock": 11,
+    "details": {
+      "brand": "White Group",
+      "origin": "Réunion"
+    }
+  }
+}

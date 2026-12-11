@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-9iqvhhka Rustic Steel Cheese",
+    "category": "snacks",
+    "price": 43.04,
+    "stock": 39,
+    "details": {
+      "brand": "Veum, Sipes and Bogisich",
+      "origin": "Ecuador"
+    }
+  }
+}

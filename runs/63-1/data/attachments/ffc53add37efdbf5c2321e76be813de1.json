@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fe2peep7 Fantastic Wooden Shoes",
+    "category": "dairy-eggs",
+    "price": 6,
+    "stock": 33,
+    "details": {
+      "brand": "Dach, Krajcik and Macejkovic",
+      "origin": "Bolivia"
+    }
+  }
+}

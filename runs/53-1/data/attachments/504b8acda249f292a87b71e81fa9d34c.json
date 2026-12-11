@@ -1,0 +1,15 @@
+{
+  "id": "05af3a13-74b6-4fcb-852a-d982dd1b6f75",
+  "product_name": "QA-7-fepdk0ao sort Bravo",
+  "category": "pantry",
+  "price": 37.97,
+  "stock": 48,
+  "details": {
+    "brand": "Stroman Group",
+    "origin": "Holy See (Vatican City State)"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:10.505924+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3abmfbqq Licensed Marble Sausages",
+    "category": "beverages",
+    "price": 33.88,
+    "stock": 17,
+    "details": {
+      "brand": "Rowe - Rippin",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ky6bfv6v Small Plastic Pants",
+    "category": "bakery",
+    "price": 37.47,
+    "stock": 44,
+    "details": {
+      "brand": "Hackett - Gerlach",
+      "origin": "North Macedonia"
+    }
+  }
+}

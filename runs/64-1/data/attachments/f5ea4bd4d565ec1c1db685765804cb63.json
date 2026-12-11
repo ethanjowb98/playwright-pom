@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bk5zcr97 Intelligent Silk Gloves",
+    "category": "fresh-produce",
+    "price": 17.03,
+    "stock": 46,
+    "details": {
+      "brand": "Langworth, Tromp and Armstrong",
+      "origin": "Greece"
+    }
+  }
+}

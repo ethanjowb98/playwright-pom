@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "287117f3-8712-4c9b-9431-7a80ded1568b",
+    "order_number": "O19759",
+    "status": "pending",
+    "total_amount": 35.2,
+    "created_at": "2026-12-01T20:09:56.180988+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-mhls9lzg Fresh Gold Sausages",
+        "category": "household",
+        "quantity": 1,
+        "price": 35.2,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3c9e880a-b1d0-463c-9dd8-606d7ac58b34",
+  "product_name": "QA-1-p2g1xyb5 Intelligent Metal Salad",
+  "category": "pantry",
+  "price": 9.7,
+  "stock": 27,
+  "details": {
+    "brand": "Reynolds and Sons",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:55.070639+00:00"
+}

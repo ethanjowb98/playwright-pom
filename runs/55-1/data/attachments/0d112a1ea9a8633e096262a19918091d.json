@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jmst594y Tasty Wooden Chips",
+    "category": "beverages",
+    "price": 19.64,
+    "stock": 38,
+    "details": {
+      "brand": "Abbott, Lebsack and Larson",
+      "origin": "Malawi"
+    }
+  }
+}

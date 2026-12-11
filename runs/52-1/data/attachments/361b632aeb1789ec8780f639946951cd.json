@@ -1,0 +1,15 @@
+{
+  "id": "3c9f0d80-c286-476b-acc9-92133f41369b",
+  "product_name": "QA-7-gauxk3k2 sort Alpha",
+  "category": "dairy-eggs",
+  "price": 1.42,
+  "stock": 44,
+  "details": {
+    "brand": "Stracke Group",
+    "origin": "Chad"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:04.184317+00:00"
+}

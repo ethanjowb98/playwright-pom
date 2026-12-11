@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7r0zsgqg Ergonomic Granite Keyboard",
+    "category": "snacks",
+    "price": 37.06,
+    "stock": "x",
+    "details": {
+      "brand": "Robel - Huels",
+      "origin": "Martinique"
+    }
+  }
+}

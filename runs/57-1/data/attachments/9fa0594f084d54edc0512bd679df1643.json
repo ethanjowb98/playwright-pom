@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zw5yrogz Oriental Ceramic Fish",
+    "category": "fresh-produce",
+    "price": 33.5,
+    "stock": 15,
+    "details": {
+      "brand": "Schmidt and Sons",
+      "origin": "Antarctica"
+    }
+  }
+}

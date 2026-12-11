@@ -1,0 +1,15 @@
+{
+  "id": "cd1c166d-80e3-45b8-b769-d2bbee6ecad9",
+  "product_name": "QA-1-dhg9s1dm Frozen Granite Bacon",
+  "category": "pantry",
+  "price": 46.91,
+  "stock": 45,
+  "details": {
+    "brand": "Hermiston and Sons",
+    "origin": "Madagascar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:43:49.029767+00:00"
+}

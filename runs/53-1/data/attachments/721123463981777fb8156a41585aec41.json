@@ -1,0 +1,15 @@
+{
+  "id": "c808254e-0d23-4da3-8c92-ae372dac4e6d",
+  "product_name": "QA-1-hfb5r0s5 Unbranded Marble Tuna",
+  "category": "fresh-produce",
+  "price": 43.63,
+  "stock": 22,
+  "details": {
+    "brand": "Hartmann - Oberbrunner",
+    "origin": "Curaçao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:31:41.455197+00:00"
+}

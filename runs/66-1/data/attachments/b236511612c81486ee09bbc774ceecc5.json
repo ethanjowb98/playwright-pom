@@ -1,0 +1,15 @@
+{
+  "id": "c7668ea7-a437-4f75-a8cb-ea4fc3b9886e",
+  "product_name": "QA-1-2jowesde Incredible Ceramic Computer",
+  "category": "bakery",
+  "price": 30.78,
+  "stock": 23,
+  "details": {
+    "brand": "Bartell, Windler and Strosin",
+    "origin": "Armenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:25:35.519287+00:00"
+}

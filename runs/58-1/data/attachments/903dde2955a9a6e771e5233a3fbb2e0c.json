@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-zoyuaiux Small Aluminum Sausages",
+    "category": "snacks",
+    "price": 10.9,
+    "stock": 24,
+    "details": {
+      "brand": "Stamm, Ullrich and Ratke",
+      "origin": "Togo"
+    }
+  }
+}

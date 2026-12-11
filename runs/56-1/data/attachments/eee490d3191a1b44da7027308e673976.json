@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-i38wcnj9 Soft Gold Pizza",
+    "category": "household",
+    "price": 15.7,
+    "stock": 42,
+    "details": {
+      "brand": "Stracke, Considine and Boehm",
+      "origin": "Philippines"
+    }
+  }
+}

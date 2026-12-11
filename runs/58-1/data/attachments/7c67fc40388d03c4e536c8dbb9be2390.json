@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fkqwftlj Fantastic Bronze Sausages",
+    "category": "frozen",
+    "price": 30.23,
+    "stock": 2,
+    "details": {
+      "brand": "Effertz, Lubowitz and Huels",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

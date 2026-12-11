@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p64efjwb Handmade Gold Table",
+    "category": "frozen",
+    "price": 37.3,
+    "stock": 40,
+    "details": {
+      "brand": "Hegmann - Littel",
+      "origin": "Rwanda"
+    }
+  }
+}

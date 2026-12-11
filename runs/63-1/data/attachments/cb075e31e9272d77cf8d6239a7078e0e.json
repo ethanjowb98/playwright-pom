@@ -1,0 +1,15 @@
+{
+  "id": "2e33216d-7003-420d-afba-c65f6069ca44",
+  "product_name": "QA-1-2u4h7keb Generic Metal Salad",
+  "category": "bakery",
+  "price": 27.2,
+  "stock": 38,
+  "details": {
+    "brand": "Strosin - Hoeger",
+    "origin": "Cuba"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:46:08.233829+00:00"
+}

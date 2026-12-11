@@ -1,0 +1,27 @@
+{
+  "id": "339c7cd9-5e9d-43a4-adbf-9edc7de3475e",
+  "order_number": "O92203",
+  "status": "pending",
+  "total_amount": 86.81,
+  "notes": null,
+  "created_at": "2026-12-08T13:52:16.561505+00:00",
+  "updated_at": "2026-12-08T13:52:16.561505+00:00",
+  "items": [
+    {
+      "product_id": "9be5b609-8bd1-469b-9299-bbbbbde636e1",
+      "product_name": "QA-1-p8d604nn Electronic Silk Hat",
+      "category": "meat-seafood",
+      "quantity": 1,
+      "price": 16.97,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "5fd41024-019b-4302-b119-884a6df6bb12",
+      "product_name": "QA-1-p9hy7trh Recycled Metal Soap",
+      "category": "beverages",
+      "quantity": 3,
+      "price": 23.28,
+      "temperature_zone": null
+    }
+  ]
+}

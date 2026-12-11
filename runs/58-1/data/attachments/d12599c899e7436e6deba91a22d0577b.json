@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o6zah4fw Recycled Aluminum Chips",
+    "category": "meat-seafood",
+    "price": 45.92,
+    "stock": 36,
+    "details": {
+      "brand": "Weimann - Hane",
+      "origin": "Mexico"
+    }
+  }
+}

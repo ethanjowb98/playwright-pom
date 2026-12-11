@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9mh76jf3 Recycled Marble Mouse",
+    "category": "meat-seafood",
+    "price": 40.99,
+    "stock": 47,
+    "details": {
+      "brand": "Larson LLC",
+      "origin": "Portugal"
+    },
+    "weighted": false
+  }
+}

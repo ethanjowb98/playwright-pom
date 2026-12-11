@@ -1,0 +1,15 @@
+{
+  "id": "5a2f7bc8-64e7-41cc-9d8c-9ae4980a1067",
+  "product_name": "QA-1-u9nmb9ah Soft Granite Shirt",
+  "category": "dairy-eggs",
+  "price": 3.36,
+  "stock": 11,
+  "details": {
+    "brand": "Gibson, Beier and Renner",
+    "origin": "Bosnia and Herzegovina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:32:01.823672+00:00"
+}

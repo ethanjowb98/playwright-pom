@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gwfgn52k Intelligent Aluminum Shoes",
+    "category": "pantry",
+    "price": 25.26,
+    "stock": 2,
+    "details": {
+      "brand": "Haag LLC",
+      "origin": "Chad"
+    }
+  }
+}

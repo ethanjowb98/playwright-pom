@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-pt5a4h36 sort Charlie",
+    "category": "dairy-eggs",
+    "price": 23.06,
+    "stock": 30,
+    "details": {
+      "brand": "Stanton - Prohaska",
+      "origin": "Norfolk Island"
+    }
+  }
+}

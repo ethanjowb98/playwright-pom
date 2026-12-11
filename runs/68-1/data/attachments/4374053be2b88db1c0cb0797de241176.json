@@ -1,0 +1,15 @@
+{
+  "id": "1507906a-ce7d-4f55-939d-626733732c61",
+  "product_name": "QA-4-sym2v504 Frozen Gold Fish",
+  "category": "snacks",
+  "price": 15.26,
+  "stock": 13,
+  "details": {
+    "brand": "Sanford - Cassin",
+    "origin": "Lao People's Democratic Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:26.706865+00:00"
+}

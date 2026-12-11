@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wr8efpd5 Licensed Silk Keyboard",
+    "category": "fresh-produce",
+    "price": 28.06,
+    "stock": 26,
+    "details": {
+      "brand": "Marks Inc",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-or51bvbl Refined Wooden Hat",
+    "category": "meat-seafood",
+    "price": 47.09,
+    "stock": 15,
+    "details": {
+      "brand": "McGlynn Inc",
+      "origin": "Cape Verde"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

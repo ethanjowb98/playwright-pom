@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ldvvhl1t Luxurious Bronze Tuna",
+    "category": "fresh-produce",
+    "price": 19.74,
+    "stock": 33,
+    "details": {
+      "brand": "Beer Group",
+      "origin": "Sudan"
+    }
+  }
+}

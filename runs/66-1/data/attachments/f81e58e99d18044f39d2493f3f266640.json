@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zwpk6453 Unbranded Granite Gloves",
+    "category": "snacks",
+    "price": 26.38,
+    "stock": 41,
+    "details": {
+      "brand": "Dibbert Group",
+      "origin": "Eswatini"
+    }
+  }
+}

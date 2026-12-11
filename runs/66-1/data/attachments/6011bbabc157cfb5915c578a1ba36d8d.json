@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bgshro6b Gorgeous Ceramic Gloves",
+    "category": "frozen",
+    "price": 42.49,
+    "stock": 41,
+    "details": {
+      "brand": "Auer Group",
+      "origin": "Greenland"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

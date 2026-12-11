@@ -1,0 +1,15 @@
+{
+  "id": "5e362a22-1170-452a-89e4-0926d5d7988c",
+  "product_name": "QA-2-otatsv8b Intelligent Granite Bike",
+  "category": "household",
+  "price": 26.05,
+  "stock": 31,
+  "details": {
+    "brand": "Abbott, Grady and Wiza",
+    "origin": "Suriname"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:28.177243+00:00"
+}

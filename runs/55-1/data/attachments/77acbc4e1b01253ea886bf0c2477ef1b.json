@@ -1,0 +1,19 @@
+{
+  "id": "364095d5-a6e1-4310-a2d7-2a7709b0bffc",
+  "order_number": "O32946",
+  "status": "delivered",
+  "total_amount": 50.07,
+  "notes": null,
+  "created_at": "2026-11-25T11:57:43.509403+00:00",
+  "updated_at": "2026-11-25T11:57:43.509403+00:00",
+  "items": [
+    {
+      "product_id": "4c615863-87cf-4197-9ebc-87ceeb545872",
+      "product_name": "QA-1-3gn7rsbd Fantastic Concrete Computer",
+      "category": "frozen",
+      "quantity": 3,
+      "price": 16.69,
+      "temperature_zone": null
+    }
+  ]
+}

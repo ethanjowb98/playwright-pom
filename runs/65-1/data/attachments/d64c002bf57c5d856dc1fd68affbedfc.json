@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ot2wocol Fresh Gold Sausages",
+    "category": "bakery",
+    "price": 44.64,
+    "stock": 12,
+    "details": {
+      "brand": "MacGyver, Leuschke and Kirlin-Stiedemann",
+      "origin": "Sint Maarten"
+    }
+  }
+}

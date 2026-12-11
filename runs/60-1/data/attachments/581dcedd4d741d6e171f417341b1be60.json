@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7y8vf8v7 Practical Aluminum Pants",
+    "category": "household",
+    "price": 10.47,
+    "stock": 27,
+    "details": {
+      "brand": "Boyle - Wiegand",
+      "origin": "Estonia"
+    }
+  }
+}

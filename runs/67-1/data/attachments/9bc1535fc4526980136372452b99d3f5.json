@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6np7uq4u Bespoke Metal Soap",
+    "category": "household",
+    "price": 40.4,
+    "stock": 13,
+    "details": {
+      "brand": "Herman - Bashirian",
+      "origin": "Angola"
+    }
+  }
+}

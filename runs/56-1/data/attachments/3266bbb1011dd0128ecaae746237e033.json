@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "other",
+    "price": 1.58,
+    "stock": 27,
+    "details": {
+      "brand": "Conroy, Collier and McGlynn",
+      "origin": "Slovakia"
+    }
+  }
+}

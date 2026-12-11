@@ -1,0 +1,15 @@
+{
+  "id": "9362b780-8c86-4656-86e7-216e095dc97f",
+  "product_name": "QA-4-rgkig1oy Bespoke Gold Shirt",
+  "category": "meat-seafood",
+  "price": 36.15,
+  "stock": 25,
+  "details": {
+    "brand": "Herman Group",
+    "origin": "Burkina Faso"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:38:22.75629+00:00"
+}

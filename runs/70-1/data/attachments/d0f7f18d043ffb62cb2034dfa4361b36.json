@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cvao4qj8 Oriental Ceramic Cheese",
+    "category": "other",
+    "price": 5.76,
+    "stock": 29,
+    "details": {
+      "brand": "Wolf - Kirlin",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

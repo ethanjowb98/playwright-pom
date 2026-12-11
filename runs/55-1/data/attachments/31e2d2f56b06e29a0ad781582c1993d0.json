@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4tncewls Luxurious Concrete Pants",
+    "category": "meat-seafood",
+    "price": 6.99,
+    "stock": 14,
+    "details": {
+      "brand": "Moen-Terry, Roob and Dare",
+      "origin": "Uzbekistan"
+    }
+  }
+}

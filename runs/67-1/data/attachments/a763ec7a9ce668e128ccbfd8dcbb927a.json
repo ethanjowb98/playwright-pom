@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-esv6kxwr sort Bravo",
+    "category": "fresh-produce",
+    "price": 11.04,
+    "stock": 45,
+    "details": {
+      "brand": "Mayer - Stark",
+      "origin": "Nepal"
+    }
+  }
+}

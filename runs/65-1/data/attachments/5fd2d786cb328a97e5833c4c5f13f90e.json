@@ -1,0 +1,15 @@
+{
+  "id": "6fac791b-af14-45dc-b45a-3d894ac1335c",
+  "product_name": "QA-1-876df56f Generic Aluminum Hat",
+  "category": "snacks",
+  "price": 5.93,
+  "stock": 37,
+  "details": {
+    "brand": "Funk, Johns and Bogan",
+    "origin": "Martinique"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:49.26671+00:00"
+}

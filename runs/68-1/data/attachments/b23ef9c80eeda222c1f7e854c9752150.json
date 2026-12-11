@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dhap7qsr Frozen Silk Hat",
+    "category": "bakery",
+    "price": 19.85,
+    "stock": 35,
+    "details": {
+      "brand": "Schowalter, Kihn-Abshire and Douglas",
+      "origin": "Western Sahara"
+    }
+  }
+}

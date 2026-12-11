@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7v77wm4t Gorgeous Steel Gloves",
+    "category": "fresh-produce",
+    "price": 1.71,
+    "stock": 2,
+    "details": {
+      "brand": "Considine LLC",
+      "origin": "Tonga"
+    }
+  }
+}

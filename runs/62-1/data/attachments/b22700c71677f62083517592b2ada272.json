@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h9h4bb2l Ergonomic Rubber Ball",
+    "category": "frozen",
+    "price": 15.23,
+    "stock": 35,
+    "details": {
+      "brand": "Bartoletti - Klein",
+      "origin": "Central African Republic"
+    }
+  }
+}

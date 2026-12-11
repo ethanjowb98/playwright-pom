@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-o8vmr6fi sort Alpha",
+    "category": "pantry",
+    "price": 23.73,
+    "stock": 28,
+    "details": {
+      "brand": "Stark, Goyette and Dickens-Krajcik",
+      "origin": "Mexico"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-eqn2uqe2 Tasty Metal Bike",
+    "category": "bakery",
+    "price": 4.08,
+    "stock": 50,
+    "details": {
+      "brand": "Price LLC",
+      "origin": "Gibraltar"
+    }
+  }
+}

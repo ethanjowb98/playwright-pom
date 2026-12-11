@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jr77kut5 Soft Marble Bike",
+    "category": "beverages",
+    "price": 3.05,
+    "stock": 41,
+    "details": {
+      "brand": "Gleichner LLC",
+      "origin": "Nigeria"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l6xrg0u6 Rustic Concrete Sausages",
+    "category": "dairy-eggs",
+    "price": 49.52,
+    "stock": 35,
+    "details": {
+      "brand": "Langosh, Kshlerin and Prohaska",
+      "origin": "Malta"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p98sqw9l Luxurious Concrete Chips",
+    "category": "meat-seafood",
+    "price": 32.39,
+    "stock": 31,
+    "details": {
+      "brand": "Schneider - Kemmer",
+      "origin": "Chile"
+    }
+  }
+}

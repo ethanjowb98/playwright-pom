@@ -1,0 +1,15 @@
+{
+  "id": "ee124740-8849-4cb0-9953-dbd0ffdd1fa2",
+  "product_name": "QA-2-5bv2eint Fresh Bronze Cheese",
+  "category": "pantry",
+  "price": 25.43,
+  "stock": 18,
+  "details": {
+    "brand": "Crona - Beier",
+    "origin": "Eritrea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:11.808899+00:00"
+}

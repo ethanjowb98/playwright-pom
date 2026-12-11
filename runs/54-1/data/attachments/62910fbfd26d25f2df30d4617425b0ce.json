@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rmn89qeo Handmade Steel Computer",
+    "category": "frozen",
+    "price": 1.12,
+    "stock": 2,
+    "details": {
+      "brand": "Parisian - Blick",
+      "origin": "Suriname"
+    }
+  }
+}

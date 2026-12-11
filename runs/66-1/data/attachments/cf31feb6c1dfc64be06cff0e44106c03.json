@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gu12lepk Generic Wooden Chair",
+    "category": "pantry",
+    "price": 1.43,
+    "stock": 45,
+    "details": {
+      "brand": "Luettgen and Sons",
+      "origin": "Mongolia"
+    }
+  }
+}

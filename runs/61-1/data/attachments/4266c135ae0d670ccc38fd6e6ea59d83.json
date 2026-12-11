@@ -1,0 +1,15 @@
+{
+  "id": "5f41fa57-53b9-4484-9555-e0cfce13089b",
+  "product_name": "QA-6-t2032yy4 Awesome Bamboo Gloves",
+  "category": "bakery",
+  "price": 35.56,
+  "stock": 14,
+  "details": {
+    "brand": "Dooley, West and Keebler",
+    "origin": "Guinea-Bissau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:21.052372+00:00"
+}

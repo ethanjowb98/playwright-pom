@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v4gft2ko Elegant Cotton Pants",
+    "category": "fresh-produce",
+    "price": 18.92,
+    "stock": 19,
+    "details": {
+      "brand": "Bins - Vandervort",
+      "origin": "Montserrat"
+    }
+  }
+}

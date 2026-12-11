@@ -1,0 +1,15 @@
+{
+  "id": "8fe4deb1-90f9-4db1-95a5-aa59576ce177",
+  "product_name": "QA-1-fotf29dh Intelligent Aluminum Computer",
+  "category": "fresh-produce",
+  "price": 5.13,
+  "stock": 11,
+  "details": {
+    "brand": "Goldner, Schroeder and Bergstrom",
+    "origin": "Mauritania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:25:14.35042+00:00"
+}

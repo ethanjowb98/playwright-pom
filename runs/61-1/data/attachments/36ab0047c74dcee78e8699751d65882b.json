@@ -1,0 +1,19 @@
+{
+  "id": "6c378848-8f47-4a9c-9edf-2524ef5a2dc2",
+  "order_number": "O90181",
+  "status": "cancelled",
+  "total_amount": 47.25,
+  "notes": null,
+  "created_at": "2026-12-01T20:12:43.823397+00:00",
+  "updated_at": "2026-12-01T20:12:43.823397+00:00",
+  "items": [
+    {
+      "product_id": "68170d77-113b-44b8-9869-8d34f84bbe23",
+      "product_name": "QA-2-84igvwho Ergonomic Cotton Keyboard",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 47.25,
+      "temperature_zone": null
+    }
+  ]
+}

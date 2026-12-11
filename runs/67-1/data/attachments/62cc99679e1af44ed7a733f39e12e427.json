@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "ec407c0a-7cd7-47fe-b3b2-133ed73c39ce",
+    "order_number": "O54990",
+    "status": "pending",
+    "total_amount": 85.2,
+    "created_at": "2026-12-08T13:53:05.224131+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-l2q97ccz Modern Rubber Fish",
+        "category": "other",
+        "quantity": 3,
+        "price": 28.4,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

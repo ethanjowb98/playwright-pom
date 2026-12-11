@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0qdi3lxz Soft Silk Pizza",
+    "category": "household",
+    "price": 23.4,
+    "stock": 43,
+    "details": {
+      "brand": "Daugherty Inc",
+      "origin": "Turkmenistan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o35rcoyp Refined Wooden Computer",
+    "category": "other",
+    "price": 11.63,
+    "stock": 18,
+    "details": {
+      "brand": "Hamill Inc",
+      "origin": "Malaysia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ru1flalu Generic Cotton Bacon",
+    "category": "frozen",
+    "price": 26.92,
+    "stock": 15,
+    "details": {
+      "brand": "Schneider Group",
+      "origin": "Romania"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mhls9lzg Fresh Gold Sausages",
+    "category": "household",
+    "price": 35.2,
+    "stock": 31,
+    "details": {
+      "brand": "Robel-Kiehn and Sons",
+      "origin": "Réunion"
+    }
+  }
+}

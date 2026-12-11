@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-obzj8uwz Fantastic Granite Cheese",
+    "category": "other",
+    "price": 22.01,
+    "stock": 46,
+    "details": {
+      "brand": "Konopelski, Hand and Bayer",
+      "origin": "Kenya"
+    }
+  }
+}

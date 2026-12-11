@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-snohfw9n Modern Marble Bike",
+    "category": "fresh-produce",
+    "price": 35.94,
+    "stock": 40,
+    "details": {
+      "brand": "Reichel, Connelly and Casper",
+      "origin": "South Africa"
+    },
+    "weighted": true
+  }
+}

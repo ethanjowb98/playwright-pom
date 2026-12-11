@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-tk4o9kvt Ergonomic Gold Sausages",
+    "category": "other",
+    "price": 29.45,
+    "stock": 43,
+    "details": {
+      "brand": "Ward, Purdy and Hammes",
+      "origin": "Thailand"
+    }
+  }
+}

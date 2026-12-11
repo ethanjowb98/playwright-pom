@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-sgkuep2h sort Bravo",
+    "category": "snacks",
+    "price": 6.72,
+    "stock": 32,
+    "details": {
+      "brand": "Zboncak, Dickinson and Price",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

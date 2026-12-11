@@ -1,0 +1,15 @@
+{
+  "id": "963a38f5-1f22-4a8c-8ac2-7ad09280ec01",
+  "product_name": "QA-2-nmi9cp42 Sleek Wooden Computer",
+  "category": "fresh-produce",
+  "price": 13.25,
+  "stock": 30,
+  "details": {
+    "brand": "O'Kon - Lockman",
+    "origin": "Guinea"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:04.591772+00:00"
+}

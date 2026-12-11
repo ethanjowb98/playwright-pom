@@ -1,0 +1,15 @@
+{
+  "id": "a3aee65b-cd55-4a52-8e69-a5626c398b63",
+  "product_name": "QA-1-qxfl2mfe Luxurious Silk Bacon",
+  "category": "meat-seafood",
+  "price": 24.29,
+  "stock": 39,
+  "details": {
+    "brand": "Gusikowski - Paucek",
+    "origin": "Svalbard & Jan Mayen Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:44:13.921142+00:00"
+}

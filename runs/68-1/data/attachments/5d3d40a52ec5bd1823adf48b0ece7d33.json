@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3jsz30j6 Elegant Steel Soap",
+    "category": "bakery",
+    "price": 15.9,
+    "stock": 40,
+    "details": {
+      "brand": "Rippin Group",
+      "origin": "Romania"
+    }
+  }
+}

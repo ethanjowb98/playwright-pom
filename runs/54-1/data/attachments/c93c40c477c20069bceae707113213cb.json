@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5p6h0u77 Oriental Gold Computer",
+    "category": "beverages",
+    "price": 38.54,
+    "stock": 2,
+    "details": {
+      "brand": "Hessel Group",
+      "origin": "Monaco"
+    }
+  }
+}

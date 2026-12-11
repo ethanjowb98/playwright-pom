@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qrs3c2f5 Luxurious Silk Pants",
+    "category": "bakery",
+    "stock": 27,
+    "details": {
+      "brand": "Leannon, Mohr and Keeling",
+      "origin": "Lesotho"
+    }
+  }
+}

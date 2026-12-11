@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3qo0cfrk Unbranded Plastic Shirt",
+    "category": "frozen",
+    "price": 17.2,
+    "stock": 15,
+    "details": {
+      "brand": "Hahn Group",
+      "origin": "Fiji"
+    }
+  }
+}

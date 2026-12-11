@@ -1,0 +1,15 @@
+{
+  "id": "4b5176b2-2f89-4350-ae36-5c473fe3b7f7",
+  "product_name": "QA-1-sfnixdbc Soft Granite Computer",
+  "category": "household",
+  "price": 31.27,
+  "stock": 44,
+  "details": {
+    "brand": "Deckow LLC",
+    "origin": "Comoros"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:09:02.446989+00:00"
+}

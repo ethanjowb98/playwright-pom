@@ -1,0 +1,15 @@
+{
+  "id": "9db96ca8-0513-4d99-82a6-ce66f2496234",
+  "product_name": "QA-1-085e5yd8 Awesome Silk Shirt",
+  "category": "fresh-produce",
+  "price": 14.35,
+  "stock": 42,
+  "details": {
+    "brand": "Kreiger - Kling",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:43:02.245854+00:00"
+}

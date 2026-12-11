@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vsdmak84 Handmade Marble Fish",
+    "category": "fresh-produce",
+    "price": 33.38,
+    "stock": 11,
+    "details": {
+      "brand": "Bernier - Watsica",
+      "origin": "Nepal"
+    },
+    "weighted": true
+  }
+}

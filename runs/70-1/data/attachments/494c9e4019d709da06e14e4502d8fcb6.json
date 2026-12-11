@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-9rc44y6w Fresh Steel Tuna",
+    "category": "dairy-eggs",
+    "price": 31.91,
+    "stock": 20,
+    "details": {
+      "brand": "Adams, Pollich and Ratke",
+      "origin": "United States of America"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "995c1a28-1f7b-41fd-97b4-f1ced5a81a8b",
+  "order_number": "O36507",
+  "status": "delivered",
+  "total_amount": 5.5,
+  "notes": null,
+  "created_at": "2026-11-25T11:55:58.796625+00:00",
+  "updated_at": "2026-11-25T11:55:58.796625+00:00",
+  "items": [
+    {
+      "product_id": "bd4b4990-c253-4b03-bc01-a33454604a62",
+      "product_name": "QA-1-wf4umhgg Ergonomic Cotton Shoes",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 5.5,
+      "temperature_zone": null
+    }
+  ]
+}

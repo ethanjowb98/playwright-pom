@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-rtbvceoy Small Granite Salad",
+    "category": "household",
+    "price": 12.27,
+    "stock": 50,
+    "details": {
+      "brand": "Anderson Inc",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

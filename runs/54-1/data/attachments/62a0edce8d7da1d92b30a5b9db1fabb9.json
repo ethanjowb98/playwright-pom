@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jcwvi6r4 Luxurious Bronze Computer",
+    "category": "fresh-produce",
+    "price": 11.43,
+    "stock": 14,
+    "details": {
+      "brand": "Hahn, Ferry and Quitzon",
+      "origin": "Indonesia"
+    }
+  }
+}

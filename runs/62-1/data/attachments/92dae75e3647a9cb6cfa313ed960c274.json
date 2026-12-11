@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jbn6p09g Handmade Gold Soap",
+    "category": "household",
+    "price": 42.3,
+    "stock": "x",
+    "details": {
+      "brand": "Schoen - Pacocha",
+      "origin": "Djibouti"
+    }
+  }
+}

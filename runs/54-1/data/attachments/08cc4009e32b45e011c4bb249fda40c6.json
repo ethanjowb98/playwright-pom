@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "other",
+    "price": 19.73,
+    "stock": 12,
+    "details": {
+      "brand": "Morissette - Pacocha",
+      "origin": "Kuwait"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-92huzky3 sort Alpha",
+    "category": "other",
+    "price": 35.43,
+    "stock": 17,
+    "details": {
+      "brand": "Marquardt, Kovacek and Wisoky",
+      "origin": "Russian Federation"
+    }
+  }
+}

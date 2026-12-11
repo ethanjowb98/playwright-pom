@@ -1,0 +1,15 @@
+{
+  "id": "ad1ce56d-a0a2-45db-a279-e7ddc9e6b106",
+  "product_name": "QA-6-t7bjyods Rustic Rubber Table",
+  "category": "bakery",
+  "price": 12.14,
+  "stock": 22,
+  "details": {
+    "brand": "Jerde - Marks",
+    "origin": "El Salvador"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:52.645357+00:00"
+}

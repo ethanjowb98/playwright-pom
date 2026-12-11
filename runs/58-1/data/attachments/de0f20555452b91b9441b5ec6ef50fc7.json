@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qpxd6cjl Soft Gold Shoes",
+    "category": "household",
+    "price": 18.41,
+    "stock": 33,
+    "details": {
+      "brand": "Feeney, Turcotte and Greenfelder",
+      "origin": "Denmark"
+    }
+  }
+}

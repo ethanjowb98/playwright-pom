@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-6gvj8qxo Intelligent Cotton Shirt",
+    "category": "bakery",
+    "price": 28.44,
+    "stock": 34,
+    "details": {
+      "brand": "Rempel LLC",
+      "origin": "North Macedonia"
+    }
+  }
+}

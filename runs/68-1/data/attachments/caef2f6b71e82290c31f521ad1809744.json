@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-q237ijqi Handmade Wooden Soap",
+    "category": "snacks",
+    "price": 48.75,
+    "stock": 31,
+    "details": {
+      "brand": "Runte, Crooks and Murphy",
+      "origin": "Marshall Islands"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

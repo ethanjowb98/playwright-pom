@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nrcxb8lq Handmade Concrete Soap",
+    "category": "beverages",
+    "price": 9.42,
+    "stock": 39,
+    "details": {
+      "brand": "DuBuque - Barrows",
+      "origin": "Iran"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

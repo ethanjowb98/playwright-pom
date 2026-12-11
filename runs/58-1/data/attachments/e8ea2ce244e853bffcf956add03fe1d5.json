@@ -1,0 +1,15 @@
+{
+  "id": "48e625e7-93e5-4980-a0ec-72c8e16454b4",
+  "product_name": "QA-1-0577mqdv Frozen Cotton Car",
+  "category": "other",
+  "price": 38.55,
+  "stock": 39,
+  "details": {
+    "brand": "Larson and Sons",
+    "origin": "Paraguay"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:47.343399+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c3377391-e157-4f9f-8045-3bd9ef8a2d16",
+    "order_number": "O10859",
+    "status": "pending",
+    "total_amount": 47.61,
+    "created_at": "2026-11-22T10:32:44.208087+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-1su878ix Tasty Rubber Bacon",
+        "category": "other",
+        "quantity": 1,
+        "price": 47.61,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

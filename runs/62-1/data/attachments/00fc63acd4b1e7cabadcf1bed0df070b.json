@@ -1,0 +1,15 @@
+{
+  "id": "05a9aabc-ddc5-49d7-af53-6d828aab143c",
+  "product_name": "QA-2-y1viu17c Fresh Aluminum Tuna",
+  "category": "beverages",
+  "price": 15.67,
+  "stock": 36,
+  "details": {
+    "brand": "Lueilwitz LLC",
+    "origin": "Japan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:09.616488+00:00"
+}

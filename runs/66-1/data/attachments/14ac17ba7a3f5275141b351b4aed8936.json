@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-q6htu5uk Recycled Granite Keyboard",
+    "category": "snacks",
+    "price": 28.89,
+    "stock": 33,
+    "details": {
+      "brand": "Runolfsson Group",
+      "origin": "Pitcairn Islands"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

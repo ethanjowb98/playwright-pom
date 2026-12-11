@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-utztxkpo Sleek Granite Shirt",
+    "category": "household",
+    "price": 2.96,
+    "stock": 41,
+    "details": {
+      "brand": "Prohaska - Nikolaus",
+      "origin": "Palestine"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "755fe105-1446-4907-ac97-29b0313f98ab",
+  "product_name": "QA-1-1qgyvbz4 Fresh Gold Gloves",
+  "category": "meat-seafood",
+  "price": 26.6,
+  "stock": 49,
+  "details": {
+    "brand": "Grady - Rosenbaum",
+    "origin": "Syrian Arab Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:44:32.516499+00:00"
+}

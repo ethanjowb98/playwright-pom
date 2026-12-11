@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3qtr9i8s Unbranded Gold Cheese",
+    "category": "snacks",
+    "stock": 41,
+    "details": {
+      "brand": "Kohler - Dickens",
+      "origin": "Morocco"
+    }
+  }
+}

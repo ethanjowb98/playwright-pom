@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-fepdk0ao sort Alpha",
+    "category": "frozen",
+    "price": 47.3,
+    "stock": 23,
+    "details": {
+      "brand": "Prohaska Group",
+      "origin": "Uzbekistan"
+    }
+  }
+}

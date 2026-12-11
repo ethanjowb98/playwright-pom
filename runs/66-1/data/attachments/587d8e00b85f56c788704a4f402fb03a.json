@@ -1,0 +1,15 @@
+{
+  "id": "d2053529-fd1b-4be1-b52e-e56380a7b427",
+  "product_name": "QA-1-esnhvga7 Awesome Ceramic Fish",
+  "category": "fresh-produce",
+  "price": 29.79,
+  "stock": 27,
+  "details": {
+    "brand": "Rodriguez - Rempel",
+    "origin": "France"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:23:47.576791+00:00"
+}

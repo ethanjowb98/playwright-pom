@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "bdd45e3f-ece7-4558-8dce-063c26566218",
+    "order_number": "O44160",
+    "status": "pending",
+    "total_amount": 3.57,
+    "created_at": "2026-11-27T11:36:30.049569+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-b202hp3w Small Aluminum Soap",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 3.57,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

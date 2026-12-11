@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-41ejw2ju Soft Granite Sausages",
+    "category": "pantry",
+    "price": 27.22,
+    "stock": 1.5,
+    "details": {
+      "brand": "Heidenreich and Sons",
+      "origin": "Haiti"
+    }
+  }
+}

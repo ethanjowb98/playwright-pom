@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-plohh7i6 Oriental Plastic Hat",
+    "category": "meat-seafood",
+    "price": 18.55,
+    "stock": 15,
+    "details": {
+      "brand": "Hermiston, Zieme and Hayes",
+      "origin": "Nauru"
+    }
+  }
+}

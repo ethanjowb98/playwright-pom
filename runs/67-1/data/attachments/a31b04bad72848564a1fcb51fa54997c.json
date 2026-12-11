@@ -1,0 +1,15 @@
+{
+  "id": "54cb64c7-d8cb-445f-8f8b-2d1fe764a423",
+  "product_name": "QA-1-1c9x7yvd Frozen Marble Table",
+  "category": "fresh-produce",
+  "price": 40.92,
+  "stock": 48,
+  "details": {
+    "brand": "Toy - Schaden",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:55.454836+00:00"
+}

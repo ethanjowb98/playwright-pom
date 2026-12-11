@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-nvw5ebpg Licensed Silk Bacon",
+    "category": "frozen",
+    "price": 25.45,
+    "stock": 19,
+    "details": {
+      "brand": "Collier - Boehm",
+      "origin": "Sierra Leone"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

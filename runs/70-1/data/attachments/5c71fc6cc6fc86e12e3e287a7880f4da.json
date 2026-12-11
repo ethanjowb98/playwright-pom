@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zj3cx8u6 Oriental Marble Chips",
+    "category": "household",
+    "price": 4.33,
+    "stock": 47,
+    "details": {
+      "brand": "Mayer - Davis",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

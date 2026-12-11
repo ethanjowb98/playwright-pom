@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-46ctyrt3 Bespoke Bamboo Pizza",
+    "category": "meat-seafood",
+    "price": 25.45,
+    "stock": 26,
+    "details": {
+      "brand": "Batz LLC",
+      "origin": "Samoa"
+    }
+  }
+}

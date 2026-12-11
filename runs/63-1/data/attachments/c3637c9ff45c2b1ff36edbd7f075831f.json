@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yy1d5ipp Awesome Metal Shoes",
+    "category": "beverages",
+    "price": 20.23,
+    "stock": 48,
+    "details": {
+      "brand": "Walsh - Ziemann",
+      "origin": "Bolivia"
+    }
+  }
+}

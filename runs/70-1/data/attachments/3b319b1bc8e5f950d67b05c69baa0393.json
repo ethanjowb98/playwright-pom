@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-m29r8olu Fresh Marble Fish",
+    "category": "bakery",
+    "price": 16.27,
+    "stock": 35,
+    "details": {
+      "brand": "Ward, Heaney and Lind",
+      "origin": "Benin"
+    }
+  }
+}

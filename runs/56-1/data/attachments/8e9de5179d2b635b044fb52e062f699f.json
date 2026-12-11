@@ -1,0 +1,15 @@
+{
+  "id": "723e57f7-fc2c-4109-b25a-daea5628be62",
+  "product_name": "QA-1-hfaxk0pu Unbranded Cotton Cheese",
+  "category": "dairy-eggs",
+  "price": 25.38,
+  "stock": 33,
+  "details": {
+    "brand": "Mueller and Sons",
+    "origin": "Burkina Faso"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:43:29.972883+00:00"
+}

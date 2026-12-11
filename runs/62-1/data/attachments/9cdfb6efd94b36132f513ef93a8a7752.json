@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0zm00ru6 Elegant Metal Cheese",
+    "category": "meat-seafood",
+    "price": 3.63,
+    "stock": 32,
+    "details": {
+      "brand": "Halvorson Group",
+      "origin": "Jersey"
+    }
+  }
+}

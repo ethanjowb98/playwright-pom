@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ncmfykas Refined Bronze Table",
+    "category": "bakery",
+    "price": 6.81,
+    "stock": 42,
+    "details": {
+      "brand": "Lueilwitz - Heaney",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

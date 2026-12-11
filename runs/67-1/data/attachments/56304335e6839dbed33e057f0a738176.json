@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-600qve43 Bespoke Plastic Hat",
+    "category": "dairy-eggs",
+    "price": 8.02,
+    "stock": 38,
+    "details": {
+      "brand": "Yundt - Brekke",
+      "origin": "Malaysia"
+    }
+  }
+}

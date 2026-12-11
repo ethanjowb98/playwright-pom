@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-snvexn7f Awesome Marble Gloves",
+    "category": "fresh-produce",
+    "price": 41.4,
+    "stock": 19,
+    "details": {
+      "brand": "Hagenes, Kshlerin and Jaskolski",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

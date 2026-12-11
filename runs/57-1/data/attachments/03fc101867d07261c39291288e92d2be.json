@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-5yxykyfb Rustic Steel Keyboard",
+    "category": "frozen",
+    "price": 34.5,
+    "stock": 47,
+    "details": {
+      "brand": "Terry, Bergstrom and Gleason",
+      "origin": "Nauru"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

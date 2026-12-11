@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wj005y6y Soft Aluminum Ball",
+    "category": "meat-seafood",
+    "price": 21.39,
+    "stock": 26,
+    "details": {
+      "brand": "Lesch, Gleichner and Konopelski",
+      "origin": "Namibia"
+    }
+  }
+}

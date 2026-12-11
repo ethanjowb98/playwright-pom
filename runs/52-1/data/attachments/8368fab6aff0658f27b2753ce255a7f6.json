@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zgaqjk9t Fantastic Steel Shoes",
+    "category": "frozen",
+    "price": 46.71,
+    "stock": 18,
+    "details": {
+      "brand": "Effertz, Blanda and DuBuque",
+      "origin": "Maldives"
+    }
+  }
+}

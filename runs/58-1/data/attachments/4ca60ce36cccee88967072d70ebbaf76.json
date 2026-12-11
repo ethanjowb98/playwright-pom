@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rd8qje1q Elegant Rubber Pizza",
+    "category": "dairy-eggs",
+    "price": 20.85,
+    "stock": -5,
+    "details": {
+      "brand": "Wolf Group",
+      "origin": "New Zealand"
+    }
+  }
+}

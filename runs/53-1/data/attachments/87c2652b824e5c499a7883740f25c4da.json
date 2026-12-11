@@ -1,0 +1,15 @@
+{
+  "id": "f2fa1c6c-9539-4f21-a477-03133cc47609",
+  "product_name": "QA-3-jx4ziie3 Intelligent Bronze Salad",
+  "category": "meat-seafood",
+  "price": 2.95,
+  "stock": 41,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:28.10792+00:00"
+}

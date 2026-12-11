@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1iykaha4 Licensed Granite Sausages",
+    "category": "dairy-eggs",
+    "price": 38.59,
+    "stock": 42,
+    "details": {
+      "brand": "Reilly - Kertzmann",
+      "origin": "Malawi"
+    }
+  }
+}

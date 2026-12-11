@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vngfekog Bespoke Bamboo Towels",
+    "category": "meat-seafood",
+    "price": 45.03,
+    "stock": 22,
+    "details": {
+      "brand": "Weber - Macejkovic",
+      "origin": "Uruguay"
+    }
+  }
+}

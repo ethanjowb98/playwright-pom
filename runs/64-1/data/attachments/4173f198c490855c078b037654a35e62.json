@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bxdzw6q4 Incredible Bamboo Chips",
+    "category": "other",
+    "price": 31.12,
+    "stock": 15,
+    "details": {
+      "brand": "Doyle-Hudson - Osinski",
+      "origin": "Cook Islands"
+    }
+  }
+}

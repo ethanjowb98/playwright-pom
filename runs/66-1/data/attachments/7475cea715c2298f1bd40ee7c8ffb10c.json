@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dvyr1j3i Modern Rubber Towels",
+    "category": "dairy-eggs",
+    "price": 17.33,
+    "stock": 26,
+    "details": {
+      "brand": "Greenholt - Marks",
+      "origin": "Kenya"
+    }
+  }
+}

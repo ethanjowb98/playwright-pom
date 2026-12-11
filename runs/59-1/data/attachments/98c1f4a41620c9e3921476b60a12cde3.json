@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1f7nnyec Handcrafted Marble Salad",
+    "category": "dairy-eggs",
+    "price": 23.57,
+    "stock": 38,
+    "details": {
+      "brand": "Quigley Group",
+      "origin": "Malaysia"
+    }
+  }
+}

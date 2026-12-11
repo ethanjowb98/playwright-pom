@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7ufciexl Recycled Gold Car",
+    "category": "other",
+    "price": 13.97,
+    "stock": 47,
+    "details": {
+      "brand": "Steuber - Roob",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

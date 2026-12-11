@@ -1,0 +1,15 @@
+{
+  "id": "d80a4057-4ac2-436e-89ad-7cb13ffe16e1",
+  "product_name": "QA-1-ejq481sl Small Gold Shoes",
+  "category": "beverages",
+  "price": 2.23,
+  "stock": 18,
+  "details": {
+    "brand": "Leannon, Walter and Nicolas",
+    "origin": "Latvia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:18:42.714285+00:00"
+}

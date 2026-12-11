@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k2g9jen8 Generic Granite Car",
+    "category": "dairy-eggs",
+    "price": 10.72,
+    "stock": 43,
+    "details": {
+      "brand": "Batz - Sanford",
+      "origin": "Guyana"
+    }
+  }
+}

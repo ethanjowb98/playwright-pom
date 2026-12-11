@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0577mqdv Frozen Cotton Car",
+    "category": "other",
+    "price": 38.55,
+    "stock": 39,
+    "details": {
+      "brand": "Larson and Sons",
+      "origin": "Paraguay"
+    }
+  }
+}

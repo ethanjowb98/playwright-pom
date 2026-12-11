@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ovtcn257 Handmade Ceramic Mouse",
+    "category": "bakery",
+    "price": 21.83,
+    "stock": 48,
+    "details": {
+      "brand": "Stark and Sons",
+      "origin": "Bolivia"
+    }
+  }
+}

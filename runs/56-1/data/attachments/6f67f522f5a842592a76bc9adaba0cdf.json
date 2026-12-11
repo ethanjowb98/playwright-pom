@@ -1,0 +1,15 @@
+{
+  "id": "f5d9e26d-e907-47ca-9ad0-ebbcebd9a9bf",
+  "product_name": "QA-1-bdtza56p Elegant Granite Computer",
+  "category": "frozen",
+  "price": 48.41,
+  "stock": 22,
+  "details": {
+    "brand": "Langworth, Dooley and Schaden",
+    "origin": "Israel"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:43:27.481427+00:00"
+}

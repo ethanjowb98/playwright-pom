@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qapgxp6u Handcrafted Wooden Pizza",
+    "category": "dairy-eggs",
+    "price": 45.14,
+    "stock": 46,
+    "details": {
+      "brand": "Lehner - Ziemann",
+      "origin": "South Africa"
+    }
+  }
+}

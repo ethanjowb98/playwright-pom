@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-jeub48l1 Awesome Bamboo Shoes",
+    "category": "other",
+    "price": 9.56,
+    "stock": 48,
+    "details": {
+      "brand": "Johnson LLC",
+      "origin": "Samoa"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

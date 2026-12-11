@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p6vhogfm Refined Silk Computer",
+    "category": "snacks",
+    "price": 45.06,
+    "stock": 25,
+    "details": {
+      "brand": "Bins, Breitenberg and Kemmer",
+      "origin": "Benin"
+    }
+  }
+}

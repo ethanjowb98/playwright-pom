@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vdujctlk Intelligent Bronze Computer",
+    "category": "beverages",
+    "price": 37.16,
+    "stock": 23,
+    "details": {
+      "brand": "Labadie LLC",
+      "origin": "Ireland"
+    }
+  }
+}

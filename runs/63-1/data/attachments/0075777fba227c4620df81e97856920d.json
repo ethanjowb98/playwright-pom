@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-6fqnyi1y sort Alpha",
+    "category": "beverages",
+    "price": 21.21,
+    "stock": 36,
+    "details": {
+      "brand": "Langosh Group",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

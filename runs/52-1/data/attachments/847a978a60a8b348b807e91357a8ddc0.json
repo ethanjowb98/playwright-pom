@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-r53l7q52 Practical Ceramic Hat",
+    "category": "snacks",
+    "price": 32.92,
+    "stock": 18,
+    "details": {
+      "brand": "Stokes, Spinka and Cummings",
+      "origin": "Mozambique"
+    }
+  }
+}

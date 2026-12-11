@@ -1,0 +1,15 @@
+{
+  "id": "a3cda8eb-4a12-4f4f-a729-a94445eb17e1",
+  "product_name": "QA-1-jznis10g Frozen Plastic Chair",
+  "category": "frozen",
+  "price": 42.6,
+  "stock": 21,
+  "details": {
+    "brand": "Lockman - Keebler",
+    "origin": "Tunisia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:35.501592+00:00"
+}

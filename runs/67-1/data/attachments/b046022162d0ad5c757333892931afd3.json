@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dvif80br Electronic Bronze Sausages",
+    "category": "meat-seafood",
+    "price": 20.91,
+    "stock": 31,
+    "details": {
+      "brand": "Jaskolski, Tremblay and Pfannerstill",
+      "origin": "Taiwan"
+    }
+  }
+}

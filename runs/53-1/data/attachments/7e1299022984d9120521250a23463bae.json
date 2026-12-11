@@ -1,0 +1,15 @@
+{
+  "id": "9bc89789-cf66-4f86-8c5b-1ce1e63f3062",
+  "product_name": "QA-2-3dozqt7o Elegant Concrete Car",
+  "category": "dairy-eggs",
+  "price": 20.94,
+  "stock": 34,
+  "details": {
+    "brand": "Moore, Langworth-Yost and Vandervort",
+    "origin": "Solomon Islands"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:29:56.170686+00:00"
+}

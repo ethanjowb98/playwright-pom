@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oubg43ld Licensed Silk Salad",
+    "category": "other",
+    "price": 30.4,
+    "stock": 24,
+    "details": {
+      "brand": "Bosco and Sons",
+      "origin": "Costa Rica"
+    }
+  }
+}

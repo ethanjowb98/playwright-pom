@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-osi51lqt Oriental Aluminum Pants",
+    "category": "household",
+    "price": 2.72,
+    "stock": 32,
+    "details": {
+      "brand": "Price LLC",
+      "origin": "Maldives"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-roym97jm Awesome Aluminum Shirt",
+    "category": "bakery",
+    "price": 43.68,
+    "stock": 43,
+    "details": {
+      "brand": "Stark - Powlowski",
+      "origin": "Latvia"
+    },
+    "temperature_zone": "Dry"
+  }
+}

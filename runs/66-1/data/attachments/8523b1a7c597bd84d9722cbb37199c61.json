@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e694jjjz Ergonomic Granite Bacon",
+    "category": "pantry",
+    "price": 19.45,
+    "stock": 26,
+    "details": {
+      "brand": "Hoeger, Funk and Bahringer",
+      "origin": "Spain"
+    }
+  }
+}

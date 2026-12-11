@@ -1,0 +1,27 @@
+{
+  "id": "5e358ddc-9f43-4fa3-b393-ecc2b4b6ff42",
+  "order_number": "O47338",
+  "status": "pending",
+  "total_amount": 49.01,
+  "notes": null,
+  "created_at": "2026-11-22T10:33:47.586255+00:00",
+  "updated_at": "2026-11-22T10:33:47.586255+00:00",
+  "items": [
+    {
+      "product_id": "824372b3-182c-433e-bd58-9070f86a09da",
+      "product_name": "QA-1-g3x6e5kr Fantastic Aluminum Pizza",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 40.47,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "1e33c551-86bd-4c88-ada4-ff1fbd2d08a4",
+      "product_name": "QA-1-p0w7k71n Fantastic Metal Car",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 8.54,
+      "temperature_zone": null
+    }
+  ]
+}

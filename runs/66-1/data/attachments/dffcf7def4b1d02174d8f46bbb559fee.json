@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k7mm3udz Handcrafted Ceramic Table",
+    "category": "fresh-produce",
+    "price": 33.15,
+    "stock": 39,
+    "details": {
+      "brand": "Howe, Effertz and Ortiz",
+      "origin": "Tajikistan"
+    }
+  }
+}

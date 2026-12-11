@@ -1,0 +1,15 @@
+{
+  "id": "4734f3db-7604-43a8-b53d-175b865cde53",
+  "product_name": "QA-1-1nagmyeb Elegant Bamboo Pizza",
+  "category": "bakery",
+  "price": 39.69,
+  "stock": 21,
+  "details": {
+    "brand": "Williamson - Adams",
+    "origin": "Denmark"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:55:25.940173+00:00"
+}

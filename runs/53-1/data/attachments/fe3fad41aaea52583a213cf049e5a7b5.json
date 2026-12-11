@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-rg2jxrl2 Fresh Steel Fish",
+    "category": "frozen",
+    "price": 19.4,
+    "stock": 41,
+    "details": {
+      "brand": "Schulist - Murray",
+      "origin": "Ireland"
+    },
+    "temperature_zone": "Hot"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-iskcoouo Modern Metal Table",
+    "category": "bakery",
+    "price": 17.2,
+    "stock": 29,
+    "details": {
+      "brand": "Hegmann Inc",
+      "origin": "Congo"
+    }
+  }
+}

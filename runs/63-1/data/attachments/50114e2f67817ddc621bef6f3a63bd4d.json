@@ -1,0 +1,15 @@
+{
+  "id": "2fc09064-59bb-4391-a6f9-99582d5b0b21",
+  "product_name": "QA-1-rwf0j5pc Bespoke Rubber Pants",
+  "category": "meat-seafood",
+  "price": 28.06,
+  "stock": 10,
+  "details": {
+    "brand": "Walker-Reinger Inc",
+    "origin": "El Salvador"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:44:51.938606+00:00"
+}

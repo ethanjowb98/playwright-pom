@@ -1,0 +1,15 @@
+{
+  "id": "c0804eb0-1722-447b-b7e7-ebdfd56888a2",
+  "product_name": "QA-1-5pjfd5ha Rustic Silk Towels",
+  "category": "snacks",
+  "price": 16.87,
+  "stock": 35,
+  "details": {
+    "brand": "Ebert - Kuhlman",
+    "origin": "Chile"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:31:37.296275+00:00"
+}

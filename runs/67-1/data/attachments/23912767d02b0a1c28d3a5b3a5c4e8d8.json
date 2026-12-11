@@ -1,0 +1,15 @@
+{
+  "id": "dfc88a2f-bceb-4920-85f0-613d154e099e",
+  "product_name": "QA-1-fri7nsab sort Bravo",
+  "category": "pantry",
+  "price": 32.04,
+  "stock": 46,
+  "details": {
+    "brand": "Konopelski - Smitham",
+    "origin": "Sri Lanka"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:43.34079+00:00"
+}

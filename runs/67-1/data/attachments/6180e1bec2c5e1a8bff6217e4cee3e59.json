@@ -1,0 +1,15 @@
+{
+  "id": "2155d408-8cd5-4f90-ba6f-6f36f8be3aee",
+  "product_name": "QA-3-3e6o5yic Modern Bronze Pizza",
+  "category": "fresh-produce",
+  "price": 42.7,
+  "stock": 20,
+  "details": {
+    "brand": "Brakus LLC",
+    "origin": "Martinique"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:50.318281+00:00"
+}

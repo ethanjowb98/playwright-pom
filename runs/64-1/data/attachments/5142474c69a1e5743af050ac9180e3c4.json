@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-evyxdme6 Generic Bronze Sausages",
+    "category": "bakery",
+    "price": 15.97,
+    "stock": 20,
+    "details": {
+      "brand": "Swaniawski and Sons",
+      "origin": "Guatemala"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h3fuw9p6 Rustic Granite Tuna",
+    "category": "pantry",
+    "price": 19.97,
+    "stock": 19,
+    "details": {
+      "brand": "Koelpin - Kassulke",
+      "origin": "Bouvet Island"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6d47a040-db5f-442d-bbb1-66156b1d8544",
+  "product_name": "QA-1-x8zam8di Fantastic Concrete Cheese",
+  "category": "fresh-produce",
+  "price": 45.77,
+  "stock": 12,
+  "details": {
+    "brand": "Krajcik-Windler, Welch and Kohler",
+    "origin": "Somalia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:43:37.812384+00:00"
+}

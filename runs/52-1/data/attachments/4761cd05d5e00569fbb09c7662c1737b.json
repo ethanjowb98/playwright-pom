@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-permvsml Oriental Bamboo Soap",
+    "category": "dairy-eggs",
+    "price": 38.91,
+    "stock": 19,
+    "details": {
+      "brand": "McLaughlin - Schulist",
+      "origin": "North Macedonia"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-wsdhkmm7 Fantastic Wooden Tuna",
+    "category": "fresh-produce",
+    "price": 44.06,
+    "stock": 15,
+    "details": {
+      "brand": "Beahan - Ferry",
+      "origin": "Barbados"
+    },
+    "weighted": false
+  }
+}

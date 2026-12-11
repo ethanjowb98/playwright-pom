@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i95yv9cz Unbranded Marble Computer",
+    "category": "beverages",
+    "price": 37.14,
+    "stock": 47,
+    "details": {
+      "brand": "Dibbert and Sons",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

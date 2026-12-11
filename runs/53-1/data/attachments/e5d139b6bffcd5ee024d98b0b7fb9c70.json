@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-usor2oka Fantastic Metal Bacon",
+    "category": "bakery",
+    "price": 32.78,
+    "stock": 24,
+    "details": {
+      "brand": "Kuphal - Howe",
+      "origin": "Nauru"
+    }
+  }
+}

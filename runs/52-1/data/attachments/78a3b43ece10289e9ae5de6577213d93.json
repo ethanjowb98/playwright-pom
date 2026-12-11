@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1su878ix Tasty Rubber Bacon",
+    "category": "other",
+    "price": 47.61,
+    "stock": 31,
+    "details": {
+      "brand": "Ferry - Jakubowski",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

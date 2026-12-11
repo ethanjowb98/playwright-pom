@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-g1yfoah7 Handmade Ceramic Shirt",
+    "category": "snacks",
+    "price": 46.94,
+    "stock": 43,
+    "details": {
+      "brand": "Walsh and Sons",
+      "origin": "Belarus"
+    }
+  }
+}

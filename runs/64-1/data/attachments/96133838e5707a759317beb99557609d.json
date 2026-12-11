@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "a29195f5-00eb-4300-ab84-ea159b57f964",
+    "order_number": "O15495",
+    "status": "pending",
+    "total_amount": 30.51,
+    "created_at": "2026-12-05T11:24:54.883638+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-1jb7s98j Rustic Bronze Chair",
+        "category": "pantry",
+        "quantity": 1,
+        "price": 30.51,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

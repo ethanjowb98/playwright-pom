@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "c544f7fb-a4d1-4d94-808d-5170075bfe01",
+      "product_id": "7efe6294-1f60-4b44-9e9d-3bfcc3db831f",
+      "product_name": "QA-1-clofa5aq Bespoke Bamboo Sausages",
+      "price": 14.72,
+      "category": "other",
+      "quantity": 1,
+      "created_at": "2026-11-23T11:33:58.806602+00:00",
+      "updated_at": "2026-11-23T11:33:58.806602+00:00"
+    },
+    {
+      "id": "84b91857-4a52-4a24-8fd4-aa6f52633c8d",
+      "product_id": "26deeb78-aca9-4708-b6e2-23881a1630a7",
+      "product_name": "QA-1-14gx67mg Bespoke Metal Shoes",
+      "price": 11.64,
+      "category": "beverages",
+      "quantity": 1,
+      "created_at": "2026-11-23T11:33:59.488494+00:00",
+      "updated_at": "2026-11-23T11:33:59.488494+00:00"
+    }
+  ]
+}

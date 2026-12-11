@@ -1,0 +1,15 @@
+{
+  "id": "9047ffd8-aa0c-433d-a66f-3231aabe20f3",
+  "product_name": "QA-1-d376l54c sort Alpha",
+  "category": "frozen",
+  "price": 43.44,
+  "stock": 47,
+  "details": {
+    "brand": "Beer-Schinner - Rodriguez",
+    "origin": "Montenegro"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:09.064109+00:00"
+}

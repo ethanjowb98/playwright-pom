@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-tsnow6yi Elegant Cotton Cheese",
+    "category": "meat-seafood",
+    "price": 39.3,
+    "stock": 46,
+    "details": {
+      "brand": "Hartmann Inc",
+      "origin": "Lithuania"
+    }
+  }
+}

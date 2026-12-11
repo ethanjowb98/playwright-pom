@@ -1,0 +1,15 @@
+{
+  "id": "e4f5a8d0-1a6e-4e0f-963e-16204df10f82",
+  "product_name": "QA-1-695ondz0 Generic Marble Gloves",
+  "category": "beverages",
+  "price": 47.76,
+  "stock": 48,
+  "details": {
+    "brand": "Rosenbaum, Treutel and Smitham",
+    "origin": "Antarctica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:51:23.398292+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j3rsc7iu Sleek Aluminum Chips",
+    "category": "meat-seafood",
+    "price": 7.3,
+    "stock": 21,
+    "details": {
+      "brand": "Ferry - Cummings",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

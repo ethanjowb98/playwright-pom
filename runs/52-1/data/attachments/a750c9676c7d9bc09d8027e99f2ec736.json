@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-qtg0ctvk Awesome Steel Shirt",
+    "price": 37.59,
+    "stock": 50,
+    "details": {
+      "brand": "Kovacek - Schaden",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

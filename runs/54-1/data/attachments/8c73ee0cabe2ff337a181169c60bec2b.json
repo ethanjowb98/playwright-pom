@@ -1,0 +1,15 @@
+{
+  "id": "68169f51-ec79-4db4-863d-7b61a0e0446b",
+  "product_name": "QA-1-pcgwz8go Intelligent Steel Fish",
+  "category": "bakery",
+  "price": 26.42,
+  "stock": 27,
+  "details": {
+    "brand": "Sporer-Franey - Reichert",
+    "origin": "Portugal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:05:02.001791+00:00"
+}

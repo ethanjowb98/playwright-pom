@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1svdjq8o Unbranded Steel Salad",
+    "category": "frozen",
+    "price": 22.41,
+    "stock": 33,
+    "details": {
+      "brand": "Mraz - Vandervort",
+      "origin": "Philippines"
+    }
+  }
+}

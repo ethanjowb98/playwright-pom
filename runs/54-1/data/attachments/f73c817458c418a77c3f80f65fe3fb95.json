@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y627tyt7 Handmade Marble Keyboard",
+    "category": "snacks",
+    "price": 23.44,
+    "stock": 24,
+    "details": {
+      "brand": "Gibson and Sons",
+      "origin": "Latvia"
+    }
+  }
+}

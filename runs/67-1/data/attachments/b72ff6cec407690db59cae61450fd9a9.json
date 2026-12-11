@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yxzvlb4k Modern Metal Salad",
+    "category": "bakery",
+    "price": 21.88,
+    "stock": 13,
+    "details": {
+      "brand": "Collins, Von and Borer",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

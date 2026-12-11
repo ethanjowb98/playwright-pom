@@ -1,0 +1,15 @@
+{
+  "id": "7a9474c7-5e45-42ee-8e2e-d7d9418ad05e",
+  "product_name": "QA-3-mdezaioj sort Bravo",
+  "category": "beverages",
+  "price": 23.22,
+  "stock": 42,
+  "details": {
+    "brand": "Goodwin, Frami and Simonis",
+    "origin": "Taiwan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:29:51.135608+00:00"
+}

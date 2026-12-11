@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lpkxl11e Awesome Granite Hat",
+    "category": "fresh-produce",
+    "price": 32.02,
+    "stock": 2,
+    "details": {
+      "brand": "Kub, Swift and Miller",
+      "origin": "Philippines"
+    }
+  }
+}

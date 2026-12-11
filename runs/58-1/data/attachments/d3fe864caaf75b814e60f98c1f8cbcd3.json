@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-v7lg8dra Refined Bamboo Hat",
+    "category": "household",
+    "price": 27.98,
+    "stock": 25,
+    "details": {
+      "brand": "Frami, Klein and Tromp",
+      "origin": "Bahrain"
+    },
+    "temperature_zone": "Hot"
+  }
+}

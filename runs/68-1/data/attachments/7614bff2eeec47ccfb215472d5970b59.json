@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-bizgoo8d Fresh Granite Mouse",
+    "category": "snacks",
+    "price": 49.16,
+    "stock": 23,
+    "details": {
+      "brand": "Goyette, Lynch and Kerluke",
+      "origin": "Eswatini"
+    }
+  }
+}

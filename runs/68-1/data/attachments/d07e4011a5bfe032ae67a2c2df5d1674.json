@@ -1,0 +1,15 @@
+{
+  "id": "a2deb5a3-f5c7-4696-a219-7bdc806c7ef1",
+  "product_name": "QA-1-2sm1mdkl Elegant Silk Chips",
+  "category": "snacks",
+  "price": 16.21,
+  "stock": 21,
+  "details": {
+    "brand": "Considine, Schamberger and Paucek",
+    "origin": "Albania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:48:14.232538+00:00"
+}

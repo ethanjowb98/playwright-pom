@@ -1,0 +1,15 @@
+{
+  "id": "d1869672-98d5-4d38-a03f-8fa211b4b018",
+  "product_name": "QA-1-3bqd6dtz Small Steel Gloves",
+  "category": "frozen",
+  "price": 43.18,
+  "stock": 16,
+  "details": {
+    "brand": "Pfannerstill - Cartwright",
+    "origin": "Benin"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:32:38.146843+00:00"
+}

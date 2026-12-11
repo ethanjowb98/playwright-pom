@@ -1,0 +1,15 @@
+{
+  "id": "bb7814cb-5bb2-443a-91e6-fb20397baa6b",
+  "product_name": "QA-1-1n2243dp Unbranded Rubber Shirt",
+  "category": "frozen",
+  "price": 14.91,
+  "stock": 30,
+  "details": {
+    "brand": "Becker Group",
+    "origin": "Japan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:25.851213+00:00"
+}

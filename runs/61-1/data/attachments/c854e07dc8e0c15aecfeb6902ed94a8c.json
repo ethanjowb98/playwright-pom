@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-6cg9ojlm Unbranded Marble Sausages",
+    "category": "fresh-produce",
+    "price": "abc",
+    "stock": 24,
+    "details": {
+      "brand": "Daugherty Inc",
+      "origin": "Netherlands"
+    }
+  }
+}

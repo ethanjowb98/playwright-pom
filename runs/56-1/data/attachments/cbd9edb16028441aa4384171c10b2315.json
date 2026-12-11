@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f6qa5trf Licensed Gold Hat",
+    "category": "other",
+    "price": 11.78,
+    "stock": 21,
+    "details": {
+      "brand": "Yundt and Sons",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

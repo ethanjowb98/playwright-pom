@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7q6dprbp Licensed Granite Fish",
+    "category": "other",
+    "price": 23.22,
+    "stock": 27,
+    "details": {
+      "brand": "Bradtke-Pfannerstill, Reichert and Okuneva",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

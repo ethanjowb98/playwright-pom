@@ -1,0 +1,15 @@
+{
+  "id": "7b2cdd33-2121-41ad-a9db-e46718519351",
+  "product_name": "QA-1-8lppnouk Small Wooden Soap",
+  "category": "fresh-produce",
+  "price": 16.3,
+  "stock": 2,
+  "details": {
+    "brand": "Reinger, Bartoletti and Armstrong",
+    "origin": "Bahamas"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:53:00.314156+00:00"
+}

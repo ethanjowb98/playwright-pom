@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-08qiiwdy Refined Ceramic Ball",
+    "category": "snacks",
+    "price": 47.72,
+    "stock": 40,
+    "details": {
+      "brand": "Hackett and Sons",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

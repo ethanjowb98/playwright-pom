@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-0udk3i7p Incredible Marble Pants",
+    "category": "fresh-produce",
+    "price": 34.12,
+    "stock": 44,
+    "details": {
+      "brand": "Simonis, Kohler-Harris and Hettinger",
+      "origin": "Nepal"
+    }
+  }
+}

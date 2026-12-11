@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tkg69ct5 Handmade Plastic Salad",
+    "category": "bakery",
+    "price": 23.5,
+    "stock": 23,
+    "details": {
+      "brand": "Walter - Huels",
+      "origin": "Brazil"
+    }
+  }
+}

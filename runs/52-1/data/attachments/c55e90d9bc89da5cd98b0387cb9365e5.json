@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mx2rt2fi Refined Gold Pants",
+    "category": "bakery",
+    "price": 41.23,
+    "stock": 40,
+    "details": {
+      "brand": "Satterfield, Anderson and Howell",
+      "origin": "Australia"
+    }
+  }
+}

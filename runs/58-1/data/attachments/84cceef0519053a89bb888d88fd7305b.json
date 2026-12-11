@@ -1,0 +1,15 @@
+{
+  "id": "480f26e4-1e6f-4de7-8e24-3d4979e7bee1",
+  "product_name": "QA-7-nqsshpgt Licensed Ceramic Hat",
+  "category": "bakery",
+  "price": 48.17,
+  "stock": 23,
+  "details": {
+    "brand": "Klein - Nitzsche",
+    "origin": "Åland Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:54.287557+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nqu7gdp6 Fresh Gold Fish",
+    "category": "other",
+    "price": 9.32,
+    "stock": 43,
+    "details": {
+      "brand": "Miller Group",
+      "origin": "Grenada"
+    }
+  }
+}

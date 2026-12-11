@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3j4pbmut Gorgeous Wooden Gloves",
+    "category": "dairy-eggs",
+    "price": 19.22,
+    "stock": 26,
+    "details": {
+      "brand": "Rippin - Zboncak",
+      "origin": "Tajikistan"
+    }
+  }
+}

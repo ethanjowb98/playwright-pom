@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cf3on1ei Gorgeous Marble Salad",
+    "category": "bakery",
+    "price": 48.26,
+    "stock": 43,
+    "details": {
+      "brand": "Morar - Hamill",
+      "origin": "Malawi"
+    }
+  }
+}

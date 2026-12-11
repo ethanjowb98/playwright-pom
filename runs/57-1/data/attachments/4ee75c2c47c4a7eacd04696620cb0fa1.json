@@ -1,0 +1,15 @@
+{
+  "id": "b4bf3f78-f4f8-41a5-ae73-afe0d5ea7fb0",
+  "product_name": "QA-1-jmx1w2zr Ergonomic Plastic Pants",
+  "category": "bakery",
+  "price": 31.04,
+  "stock": 32,
+  "details": {
+    "brand": "Yost and Sons",
+    "origin": "Austria"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:39:52.382508+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-luiwp4lx sort Bravo",
+    "category": "bakery",
+    "price": 2.9,
+    "stock": 16,
+    "details": {
+      "brand": "Wilkinson, Yost and Denesik",
+      "origin": "Zimbabwe"
+    }
+  }
+}

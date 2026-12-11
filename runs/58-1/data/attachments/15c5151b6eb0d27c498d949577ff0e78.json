@@ -1,0 +1,15 @@
+{
+  "id": "f5105597-ae18-48b3-aa70-10e102ad54fa",
+  "product_name": "QA-6-8vv3emxd Fantastic Metal Salad",
+  "category": "frozen",
+  "price": 31.23,
+  "stock": 10,
+  "details": {
+    "brand": "Parisian Group",
+    "origin": "Portugal"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:54.850387+00:00"
+}

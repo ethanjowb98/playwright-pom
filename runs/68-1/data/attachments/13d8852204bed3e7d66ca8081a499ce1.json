@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gu30jv0a Soft Gold Pants",
+    "category": "bakery",
+    "price": 30.93,
+    "stock": 50,
+    "details": {
+      "brand": "Herzog, Waelchi and Kris",
+      "origin": "Montenegro"
+    }
+  }
+}

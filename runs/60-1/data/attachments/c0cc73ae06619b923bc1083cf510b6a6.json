@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t8n81z1d Small Bamboo Pizza",
+    "category": "dairy-eggs",
+    "price": 27.46,
+    "stock": 30,
+    "details": {
+      "brand": "Hoeger Group",
+      "origin": "United Kingdom"
+    }
+  }
+}

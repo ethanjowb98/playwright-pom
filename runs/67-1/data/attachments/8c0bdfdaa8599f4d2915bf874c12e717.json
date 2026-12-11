@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-au1j9iu2 Oriental Steel Keyboard",
+    "category": "dairy-eggs",
+    "price": 10.34,
+    "stock": 22,
+    "details": {
+      "brand": "Schultz, Orn and Schmidt",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

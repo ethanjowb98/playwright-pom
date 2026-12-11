@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pivx3a4f Oriental Metal Car",
+    "category": "dairy-eggs",
+    "price": 17.83,
+    "stock": 21,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

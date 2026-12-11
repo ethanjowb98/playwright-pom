@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4gctl8te Practical Rubber Keyboard",
+    "category": "pantry",
+    "price": 19.29,
+    "stock": 25,
+    "details": {
+      "brand": "Towne-Ruecker - Nicolas",
+      "origin": "Taiwan"
+    },
+    "weighted": true
+  }
+}

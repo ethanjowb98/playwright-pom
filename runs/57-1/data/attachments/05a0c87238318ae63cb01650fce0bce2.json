@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-61q0h15e Soft Ceramic Pants",
+    "category": "meat-seafood",
+    "price": 21.3,
+    "stock": 40,
+    "details": {
+      "brand": "Cassin Group",
+      "origin": "Denmark"
+    }
+  }
+}

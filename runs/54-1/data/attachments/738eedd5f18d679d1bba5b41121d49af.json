@@ -1,0 +1,15 @@
+{
+  "id": "2f6f424b-17e9-45e5-8fe9-0291b7037dad",
+  "product_name": "QA-3-jayqu3nk Fresh Metal Ball",
+  "category": "bakery",
+  "price": 28.94,
+  "stock": 50,
+  "details": {
+    "brand": "Rosenbaum, Reynolds and Champlin",
+    "origin": "Venezuela"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:56.837568+00:00"
+}

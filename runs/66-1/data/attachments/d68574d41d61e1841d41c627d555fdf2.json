@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9h99c7gk sort Alpha",
+    "category": "fresh-produce",
+    "price": 12.57,
+    "stock": 31,
+    "details": {
+      "brand": "Windler LLC",
+      "origin": "India"
+    }
+  }
+}

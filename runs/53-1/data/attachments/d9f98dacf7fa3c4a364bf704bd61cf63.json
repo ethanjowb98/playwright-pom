@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f7n1d7r6 Generic Steel Shoes",
+    "category": "household",
+    "price": 2.79,
+    "stock": 32,
+    "details": {
+      "brand": "Walsh and Sons",
+      "origin": "Kiribati"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u5ucqodz Handmade Cotton Ball",
+    "category": "meat-seafood",
+    "price": 48.41,
+    "stock": 20,
+    "details": {
+      "brand": "Romaguera-Block - Donnelly",
+      "origin": "Djibouti"
+    }
+  }
+}

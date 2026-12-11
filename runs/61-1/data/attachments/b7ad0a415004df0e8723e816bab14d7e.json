@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pqwiic81 Handcrafted Metal Chicken",
+    "category": "beverages",
+    "price": 49.73,
+    "stock": 10,
+    "details": {
+      "brand": "Hahn, Jaskolski and Stark",
+      "origin": "Taiwan"
+    }
+  }
+}

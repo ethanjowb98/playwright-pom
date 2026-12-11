@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-y5l5v4n2 Fresh Bronze Cheese",
+    "category": "dairy-eggs",
+    "price": 39.74,
+    "stock": 50,
+    "details": {
+      "brand": "Mante, Huels and Rice",
+      "origin": "Iran"
+    }
+  }
+}

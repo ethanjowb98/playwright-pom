@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-eevu0o6b Small Wooden Chips",
+    "category": "household",
+    "price": 32.52,
+    "stock": 13,
+    "details": {
+      "brand": "Deckow LLC",
+      "origin": "El Salvador"
+    },
+    "weighted": false
+  }
+}

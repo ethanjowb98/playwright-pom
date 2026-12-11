@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-7couephy sort Alpha",
+    "category": "meat-seafood",
+    "price": 4.84,
+    "stock": 37,
+    "details": {
+      "brand": "Zemlak - Harvey",
+      "origin": "Gambia"
+    }
+  }
+}

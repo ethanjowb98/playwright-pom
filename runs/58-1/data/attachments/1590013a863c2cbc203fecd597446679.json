@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "1d11aae6-c9ac-4164-909c-746af99d90e5",
+      "product_id": "29cd0503-c2bb-440e-bac1-ce29908690d6",
+      "product_name": "QA-1-fkqwftlj Fantastic Bronze Sausages",
+      "price": 30.23,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-11-28T11:06:10.306982+00:00",
+      "updated_at": "2026-11-28T11:06:10.306982+00:00"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "aa2b5bf8-c8af-4c15-a64e-9f380111e203",
+      "product_id": "7ea52e04-0335-4458-842a-831f1dd4c3ea",
+      "product_name": "QA-1-wic2htvn Sleek Bronze Soap",
+      "price": 8.35,
+      "category": "pantry",
+      "quantity": 1,
+      "created_at": "2026-11-29T11:17:47.781849+00:00",
+      "updated_at": "2026-11-29T11:17:47.781849+00:00"
+    },
+    {
+      "id": "e589eb75-c95e-4c23-a07c-0e86834d9935",
+      "product_id": "ac1a544b-ca73-48b0-955d-b8dc36a94981",
+      "product_name": "QA-1-b7810lxv Intelligent Concrete Pants",
+      "price": 6.3,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-11-29T11:17:47.148585+00:00",
+      "updated_at": "2026-11-29T11:17:47.148585+00:00"
+    }
+  ]
+}

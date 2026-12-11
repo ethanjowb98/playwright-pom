@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dgn6uw07 Small Rubber Bike",
+    "category": "meat-seafood",
+    "price": 18.15,
+    "stock": 15,
+    "details": {
+      "brand": "Batz - Huel",
+      "origin": "Christmas Island"
+    }
+  }
+}

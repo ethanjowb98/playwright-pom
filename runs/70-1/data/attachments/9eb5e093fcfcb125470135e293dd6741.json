@@ -1,0 +1,15 @@
+{
+  "id": "bb425e17-dddb-4f90-a33a-e98b90cfa30c",
+  "product_name": "QA-1-o0gb7lqs Oriental Gold Hat",
+  "category": "bakery",
+  "price": 31.31,
+  "stock": 14,
+  "details": {
+    "brand": "Corwin LLC",
+    "origin": "Nigeria"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:56:31.404102+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-h8gdcebr Practical Plastic Towels",
+    "category": "other",
+    "price": 28.81,
+    "stock": 18,
+    "details": {
+      "brand": "Muller and Sons",
+      "origin": "Palau"
+    }
+  }
+}

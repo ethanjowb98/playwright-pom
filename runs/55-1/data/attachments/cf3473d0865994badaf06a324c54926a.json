@@ -1,0 +1,15 @@
+{
+  "id": "e99cf7ce-aa79-4049-84a9-8dbbd91129dd",
+  "product_name": "QA-1-03olx3gp Intelligent Rubber Table",
+  "category": "fresh-produce",
+  "price": 10.76,
+  "stock": 39,
+  "details": {
+    "brand": "Wyman - Schiller",
+    "origin": "Sao Tome and Principe"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:12.021014+00:00"
+}

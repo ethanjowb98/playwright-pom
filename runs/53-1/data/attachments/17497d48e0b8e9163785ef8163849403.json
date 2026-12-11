@@ -1,0 +1,15 @@
+{
+  "id": "d6b23d83-a2d4-4e70-bbd5-fbf839da7067",
+  "product_name": "QA-1-az8y0l0m Oriental Plastic Tuna",
+  "category": "household",
+  "price": 6.12,
+  "stock": 11,
+  "details": {
+    "brand": "Okuneva and Sons",
+    "origin": "Sweden"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:33:34.739937+00:00"
+}

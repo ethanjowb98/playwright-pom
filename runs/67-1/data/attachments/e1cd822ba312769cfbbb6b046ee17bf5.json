@@ -1,0 +1,15 @@
+{
+  "id": "c7e38be4-37b3-4a8f-b1e8-a60908555b1e",
+  "product_name": "QA-1-ubd214yz Incredible Aluminum Fish",
+  "category": "frozen",
+  "price": 39.52,
+  "stock": 11,
+  "details": {
+    "brand": "Dickens Inc",
+    "origin": "Kenya"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:47.421886+00:00"
+}

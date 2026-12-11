@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-whkxxukv Practical Cotton Soap",
+    "category": "frozen",
+    "price": 40.5,
+    "stock": 39,
+    "details": {
+      "brand": "O'Kon - Kling",
+      "origin": "Réunion"
+    }
+  }
+}

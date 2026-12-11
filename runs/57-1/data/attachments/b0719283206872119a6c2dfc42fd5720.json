@@ -1,0 +1,15 @@
+{
+  "id": "789ed50d-9301-41f2-aa80-9aa4065c2745",
+  "product_name": "QA-2-ecs5sfdf Generic Cotton Ball",
+  "category": "pantry",
+  "price": 9.41,
+  "stock": 10,
+  "details": {
+    "brand": "Greenholt - Hintz",
+    "origin": "Virgin Islands, U.S."
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:13.852312+00:00"
+}

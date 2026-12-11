@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "018b9664-084b-45c8-adec-f38a30814dd8",
+    "order_number": "O44294",
+    "status": "pending",
+    "total_amount": 27.42,
+    "created_at": "2026-11-22T10:36:00.517799+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-dl7ro62z Rustic Plastic Mouse",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 9.14,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

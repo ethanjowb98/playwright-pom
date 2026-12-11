@@ -1,0 +1,15 @@
+{
+  "id": "ec14ed90-87f4-412f-b4ad-d078d6ff6ec1",
+  "product_name": "QA-1-qkg8wbqr Tasty Rubber Table",
+  "category": "beverages",
+  "price": 33.3,
+  "stock": 17,
+  "details": {
+    "brand": "Oberbrunner Inc",
+    "origin": "South Sudan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:31.195026+00:00"
+}

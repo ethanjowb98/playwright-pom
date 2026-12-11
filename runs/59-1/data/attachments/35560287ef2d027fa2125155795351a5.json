@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-th8vqwbt Recycled Concrete Bike",
+    "category": "snacks",
+    "price": 41.7,
+    "stock": 11,
+    "details": {
+      "brand": "Gleichner, Simonis and Bechtelar",
+      "origin": "Guadeloupe"
+    }
+  }
+}

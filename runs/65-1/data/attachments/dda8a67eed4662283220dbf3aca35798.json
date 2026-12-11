@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-k2lm6ri5 Ergonomic Silk Chicken",
+    "category": "bakery",
+    "price": 46.18,
+    "stock": 20,
+    "details": {
+      "brand": "Mayert - Orn",
+      "origin": "Réunion"
+    },
+    "weighted": false
+  }
+}

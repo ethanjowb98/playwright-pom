@@ -1,0 +1,15 @@
+{
+  "id": "7ff3b4de-58bc-460b-8f43-51e1d16bb945",
+  "product_name": "QA-1-h52fdvg6 Licensed Granite Ball",
+  "category": "beverages",
+  "price": 12.66,
+  "stock": 14,
+  "details": {
+    "brand": "Harris - Rogahn",
+    "origin": "Netherlands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:51:46.962166+00:00"
+}

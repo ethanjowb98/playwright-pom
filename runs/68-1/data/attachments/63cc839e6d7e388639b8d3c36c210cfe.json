@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-5irqkh0y Luxurious Bronze Car",
+    "category": "dairy-eggs",
+    "price": 7.35,
+    "stock": 30,
+    "details": {
+      "brand": "Gibson - Romaguera",
+      "origin": "Martinique"
+    },
+    "weighted": true
+  }
+}

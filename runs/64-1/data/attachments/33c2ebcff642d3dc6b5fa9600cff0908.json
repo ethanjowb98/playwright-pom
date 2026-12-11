@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-aetthz2w Frozen Wooden Mouse",
+    "category": "dairy-eggs",
+    "price": 28.94,
+    "stock": 12,
+    "details": {
+      "brand": "Anderson, Schmeler and Wintheiser",
+      "origin": "Venezuela"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-id3zvirx Ergonomic Plastic Towels",
+    "category": "meat-seafood",
+    "price": 5.69,
+    "stock": 19,
+    "details": {
+      "brand": "Bauch, Ratke and White",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

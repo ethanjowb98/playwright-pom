@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nzn9lzch Electronic Concrete Pants",
+    "category": "meat-seafood",
+    "price": 44.15,
+    "stock": 34,
+    "details": {
+      "brand": "Huels - King",
+      "origin": "Eswatini"
+    }
+  }
+}

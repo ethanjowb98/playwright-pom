@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5abtev5l Luxurious Wooden Shirt",
+    "category": "bakery",
+    "price": 21.13,
+    "stock": 43,
+    "details": {
+      "brand": "Jaskolski and Sons",
+      "origin": "China"
+    }
+  }
+}

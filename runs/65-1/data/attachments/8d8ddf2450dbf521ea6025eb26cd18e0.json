@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-eown6vch Small Bronze Chicken",
+    "category": "household",
+    "price": 32.84,
+    "stock": 44,
+    "details": {
+      "brand": "Deckow - Daniel",
+      "origin": "Hungary"
+    }
+  }
+}

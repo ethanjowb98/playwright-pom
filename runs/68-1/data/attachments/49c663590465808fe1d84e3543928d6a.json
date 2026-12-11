@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d3uqiqns Tasty Marble Pants",
+    "category": "beverages",
+    "price": 29.43,
+    "stock": 47,
+    "details": {
+      "brand": "Wilkinson and Sons",
+      "origin": "Sierra Leone"
+    }
+  }
+}

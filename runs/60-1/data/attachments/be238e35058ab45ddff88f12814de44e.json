@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-va7l9o1k Awesome Ceramic Pizza",
+    "category": "frozen",
+    "price": 20.57,
+    "stock": 19,
+    "details": {
+      "brand": "Turcotte LLC",
+      "origin": "Qatar"
+    }
+  }
+}

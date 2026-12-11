@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bkccta4k Gorgeous Bamboo Mouse",
+    "category": "frozen",
+    "price": 41.45,
+    "stock": 31,
+    "details": {
+      "brand": "Osinski LLC",
+      "origin": "Nicaragua"
+    }
+  }
+}

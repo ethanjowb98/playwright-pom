@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9aup75y6 Oriental Marble Shoes",
+    "category": "beverages",
+    "price": 16.88,
+    "stock": 2,
+    "details": {
+      "brand": "Bins - Kirlin",
+      "origin": "Zambia"
+    }
+  }
+}

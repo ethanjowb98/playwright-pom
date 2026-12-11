@@ -1,0 +1,15 @@
+{
+  "id": "6612d699-8f5b-46e3-adf4-1fb574913694",
+  "product_name": "QA-3-qgw1pzaa Licensed Cotton Keyboard",
+  "category": "bakery",
+  "price": 48.09,
+  "stock": 25,
+  "details": {
+    "brand": "Barrows Inc",
+    "origin": "Italy"
+  },
+  "temperature_zone": "Dry",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:17.679518+00:00"
+}

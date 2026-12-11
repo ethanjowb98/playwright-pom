@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kl3i5ckr Ergonomic Marble Computer",
+    "category": "snacks",
+    "price": 20.66,
+    "stock": 18,
+    "details": {
+      "brand": "Borer, Altenwerth and Sawayn",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

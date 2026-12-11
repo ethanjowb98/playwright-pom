@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "household",
+    "price": 18.67,
+    "stock": 46,
+    "details": {
+      "brand": "Reilly - Boyer",
+      "origin": "Italy"
+    }
+  }
+}

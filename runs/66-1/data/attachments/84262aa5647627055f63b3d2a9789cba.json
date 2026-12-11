@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k8yjsav9 Soft Cotton Chips",
+    "category": "meat-seafood",
+    "price": 27.73,
+    "stock": 18,
+    "details": {
+      "brand": "Baumbach, Wehner and Heidenreich",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

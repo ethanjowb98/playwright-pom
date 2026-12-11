@@ -1,0 +1,15 @@
+{
+  "id": "a445962e-429b-44a1-b48e-9bb8ce05c413",
+  "product_name": "QA-2-kzqrqaeo Handmade Ceramic Ball",
+  "category": "beverages",
+  "price": 9.95,
+  "stock": 0,
+  "details": {
+    "brand": "Jones, McGlynn and Donnelly",
+    "origin": "Togo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:18.642042+00:00"
+}

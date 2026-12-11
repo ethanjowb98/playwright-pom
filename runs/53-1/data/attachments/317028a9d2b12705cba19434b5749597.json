@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-wupvkzek Soft Steel Sausages",
+    "category": "meat-seafood",
+    "price": 12.7,
+    "stock": 39,
+    "details": {
+      "brand": "Koelpin, Swaniawski and Beer",
+      "origin": "Norfolk Island"
+    }
+  }
+}

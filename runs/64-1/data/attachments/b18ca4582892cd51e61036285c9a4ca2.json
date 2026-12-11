@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8dg2y233 Electronic Bronze Table",
+    "category": "household",
+    "price": 33.3,
+    "stock": 18,
+    "details": {
+      "brand": "Little - Langosh",
+      "origin": "Central African Republic"
+    }
+  }
+}

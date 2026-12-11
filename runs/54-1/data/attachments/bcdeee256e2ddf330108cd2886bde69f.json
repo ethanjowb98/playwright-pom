@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x42bg0ee Modern Wooden Chair",
+    "category": "snacks",
+    "price": 17.21,
+    "stock": 48,
+    "details": {
+      "brand": "McLaughlin LLC",
+      "origin": "Mexico"
+    }
+  }
+}

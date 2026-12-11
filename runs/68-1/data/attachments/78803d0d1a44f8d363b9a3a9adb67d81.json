@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-7mbpdqws Soft Concrete Ball",
+    "category": "bakery",
+    "price": 44.43,
+    "stock": 11,
+    "details": {
+      "brand": "Wintheiser Inc",
+      "origin": "Cuba"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

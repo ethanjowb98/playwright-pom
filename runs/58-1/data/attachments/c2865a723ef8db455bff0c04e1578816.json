@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-3vzhoq5u Bespoke Silk Chicken",
+    "category": "frozen",
+    "price": 17.56,
+    "stock": 17,
+    "details": {
+      "batch": "QA-6-6u8vusru batch"
+    }
+  }
+}

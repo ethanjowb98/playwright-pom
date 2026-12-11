@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9418fkxm Ergonomic Metal Mouse",
+    "category": "bakery",
+    "price": 4.31,
+    "stock": 20,
+    "details": {
+      "brand": "Little, Klocko and Kunde",
+      "origin": "United Kingdom"
+    }
+  }
+}

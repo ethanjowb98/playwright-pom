@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dxb36zyd Practical Marble Bacon",
+    "category": "dairy-eggs",
+    "price": 30.7,
+    "stock": 27,
+    "details": {
+      "brand": "Pfeffer Inc",
+      "origin": "Guyana"
+    }
+  }
+}

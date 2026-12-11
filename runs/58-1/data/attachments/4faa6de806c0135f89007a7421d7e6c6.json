@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l5owe5b3 Handmade Marble Chicken",
+    "category": "pantry",
+    "price": 32.58,
+    "stock": 29,
+    "details": {
+      "brand": "Smith, Funk and Feil",
+      "origin": "Andorra"
+    }
+  }
+}

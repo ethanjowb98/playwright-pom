@@ -1,0 +1,27 @@
+{
+  "id": "749072b9-0e5c-4fac-81df-d1ebdb4b226b",
+  "order_number": "O90431",
+  "status": "pending",
+  "total_amount": 177.62,
+  "notes": null,
+  "created_at": "2026-12-01T20:09:00.709072+00:00",
+  "updated_at": "2026-12-01T20:09:00.709072+00:00",
+  "items": [
+    {
+      "product_id": "08cee0e9-bca8-447f-9b55-d163e4b6a127",
+      "product_name": "QA-1-d59xgzp9 Recycled Bamboo Hat",
+      "category": "household",
+      "quantity": 3,
+      "price": 25.9,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "bd3385d0-9c74-417f-a8da-eaae42bc1276",
+      "product_name": "QA-1-9ol8luvl Bespoke Cotton Computer",
+      "category": "bakery",
+      "quantity": 2,
+      "price": 49.96,
+      "temperature_zone": null
+    }
+  ]
+}

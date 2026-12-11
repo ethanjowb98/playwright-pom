@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-02h2yfry Soft Granite Salad",
+    "category": "beverages",
+    "price": 38.59,
+    "stock": 24,
+    "details": {
+      "brand": "Altenwerth Inc",
+      "origin": "Congo"
+    }
+  }
+}

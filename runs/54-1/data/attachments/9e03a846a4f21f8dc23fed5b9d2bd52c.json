@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "76ee4673-f920-41ba-a48d-a2c7afea8651",
+      "product_id": "c0cacfc2-81e7-4ec2-aa0f-f8452d21b54e",
+      "product_name": "QA-1-c7m4fczg Gorgeous Plastic Car",
+      "price": 39.05,
+      "category": "other",
+      "quantity": 3,
+      "created_at": "2026-11-24T13:07:33.280033+00:00",
+      "updated_at": "2026-11-24T13:07:33.280033+00:00"
+    },
+    {
+      "id": "b3d1f28a-4917-4e04-96e2-567d04d370e1",
+      "product_id": "d279e17e-9439-4c26-85e4-f532e3030a43",
+      "product_name": "QA-1-xn133086 Recycled Silk Salad",
+      "price": 29.99,
+      "category": "snacks",
+      "quantity": 3,
+      "created_at": "2026-11-24T13:07:33.926396+00:00",
+      "updated_at": "2026-11-24T13:07:33.926396+00:00"
+    }
+  ]
+}

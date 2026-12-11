@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-2g0csfzp Awesome Wooden Chair",
+    "category": "beverages",
+    "price": 43.89,
+    "stock": 44,
+    "details": {
+      "brand": "Gutmann Group",
+      "origin": "Niue"
+    }
+  }
+}

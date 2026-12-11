@@ -1,0 +1,15 @@
+{
+  "id": "8b76e1c0-18a3-4e16-b1bc-86c6393f0b8c",
+  "product_name": "QA-1-xx8rl9oy Bespoke Ceramic Chicken",
+  "category": "household",
+  "price": 8.31,
+  "stock": 38,
+  "details": {
+    "brand": "Stanton and Sons",
+    "origin": "Burkina Faso"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:46:19.302943+00:00"
+}

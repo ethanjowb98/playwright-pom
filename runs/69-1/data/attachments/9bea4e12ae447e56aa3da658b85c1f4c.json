@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "05f41f6d-fcb5-4c92-81b8-72994a6fce63",
+      "product_id": "43064743-e5b1-4fe7-8777-afa6b4762cda",
+      "product_name": "QA-1-29k50aa6 Unbranded Plastic Mouse",
+      "price": 14.02,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-10T17:32:17.504524+00:00",
+      "updated_at": "2026-12-10T17:32:17.504524+00:00"
+    },
+    {
+      "id": "b4ef1cdd-8e92-4452-88f6-285fcb2144c0",
+      "product_id": "508ca18a-e07a-409c-9fe5-d7af5adc7de0",
+      "product_name": "QA-1-s9sdkuro Awesome Concrete Tuna",
+      "price": 11.74,
+      "category": "pantry",
+      "quantity": 2,
+      "created_at": "2026-12-10T17:32:16.788241+00:00",
+      "updated_at": "2026-12-10T17:32:16.788241+00:00"
+    }
+  ]
+}

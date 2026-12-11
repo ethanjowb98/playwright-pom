@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0t3lsut8 Elegant Silk Shoes",
+    "category": "fresh-produce",
+    "price": 22.94,
+    "stock": 10,
+    "details": {
+      "brand": "O'Reilly, Bergnaum-Bins and Balistreri",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

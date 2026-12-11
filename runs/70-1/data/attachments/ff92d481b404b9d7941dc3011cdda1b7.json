@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-suwrzi0i Generic Marble Chips",
+    "category": "household",
+    "price": 49.26,
+    "stock": 2,
+    "details": {
+      "brand": "Upton, Wunsch and Cremin",
+      "origin": "Sint Maarten"
+    }
+  }
+}

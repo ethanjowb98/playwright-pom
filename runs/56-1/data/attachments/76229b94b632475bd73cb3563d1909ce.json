@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tir6lryj Electronic Metal Chips",
+    "category": "beverages",
+    "price": 5.42,
+    "stock": 19,
+    "details": {
+      "brand": "Yost - Kub",
+      "origin": "Andorra"
+    }
+  }
+}

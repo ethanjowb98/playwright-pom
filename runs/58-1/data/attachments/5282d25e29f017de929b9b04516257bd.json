@@ -1,0 +1,15 @@
+{
+  "id": "ec8c66fb-1de8-481d-8a95-046dc04bd712",
+  "product_name": "QA-1-41qrqmch Handmade Plastic Shirt",
+  "category": "meat-seafood",
+  "price": 11.38,
+  "stock": 46,
+  "details": {
+    "brand": "Wiegand - Buckridge",
+    "origin": "Sint Maarten"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:08:16.826726+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r0jrsl4f Incredible Bamboo Bacon",
+    "category": "meat-seafood",
+    "price": 8.09,
+    "stock": 44,
+    "details": {
+      "brand": "Funk LLC",
+      "origin": "Lithuania"
+    }
+  }
+}

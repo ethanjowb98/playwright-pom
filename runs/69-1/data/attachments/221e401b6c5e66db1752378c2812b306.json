@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h8s3r6m0 Handcrafted Silk Ball",
+    "category": "household",
+    "price": 8.35,
+    "stock": 33,
+    "details": {
+      "brand": "Hagenes-Lindgren, Schaefer and Luettgen",
+      "origin": "South Sudan"
+    }
+  }
+}

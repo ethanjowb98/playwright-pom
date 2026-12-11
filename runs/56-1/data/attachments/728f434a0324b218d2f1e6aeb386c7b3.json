@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rnx6cv9t Recycled Steel Mouse",
+    "category": "pantry",
+    "price": 15.77,
+    "stock": 45,
+    "details": {
+      "brand": "Bartoletti - Tromp",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1wy3ku3r Tasty Cotton Computer",
+    "category": "household",
+    "price": 28.17,
+    "stock": 31,
+    "details": {
+      "brand": "Hahn, Weissnat and Abshire",
+      "origin": "Uruguay"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "e8cba715-7bf3-4ed7-a907-88f492915854",
+  "product_name": "QA-1-ejtib77u Tasty Marble Chair",
+  "category": "meat-seafood",
+  "price": 6.27,
+  "stock": 12,
+  "details": {
+    "brand": "Kozey LLC",
+    "origin": "Cayman Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:50.882058+00:00"
+}

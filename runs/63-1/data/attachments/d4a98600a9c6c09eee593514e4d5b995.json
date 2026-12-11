@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8085t8bw Modern Silk Pants",
+    "category": "other",
+    "price": 11.55,
+    "stock": 36,
+    "details": {
+      "brand": "Macejkovic, Rippin and Blanda",
+      "origin": "Bouvet Island"
+    }
+  }
+}

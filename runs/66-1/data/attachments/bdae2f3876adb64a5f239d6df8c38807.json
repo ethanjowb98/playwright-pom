@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-sgkuep2h sort Charlie",
+    "category": "dairy-eggs",
+    "price": 47.09,
+    "stock": 22,
+    "details": {
+      "brand": "Spencer, Mills and Steuber",
+      "origin": "Switzerland"
+    }
+  }
+}

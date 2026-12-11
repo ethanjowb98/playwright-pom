@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cwyu4n0t Gorgeous Granite Tuna",
+    "category": "household",
+    "price": 10.14,
+    "stock": 24,
+    "details": {
+      "brand": "Cummings-Spencer and Sons",
+      "origin": "Zambia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "55d9d478-09b4-4d09-b216-d533e793553c",
+  "product_name": "QA-1-6dee92uj Awesome Metal Salad",
+  "category": "dairy-eggs",
+  "price": 37.22,
+  "stock": 23,
+  "details": {
+    "brand": "Wiza - Fay-Block",
+    "origin": "Kyrgyz Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:32:49.055843+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-cq1zawr9 Recycled Plastic Keyboard",
+    "category": "other",
+    "price": 6.43,
+    "stock": 16,
+    "details": {
+      "brand": "Mayert - Wisozk",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

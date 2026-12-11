@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "63e207bb-aa7b-4faf-8425-a5323533ab08",
+      "product_id": "d3eb46c9-b223-4cd5-9cf0-69bbfc9d1af2",
+      "product_name": "QA-1-xzzi55ww Modern Metal Salad",
+      "price": 4.65,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-11-27T11:36:45.051133+00:00",
+      "updated_at": "2026-11-27T11:36:45.051133+00:00"
+    },
+    {
+      "id": "5aaa6384-079b-4352-97ea-f645dc8dc80d",
+      "product_id": "b2239902-fa7b-484b-ae09-3cb32dc86282",
+      "product_name": "QA-1-ugvn57hl Fresh Gold Soap",
+      "price": 17.62,
+      "category": "pantry",
+      "quantity": 2,
+      "created_at": "2026-11-27T11:36:45.642067+00:00",
+      "updated_at": "2026-11-27T11:36:45.642067+00:00"
+    }
+  ]
+}

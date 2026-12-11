@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-5xch5635 Incredible Rubber Sausages",
+    "category": "other",
+    "price": 29.82,
+    "stock": 43,
+    "details": {
+      "brand": "Littel, Jaskolski-Doyle and Prosacco",
+      "origin": "Colombia"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nl9t7lwr Rustic Wooden Shoes",
+    "category": "bakery",
+    "price": 15.36,
+    "stock": 15,
+    "details": {
+      "brand": "Bosco - Swift",
+      "origin": "Romania"
+    },
+    "temperature_zone": "Hot"
+  }
+}

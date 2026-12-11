@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-4q58m618 Intelligent Aluminum Car",
+    "category": "snacks",
+    "price": 4.4,
+    "stock": 0,
+    "details": {
+      "brand": "Muller Inc",
+      "origin": "Lebanon"
+    }
+  }
+}

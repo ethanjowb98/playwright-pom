@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-xlxjzyjd Rustic Plastic Bike",
+    "category": "fresh-produce",
+    "price": 48.55,
+    "stock": 48,
+    "details": {
+      "brand": "Rowe - Will",
+      "origin": "United States of America"
+    },
+    "temperature_zone": "Dry"
+  }
+}

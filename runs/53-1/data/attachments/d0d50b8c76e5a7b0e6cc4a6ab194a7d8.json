@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-39e7hb8i Refined Granite Hat",
+    "category": "pantry",
+    "price": 37.15,
+    "stock": 13,
+    "details": {
+      "brand": "Cassin - Cole",
+      "origin": "Kuwait"
+    }
+  }
+}

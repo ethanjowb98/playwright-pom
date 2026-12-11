@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vovdbbir Oriental Granite Bacon",
+    "category": "snacks",
+    "price": 46.52,
+    "stock": 15,
+    "details": {
+      "brand": "Blick, Von and Schmeler",
+      "origin": "Benin"
+    }
+  }
+}

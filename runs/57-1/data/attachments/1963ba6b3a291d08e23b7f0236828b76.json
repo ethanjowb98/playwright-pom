@@ -1,0 +1,15 @@
+{
+  "id": "545bbfd5-e898-4ff3-8b88-8c064a270e92",
+  "product_name": "QA-2-i53t9vtp Awesome Aluminum Sausages",
+  "category": "bakery",
+  "price": 13.62,
+  "stock": 25,
+  "details": {
+    "brand": "Ebert, Friesen and Harber",
+    "origin": "Kazakhstan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:11.102368+00:00"
+}

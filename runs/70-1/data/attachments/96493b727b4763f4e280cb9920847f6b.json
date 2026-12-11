@@ -1,0 +1,15 @@
+{
+  "id": "7dfc3ee0-9e78-492a-9d7a-be701c36cc4d",
+  "product_name": "QA-1-631x55wb Tasty Marble Chicken",
+  "category": "fresh-produce",
+  "price": 2.07,
+  "stock": 44,
+  "details": {
+    "brand": "Rice, Raynor and Crona",
+    "origin": "Chile"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:56:18.482449+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-8cuqt8qg Luxurious Concrete Computer",
+    "category": "bakery",
+    "price": 21.82,
+    "stock": 32,
+    "details": {
+      "brand": "Okuneva - Kutch",
+      "origin": "Czechia"
+    },
+    "weighted": true
+  }
+}

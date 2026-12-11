@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "843c6f35-3312-42bd-be6b-64b21f32dd3a",
+    "order_number": "O67797",
+    "status": "pending",
+    "total_amount": 33.99,
+    "created_at": "2026-12-08T13:52:53.402635+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-kjh0rkez Gorgeous Aluminum Chips",
+        "category": "beverages",
+        "quantity": 3,
+        "price": 8.91,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-rs0p2sps Sleek Silk Shoes",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 7.26,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

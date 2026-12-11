@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nqfuhf1n Handcrafted Concrete Hat",
+    "category": "dairy-eggs",
+    "price": 8.17,
+    "stock": 34,
+    "details": {
+      "brand": "Mante, Cassin and Kuhic",
+      "origin": "Bermuda"
+    }
+  }
+}

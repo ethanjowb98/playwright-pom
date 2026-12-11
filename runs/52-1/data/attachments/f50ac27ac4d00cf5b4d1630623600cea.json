@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r240j8qz Generic Plastic Table",
+    "category": "meat-seafood",
+    "price": 5,
+    "stock": 41,
+    "details": {
+      "brand": "Pfeffer, Little and Daniel",
+      "origin": "Namibia"
+    }
+  }
+}

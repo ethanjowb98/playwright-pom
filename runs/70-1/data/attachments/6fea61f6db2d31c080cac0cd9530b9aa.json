@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-v546jn8z sort Alpha",
+    "category": "frozen",
+    "price": 27.9,
+    "stock": 45,
+    "details": {
+      "brand": "Jast, Conn and Jones",
+      "origin": "Norway"
+    }
+  }
+}

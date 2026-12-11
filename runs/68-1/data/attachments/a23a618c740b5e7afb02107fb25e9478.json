@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-23abr0nm Refined Concrete Ball",
+    "category": "bakery",
+    "price": 18.67,
+    "stock": 49,
+    "details": {
+      "brand": "Bechtelar - Hartmann",
+      "origin": "Croatia"
+    }
+  }
+}

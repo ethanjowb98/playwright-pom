@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-2i4ec4cc Intelligent Silk Hat",
+    "category": "fresh-produce",
+    "price": 3.36,
+    "stock": 37,
+    "details": {
+      "brand": "Hagenes, Windler and Kessler",
+      "origin": "Germany"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

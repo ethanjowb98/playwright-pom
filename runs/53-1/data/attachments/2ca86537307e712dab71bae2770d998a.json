@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5a6f0ca3-d73f-4e8e-99a1-438cce6a53ec",
+    "order_number": "O40691",
+    "status": "pending",
+    "total_amount": 129.39,
+    "created_at": "2026-11-23T11:31:28.822862+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-4vcpvzj3 Recycled Gold Soap",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 43.13,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

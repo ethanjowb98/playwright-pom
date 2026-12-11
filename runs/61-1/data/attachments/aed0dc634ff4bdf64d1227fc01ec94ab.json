@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tx8uia60 Soft Plastic Shoes",
+    "category": "household",
+    "price": 42.13,
+    "stock": 31,
+    "details": {
+      "brand": "Cummings LLC",
+      "origin": "North Macedonia"
+    }
+  }
+}

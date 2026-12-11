@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mbzz15dy Gorgeous Cotton Shirt",
+    "category": "dairy-eggs",
+    "price": 31.12,
+    "stock": 38,
+    "details": {
+      "brand": "DuBuque LLC",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

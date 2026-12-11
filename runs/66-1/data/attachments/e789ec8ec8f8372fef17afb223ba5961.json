@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-34vd85jv Recycled Silk Bike",
+    "category": "bakery",
+    "price": 33.51,
+    "stock": 27,
+    "details": {
+      "brand": "Muller - Jacobson",
+      "origin": "Iran"
+    }
+  }
+}

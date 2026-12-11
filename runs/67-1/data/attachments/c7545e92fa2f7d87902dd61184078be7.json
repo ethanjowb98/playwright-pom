@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vsn4mbpq Soft Steel Salad",
+    "category": "fresh-produce",
+    "price": 15.11,
+    "stock": 29,
+    "details": {
+      "brand": "Morar, Heidenreich and Ankunding",
+      "origin": "Indonesia"
+    }
+  }
+}

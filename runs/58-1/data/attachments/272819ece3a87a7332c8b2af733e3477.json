@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3ork16pw Incredible Gold Shoes",
+    "category": "other",
+    "price": 9.91,
+    "stock": 45,
+    "details": {
+      "brand": "Franecki, Hessel and Langosh",
+      "origin": "France"
+    },
+    "weighted": false
+  }
+}

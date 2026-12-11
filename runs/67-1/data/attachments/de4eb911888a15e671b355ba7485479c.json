@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-nfwg6xqt Soft Bronze Ball",
+    "category": "household",
+    "price": 44.86,
+    "stock": 12,
+    "details": {
+      "brand": "Cruickshank, Fisher and Stoltenberg",
+      "origin": "Mauritius"
+    }
+  }
+}

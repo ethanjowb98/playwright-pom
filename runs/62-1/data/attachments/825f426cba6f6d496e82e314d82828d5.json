@@ -1,0 +1,15 @@
+{
+  "id": "37873cb4-6669-4c4e-80ba-511286632276",
+  "product_name": "QA-1-kwa8s1dy Luxurious Aluminum Tuna",
+  "category": "fresh-produce",
+  "price": 15.9,
+  "stock": 43,
+  "details": {
+    "brand": "Daniel - Mohr",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:19:27.990716+00:00"
+}

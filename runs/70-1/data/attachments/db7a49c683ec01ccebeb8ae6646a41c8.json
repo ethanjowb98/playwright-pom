@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fhr5uvax Recycled Steel Pants",
+    "category": "snacks",
+    "price": 40.53,
+    "stock": 46,
+    "details": {
+      "brand": "Barton - Brekke-Wolf",
+      "origin": "Senegal"
+    }
+  }
+}

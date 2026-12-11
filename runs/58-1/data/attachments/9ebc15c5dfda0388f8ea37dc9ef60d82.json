@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i4gpwjlk Recycled Gold Fish",
+    "category": "beverages",
+    "price": 45.89,
+    "stock": 23,
+    "details": {
+      "brand": "Douglas-O'Keefe, Schowalter and Windler",
+      "origin": "Yemen"
+    }
+  }
+}

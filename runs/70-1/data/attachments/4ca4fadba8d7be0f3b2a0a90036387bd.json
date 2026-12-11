@@ -1,0 +1,15 @@
+{
+  "id": "86f63d47-b41c-478f-8864-11d4fd7d83c9",
+  "product_name": "QA-5-56xxx6o0 Incredible Gold Shirt",
+  "category": "bakery",
+  "price": 48.46,
+  "stock": 19,
+  "details": {
+    "brand": "Johnston, Schneider and Bosco-Schmitt",
+    "origin": "Norfolk Island"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:52:56.025937+00:00"
+}

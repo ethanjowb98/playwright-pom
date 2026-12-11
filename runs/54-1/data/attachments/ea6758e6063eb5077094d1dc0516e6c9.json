@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wk89z8ej Generic Steel Chips",
+    "category": "beverages",
+    "price": 30.13,
+    "stock": 49,
+    "details": {
+      "brand": "Corwin LLC",
+      "origin": "Senegal"
+    }
+  }
+}

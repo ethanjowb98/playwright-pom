@@ -1,0 +1,15 @@
+{
+  "id": "ad43fadf-76f8-4f1b-8a5b-2ac216484f32",
+  "product_name": "QA-1-wrw02aym Elegant Wooden Pizza",
+  "category": "other",
+  "price": 28.28,
+  "stock": 46,
+  "details": {
+    "brand": "Littel - Friesen",
+    "origin": "Oman"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:28.815751+00:00"
+}

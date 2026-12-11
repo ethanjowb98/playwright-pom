@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4cytdq6r Tasty Bamboo Shirt",
+    "category": "bakery",
+    "price": 3.44,
+    "stock": 33,
+    "details": {
+      "brand": "Schumm - Altenwerth",
+      "origin": "Isle of Man"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-nc1f10et Bespoke Steel Hat",
+    "category": "household",
+    "price": 23.73,
+    "stock": 27,
+    "details": {
+      "brand": "Powlowski, Murray and Powlowski",
+      "origin": "Bulgaria"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

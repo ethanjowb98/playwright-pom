@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-25t9u37w Unbranded Steel Keyboard",
+    "category": "bakery",
+    "price": 35.49,
+    "stock": 46,
+    "details": {
+      "brand": "Gleason, VonRueden and Schultz",
+      "origin": "Norfolk Island"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dc04ade3-8708-411f-8455-4d54c1ecf07d",
+  "order_number": "O52343",
+  "status": "pending",
+  "total_amount": 93.93,
+  "notes": null,
+  "created_at": "2026-12-11T18:56:32.812771+00:00",
+  "updated_at": "2026-12-11T18:56:32.812771+00:00",
+  "items": [
+    {
+      "product_id": "bb425e17-dddb-4f90-a33a-e98b90cfa30c",
+      "product_name": "QA-1-o0gb7lqs Oriental Gold Hat",
+      "category": "bakery",
+      "quantity": 3,
+      "price": 31.31,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-xt8r1sj0 sort Bravo",
+    "category": "beverages",
+    "price": 43.85,
+    "stock": 31,
+    "details": {
+      "brand": "Weissnat - DuBuque",
+      "origin": "Monaco"
+    }
+  }
+}

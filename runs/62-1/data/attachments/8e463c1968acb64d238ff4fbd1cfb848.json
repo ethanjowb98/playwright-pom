@@ -1,0 +1,15 @@
+{
+  "id": "60d11294-8fea-4415-bfd5-530d5a4fae8c",
+  "product_name": "QA-1-1702h33w Fantastic Ceramic Car",
+  "category": "bakery",
+  "price": 41.87,
+  "stock": 18,
+  "details": {
+    "brand": "Kulas and Sons",
+    "origin": "Taiwan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:18:23.105793+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c3oiy7no Awesome Silk Salad",
+    "category": "meat-seafood",
+    "price": 8.82,
+    "stock": 50,
+    "details": {
+      "brand": "Corwin - Rath",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-b7cfirbg Sleek Rubber Towels",
+    "category": "pantry",
+    "price": 38.14,
+    "stock": 24,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

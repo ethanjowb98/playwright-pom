@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9h99c7gk sort Bravo",
+    "category": "fresh-produce",
+    "price": 47.42,
+    "stock": 19,
+    "details": {
+      "brand": "Jast-Lueilwitz and Sons",
+      "origin": "Niue"
+    }
+  }
+}

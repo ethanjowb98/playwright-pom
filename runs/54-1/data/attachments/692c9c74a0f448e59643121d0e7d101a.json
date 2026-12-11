@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ucfey8bn Soft Granite Shirt",
+    "category": "household",
+    "price": 9.37,
+    "stock": 36,
+    "details": {
+      "brand": "Green, Denesik and Cronin",
+      "origin": "Bouvet Island"
+    }
+  }
+}

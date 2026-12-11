@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gse3wllp sort Bravo",
+    "category": "snacks",
+    "price": 11.92,
+    "stock": 19,
+    "details": {
+      "brand": "Turcotte and Sons",
+      "origin": "Lebanon"
+    }
+  }
+}

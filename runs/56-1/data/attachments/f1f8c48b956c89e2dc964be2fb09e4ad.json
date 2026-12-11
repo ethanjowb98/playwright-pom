@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i46pf122 Oriental Rubber Soap",
+    "category": "meat-seafood",
+    "price": 35.13,
+    "stock": 17,
+    "details": {
+      "brand": "Marquardt - Cronin",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

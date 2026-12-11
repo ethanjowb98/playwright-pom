@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5yen0rmj Intelligent Cotton Shirt",
+    "category": "frozen",
+    "price": 20.08,
+    "stock": 34,
+    "details": {
+      "brand": "Dibbert and Sons",
+      "origin": "Holy See (Vatican City State)"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

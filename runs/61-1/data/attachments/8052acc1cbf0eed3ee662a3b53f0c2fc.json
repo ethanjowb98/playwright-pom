@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-fen9h7ap Gorgeous Plastic Shoes",
+    "category": "snacks",
+    "price": 39.08,
+    "stock": 40,
+    "details": {
+      "brand": "Boyle Inc",
+      "origin": "Azerbaijan"
+    }
+  }
+}

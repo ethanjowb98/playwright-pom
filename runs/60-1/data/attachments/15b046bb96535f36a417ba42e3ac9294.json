@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fv5ez5jl Rustic Ceramic Chicken",
+    "category": "fresh-produce",
+    "price": 35.25,
+    "stock": 16,
+    "details": {
+      "brand": "Reynolds - Senger",
+      "origin": "Argentina"
+    }
+  }
+}

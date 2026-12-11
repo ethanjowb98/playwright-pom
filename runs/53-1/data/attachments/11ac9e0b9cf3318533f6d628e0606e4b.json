@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dz2hz81e Unbranded Wooden Ball",
+    "category": "fresh-produce",
+    "price": 27.64,
+    "stock": 15,
+    "details": {
+      "brand": "Cremin - Huels",
+      "origin": "Lithuania"
+    }
+  }
+}

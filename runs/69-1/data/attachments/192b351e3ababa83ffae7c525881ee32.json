@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tu8cuw2n Electronic Metal Salad",
+    "category": "fresh-produce",
+    "price": 18.6,
+    "stock": 50,
+    "details": {
+      "brand": "Morissette LLC",
+      "origin": "Bahamas"
+    }
+  }
+}

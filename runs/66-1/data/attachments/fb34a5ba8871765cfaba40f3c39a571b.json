@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-39pxrhj8 Bespoke Gold Bike",
+    "category": "meat-seafood",
+    "price": 33.48,
+    "stock": 15,
+    "details": {
+      "brand": "Hegmann Group",
+      "origin": "Mauritania"
+    }
+  }
+}

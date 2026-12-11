@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kk62neia Modern Granite Fish",
+    "category": "household",
+    "price": 9.67,
+    "stock": 42,
+    "details": {
+      "brand": "Kautzer - Mayer",
+      "origin": "Vanuatu"
+    }
+  }
+}

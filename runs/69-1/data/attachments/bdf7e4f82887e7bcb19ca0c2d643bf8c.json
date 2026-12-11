@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6tejxoak Electronic Aluminum Pizza",
+    "category": "bakery",
+    "price": 1.47,
+    "stock": 14,
+    "details": {
+      "brand": "Roob - Okuneva",
+      "origin": "New Zealand"
+    }
+  }
+}

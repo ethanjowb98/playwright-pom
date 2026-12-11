@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4oz73afq Bespoke Silk Car",
+    "category": "other",
+    "price": 16.99,
+    "stock": 39,
+    "details": {
+      "brand": "Sanford and Sons",
+      "origin": "Uzbekistan"
+    }
+  }
+}

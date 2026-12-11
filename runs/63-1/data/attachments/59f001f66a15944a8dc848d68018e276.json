@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "63b62d73-367d-402f-bd44-919ef4554893",
+      "product_id": "26d1c443-54d1-478e-90ee-81825e736e72",
+      "product_name": "QA-1-ftn12csz Modern Aluminum Computer",
+      "price": 19.96,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-04T03:44:36.387692+00:00",
+      "updated_at": "2026-12-04T03:44:36.387692+00:00"
+    }
+  ]
+}

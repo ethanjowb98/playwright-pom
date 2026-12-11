@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vftsfiwr Intelligent Concrete Gloves",
+    "category": "other",
+    "price": 43.5,
+    "stock": 0,
+    "details": {
+      "brand": "Haag - Yundt",
+      "origin": "Honduras"
+    }
+  }
+}

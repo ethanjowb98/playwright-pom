@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6dengt25 Tasty Granite Table",
+    "category": "frozen",
+    "price": 46.58,
+    "stock": 38,
+    "details": {
+      "brand": "Ritchie LLC",
+      "origin": "Togo"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s7e7f3yj Frozen Bamboo Chicken",
+    "category": "meat-seafood",
+    "price": 41.53,
+    "stock": 24,
+    "details": {
+      "brand": "Waelchi, Yundt and Muller",
+      "origin": "Guinea"
+    }
+  }
+}

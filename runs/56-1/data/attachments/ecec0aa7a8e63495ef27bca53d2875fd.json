@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ohfs6po1 Gorgeous Wooden Bike",
+    "category": "household",
+    "price": 28.67,
+    "stock": 33,
+    "details": {
+      "brand": "Hamill Group",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s4nt3fl1 Ergonomic Plastic Ball",
+    "category": "dairy-eggs",
+    "price": 37.04,
+    "stock": 35,
+    "details": {
+      "brand": "Lemke LLC",
+      "origin": "French Polynesia"
+    }
+  }
+}

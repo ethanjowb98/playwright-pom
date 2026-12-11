@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9c316lf0 Recycled Steel Towels",
+    "category": "household",
+    "price": 30.84,
+    "stock": 13,
+    "details": {
+      "brand": "Braun - Boyer",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "437cd51c-d3fc-43e1-aca7-69b05739581c",
+  "product_name": "QA-1-7gxnnkfa Awesome Steel Soap",
+  "category": "pantry",
+  "price": 39.61,
+  "stock": 2,
+  "details": {
+    "brand": "Cormier LLC",
+    "origin": "Antarctica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:55.736413+00:00"
+}

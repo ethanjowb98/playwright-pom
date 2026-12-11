@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bwoj066v Tasty Aluminum Bike",
+    "category": "fresh-produce",
+    "price": 36.11,
+    "stock": 10,
+    "details": {
+      "brand": "Schamberger - Green",
+      "origin": "Turkmenistan"
+    }
+  }
+}

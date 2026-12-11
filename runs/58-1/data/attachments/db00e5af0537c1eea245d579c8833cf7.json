@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-7n8iip0s Fantastic Cotton Keyboard",
+    "category": "household",
+    "price": 12.36,
+    "stock": "x",
+    "details": {
+      "brand": "MacGyver - Kohler",
+      "origin": "Palestine"
+    }
+  }
+}

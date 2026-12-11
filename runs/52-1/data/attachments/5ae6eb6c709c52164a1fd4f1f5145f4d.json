@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-31d3m8u1 Oriental Steel Pizza",
+    "category": "bakery",
+    "price": 42.2,
+    "stock": 34,
+    "details": {
+      "brand": "Labadie - Mosciski",
+      "origin": "Austria"
+    }
+  }
+}

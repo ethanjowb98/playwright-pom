@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-izta7igj Electronic Metal Table",
+    "category": "snacks",
+    "price": 30.93,
+    "stock": 23,
+    "details": {
+      "brand": "Gutkowski Inc",
+      "origin": "Democratic People's Republic of Korea"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

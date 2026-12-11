@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kl72nnu8 Handmade Rubber Gloves",
+    "category": "fresh-produce",
+    "price": 46.54,
+    "stock": 30,
+    "details": {
+      "brand": "Purdy, Hahn and Cronin",
+      "origin": "Samoa"
+    }
+  }
+}

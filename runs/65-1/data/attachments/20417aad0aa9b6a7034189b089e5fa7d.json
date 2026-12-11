@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-anrdvqmk Small Bamboo Computer",
+    "category": "other",
+    "price": 40.89,
+    "stock": 23,
+    "details": {
+      "brand": "Vandervort - Littel",
+      "origin": "Bouvet Island"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

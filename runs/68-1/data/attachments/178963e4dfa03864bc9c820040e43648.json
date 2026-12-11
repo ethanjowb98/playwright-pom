@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fsy69zwi Licensed Gold Computer",
+    "category": "household",
+    "price": 37.51,
+    "stock": 22,
+    "details": {
+      "brand": "Fritsch - Nicolas",
+      "origin": "Italy"
+    }
+  }
+}

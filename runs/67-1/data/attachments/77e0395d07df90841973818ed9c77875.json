@@ -1,0 +1,19 @@
+{
+  "id": "0e59575d-48f9-4513-ad60-7e197d95c9d0",
+  "order_number": "O80863",
+  "status": "cancelled",
+  "total_amount": 5.49,
+  "notes": null,
+  "created_at": "2026-12-08T13:52:46.742052+00:00",
+  "updated_at": "2026-12-08T13:52:46.742052+00:00",
+  "items": [
+    {
+      "product_id": "bf75fe14-fe52-428e-b9db-f9c921703adf",
+      "product_name": "QA-1-ijh5nfwr Gorgeous Metal Chicken",
+      "category": "meat-seafood",
+      "quantity": 3,
+      "price": 1.83,
+      "temperature_zone": null
+    }
+  ]
+}

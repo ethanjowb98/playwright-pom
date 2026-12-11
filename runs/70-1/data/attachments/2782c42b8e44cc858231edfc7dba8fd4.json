@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qy43mrds Sleek Plastic Fish",
+    "category": "fresh-produce",
+    "price": 46.87,
+    "stock": 35,
+    "details": {
+      "brand": "Kilback LLC",
+      "origin": "China"
+    }
+  }
+}

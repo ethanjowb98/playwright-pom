@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l2fyiit1 Oriental Plastic Cheese",
+    "category": "household",
+    "price": 28.27,
+    "stock": 18,
+    "details": {
+      "brand": "Purdy - Schmeler",
+      "origin": "Pakistan"
+    }
+  }
+}

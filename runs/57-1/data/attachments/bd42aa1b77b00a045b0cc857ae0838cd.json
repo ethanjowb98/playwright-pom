@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-8vetsuqw Fantastic Rubber Car",
+    "category": "fresh-produce",
+    "price": 14.79,
+    "stock": 13,
+    "details": {
+      "brand": "Kozey - Franey",
+      "origin": "Saint Vincent and the Grenadines"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

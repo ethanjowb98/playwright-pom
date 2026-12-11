@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-qi54quws Elegant Bamboo Car",
+    "category": "meat-seafood",
+    "price": 7.98,
+    "stock": 22,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

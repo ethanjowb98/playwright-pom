@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-jsdqelg1 Incredible Concrete Pants",
+    "category": "household",
+    "price": 38.61,
+    "stock": 18,
+    "details": {
+      "brand": "Waters Group",
+      "origin": "Martinique"
+    },
+    "weighted": true
+  }
+}

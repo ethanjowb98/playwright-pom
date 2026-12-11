@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-klwnm837 Handcrafted Granite Pants",
+    "category": "household",
+    "price": 1.98,
+    "stock": 39,
+    "details": {
+      "brand": "Strosin, Wintheiser and Stroman",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

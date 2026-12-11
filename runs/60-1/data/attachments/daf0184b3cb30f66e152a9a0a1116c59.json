@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-er6vb6ax Fresh Bronze Fish",
+    "category": "snacks",
+    "price": 31.68,
+    "stock": 17,
+    "details": {
+      "brand": "Wiza Group",
+      "origin": "Botswana"
+    }
+  }
+}

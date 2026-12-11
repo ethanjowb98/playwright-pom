@@ -1,0 +1,15 @@
+{
+  "id": "2ed0c7b4-6dd7-4112-953b-7f644e048483",
+  "product_name": "QA-1-j052wykc Generic Cotton Fish",
+  "category": "bakery",
+  "price": 14.65,
+  "stock": 11,
+  "details": {
+    "brand": "Veum LLC",
+    "origin": "Israel"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:21:47.820893+00:00"
+}

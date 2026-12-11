@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tjv0hixy Fresh Steel Fish",
+    "category": "pantry",
+    "price": 42.32,
+    "stock": 33,
+    "details": {
+      "brand": "Farrell, Hegmann and Abshire",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

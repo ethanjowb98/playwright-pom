@@ -1,0 +1,15 @@
+{
+  "id": "744f1047-cd5c-4742-8716-6982410b59af",
+  "product_name": "QA-1-5exk3asi Luxurious Cotton Table",
+  "category": "bakery",
+  "price": 5.2,
+  "stock": 40,
+  "details": {
+    "brand": "Kessler, Torphy and Schuppe",
+    "origin": "Senegal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:56.407044+00:00"
+}

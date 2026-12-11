@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xj99wngs Luxurious Ceramic Pants",
+    "category": "frozen",
+    "price": 18.05,
+    "stock": 31,
+    "details": {
+      "brand": "Moen - Windler",
+      "origin": "Turks and Caicos Islands"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

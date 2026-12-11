@@ -1,0 +1,15 @@
+{
+  "id": "5484bc60-a281-47f7-bd3c-60c6db3154e8",
+  "product_name": "QA-1-sc46dmsz Modern Marble Chicken",
+  "category": "beverages",
+  "price": 41.2,
+  "stock": 37,
+  "details": {
+    "brand": "Collier, Bauch and Bruen",
+    "origin": "Chad"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:46:57.522017+00:00"
+}

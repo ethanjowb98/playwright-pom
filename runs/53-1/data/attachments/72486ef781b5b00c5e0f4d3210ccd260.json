@@ -1,0 +1,15 @@
+{
+  "id": "43b9ba51-4b06-49f9-b6b7-87310dc38608",
+  "product_name": "QA-1-xz54iq1j Generic Aluminum Mouse",
+  "category": "fresh-produce",
+  "price": 6.17,
+  "stock": 12,
+  "details": {
+    "brand": "Ziemann, Rippin and Corwin",
+    "origin": "Norfolk Island"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:29:53.012792+00:00"
+}

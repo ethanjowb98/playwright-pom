@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-6lwzyjba sort Alpha",
+    "category": "household",
+    "price": 42.96,
+    "stock": 37,
+    "details": {
+      "brand": "Wintheiser and Sons",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

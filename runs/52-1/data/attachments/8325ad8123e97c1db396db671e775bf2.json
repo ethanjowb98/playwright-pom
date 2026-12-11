@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-37nweqsh Incredible Concrete Shirt",
+    "category": "beverages",
+    "price": 9.27,
+    "stock": 2,
+    "details": {
+      "brand": "Romaguera - Bahringer",
+      "origin": "Ghana"
+    }
+  }
+}

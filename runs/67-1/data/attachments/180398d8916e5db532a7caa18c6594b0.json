@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fri7nsab sort Alpha",
+    "category": "dairy-eggs",
+    "price": 35.17,
+    "stock": 12,
+    "details": {
+      "brand": "Feil-Herman - Cassin",
+      "origin": "Montserrat"
+    }
+  }
+}

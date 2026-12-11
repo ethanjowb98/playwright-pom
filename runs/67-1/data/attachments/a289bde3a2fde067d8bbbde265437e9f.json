@@ -1,0 +1,15 @@
+{
+  "id": "7c99c0de-c19a-475a-a688-2bf16d8dedd3",
+  "product_name": "QA-1-w0o2twko Tasty Plastic Sausages",
+  "category": "bakery",
+  "price": 6.77,
+  "stock": 20,
+  "details": {
+    "brand": "Jerde LLC",
+    "origin": "Nepal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:51:54.554447+00:00"
+}

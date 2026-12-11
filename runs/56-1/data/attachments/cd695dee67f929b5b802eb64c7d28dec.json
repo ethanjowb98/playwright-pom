@@ -1,0 +1,15 @@
+{
+  "id": "0a3693ed-5dc9-456b-8198-13e87417f2fd",
+  "product_name": "QA-7-3ebglt0j sort Alpha",
+  "category": "meat-seafood",
+  "price": 39.68,
+  "stock": 16,
+  "details": {
+    "brand": "Cartwright Inc",
+    "origin": "Canada"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:49.500104+00:00"
+}

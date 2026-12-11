@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xwo8eosi Unbranded Wooden Bike",
+    "category": "bakery",
+    "price": 31.23,
+    "stock": 34,
+    "details": {
+      "brand": "Kuhic - Schultz",
+      "origin": "Micronesia"
+    }
+  }
+}

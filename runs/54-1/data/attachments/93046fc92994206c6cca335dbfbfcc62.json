@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ytmpuc3h Rustic Steel Chicken",
+    "category": "frozen",
+    "price": 39.09,
+    "stock": 46,
+    "details": {
+      "brand": "Rogahn - Krajcik",
+      "origin": "Kiribati"
+    }
+  }
+}

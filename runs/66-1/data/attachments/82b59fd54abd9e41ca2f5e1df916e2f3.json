@@ -1,0 +1,15 @@
+{
+  "id": "5e8acc3c-d590-4cf8-968d-b7a40c22f134",
+  "product_name": "QA-1-qc4chh1b Handmade Concrete Bacon",
+  "category": "household",
+  "price": 7.71,
+  "stock": 2,
+  "details": {
+    "brand": "Renner, Zboncak and Schimmel",
+    "origin": "Montenegro"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:25:09.895464+00:00"
+}

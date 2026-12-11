@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nfx480i6 Recycled Bamboo Towels",
+    "category": "beverages",
+    "price": 8.51,
+    "stock": 36,
+    "details": {
+      "brand": "Terry, Halvorson and McGlynn",
+      "origin": "San Marino"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wo4deg4y Gorgeous Steel Pizza",
+    "category": "fresh-produce",
+    "price": 5.63,
+    "stock": 40,
+    "details": {
+      "brand": "Emmerich, McDermott and Hermiston",
+      "origin": "Haiti"
+    }
+  }
+}

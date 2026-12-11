@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4mj2mefc Frozen Silk Soap",
+    "category": "other",
+    "price": 32.4,
+    "stock": 33,
+    "details": {
+      "brand": "Moore - Fisher",
+      "origin": "Bouvet Island"
+    }
+  }
+}

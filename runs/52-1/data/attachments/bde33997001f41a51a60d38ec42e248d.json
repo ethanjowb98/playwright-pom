@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-iyexvhaw sort Alpha",
+    "category": "pantry",
+    "price": 3.04,
+    "stock": 43,
+    "details": {
+      "brand": "Kozey, Swift and Schaefer",
+      "origin": "France"
+    }
+  }
+}

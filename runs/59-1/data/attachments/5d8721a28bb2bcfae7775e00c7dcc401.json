@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zwng1yti Small Ceramic Sausages",
+    "category": "snacks",
+    "price": 31.38,
+    "stock": 43,
+    "details": {
+      "brand": "Willms-Medhurst, Spencer and Johns",
+      "origin": "Croatia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9qrg6ty2 Ergonomic Marble Shoes",
+    "category": "dairy-eggs",
+    "price": 1.15,
+    "stock": 35,
+    "details": {
+      "brand": "Bashirian Inc",
+      "origin": "India"
+    }
+  }
+}

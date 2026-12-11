@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "5b8b03cd-423c-4e09-943f-93c4d10dfceb",
+      "product_id": "42f3a46f-8a5b-4597-b53f-70fc17ca9945",
+      "product_name": "QA-1-paoc6ebl Handcrafted Gold Keyboard",
+      "price": 40.39,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-11-29T11:17:53.599289+00:00",
+      "updated_at": "2026-11-29T11:17:53.599289+00:00"
+    },
+    {
+      "id": "71a02e57-0a60-4abf-9fc0-5d19dd73ee8d",
+      "product_id": "07a87b25-635f-4a0b-894d-874d862ef462",
+      "product_name": "QA-1-r9wh4sxb Oriental Aluminum Computer",
+      "price": 25.92,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-11-29T11:17:54.188798+00:00",
+      "updated_at": "2026-11-29T11:17:54.188798+00:00"
+    }
+  ]
+}

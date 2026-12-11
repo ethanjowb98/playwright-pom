@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6y6gtgka Frozen Bamboo Pants",
+    "category": "dairy-eggs",
+    "price": 5.83,
+    "stock": 40,
+    "details": {
+      "brand": "Keebler - Lebsack-Ullrich",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

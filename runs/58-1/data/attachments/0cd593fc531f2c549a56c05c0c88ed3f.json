@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "16dd1932-9d33-4067-a5ac-1c3f80289561",
+    "order_number": "O33179",
+    "status": "pending",
+    "total_amount": 15.96,
+    "created_at": "2026-11-28T11:09:26.374394+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-3yluo4iv Fantastic Cotton Table",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 5.32,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

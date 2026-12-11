@@ -1,0 +1,15 @@
+{
+  "id": "c1cb2845-7b61-4999-bef7-b0b39dbec642",
+  "product_name": "QA-1-k2g9jen8 Generic Granite Car",
+  "category": "dairy-eggs",
+  "price": 10.72,
+  "stock": 43,
+  "details": {
+    "brand": "Batz - Sanford",
+    "origin": "Guyana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:50:09.071644+00:00"
+}

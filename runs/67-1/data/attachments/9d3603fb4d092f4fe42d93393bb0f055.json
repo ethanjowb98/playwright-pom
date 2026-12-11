@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mjr8meco Oriental Plastic Table",
+    "category": "frozen",
+    "price": 44.9,
+    "stock": 27,
+    "details": {
+      "brand": "Barton - Collier",
+      "origin": "Australia"
+    }
+  }
+}

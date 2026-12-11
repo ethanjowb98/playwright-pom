@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-hkgm3br9 Electronic Granite Hat",
+    "category": "bakery",
+    "price": 49.8,
+    "stock": 22,
+    "details": {
+      "brand": "Cassin Inc",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

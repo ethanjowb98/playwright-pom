@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-5khq97eh Recycled Metal Salad",
+    "category": "other",
+    "price": 43.05,
+    "stock": 44,
+    "details": {
+      "brand": "Crona LLC",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

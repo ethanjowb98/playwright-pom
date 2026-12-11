@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b9wb7oi3 Frozen Granite Keyboard",
+    "category": "meat-seafood",
+    "price": 20.02,
+    "stock": 13,
+    "details": {
+      "brand": "Orn, Kemmer and Zulauf",
+      "origin": "Cayman Islands"
+    }
+  }
+}

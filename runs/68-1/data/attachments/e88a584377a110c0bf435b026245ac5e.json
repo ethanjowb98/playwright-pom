@@ -1,0 +1,15 @@
+{
+  "id": "9baf101e-5ac0-4abf-802f-093d8862022f",
+  "product_name": "QA-1-4rf8wxq6 Awesome Granite Shirt",
+  "category": "frozen",
+  "price": 9.06,
+  "stock": 41,
+  "details": {
+    "brand": "Corwin - Kilback",
+    "origin": "Singapore"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:48:06.773433+00:00"
+}

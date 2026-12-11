@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "9e2ae271-9959-4de2-a38d-b52b0451d54b",
+    "order_number": "O46175",
+    "status": "pending",
+    "total_amount": 31.95,
+    "created_at": "2026-11-22T10:32:56.790862+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-slodwn1w Oriental Rubber Bacon",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 31.95,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

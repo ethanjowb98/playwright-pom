@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9haguysv Handmade Cotton Soap",
+    "category": "other",
+    "price": 42.34,
+    "stock": 10,
+    "details": {
+      "brand": "Greenholt LLC",
+      "origin": "Saint Martin"
+    }
+  }
+}

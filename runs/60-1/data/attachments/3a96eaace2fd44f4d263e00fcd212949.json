@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "76522900-10c0-4e05-92e5-d64e895a9bcb",
+    "order_number": "O21019",
+    "status": "pending",
+    "total_amount": 19.86,
+    "created_at": "2026-11-30T12:41:23.869738+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-pohd5ev9 Licensed Silk Soap",
+        "category": "fresh-produce",
+        "quantity": 2,
+        "price": 9.93,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

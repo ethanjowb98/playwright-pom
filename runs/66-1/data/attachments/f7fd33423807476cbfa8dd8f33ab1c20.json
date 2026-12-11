@@ -1,0 +1,15 @@
+{
+  "id": "60f44080-f1fe-4273-bc62-5ab30064e9ae",
+  "product_name": "QA-1-5wjww7qj Electronic Concrete Computer",
+  "category": "fresh-produce",
+  "price": 11.39,
+  "stock": 18,
+  "details": {
+    "brand": "Collier, Hegmann and Reilly",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:25:14.156321+00:00"
+}

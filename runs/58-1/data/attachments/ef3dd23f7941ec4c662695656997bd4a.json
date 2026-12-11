@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-pt4oxh4q Oriental Rubber Cheese",
+    "category": "frozen",
+    "price": 14.49,
+    "stock": 38,
+    "details": {
+      "brand": "Runolfsdottir - Schultz",
+      "origin": "Puerto Rico"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

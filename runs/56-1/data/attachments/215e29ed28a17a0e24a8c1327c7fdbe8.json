@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-1q4rg1rz Sleek Metal Shirt",
+    "category": "beverages",
+    "price": 24.06,
+    "stock": 18,
+    "details": {
+      "brand": "Shields - Runolfsdottir",
+      "origin": "Lebanon"
+    }
+  }
+}

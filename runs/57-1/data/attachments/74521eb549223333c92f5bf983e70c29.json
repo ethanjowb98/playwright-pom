@@ -1,0 +1,15 @@
+{
+  "id": "56d5c6b7-0fc5-447d-9664-f3d5467d30be",
+  "product_name": "QA-7-rxyqkqwg sort Alpha",
+  "category": "meat-seafood",
+  "price": 47.44,
+  "stock": 38,
+  "details": {
+    "brand": "Lynch-Littel Inc",
+    "origin": "Indonesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:28.271438+00:00"
+}

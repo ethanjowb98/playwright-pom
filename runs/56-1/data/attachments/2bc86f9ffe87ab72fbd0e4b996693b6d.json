@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ao9kqb92 Elegant Cotton Tuna",
+    "category": "dairy-eggs",
+    "price": 30.43,
+    "stock": 20,
+    "details": {
+      "brand": "Ryan, Grady and Fritsch",
+      "origin": "Ghana"
+    }
+  }
+}

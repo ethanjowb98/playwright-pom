@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-54ip6d3m Modern Silk Cheese",
+    "category": "pantry",
+    "price": 7.77,
+    "stock": 39,
+    "details": {
+      "brand": "Marquardt and Sons",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

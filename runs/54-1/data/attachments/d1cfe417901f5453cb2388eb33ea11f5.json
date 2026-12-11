@@ -1,0 +1,15 @@
+{
+  "id": "eff5a81b-a679-4ac6-a490-c6cdc328ce6f",
+  "product_name": "QA-1-b0248hrc Fantastic Steel Hat",
+  "category": "frozen",
+  "price": 14.83,
+  "stock": 29,
+  "details": {
+    "brand": "Stoltenberg - Durgan",
+    "origin": "Namibia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:07:15.549174+00:00"
+}

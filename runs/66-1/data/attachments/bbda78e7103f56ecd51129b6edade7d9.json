@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ml00i8y0 Unbranded Aluminum Pizza",
+    "category": "fresh-produce",
+    "price": 15.94,
+    "stock": 17,
+    "details": {
+      "brand": "O'Hara - Wyman",
+      "origin": "Sierra Leone"
+    }
+  }
+}

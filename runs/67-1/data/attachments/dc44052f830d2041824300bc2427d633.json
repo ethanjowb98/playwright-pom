@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dvfjk1ua Handcrafted Marble Salad",
+    "category": "meat-seafood",
+    "price": 4.23,
+    "stock": 12,
+    "details": {
+      "brand": "Kessler, Barton and Mraz",
+      "origin": "India"
+    }
+  }
+}

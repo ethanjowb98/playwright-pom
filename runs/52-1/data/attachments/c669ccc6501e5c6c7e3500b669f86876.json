@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7a5ld97u Refined Rubber Sausages",
+    "category": "snacks",
+    "price": 1.37,
+    "stock": 46,
+    "details": {
+      "brand": "Kunze-Hilll Group",
+      "origin": "Andorra"
+    }
+  }
+}

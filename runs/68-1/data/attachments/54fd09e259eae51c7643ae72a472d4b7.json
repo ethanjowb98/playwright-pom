@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-c4l49ipn Awesome Granite Shirt",
+    "category": "bakery",
+    "price": 43.94,
+    "stock": 18,
+    "details": {
+      "brand": "King Inc",
+      "origin": "Germany"
+    }
+  }
+}

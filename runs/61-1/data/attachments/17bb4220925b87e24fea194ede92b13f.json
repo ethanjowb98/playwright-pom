@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1xcecmu8 Generic Bamboo Soap",
+    "category": "bakery",
+    "price": 9.48,
+    "stock": 12,
+    "details": {
+      "brand": "Bashirian, Wuckert and O'Hara",
+      "origin": "Micronesia"
+    }
+  }
+}

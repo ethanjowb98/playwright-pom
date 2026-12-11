@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "9ffdf1cc-4d7a-458b-b383-4848487af41a",
+    "order_number": "O28065",
+    "status": "pending",
+    "total_amount": 45.92,
+    "created_at": "2026-11-28T11:08:02.155757+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-o6zah4fw Recycled Aluminum Chips",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 45.92,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

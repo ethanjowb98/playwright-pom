@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4jpnogw7 Fresh Marble Table",
+    "category": "meat-seafood",
+    "price": 38.97,
+    "stock": 37,
+    "details": {
+      "brand": "Huel - Kilback",
+      "origin": "Curaçao"
+    }
+  }
+}

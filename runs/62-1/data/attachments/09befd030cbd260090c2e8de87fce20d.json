@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c9t7d4rz Recycled Rubber Keyboard",
+    "category": "other",
+    "price": 32.63,
+    "stock": 2,
+    "details": {
+      "brand": "Nicolas - Buckridge",
+      "origin": "Mali"
+    }
+  }
+}

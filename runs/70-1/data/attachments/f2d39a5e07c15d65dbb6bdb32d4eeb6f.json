@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jeztohus Elegant Cotton Towels",
+    "category": "frozen",
+    "price": 8.94,
+    "stock": 37,
+    "details": {
+      "brand": "Franecki Inc",
+      "origin": "Seychelles"
+    }
+  }
+}

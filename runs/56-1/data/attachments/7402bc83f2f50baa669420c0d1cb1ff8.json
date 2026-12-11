@@ -1,0 +1,15 @@
+{
+  "id": "f3e81a91-9e7e-4f92-b259-d71424fa6fbf",
+  "product_name": "QA-1-41czmfs2 Rustic Cotton Fish",
+  "category": "frozen",
+  "price": 31,
+  "stock": 43,
+  "details": {
+    "brand": "Hills, Aufderhar and Braun",
+    "origin": "Burundi"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:43:37.73636+00:00"
+}

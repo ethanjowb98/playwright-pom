@@ -1,0 +1,15 @@
+{
+  "id": "c4e3bf09-706a-42da-92d4-7f7e2d04e8fb",
+  "product_name": "QA-1-jnll57i9 Sleek Silk Pants",
+  "category": "meat-seafood",
+  "price": 42.7,
+  "stock": 50,
+  "details": {
+    "brand": "Rau - Morissette",
+    "origin": "Gabon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:51:29.468948+00:00"
+}

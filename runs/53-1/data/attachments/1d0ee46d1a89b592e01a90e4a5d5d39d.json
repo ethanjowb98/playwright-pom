@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-56i1dki4 Licensed Cotton Mouse",
+    "category": "meat-seafood",
+    "price": 49.93,
+    "stock": 45,
+    "details": {
+      "brand": "Marks - Hackett",
+      "origin": "Cyprus"
+    }
+  }
+}

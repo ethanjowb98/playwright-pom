@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "f1f07f1b-45bd-458c-b8e2-9670dfb62ec3",
+    "order_number": "O65098",
+    "status": "pending",
+    "total_amount": 109.57,
+    "created_at": "2026-11-22T10:35:10.989497+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-mx2rt2fi Refined Gold Pants",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 41.23,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-n2uegtb1 Elegant Granite Bike",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 22.78,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "51999940-6376-4ce5-927d-c48dab10650f",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "delivered",
+    "total_amount": 33.12,
+    "notes": null,
+    "created_at": "2026-12-07T12:24:04.994724+00:00",
+    "updated_at": "2026-12-07T12:24:04.994724+00:00",
+    "order_number": "O33816"
+  }
+}

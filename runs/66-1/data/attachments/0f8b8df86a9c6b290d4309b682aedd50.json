@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-gzkvazl4 Awesome Gold Bike",
+    "category": "household",
+    "price": 5.63,
+    "stock": 28,
+    "details": {
+      "brand": "Pfeffer LLC",
+      "origin": "Tuvalu"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

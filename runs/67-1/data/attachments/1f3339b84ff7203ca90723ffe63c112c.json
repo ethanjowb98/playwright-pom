@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-ust5ih6c Ergonomic Aluminum Sausages",
+    "category": "snacks",
+    "price": 49.07,
+    "stock": 17,
+    "details": {
+      "brand": "Turcotte-Bartoletti - Jenkins",
+      "origin": "Lebanon"
+    }
+  }
+}

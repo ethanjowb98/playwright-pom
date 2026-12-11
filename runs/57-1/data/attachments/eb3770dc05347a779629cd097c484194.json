@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-w6k82wfa Recycled Ceramic Shoes",
+    "category": "snacks",
+    "price": 11.78,
+    "stock": 29,
+    "details": {
+      "brand": "Walker, Klocko and Dietrich",
+      "origin": "France"
+    },
+    "weighted": false
+  }
+}

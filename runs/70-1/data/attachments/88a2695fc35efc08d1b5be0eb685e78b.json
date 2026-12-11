@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x8r2fyym Electronic Bronze Shoes",
+    "category": "household",
+    "price": 33.61,
+    "stock": 49,
+    "details": {
+      "brand": "Hauck Inc",
+      "origin": "Suriname"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "042bd805-d18a-491f-a901-7735310c3c88",
+  "product_name": "QA-1-v3pvzx9b Small Cotton Mouse",
+  "category": "dairy-eggs",
+  "price": 30.01,
+  "stock": 23,
+  "details": {
+    "brand": "Jerde, Ortiz and Daugherty",
+    "origin": "Djibouti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:10:03.563088+00:00"
+}

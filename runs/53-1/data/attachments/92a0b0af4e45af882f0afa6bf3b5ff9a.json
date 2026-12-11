@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ucl0wfuu Recycled Ceramic Table",
+    "category": "bakery",
+    "price": 44.35,
+    "stock": 47,
+    "details": {
+      "brand": "Ruecker Inc",
+      "origin": "Isle of Man"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9bxy10i4 Fantastic Steel Pizza",
+    "category": "snacks",
+    "price": 41.96,
+    "stock": 25,
+    "details": {
+      "brand": "Jenkins - Gibson",
+      "origin": "Angola"
+    }
+  }
+}

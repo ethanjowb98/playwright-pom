@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-0126l1vn Handcrafted Granite Fish",
+    "category": "snacks",
+    "price": 42.07,
+    "stock": 45,
+    "details": {
+      "brand": "Bruen, Boehm and Stiedemann",
+      "origin": "Bermuda"
+    }
+  }
+}

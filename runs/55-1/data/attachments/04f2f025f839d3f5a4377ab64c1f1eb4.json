@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-i13k1xdu Elegant Gold Bacon",
+    "category": "pantry",
+    "price": 2.89,
+    "stock": 39,
+    "details": {
+      "brand": "Orn - Ledner",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

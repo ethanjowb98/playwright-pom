@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "16f8d3c2-e7fd-42a5-9086-d19710803333",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "delivered",
+    "total_amount": 43.93,
+    "notes": null,
+    "created_at": "2026-12-11T18:54:18.723545+00:00",
+    "updated_at": "2026-12-11T18:54:18.723545+00:00",
+    "order_number": "O10956"
+  }
+}

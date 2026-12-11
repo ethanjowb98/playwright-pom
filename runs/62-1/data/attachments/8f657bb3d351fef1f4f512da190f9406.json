@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uv89s8k1 Tasty Gold Bacon",
+    "category": "pantry",
+    "price": 18.87,
+    "stock": 37,
+    "details": {
+      "brand": "Turner - O'Conner",
+      "origin": "Maldives"
+    }
+  }
+}

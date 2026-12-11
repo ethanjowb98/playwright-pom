@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "3bca437b-be2d-41d9-a091-81df05f73235",
+      "product_id": "d8ee0a22-f752-406f-ae33-4e9ddadf42e9",
+      "product_name": "QA-1-kpem60oj Generic Silk Computer",
+      "price": 24.81,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-11-23T11:30:05.707473+00:00",
+      "updated_at": "2026-11-23T11:30:05.707473+00:00"
+    }
+  ]
+}

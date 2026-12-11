@@ -1,0 +1,19 @@
+{
+  "id": "1d03f62f-369f-4583-b1cd-29faca7a9dc2",
+  "order_number": "O77057",
+  "status": "cancelled",
+  "total_amount": 93.9,
+  "notes": null,
+  "created_at": "2026-12-09T15:45:48.408015+00:00",
+  "updated_at": "2026-12-09T15:45:48.408015+00:00",
+  "items": [
+    {
+      "product_id": "8b7534ca-487f-4c56-83ae-cb89e409a2fe",
+      "product_name": "QA-1-9bfyooww Luxurious Silk Ball",
+      "category": "pantry",
+      "quantity": 3,
+      "price": 31.3,
+      "temperature_zone": null
+    }
+  ]
+}

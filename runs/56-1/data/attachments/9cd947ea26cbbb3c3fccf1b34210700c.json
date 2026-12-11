@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-p4wgenza Small Metal Tuna",
+    "category": "snacks",
+    "price": 35.75,
+    "stock": 46,
+    "details": {
+      "brand": "Bahringer, Crona and Feeney",
+      "origin": "Belize"
+    },
+    "weighted": true
+  }
+}

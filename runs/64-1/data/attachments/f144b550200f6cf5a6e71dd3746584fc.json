@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3n0v2xcz sort Bravo",
+    "category": "pantry",
+    "price": 20.92,
+    "stock": 14,
+    "details": {
+      "brand": "Pfeffer Inc",
+      "origin": "Dominica"
+    }
+  }
+}

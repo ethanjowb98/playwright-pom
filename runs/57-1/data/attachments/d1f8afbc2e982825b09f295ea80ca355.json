@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jmx1w2zr Ergonomic Plastic Pants",
+    "category": "bakery",
+    "price": 31.04,
+    "stock": 32,
+    "details": {
+      "brand": "Yost and Sons",
+      "origin": "Austria"
+    }
+  }
+}

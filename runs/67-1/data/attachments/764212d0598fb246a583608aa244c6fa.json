@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-42z57u50 Modern Silk Tuna",
+    "category": "snacks",
+    "price": 49.67,
+    "stock": 22,
+    "details": {
+      "brand": "Schaden - Schumm",
+      "origin": "Cape Verde"
+    }
+  }
+}

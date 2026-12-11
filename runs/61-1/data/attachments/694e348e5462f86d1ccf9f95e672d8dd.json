@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ajavt0nn Gorgeous Cotton Ball",
+    "category": "frozen",
+    "stock": 46,
+    "details": {
+      "brand": "VonRueden LLC",
+      "origin": "Maldives"
+    }
+  }
+}

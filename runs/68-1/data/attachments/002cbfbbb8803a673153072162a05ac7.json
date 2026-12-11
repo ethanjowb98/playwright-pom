@@ -1,0 +1,15 @@
+{
+  "id": "5c185138-20c7-49b0-b0cc-3a44a8653ce8",
+  "product_name": "QA-6-qszwpcyj Small Cotton Cheese",
+  "category": "household",
+  "price": 22.44,
+  "stock": 34,
+  "details": {
+    "brand": "Dooley Inc",
+    "origin": "Bhutan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:52.00214+00:00"
+}

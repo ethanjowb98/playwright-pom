@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b7810lxv Intelligent Concrete Pants",
+    "category": "beverages",
+    "price": 6.3,
+    "stock": 40,
+    "details": {
+      "brand": "Littel, Swift and McLaughlin",
+      "origin": "Macao"
+    }
+  }
+}

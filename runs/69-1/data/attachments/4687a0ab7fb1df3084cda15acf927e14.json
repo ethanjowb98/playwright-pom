@@ -1,0 +1,19 @@
+{
+  "id": "6c9a408c-657f-47ab-9cba-27c12c8d2e30",
+  "order_number": "O33813",
+  "status": "delivered",
+  "total_amount": 31.4,
+  "notes": null,
+  "created_at": "2026-12-10T17:30:55.832721+00:00",
+  "updated_at": "2026-12-10T17:30:55.832721+00:00",
+  "items": [
+    {
+      "product_id": "8dbe9f99-05bb-4a36-834c-a4401685c841",
+      "product_name": "QA-1-6m7n5v9r Soft Bamboo Hat",
+      "category": "fresh-produce",
+      "quantity": 1,
+      "price": 31.4,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "48d0e55d-38c5-4884-b91e-8dec0f4b053a",
+  "product_name": "QA-2-gry2rkpf Handcrafted Granite Hat",
+  "category": "beverages",
+  "price": 34.69,
+  "stock": 13,
+  "details": {
+    "brand": "Wehner and Sons",
+    "origin": "Montserrat"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:20.539528+00:00"
+}

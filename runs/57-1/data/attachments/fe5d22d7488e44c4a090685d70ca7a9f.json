@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s06cm6ap Fresh Cotton Car",
+    "category": "fresh-produce",
+    "price": 38.2,
+    "stock": 31,
+    "details": {
+      "brand": "Reichert - Wolff",
+      "origin": "Sri Lanka"
+    }
+  }
+}

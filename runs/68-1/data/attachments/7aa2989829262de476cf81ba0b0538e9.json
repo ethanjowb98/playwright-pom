@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-b200zyi4 Generic Rubber Chicken",
+    "category": "frozen",
+    "price": 12.88,
+    "stock": 31,
+    "details": {
+      "brand": "Mohr Group",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s4uk6mg0 Intelligent Plastic Cheese",
+    "category": "other",
+    "price": 4.57,
+    "stock": 40,
+    "details": {
+      "brand": "Kihn, Hickle and Schoen",
+      "origin": "United Kingdom"
+    }
+  }
+}

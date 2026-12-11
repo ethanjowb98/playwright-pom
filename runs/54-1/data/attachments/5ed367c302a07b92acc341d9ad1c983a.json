@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-zyriq0n0 Licensed Bronze Chicken",
+    "category": "beverages",
+    "price": 12.36,
+    "stock": 40,
+    "details": {
+      "brand": "McLaughlin LLC",
+      "origin": "Togo"
+    }
+  }
+}

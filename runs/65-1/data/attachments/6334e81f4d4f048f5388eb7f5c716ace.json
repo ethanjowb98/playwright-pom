@@ -1,0 +1,15 @@
+{
+  "id": "ca3b9d94-aab2-43d2-84e8-5a737113b461",
+  "product_name": "QA-1-ijbfqeb3 Sleek Granite Shirt",
+  "category": "bakery",
+  "price": 38.81,
+  "stock": 19,
+  "details": {
+    "brand": "Dibbert - Stiedemann",
+    "origin": "Palau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:09:00.706879+00:00"
+}

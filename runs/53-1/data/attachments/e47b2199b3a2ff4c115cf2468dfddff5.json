@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xsktbdel Awesome Metal Shirt",
+    "category": "dairy-eggs",
+    "price": 22.26,
+    "stock": 10,
+    "details": {
+      "brand": "Zieme - Walter",
+      "origin": "Fiji"
+    }
+  }
+}

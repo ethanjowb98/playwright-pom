@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8nd1oiy6 Ergonomic Cotton Sausages",
+    "category": "bakery",
+    "price": 19.8,
+    "stock": 31,
+    "details": {
+      "brand": "Hickle - Goldner",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

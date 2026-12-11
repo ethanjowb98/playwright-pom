@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-esdfitxo Awesome Ceramic Chair",
+    "category": "bakery",
+    "price": 18.79,
+    "stock": 41,
+    "details": {
+      "brand": "Jenkins - Keeling",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

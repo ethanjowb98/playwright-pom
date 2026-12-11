@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-km8ji6bn Ergonomic Plastic Pants",
+    "category": "beverages",
+    "price": 31.75,
+    "stock": 48,
+    "details": {
+      "brand": "Sipes - Hermann",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

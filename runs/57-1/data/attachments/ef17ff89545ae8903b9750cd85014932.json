@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-62ce75j6 Recycled Concrete Cheese",
+    "category": "meat-seafood",
+    "price": 29.13,
+    "stock": 12,
+    "details": {
+      "brand": "Carter-Becker - Ryan",
+      "origin": "Nigeria"
+    }
+  }
+}

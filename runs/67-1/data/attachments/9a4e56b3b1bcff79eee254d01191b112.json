@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-w17pihge Sleek Bamboo Bacon",
+    "category": "beverages",
+    "price": 28.09,
+    "stock": 49,
+    "details": {
+      "brand": "Sipes, Spencer and Kozey",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

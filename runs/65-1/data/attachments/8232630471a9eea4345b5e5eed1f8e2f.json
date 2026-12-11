@@ -1,0 +1,15 @@
+{
+  "id": "c5e1f55f-96f1-4908-9621-a4d43204700c",
+  "product_name": "QA-5-6lwzyjba sort Bravo",
+  "category": "pantry",
+  "price": 17.91,
+  "stock": 30,
+  "details": {
+    "brand": "Davis and Sons",
+    "origin": "Suriname"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:35.231636+00:00"
+}

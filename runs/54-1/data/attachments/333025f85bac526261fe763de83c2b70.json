@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "other",
+    "price": 16.62,
+    "stock": 26,
+    "details": {
+      "brand": "Hoppe LLC",
+      "origin": "Niue"
+    }
+  }
+}

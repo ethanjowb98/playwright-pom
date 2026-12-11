@@ -1,0 +1,15 @@
+{
+  "id": "02eae597-d1e4-4e09-b738-10f47af78177",
+  "product_name": "QA-1-qhw9ihqf sort Charlie",
+  "category": "fresh-produce",
+  "price": 13.82,
+  "stock": 23,
+  "details": {
+    "brand": "Wehner - Torphy",
+    "origin": "Tuvalu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:29:51.290773+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-13wnn7u8 Small Bronze Pants",
+    "category": "dairy-eggs",
+    "price": 13.29,
+    "stock": 49,
+    "details": {
+      "brand": "Herman - Harris",
+      "origin": "Italy"
+    }
+  }
+}

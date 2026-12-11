@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-8g0290rj Awesome Aluminum Soap",
+    "category": "snacks",
+    "price": 13.24,
+    "stock": 29,
+    "details": {
+      "brand": "Sawayn-Batz - Conroy",
+      "origin": "Cocos (Keeling) Islands"
+    },
+    "weighted": false
+  }
+}

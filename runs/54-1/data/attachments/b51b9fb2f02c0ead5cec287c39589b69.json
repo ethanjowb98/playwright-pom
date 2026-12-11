@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-tcfuaxp0 Incredible Bamboo Keyboard",
+    "category": "fresh-produce",
+    "price": 14.35,
+    "stock": 19,
+    "details": {
+      "brand": "Larkin - Feeney-Herman",
+      "origin": "Slovakia"
+    }
+  }
+}

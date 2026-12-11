@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-8frju4wd Rustic Steel Chicken",
+    "category": "bakery",
+    "price": 41.27,
+    "stock": 0,
+    "details": {
+      "brand": "Nader - Greenfelder",
+      "origin": "French Guiana"
+    }
+  }
+}

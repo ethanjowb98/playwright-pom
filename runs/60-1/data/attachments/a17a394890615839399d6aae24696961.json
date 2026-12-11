@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n95w86h5 Tasty Bamboo Pants",
+    "category": "frozen",
+    "price": 37.14,
+    "stock": 42,
+    "details": {
+      "brand": "Feeney, Bosco and Bauch",
+      "origin": "Kenya"
+    }
+  }
+}

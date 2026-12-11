@@ -1,0 +1,15 @@
+{
+  "id": "d8ffc798-049b-4761-b531-d7c04b50517e",
+  "product_name": "QA-1-3hn8bk31 Intelligent Silk Bacon",
+  "category": "fresh-produce",
+  "price": 12.31,
+  "stock": 18,
+  "details": {
+    "brand": "D'Amore, Mosciski and Anderson",
+    "origin": "Niue"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:44:58.796678+00:00"
+}

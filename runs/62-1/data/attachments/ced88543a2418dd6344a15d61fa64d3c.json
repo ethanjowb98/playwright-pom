@@ -1,0 +1,15 @@
+{
+  "id": "ce6bcda8-e26b-4bf6-b0be-2df254f81b51",
+  "product_name": "QA-1-qq450k4l Oriental Metal Hat",
+  "category": "beverages",
+  "price": 41.28,
+  "stock": 49,
+  "details": {
+    "brand": "Lebsack Inc",
+    "origin": "Cameroon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:20:57.663983+00:00"
+}

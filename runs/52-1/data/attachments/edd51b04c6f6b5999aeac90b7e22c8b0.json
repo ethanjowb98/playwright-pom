@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-gauxk3k2 sort Charlie",
+    "category": "household",
+    "price": 2.74,
+    "stock": 15,
+    "details": {
+      "brand": "Morar Group",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

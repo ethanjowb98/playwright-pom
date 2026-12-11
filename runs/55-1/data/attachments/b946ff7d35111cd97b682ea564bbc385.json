@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-l1as2yrw Licensed Metal Car",
+    "category": "snacks",
+    "stock": 17,
+    "details": {
+      "brand": "Sauer, Roob-Gleichner and Kuhic",
+      "origin": "Cook Islands"
+    }
+  }
+}

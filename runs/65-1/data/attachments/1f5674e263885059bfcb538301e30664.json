@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-lj53e2l4 Bespoke Wooden Car",
+    "category": "bakery",
+    "price": 38.96,
+    "stock": 36,
+    "details": {
+      "brand": "Hammes Inc",
+      "origin": "Spain"
+    }
+  }
+}

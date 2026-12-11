@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d376l54c sort Alpha",
+    "category": "frozen",
+    "price": 43.44,
+    "stock": 47,
+    "details": {
+      "brand": "Beer-Schinner - Rodriguez",
+      "origin": "Montenegro"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-30nj47qf Electronic Silk Ball",
+    "category": "bakery",
+    "price": 16.41,
+    "stock": 35,
+    "details": {
+      "brand": "Beier and Sons",
+      "origin": "Kuwait"
+    }
+  }
+}

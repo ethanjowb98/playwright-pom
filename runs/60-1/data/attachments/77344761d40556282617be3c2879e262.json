@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-60ezpmag Oriental Gold Chair",
+    "category": "frozen",
+    "price": 47.19,
+    "stock": 34,
+    "details": {
+      "brand": "Fay Inc",
+      "origin": "Austria"
+    }
+  }
+}

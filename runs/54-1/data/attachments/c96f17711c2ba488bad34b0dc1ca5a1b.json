@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-pv1n3cbr Soft Gold Fish",
+    "category": "frozen",
+    "stock": 28,
+    "details": {
+      "brand": "Romaguera - Kuhlman",
+      "origin": "Bulgaria"
+    }
+  }
+}

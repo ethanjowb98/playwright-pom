@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ai08kb9l Sleek Concrete Keyboard",
+    "category": "other",
+    "price": 31.52,
+    "stock": 30,
+    "details": {
+      "brand": "Bashirian - Zemlak",
+      "origin": "Haiti"
+    }
+  }
+}

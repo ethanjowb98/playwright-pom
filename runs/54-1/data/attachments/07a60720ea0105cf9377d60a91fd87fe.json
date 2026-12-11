@@ -1,0 +1,15 @@
+{
+  "id": "dbc08946-b70e-4dce-a93a-ff3fc9c805d1",
+  "product_name": "QA-1-jcwvi6r4 Luxurious Bronze Computer",
+  "category": "fresh-produce",
+  "price": 11.43,
+  "stock": 14,
+  "details": {
+    "brand": "Hahn, Ferry and Quitzon",
+    "origin": "Indonesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:07:57.044137+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-s6sawr68 sort Charlie",
+    "category": "household",
+    "price": 13.66,
+    "stock": 22,
+    "details": {
+      "brand": "Lockman - Zulauf",
+      "origin": "San Marino"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u4hm82kd Sleek Granite Chicken",
+    "category": "frozen",
+    "price": 16.33,
+    "stock": 31,
+    "details": {
+      "brand": "Haag and Sons",
+      "origin": "Heard Island and McDonald Islands"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

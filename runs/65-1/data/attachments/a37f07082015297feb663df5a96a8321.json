@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4fl527mv Gorgeous Wooden Hat",
+    "category": "meat-seafood",
+    "price": 49.14,
+    "stock": 12,
+    "details": {
+      "brand": "Corwin, Feil and Crona",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

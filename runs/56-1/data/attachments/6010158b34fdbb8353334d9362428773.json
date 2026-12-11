@@ -1,0 +1,15 @@
+{
+  "id": "f954f267-bd03-4f7f-af54-3b1ed818f2db",
+  "product_name": "QA-5-61t30pm1 Frozen Granite Shirt",
+  "category": "snacks",
+  "price": 21.22,
+  "stock": 41,
+  "details": {
+    "brand": "Lang and Sons",
+    "origin": "Aruba"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:49.938854+00:00"
+}

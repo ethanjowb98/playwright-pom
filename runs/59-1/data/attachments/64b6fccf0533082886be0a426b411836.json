@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-on2baga9 Modern Granite Bike",
+    "category": "dairy-eggs",
+    "price": 3.58,
+    "stock": 24,
+    "details": {
+      "brand": "Koch, Schmidt and Cronin",
+      "origin": "Argentina"
+    }
+  }
+}

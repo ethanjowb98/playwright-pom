@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t9164nty Handmade Silk Hat",
+    "category": "fresh-produce",
+    "price": 2.91,
+    "stock": 10,
+    "details": {
+      "brand": "Dietrich - Koelpin-Gusikowski",
+      "origin": "Singapore"
+    }
+  }
+}

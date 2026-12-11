@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "65e9c4d4-e8c9-42d7-afc3-0c59b09439af",
+    "order_number": "O67936",
+    "status": "pending",
+    "total_amount": 52.76,
+    "created_at": "2026-12-07T12:24:14.254199+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-zwpk6453 Unbranded Granite Gloves",
+        "category": "snacks",
+        "quantity": 2,
+        "price": 26.38,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

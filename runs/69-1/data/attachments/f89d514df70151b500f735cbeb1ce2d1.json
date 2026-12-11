@@ -1,0 +1,27 @@
+{
+  "id": "372b49f0-f811-4197-84b6-2d1d43447cf2",
+  "order_number": "O89836",
+  "status": "pending",
+  "total_amount": 117.2,
+  "notes": null,
+  "created_at": "2026-12-10T17:31:26.019193+00:00",
+  "updated_at": "2026-12-10T17:31:26.019193+00:00",
+  "items": [
+    {
+      "product_id": "414d9beb-9360-4d5e-b1f5-78971ad7f6ae",
+      "product_name": "QA-1-amp6oxf7 Fantastic Cotton Keyboard",
+      "category": "pantry",
+      "quantity": 2,
+      "price": 18.93,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "731d6374-5c13-4e65-ad38-03205f6ed359",
+      "product_name": "QA-1-ln63hzj0 Intelligent Bronze Keyboard",
+      "category": "beverages",
+      "quantity": 2,
+      "price": 39.67,
+      "temperature_zone": null
+    }
+  ]
+}

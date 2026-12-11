@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2uhup01l Licensed Gold Tuna",
+    "category": "pantry",
+    "price": 33.3,
+    "stock": 46,
+    "details": {
+      "brand": "Schmitt Group",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

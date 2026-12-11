@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hc5z11ah Rustic Concrete Sausages",
+    "category": "other",
+    "price": 13.15,
+    "stock": 34,
+    "details": {
+      "brand": "Lehner Inc",
+      "origin": "Cameroon"
+    }
+  }
+}

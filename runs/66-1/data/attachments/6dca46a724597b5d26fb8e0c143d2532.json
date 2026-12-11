@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-l4lx781g sort Charlie",
+    "category": "dairy-eggs",
+    "price": 24.7,
+    "stock": 39,
+    "details": {
+      "brand": "Heidenreich - Jacobson",
+      "origin": "Switzerland"
+    }
+  }
+}

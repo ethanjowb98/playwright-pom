@@ -1,0 +1,15 @@
+{
+  "id": "1e33c551-86bd-4c88-ada4-ff1fbd2d08a4",
+  "product_name": "QA-1-p0w7k71n Fantastic Metal Car",
+  "category": "beverages",
+  "price": 8.54,
+  "stock": 39,
+  "details": {
+    "brand": "Green, Schaden and Rosenbaum-Hintz",
+    "origin": "Suriname"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:33:45.11853+00:00"
+}

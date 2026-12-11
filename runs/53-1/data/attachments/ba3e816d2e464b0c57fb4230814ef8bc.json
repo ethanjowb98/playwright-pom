@@ -1,0 +1,15 @@
+{
+  "id": "dcfe3f88-2c7e-4e3f-8c42-040ac7cabeef",
+  "product_name": "QA-8-518ojqe3 sort Charlie",
+  "category": "fresh-produce",
+  "price": 21.86,
+  "stock": 18,
+  "details": {
+    "brand": "Rippin, Wilkinson and Schoen",
+    "origin": "Saint Pierre and Miquelon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:09.664137+00:00"
+}

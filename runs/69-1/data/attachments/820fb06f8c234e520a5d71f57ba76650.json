@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-mdt0gf7r Frozen Metal Salad",
+    "category": "pantry",
+    "price": 9.07,
+    "stock": "x",
+    "details": {
+      "brand": "McDermott Group",
+      "origin": "Croatia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3z0t7cfe Sleek Silk Table",
+    "category": "pantry",
+    "price": 41.03,
+    "stock": 35,
+    "details": {
+      "brand": "Hand LLC",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

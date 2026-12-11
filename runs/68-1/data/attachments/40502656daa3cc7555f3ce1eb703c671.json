@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-2oefegsb Unbranded Plastic Shirt",
+    "category": "fresh-produce",
+    "price": 11.94,
+    "stock": 38,
+    "details": {
+      "brand": "Tromp and Sons",
+      "origin": "Algeria"
+    },
+    "weighted": true
+  }
+}

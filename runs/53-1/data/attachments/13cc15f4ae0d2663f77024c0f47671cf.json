@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-w7gapqgw Intelligent Rubber Chips",
+    "category": "fresh-produce",
+    "price": 1.02,
+    "stock": 24,
+    "details": {
+      "brand": "Beier - Blanda",
+      "origin": "Brazil"
+    }
+  }
+}

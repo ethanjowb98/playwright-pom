@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g1x3bfrh Handcrafted Gold Shirt",
+    "category": "household",
+    "price": 16.27,
+    "stock": 47,
+    "details": {
+      "brand": "Daniel - VonRueden",
+      "origin": "Lebanon"
+    }
+  }
+}

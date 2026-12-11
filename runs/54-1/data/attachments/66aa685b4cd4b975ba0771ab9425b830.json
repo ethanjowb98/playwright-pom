@@ -1,0 +1,15 @@
+{
+  "id": "e5337a46-6920-495a-acfa-0d6e2964ed3e",
+  "product_name": "QA-1-tsurh7t8 Tasty Aluminum Salad",
+  "category": "snacks",
+  "price": 46.54,
+  "stock": 20,
+  "details": {
+    "brand": "Green, Mante and Balistreri",
+    "origin": "Armenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:07:19.749672+00:00"
+}

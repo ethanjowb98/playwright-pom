@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s76b681o Luxurious Wooden Keyboard",
+    "category": "pantry",
+    "price": 23.33,
+    "stock": 22,
+    "details": {
+      "brand": "Funk - Okuneva",
+      "origin": "Congo"
+    }
+  }
+}

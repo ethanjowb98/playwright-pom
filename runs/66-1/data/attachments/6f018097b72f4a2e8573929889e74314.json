@@ -1,0 +1,15 @@
+{
+  "id": "811a57fc-c595-425b-8916-452d40c4620a",
+  "product_name": "QA-3-a9oqccs7 Incredible Silk Hat",
+  "category": "meat-seafood",
+  "price": 24.03,
+  "stock": 18,
+  "details": {
+    "brand": "Reinger - Dicki",
+    "origin": "Honduras"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:21:48.342691+00:00"
+}

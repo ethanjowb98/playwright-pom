@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lhn5lzhz Tasty Silk Pants",
+    "category": "meat-seafood",
+    "price": 32.71,
+    "stock": 29,
+    "details": {
+      "brand": "Waelchi - Yundt",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "f6797372-0435-4fe8-bb3d-9c38486bac38",
+  "order_number": "O50599",
+  "status": "shipped",
+  "total_amount": 4.26,
+  "notes": null,
+  "created_at": "2026-12-11T18:53:54.490679+00:00",
+  "updated_at": "2026-12-11T18:53:54.490679+00:00",
+  "items": [
+    {
+      "product_id": "683513a4-b607-4de5-9b2b-684fe7080320",
+      "product_name": "QA-1-9w3a72oc Fantastic Concrete Shoes",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 4.26,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "2ef1ae9e-9940-4e18-8f85-a583f0d2181d",
+    "order_number": "O17390",
+    "status": "pending",
+    "total_amount": 168.21,
+    "created_at": "2026-12-07T12:24:52.950823+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-cj7zrha3 Rustic Bronze Mouse",
+        "category": "household",
+        "quantity": 1,
+        "price": 32.46,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-9tuiyd4s Intelligent Metal Towels",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 45.25,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

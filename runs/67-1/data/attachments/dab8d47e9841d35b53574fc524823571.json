@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d3qz14tf Practical Bronze Bacon",
+    "category": "frozen",
+    "price": "abc",
+    "stock": 10,
+    "details": {
+      "brand": "Kessler LLC",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

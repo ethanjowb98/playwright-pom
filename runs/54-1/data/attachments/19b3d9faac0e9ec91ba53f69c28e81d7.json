@@ -1,0 +1,15 @@
+{
+  "id": "b96bd5a2-ff03-4dd9-b6db-6301550d0c2d",
+  "product_name": "QA-1-ako4yi4k Ergonomic Plastic Car",
+  "category": "bakery",
+  "price": 26.43,
+  "stock": 46,
+  "details": {
+    "brand": "Greenholt, Farrell and Marquardt",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:05:11.651255+00:00"
+}

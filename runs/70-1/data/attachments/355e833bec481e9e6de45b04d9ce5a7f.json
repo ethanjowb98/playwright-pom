@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hwefhlww Electronic Rubber Tuna",
+    "category": "snacks",
+    "price": 29.23,
+    "stock": 42,
+    "details": {
+      "brand": "Gerhold, Kling and Wilderman",
+      "origin": "Kuwait"
+    }
+  }
+}

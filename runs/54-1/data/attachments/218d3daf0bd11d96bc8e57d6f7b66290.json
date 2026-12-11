@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2l9vstgn Luxurious Bamboo Towels",
+    "category": "dairy-eggs",
+    "price": 41.31,
+    "stock": 33,
+    "details": {
+      "brand": "Veum, Goodwin and Emard",
+      "origin": "Belarus"
+    }
+  }
+}

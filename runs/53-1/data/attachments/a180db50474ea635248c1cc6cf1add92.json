@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yc8xhhqu Fantastic Bamboo Hat",
+    "category": "beverages",
+    "price": 49.8,
+    "stock": 15,
+    "details": {
+      "brand": "Mayer-Moen and Sons",
+      "origin": "Central African Republic"
+    }
+  }
+}

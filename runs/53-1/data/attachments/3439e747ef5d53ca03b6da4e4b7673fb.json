@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l51cdxbq Elegant Plastic Chips",
+    "category": "other",
+    "price": 8.92,
+    "stock": 45,
+    "details": {
+      "brand": "Schultz, Becker and Blick",
+      "origin": "Serbia"
+    }
+  }
+}

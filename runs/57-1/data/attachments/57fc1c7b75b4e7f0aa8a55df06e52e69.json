@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "1c26e300-f470-4302-908f-a5408b959c66",
+      "order_number": "O80971",
+      "status": "pending",
+      "total_amount": 26.88,
+      "notes": null,
+      "created_at": "2026-11-27T11:39:01.539915+00:00",
+      "updated_at": "2026-11-27T11:39:01.539915+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-q007urd9 Incredible Aluminum Chips",
+          "category": "snacks",
+          "quantity": 2,
+          "price": 13.44,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

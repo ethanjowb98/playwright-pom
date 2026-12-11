@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "211470fa-8dc5-4209-8c5f-c4d921b77519",
+    "order_number": "O25748",
+    "status": "pending",
+    "total_amount": 117.24,
+    "created_at": "2026-12-11T18:53:23.996364+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-qtxh2xpi Handcrafted Plastic Computer",
+        "category": "frozen",
+        "quantity": 1,
+        "price": 32.84,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-fhr5uvax Recycled Steel Pants",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 40.53,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-5sxxnv2t Oriental Marble Table",
+        "category": "household",
+        "quantity": 1,
+        "price": 43.87,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

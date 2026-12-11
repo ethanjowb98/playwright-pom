@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ur7uia1q Gorgeous Gold Computer",
+    "category": "dairy-eggs",
+    "price": 3.61,
+    "stock": 1.5,
+    "details": {
+      "brand": "Pollich - O'Connell",
+      "origin": "Switzerland"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "274b531a-805f-4049-a935-beed871aba16",
+  "product_name": "QA-2-bjd0hoth Recycled Rubber Pizza",
+  "category": "snacks",
+  "price": 34.26,
+  "stock": 32,
+  "details": {
+    "brand": "Fisher Inc",
+    "origin": "Slovakia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:38.785485+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "616c4614-9d64-4d0f-a0e4-76a6b6fab9b7",
+  "product_name": "QA-3-pt5a4h36 sort Alpha",
+  "category": "fresh-produce",
+  "price": 7.76,
+  "stock": 10,
+  "details": {
+    "brand": "Turcotte-Walker LLC",
+    "origin": "San Marino"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:10.538361+00:00"
+}

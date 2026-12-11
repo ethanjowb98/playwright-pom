@@ -1,0 +1,15 @@
+{
+  "id": "fc0467df-5699-442b-873d-66e57d09425e",
+  "product_name": "QA-1-g5qgs7ke Generic Silk Tuna",
+  "category": "meat-seafood",
+  "price": 2.43,
+  "stock": 12,
+  "details": {
+    "brand": "Goodwin, Ferry and Hilpert",
+    "origin": "Argentina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:31:32.311199+00:00"
+}

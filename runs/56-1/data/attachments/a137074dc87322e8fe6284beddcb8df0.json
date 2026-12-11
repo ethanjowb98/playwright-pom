@@ -1,0 +1,15 @@
+{
+  "id": "b4182c7f-ab1d-45d6-95ee-e25abc4ddbac",
+  "product_name": "QA-1-vvikakvk Fresh Granite Sausages",
+  "category": "beverages",
+  "price": 1.8,
+  "stock": 13,
+  "details": {
+    "brand": "Littel, Lockman and McClure",
+    "origin": "Panama"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:39.488775+00:00"
+}

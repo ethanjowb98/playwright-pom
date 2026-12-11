@@ -1,0 +1,19 @@
+{
+  "id": "95c2b50e-f4da-48ea-bed1-fb29e0d49337",
+  "order_number": "O52736",
+  "status": "cancelled",
+  "total_amount": 72.48,
+  "notes": null,
+  "created_at": "2026-11-27T11:37:30.379518+00:00",
+  "updated_at": "2026-11-27T11:37:30.379518+00:00",
+  "items": [
+    {
+      "product_id": "ec7ba871-9f26-4a02-84ce-3ecbd1461c99",
+      "product_name": "QA-1-mzvqo09f Practical Cotton Sausages",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 24.16,
+      "temperature_zone": null
+    }
+  ]
+}

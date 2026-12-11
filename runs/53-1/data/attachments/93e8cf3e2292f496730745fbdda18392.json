@@ -1,0 +1,15 @@
+{
+  "id": "4a63b0f1-dfc9-4a25-8271-df73218881fd",
+  "product_name": "QA-1-qhw9ihqf sort Alpha",
+  "category": "beverages",
+  "price": 30.95,
+  "stock": 19,
+  "details": {
+    "brand": "Schowalter-Tromp, Lang and O'Hara",
+    "origin": "Lao People's Democratic Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:29:51.396236+00:00"
+}

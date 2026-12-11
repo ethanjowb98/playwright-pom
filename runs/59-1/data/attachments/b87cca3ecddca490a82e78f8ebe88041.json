@@ -1,0 +1,15 @@
+{
+  "id": "12023179-7c08-4b6c-850b-d11f5bb68b7d",
+  "product_name": "QA-1-p8z2k45p Frozen Ceramic Car",
+  "category": "dairy-eggs",
+  "price": 30.83,
+  "stock": 42,
+  "details": {
+    "brand": "Okuneva - Smith",
+    "origin": "Angola"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:17:41.103631+00:00"
+}

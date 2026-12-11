@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9yddj8xv Recycled Rubber Pizza",
+    "category": "pantry",
+    "price": 12.15,
+    "stock": 45,
+    "details": {
+      "brand": "Renner - McClure",
+      "origin": "Tokelau"
+    }
+  }
+}

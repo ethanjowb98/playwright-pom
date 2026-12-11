@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8v9pond3 Unbranded Metal Bike",
+    "category": "bakery",
+    "price": 10.78,
+    "stock": 14,
+    "details": {
+      "brand": "Keeling-Wisozk - Pfannerstill",
+      "origin": "Argentina"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-18qlc1tz Small Rubber Keyboard",
+    "price": 25.49,
+    "stock": 30,
+    "details": {
+      "brand": "Pfeffer, Mraz and Legros",
+      "origin": "Bermuda"
+    }
+  }
+}

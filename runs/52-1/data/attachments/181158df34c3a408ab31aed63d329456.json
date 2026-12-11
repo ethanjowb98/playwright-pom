@@ -1,0 +1,15 @@
+{
+  "id": "b600e4ba-af2f-499d-95ea-bd80ed0fe487",
+  "product_name": "QA-8-h3wiahuf sort Charlie",
+  "category": "meat-seafood",
+  "price": 27.78,
+  "stock": 36,
+  "details": {
+    "brand": "Christiansen, Littel and Leannon",
+    "origin": "Denmark"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:03.261793+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "bd198394-ee4f-4466-a6e7-843e839f4aad",
+      "product_id": "7932f544-8a8b-45c0-aa46-69c17c60a725",
+      "product_name": "QA-1-1f61do4l Practical Cotton Cheese",
+      "price": 13.09,
+      "category": "meat-seafood",
+      "quantity": 1,
+      "created_at": "2026-12-07T12:23:37.617351+00:00",
+      "updated_at": "2026-12-07T12:23:37.617351+00:00"
+    },
+    {
+      "id": "9d929dcf-7bc3-4534-aa8f-fa04c9232731",
+      "product_id": "8ebde301-030e-49eb-8b11-b75098f3851a",
+      "product_name": "QA-1-3l2wwuak Handmade Bamboo Salad",
+      "price": 26.51,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-07T12:23:38.166369+00:00",
+      "updated_at": "2026-12-07T12:23:38.166369+00:00"
+    }
+  ]
+}

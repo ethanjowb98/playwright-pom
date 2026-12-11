@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1n2243dp Unbranded Rubber Shirt",
+    "category": "frozen",
+    "price": 14.91,
+    "stock": 30,
+    "details": {
+      "brand": "Becker Group",
+      "origin": "Japan"
+    }
+  }
+}

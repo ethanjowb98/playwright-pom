@@ -1,0 +1,15 @@
+{
+  "id": "45cb431d-ca30-4056-8a3e-797f410c0102",
+  "product_name": "QA-1-aree2q88 Luxurious Steel Chair",
+  "category": "snacks",
+  "price": 36.87,
+  "stock": 18,
+  "details": {
+    "brand": "Emard, Cole and Schuster",
+    "origin": "Dominican Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:33:02.182199+00:00"
+}

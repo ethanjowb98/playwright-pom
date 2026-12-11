@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "10f3cb9b-cf54-4c5c-a79d-e1db231baa21",
+      "order_number": "O80408",
+      "status": "pending",
+      "total_amount": 12.15,
+      "notes": null,
+      "created_at": "2026-12-01T20:09:19.681855+00:00",
+      "updated_at": "2026-12-01T20:09:19.681855+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-9yddj8xv Recycled Rubber Pizza",
+          "category": "pantry",
+          "quantity": 1,
+          "price": 12.15,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

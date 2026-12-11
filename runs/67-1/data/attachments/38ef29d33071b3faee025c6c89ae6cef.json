@@ -1,0 +1,15 @@
+{
+  "id": "35e84cd5-6750-4857-88ef-c1e39b046a40",
+  "product_name": "QA-3-sxxo02du Frozen Silk Sausages",
+  "category": "household",
+  "price": 29.5,
+  "stock": 29,
+  "details": {
+    "brand": "Borer - Heaney-Hudson",
+    "origin": "Iran"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:49:16.639944+00:00"
+}

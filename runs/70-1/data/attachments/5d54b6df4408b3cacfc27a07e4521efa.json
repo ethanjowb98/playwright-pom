@@ -1,0 +1,15 @@
+{
+  "id": "a161db42-0391-429d-ae68-8fea52688da1",
+  "product_name": "QA-2-vy5cekhu sort Bravo",
+  "category": "pantry",
+  "price": 48.18,
+  "stock": 13,
+  "details": {
+    "brand": "Thompson Inc",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:52:28.34964+00:00"
+}

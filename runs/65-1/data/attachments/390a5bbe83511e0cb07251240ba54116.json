@@ -1,0 +1,15 @@
+{
+  "id": "ee0017ce-ce4b-4f29-a50f-5f03af487512",
+  "product_name": "QA-1-qw9lux6r Small Steel Table",
+  "category": "fresh-produce",
+  "price": 22.82,
+  "stock": 22,
+  "details": {
+    "brand": "Bednar, Lockman and Hamill",
+    "origin": "Finland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:09:20.936285+00:00"
+}

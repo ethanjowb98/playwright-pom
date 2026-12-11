@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-r37ejlyv Generic Marble Ball",
+    "category": "household",
+    "price": 20.36,
+    "stock": 18,
+    "details": {
+      "brand": "Hettinger - Hyatt",
+      "origin": "Bolivia"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "005b7ea1-5891-40bc-9b3f-11e4f79134f8",
+  "order_number": "O74622",
+  "status": "shipped",
+  "total_amount": 9.74,
+  "notes": null,
+  "created_at": "2026-11-24T13:06:57.590624+00:00",
+  "updated_at": "2026-11-24T13:06:57.590624+00:00",
+  "items": [
+    {
+      "product_id": "b7d13dd3-d70e-4a4c-9a67-b0bc3c7c2e57",
+      "product_name": "QA-1-yjbwuynw Practical Metal Salad",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 9.74,
+      "temperature_zone": null
+    }
+  ]
+}

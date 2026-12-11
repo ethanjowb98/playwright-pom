@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-lydf673n Small Gold Towels",
+    "category": "dairy-eggs",
+    "price": 28.69,
+    "stock": 14,
+    "details": {
+      "brand": "O'Keefe-Cremin - Johnson",
+      "origin": "Syrian Arab Republic"
+    },
+    "weighted": true
+  }
+}

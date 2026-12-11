@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4t0dn0fg Generic Wooden Salad",
+    "category": "fresh-produce",
+    "price": 8.49,
+    "stock": 11,
+    "details": {
+      "brand": "Renner, Larkin and Jast",
+      "origin": "Nauru"
+    },
+    "temperature_zone": "Hot"
+  }
+}

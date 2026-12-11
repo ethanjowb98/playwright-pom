@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-h2hnmqca Awesome Ceramic Chair",
+    "category": "dairy-eggs",
+    "price": 49.13,
+    "stock": -5,
+    "details": {
+      "brand": "Balistreri Group",
+      "origin": "Iraq"
+    }
+  }
+}

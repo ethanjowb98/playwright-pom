@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-chi0hi1k Unbranded Bamboo Car",
+    "category": "snacks",
+    "price": 45.7,
+    "stock": 23,
+    "details": {
+      "brand": "Donnelly - Hilll",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    },
+    "weighted": false
+  }
+}

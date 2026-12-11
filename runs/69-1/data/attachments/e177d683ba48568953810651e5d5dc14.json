@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-n8bde3n0 Fresh Marble Fish",
+    "category": "beverages",
+    "price": "abc",
+    "stock": 31,
+    "details": {
+      "brand": "Lakin LLC",
+      "origin": "Ukraine"
+    }
+  }
+}

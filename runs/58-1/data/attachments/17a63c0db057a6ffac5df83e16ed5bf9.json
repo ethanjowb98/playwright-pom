@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-36ew577d Handmade Plastic Shoes",
+    "category": "frozen",
+    "price": 25.98,
+    "stock": 2,
+    "details": {
+      "brand": "Ullrich Inc",
+      "origin": "Iran"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0qbmo5zt Awesome Bronze Table",
+    "category": "snacks",
+    "price": 13.96,
+    "stock": 14,
+    "details": {
+      "brand": "Bauch - Stracke",
+      "origin": "American Samoa"
+    }
+  }
+}

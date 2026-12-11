@@ -1,0 +1,19 @@
+{
+  "id": "d96056e2-190a-4c1b-883a-ee9232264a8d",
+  "order_number": "O18497",
+  "status": "cancelled",
+  "total_amount": 51.93,
+  "notes": null,
+  "created_at": "2026-12-11T18:54:24.273102+00:00",
+  "updated_at": "2026-12-11T18:54:24.273102+00:00",
+  "items": [
+    {
+      "product_id": "547cea81-7de1-459b-868c-32ebdb230289",
+      "product_name": "QA-1-lrsw55cr Gorgeous Ceramic Salad",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 17.31,
+      "temperature_zone": null
+    }
+  ]
+}

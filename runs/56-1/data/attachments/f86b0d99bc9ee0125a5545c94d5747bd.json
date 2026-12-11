@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-wtq71ss6 Generic Plastic Ball",
+    "category": "household",
+    "price": 23.27,
+    "stock": 47,
+    "details": {
+      "brand": "Russel, Kunde and Kirlin",
+      "origin": "Bolivia"
+    }
+  }
+}

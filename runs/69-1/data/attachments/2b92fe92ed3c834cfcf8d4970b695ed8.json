@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-in61zk1n Ergonomic Rubber Shoes",
+    "category": "dairy-eggs",
+    "price": 6.27,
+    "stock": 40,
+    "details": {
+      "brand": "Gottlieb, Gerhold and Predovic-Grimes",
+      "origin": "Bahamas"
+    }
+  }
+}

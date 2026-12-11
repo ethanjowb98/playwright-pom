@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-luiwp4lx sort Charlie",
+    "category": "household",
+    "price": 25.82,
+    "stock": 24,
+    "details": {
+      "brand": "Doyle, Beer and Robel",
+      "origin": "Comoros"
+    }
+  }
+}

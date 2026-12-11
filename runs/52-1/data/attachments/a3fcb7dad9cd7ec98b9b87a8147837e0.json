@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-iga2gyqf Handmade Concrete Soap",
+    "category": "snacks",
+    "price": 38.99,
+    "stock": 15,
+    "details": {
+      "brand": "Brekke, Feeney and Heidenreich",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

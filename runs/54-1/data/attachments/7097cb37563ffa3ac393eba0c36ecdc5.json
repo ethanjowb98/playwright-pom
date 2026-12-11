@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-30phh32i Refined Silk Table",
+    "category": "pantry",
+    "price": 6.12,
+    "stock": 13,
+    "details": {
+      "brand": "Sanford LLC",
+      "origin": "Jordan"
+    }
+  }
+}

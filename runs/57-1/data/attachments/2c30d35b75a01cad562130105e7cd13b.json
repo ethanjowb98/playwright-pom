@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x0w27o33 Generic Cotton Ball",
+    "category": "frozen",
+    "price": 37.01,
+    "stock": 22,
+    "details": {
+      "brand": "Jones and Sons",
+      "origin": "Liberia"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

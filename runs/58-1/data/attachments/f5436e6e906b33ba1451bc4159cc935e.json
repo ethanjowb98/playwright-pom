@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kpdjq2np Gorgeous Rubber Ball",
+    "category": "dairy-eggs",
+    "price": 16.54,
+    "stock": 10,
+    "details": {
+      "brand": "Monahan Inc",
+      "origin": "Cuba"
+    }
+  }
+}

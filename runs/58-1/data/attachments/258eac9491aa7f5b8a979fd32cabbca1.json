@@ -1,0 +1,15 @@
+{
+  "id": "e6f6543c-4e97-4fca-8fda-237b07808c99",
+  "product_name": "QA-1-faz94md9 Elegant Wooden Mouse",
+  "category": "beverages",
+  "price": 2.9,
+  "stock": 33,
+  "details": {
+    "brand": "Toy Inc",
+    "origin": "Saint Barthélemy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:09:51.630152+00:00"
+}

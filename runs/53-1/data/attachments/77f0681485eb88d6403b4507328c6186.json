@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "160c644f-60dc-423a-8e23-c74ab0604787",
+      "product_id": "b1de8739-d4be-47db-8179-ccd8f9335eae",
+      "product_name": "QA-1-oubg43ld Licensed Silk Salad",
+      "price": 30.4,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-11-23T11:32:21.45399+00:00",
+      "updated_at": "2026-11-23T11:32:21.45399+00:00"
+    },
+    {
+      "id": "c463e979-1dc1-4eee-a1e7-91dc0ddc8bd1",
+      "product_id": "6aed1448-afe7-426a-bdfc-795114fc999b",
+      "product_name": "QA-1-cwm5pjex Recycled Gold Sausages",
+      "price": 28.16,
+      "category": "frozen",
+      "quantity": 3,
+      "created_at": "2026-11-23T11:32:20.831607+00:00",
+      "updated_at": "2026-11-23T11:32:20.831607+00:00"
+    }
+  ]
+}

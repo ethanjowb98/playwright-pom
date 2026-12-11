@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-3n7gmmkj Electronic Marble Soap",
+    "price": 11.88,
+    "stock": 18,
+    "details": {
+      "brand": "Shanahan-Lebsack - Kovacek",
+      "origin": "Gambia"
+    }
+  }
+}

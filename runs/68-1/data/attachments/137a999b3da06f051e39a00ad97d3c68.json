@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ea9zn780 Intelligent Marble Bike",
+    "category": "pantry",
+    "price": 35.17,
+    "stock": 24,
+    "details": {
+      "brand": "Morissette and Sons",
+      "origin": "Botswana"
+    }
+  }
+}

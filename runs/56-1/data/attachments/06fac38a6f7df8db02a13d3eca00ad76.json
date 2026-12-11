@@ -1,0 +1,15 @@
+{
+  "id": "30dc4917-7b24-42fd-9b24-eb7a106cdbc0",
+  "product_name": "QA-1-va3xx0bg Tasty Silk Fish",
+  "category": "snacks",
+  "price": 17.46,
+  "stock": 50,
+  "details": {
+    "brand": "Kessler Inc",
+    "origin": "Bhutan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:42.269823+00:00"
+}

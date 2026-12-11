@@ -1,0 +1,15 @@
+{
+  "id": "f7e39a47-6245-465e-a52e-c467180894e2",
+  "product_name": "QA-8-r91nrdi6 sort Bravo",
+  "category": "bakery",
+  "price": 36.4,
+  "stock": 40,
+  "details": {
+    "brand": "Hudson, Durgan and Oberbrunner",
+    "origin": "Liberia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:14.285775+00:00"
+}

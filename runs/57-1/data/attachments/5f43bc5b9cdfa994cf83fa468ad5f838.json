@@ -1,0 +1,15 @@
+{
+  "id": "db58f585-fda7-4933-ac3b-f0213d04570c",
+  "product_name": "QA-1-c4ma9mmh Generic Gold Towels",
+  "category": "snacks",
+  "price": 34.96,
+  "stock": 17,
+  "details": {
+    "brand": "Beahan, Kihn and Lemke",
+    "origin": "Argentina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:36:03.387374+00:00"
+}

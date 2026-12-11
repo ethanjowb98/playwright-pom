@@ -1,0 +1,19 @@
+{
+  "id": "67676981-5698-4476-8324-182da16a43ea",
+  "order_number": "O72288",
+  "status": "shipped",
+  "total_amount": 8.09,
+  "notes": null,
+  "created_at": "2026-11-25T11:55:35.031227+00:00",
+  "updated_at": "2026-11-25T11:55:35.031227+00:00",
+  "items": [
+    {
+      "product_id": "8729f3b9-3ebc-4fb2-8ecb-7ef26dbe521f",
+      "product_name": "QA-1-hers0o23 Recycled Metal Pizza",
+      "category": "other",
+      "quantity": 1,
+      "price": 8.09,
+      "temperature_zone": null
+    }
+  ]
+}

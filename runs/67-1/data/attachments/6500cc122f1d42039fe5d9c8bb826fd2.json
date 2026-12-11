@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-a55f26ub Soft Gold Computer",
+    "category": "snacks",
+    "price": 26.51,
+    "stock": 25,
+    "details": {
+      "brand": "Wilderman, Walker-Gerlach and Romaguera",
+      "origin": "Bahamas"
+    }
+  }
+}

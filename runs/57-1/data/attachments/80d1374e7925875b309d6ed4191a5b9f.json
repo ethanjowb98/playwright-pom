@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9iib1nce Awesome Steel Cheese",
+    "category": "pantry",
+    "price": 17.96,
+    "stock": 32,
+    "details": {
+      "brand": "Bailey - Bailey",
+      "origin": "Namibia"
+    }
+  }
+}

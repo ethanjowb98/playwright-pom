@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-wnleqc1b sort Charlie",
+    "category": "pantry",
+    "price": 33.29,
+    "stock": 12,
+    "details": {
+      "brand": "Grady Group",
+      "origin": "Vanuatu"
+    }
+  }
+}

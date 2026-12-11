@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "household",
+    "price": 29.04,
+    "stock": 26,
+    "details": {
+      "brand": "Pacocha - Spinka",
+      "origin": "Niger"
+    }
+  }
+}

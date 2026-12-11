@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f3ut8ab6 Modern Rubber Gloves",
+    "category": "frozen",
+    "price": 6.98,
+    "stock": 26,
+    "details": {
+      "brand": "Schaefer, Langosh and Walker",
+      "origin": "Saint Martin"
+    }
+  }
+}

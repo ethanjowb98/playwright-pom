@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lro29kp9 Practical Marble Ball",
+    "category": "pantry",
+    "price": 2,
+    "stock": 38,
+    "details": {
+      "brand": "Bauch and Sons",
+      "origin": "Belarus"
+    }
+  }
+}

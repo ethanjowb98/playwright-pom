@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9zhbu736 Handmade Rubber Bike",
+    "category": "fresh-produce",
+    "price": 36.55,
+    "stock": 27,
+    "details": {
+      "brand": "Stokes - Blick",
+      "origin": "Cayman Islands"
+    }
+  }
+}

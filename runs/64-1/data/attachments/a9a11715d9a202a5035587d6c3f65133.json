@@ -1,0 +1,15 @@
+{
+  "id": "8467f6de-a336-477b-8441-813b83fa48b5",
+  "product_name": "QA-1-x85d37gh Electronic Metal Mouse",
+  "category": "household",
+  "price": 1.82,
+  "stock": 42,
+  "details": {
+    "brand": "McCullough - MacGyver",
+    "origin": "Niger"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:23:45.205865+00:00"
+}

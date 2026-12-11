@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d4ogw5zr sort Alpha",
+    "category": "pantry",
+    "price": 28.42,
+    "stock": 15,
+    "details": {
+      "brand": "Bruen - Dietrich",
+      "origin": "Malaysia"
+    }
+  }
+}

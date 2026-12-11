@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "bc1d842d-2346-4788-a56e-34a71596234a",
+      "product_id": "f3cdca9d-f0ca-44ac-a72b-01868a5e3bf6",
+      "product_name": "QA-1-tdaky4n1 Modern Steel Bike",
+      "price": 30.75,
+      "category": "beverages",
+      "quantity": 1,
+      "created_at": "2026-12-09T15:44:30.16776+00:00",
+      "updated_at": "2026-12-09T15:44:30.16776+00:00"
+    }
+  ]
+}

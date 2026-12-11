@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vqi6jtt0 Luxurious Aluminum Pants",
+    "category": "frozen",
+    "price": 8.49,
+    "stock": 29,
+    "details": {
+      "brand": "Upton - Stoltenberg",
+      "origin": "New Caledonia"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

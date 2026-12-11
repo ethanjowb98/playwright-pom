@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qfpp94tg Small Rubber Chips",
+    "category": "frozen",
+    "price": 39.41,
+    "stock": 24,
+    "details": {
+      "brand": "Wuckert, Hettinger and Parisian",
+      "origin": "Romania"
+    }
+  }
+}

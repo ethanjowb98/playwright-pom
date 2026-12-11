@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-4st9kxuz Modern Aluminum Bike",
+    "category": "pantry",
+    "price": 25.32,
+    "stock": 34,
+    "details": {
+      "brand": "Hickle Inc",
+      "origin": "Solomon Islands"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

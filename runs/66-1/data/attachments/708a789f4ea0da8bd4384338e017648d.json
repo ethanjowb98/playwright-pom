@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9tuiyd4s Intelligent Metal Towels",
+    "category": "meat-seafood",
+    "price": 45.25,
+    "stock": 14,
+    "details": {
+      "brand": "Harris-Bailey, Price and Zemlak",
+      "origin": "Portugal"
+    }
+  }
+}

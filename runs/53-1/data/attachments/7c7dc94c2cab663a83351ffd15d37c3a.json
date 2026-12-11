@@ -1,0 +1,15 @@
+{
+  "id": "e36ecd2a-7d4e-433a-b1f9-7962a801604e",
+  "product_name": "QA-1-j6mr42ya Intelligent Bamboo Salad",
+  "category": "snacks",
+  "price": 12.55,
+  "stock": 47,
+  "details": {
+    "brand": "Farrell and Sons",
+    "origin": "United States of America"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:33:52.020553+00:00"
+}

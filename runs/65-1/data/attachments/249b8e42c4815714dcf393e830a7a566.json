@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-8kvucgib sort Bravo",
+    "category": "dairy-eggs",
+    "price": 34.97,
+    "stock": 49,
+    "details": {
+      "brand": "Schmidt and Sons",
+      "origin": "Taiwan"
+    }
+  }
+}

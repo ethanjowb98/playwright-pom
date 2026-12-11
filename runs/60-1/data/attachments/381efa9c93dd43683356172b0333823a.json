@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-ko9kceeg Ergonomic Aluminum Fish",
+    "category": "dairy-eggs",
+    "price": 21.64,
+    "stock": 26,
+    "details": {
+      "brand": "Jaskolski, Marvin and Mante",
+      "origin": "South Africa"
+    },
+    "weighted": true
+  }
+}

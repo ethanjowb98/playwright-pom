@@ -1,0 +1,15 @@
+{
+  "id": "c733f3f4-54ad-48a0-82bc-0cc4c40a0a03",
+  "product_name": "QA-3-mdezaioj sort Alpha",
+  "category": "beverages",
+  "price": 27.95,
+  "stock": 22,
+  "details": {
+    "brand": "Von Group",
+    "origin": "Hong Kong"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:29:51.362094+00:00"
+}

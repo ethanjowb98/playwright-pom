@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-oxf16re2 Ergonomic Bamboo Pants",
+    "category": "snacks",
+    "price": 37.52,
+    "stock": 43,
+    "details": {
+      "brand": "Tremblay and Sons",
+      "origin": "Ecuador"
+    }
+  }
+}

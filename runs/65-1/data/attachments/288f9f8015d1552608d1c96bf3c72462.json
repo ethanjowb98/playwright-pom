@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1nipg69m Small Plastic Chicken",
+    "category": "fresh-produce",
+    "price": 3.93,
+    "stock": 19,
+    "details": {
+      "brand": "VonRueden LLC",
+      "origin": "Benin"
+    }
+  }
+}

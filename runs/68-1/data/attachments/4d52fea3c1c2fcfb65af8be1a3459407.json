@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-61m2ypcq Handcrafted Marble Shoes",
+    "category": "other",
+    "price": 20.14,
+    "stock": 37,
+    "details": {
+      "brand": "Heidenreich LLC",
+      "origin": "Moldova"
+    }
+  }
+}

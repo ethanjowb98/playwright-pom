@@ -1,0 +1,15 @@
+{
+  "id": "d04ecc38-5efa-4da4-bfcd-cb77c90be623",
+  "product_name": "QA-8-3cvxsecp sort Charlie",
+  "category": "meat-seafood",
+  "price": 30.96,
+  "stock": 49,
+  "details": {
+    "brand": "Lowe - Carter",
+    "origin": "Guam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:54.05447+00:00"
+}

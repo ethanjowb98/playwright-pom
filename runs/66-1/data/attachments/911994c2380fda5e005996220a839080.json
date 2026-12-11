@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-a8nt34pf Sleek Rubber Computer",
+    "category": "meat-seafood",
+    "price": 27.36,
+    "stock": 13,
+    "details": {
+      "brand": "Strosin Inc",
+      "origin": "Myanmar"
+    }
+  }
+}

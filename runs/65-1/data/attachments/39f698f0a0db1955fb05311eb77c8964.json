@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-6lwzyjba sort Charlie",
+    "category": "dairy-eggs",
+    "price": 29.32,
+    "stock": 41,
+    "details": {
+      "brand": "Kovacek and Sons",
+      "origin": "Gambia"
+    }
+  }
+}

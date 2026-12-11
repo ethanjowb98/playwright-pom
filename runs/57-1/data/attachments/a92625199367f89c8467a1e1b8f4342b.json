@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lmpi56kv Refined Marble Table",
+    "category": "other",
+    "price": 6.1,
+    "stock": 49,
+    "details": {
+      "brand": "Herman Inc",
+      "origin": "Bangladesh"
+    }
+  }
+}

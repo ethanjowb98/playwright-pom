@@ -1,0 +1,15 @@
+{
+  "id": "ab412f87-835f-4499-b46e-453115821f36",
+  "product_name": "QA-2-7rdcojpt Soft Wooden Sausages",
+  "category": "meat-seafood",
+  "price": 9.42,
+  "stock": 40,
+  "details": {
+    "brand": "Greenfelder-Tromp - Hettinger",
+    "origin": "Norfolk Island"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:14.398909+00:00"
+}

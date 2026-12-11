@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-udm43zuk Licensed Silk Fish",
+    "category": "pantry",
+    "price": 43.51,
+    "stock": 20,
+    "details": {
+      "brand": "Christiansen - Nolan",
+      "origin": "Guyana"
+    }
+  }
+}

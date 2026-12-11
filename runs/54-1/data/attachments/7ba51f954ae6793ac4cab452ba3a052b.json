@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xn133086 Recycled Silk Salad",
+    "category": "snacks",
+    "price": 29.99,
+    "stock": 49,
+    "details": {
+      "brand": "Cruickshank, Leffler and Kuvalis",
+      "origin": "Nepal"
+    }
+  }
+}

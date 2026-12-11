@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "6a85adc0-5cd3-41c3-b8c6-069091327613",
+    "order_number": "O28036",
+    "status": "pending",
+    "total_amount": 2.91,
+    "created_at": "2026-12-04T03:45:40.701559+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-t9164nty Handmade Silk Hat",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 2.91,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

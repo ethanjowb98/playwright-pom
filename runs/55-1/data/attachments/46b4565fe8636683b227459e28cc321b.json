@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-jwfy5p53 sort Bravo",
+    "category": "household",
+    "price": 45.42,
+    "stock": 40,
+    "details": {
+      "brand": "Lynch and Sons",
+      "origin": "Bulgaria"
+    }
+  }
+}

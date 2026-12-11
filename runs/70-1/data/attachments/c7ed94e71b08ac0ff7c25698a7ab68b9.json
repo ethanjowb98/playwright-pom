@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u291f5tu Fresh Granite Keyboard",
+    "category": "other",
+    "price": 40.96,
+    "stock": 20,
+    "details": {
+      "brand": "Labadie - Wuckert",
+      "origin": "Azerbaijan"
+    }
+  }
+}

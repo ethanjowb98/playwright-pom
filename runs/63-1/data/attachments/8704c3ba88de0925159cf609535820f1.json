@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-lvouh8yk Fantastic Wooden Chips",
+    "price": 22.15,
+    "stock": 25,
+    "details": {
+      "brand": "Kris, Monahan and Sawayn",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

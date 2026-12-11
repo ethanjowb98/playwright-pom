@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-5cqrj30w Frozen Granite Towels",
+    "category": "frozen",
+    "price": 39.64,
+    "stock": 39,
+    "details": {
+      "brand": "Schultz and Sons",
+      "origin": "American Samoa"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dbl838f6 Unbranded Granite Towels",
+    "category": "beverages",
+    "price": 48.84,
+    "stock": 30,
+    "details": {
+      "brand": "Jacobi - Kemmer",
+      "origin": "El Salvador"
+    }
+  }
+}

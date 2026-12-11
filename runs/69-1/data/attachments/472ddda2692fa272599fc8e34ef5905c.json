@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j10s97zv Modern Gold Tuna",
+    "category": "snacks",
+    "price": 42.66,
+    "stock": 49,
+    "details": {
+      "brand": "Tillman - Legros",
+      "origin": "Burundi"
+    }
+  }
+}

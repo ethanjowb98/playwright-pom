@@ -1,0 +1,15 @@
+{
+  "id": "f7f17423-5ca7-48f4-a77b-dd02653fa7a6",
+  "product_name": "QA-1-d94x9rpw Oriental Rubber Bike",
+  "category": "pantry",
+  "price": 5.1,
+  "stock": 2,
+  "details": {
+    "brand": "Luettgen - Konopelski",
+    "origin": "Iceland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:31.524785+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1dbbc5f3-fdf0-460c-af5f-e364663da531",
+    "order_number": "O45264",
+    "status": "pending",
+    "total_amount": 48.82,
+    "created_at": "2026-11-27T11:37:45.053144+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-jvq90ven Small Metal Keyboard",
+        "category": "beverages",
+        "quantity": 2,
+        "price": 24.41,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

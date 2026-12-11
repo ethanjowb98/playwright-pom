@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-tvg9uwxx Oriental Steel Bike",
+    "category": "beverages",
+    "price": 16.3,
+    "stock": 43,
+    "details": {
+      "brand": "Fadel - Grady",
+      "origin": "Sri Lanka"
+    }
+  }
+}

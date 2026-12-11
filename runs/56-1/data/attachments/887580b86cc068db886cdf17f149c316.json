@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ngiusa4z Fresh Silk Fish",
+    "category": "beverages",
+    "price": 39.41,
+    "stock": 26,
+    "details": {
+      "brand": "Barrows Inc",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

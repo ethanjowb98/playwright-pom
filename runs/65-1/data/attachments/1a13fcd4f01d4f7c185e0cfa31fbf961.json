@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-otatsv8b Intelligent Granite Bike",
+    "category": "household",
+    "price": 26.05,
+    "stock": 31,
+    "details": {
+      "brand": "Abbott, Grady and Wiza",
+      "origin": "Suriname"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y6y1bj19 Small Wooden Pants",
+    "category": "household",
+    "price": 20.31,
+    "stock": 11,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

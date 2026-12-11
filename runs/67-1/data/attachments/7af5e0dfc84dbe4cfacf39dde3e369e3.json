@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n7a9tzpu Incredible Ceramic Shirt",
+    "category": "snacks",
+    "price": 35.98,
+    "stock": 49,
+    "details": {
+      "brand": "Wisozk, Goodwin and Reinger",
+      "origin": "Honduras"
+    }
+  }
+}

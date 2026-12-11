@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-bjd0hoth Recycled Rubber Pizza",
+    "category": "snacks",
+    "price": 34.26,
+    "stock": 32,
+    "details": {
+      "brand": "Fisher Inc",
+      "origin": "Slovakia"
+    }
+  }
+}

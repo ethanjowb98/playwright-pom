@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-r0jj5ea5 Oriental Rubber Ball",
+    "category": "household",
+    "price": 42.6,
+    "stock": -5,
+    "details": {
+      "brand": "Durgan - Kilback",
+      "origin": "Sint Maarten"
+    }
+  }
+}

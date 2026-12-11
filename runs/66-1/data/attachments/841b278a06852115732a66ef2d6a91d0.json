@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-d5na7eye Fresh Cotton Chips",
+    "category": "frozen",
+    "price": 42.55,
+    "stock": 28,
+    "details": {
+      "brand": "Crooks, Schamberger and Harber",
+      "origin": "Ghana"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

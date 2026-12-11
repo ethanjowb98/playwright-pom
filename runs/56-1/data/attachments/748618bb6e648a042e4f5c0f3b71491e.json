@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-xi3wowki Handcrafted Rubber Bike",
+    "category": "pantry",
+    "price": 16.53,
+    "stock": 30,
+    "details": {
+      "brand": "Rutherford-Gorczany LLC",
+      "origin": "Christmas Island"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

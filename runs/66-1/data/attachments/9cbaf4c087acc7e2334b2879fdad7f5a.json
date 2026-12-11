@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3y7ezg89 Rustic Ceramic Pants",
+    "category": "pantry",
+    "price": 7.25,
+    "stock": 50,
+    "details": {
+      "brand": "Keebler - Sanford",
+      "origin": "Croatia"
+    }
+  }
+}

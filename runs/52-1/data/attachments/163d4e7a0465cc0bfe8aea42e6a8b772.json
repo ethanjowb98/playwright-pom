@@ -1,0 +1,15 @@
+{
+  "id": "50b0b01a-0c5b-49f1-a846-a8d3149a9584",
+  "product_name": "QA-2-c3oibcor Elegant Rubber Bike",
+  "category": "pantry",
+  "price": 43.44,
+  "stock": 41,
+  "details": {
+    "brand": "Jacobs, Gibson and Sauer",
+    "origin": "Mozambique"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:10.509669+00:00"
+}

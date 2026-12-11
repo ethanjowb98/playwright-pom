@@ -1,0 +1,19 @@
+{
+  "id": "e69e5be3-27a6-4c23-bede-d12c03695312",
+  "order_number": "O84732",
+  "status": "cancelled",
+  "total_amount": 40.4,
+  "notes": null,
+  "created_at": "2026-12-08T13:51:02.211065+00:00",
+  "updated_at": "2026-12-08T13:51:02.211065+00:00",
+  "items": [
+    {
+      "product_id": "72628bc1-247b-4ff7-a8d9-f3ff88afb6db",
+      "product_name": "QA-1-6np7uq4u Bespoke Metal Soap",
+      "category": "household",
+      "quantity": 1,
+      "price": 40.4,
+      "temperature_zone": null
+    }
+  ]
+}

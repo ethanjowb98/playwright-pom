@@ -1,0 +1,15 @@
+{
+  "id": "e7eed421-5883-4bc5-b0fa-824055596656",
+  "product_name": "QA-1-2fatd0a1 sort Bravo",
+  "category": "snacks",
+  "price": 44.82,
+  "stock": 24,
+  "details": {
+    "brand": "Padberg Group",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:05.179408+00:00"
+}

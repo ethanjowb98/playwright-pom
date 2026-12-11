@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7678i7x9 Fresh Marble Keyboard",
+    "category": "bakery",
+    "price": 40.39,
+    "stock": 40,
+    "details": {
+      "brand": "Hoppe - Dare",
+      "origin": "French Polynesia"
+    }
+  }
+}

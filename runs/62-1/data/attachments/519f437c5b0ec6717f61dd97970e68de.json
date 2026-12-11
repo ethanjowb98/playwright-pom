@@ -1,0 +1,15 @@
+{
+  "id": "6532ee42-e90b-4fea-a225-0f809cb6afa0",
+  "product_name": "QA-8-2w2b6c9i sort Charlie",
+  "category": "frozen",
+  "price": 28.59,
+  "stock": 40,
+  "details": {
+    "brand": "Zemlak, Hirthe and Cronin",
+    "origin": "Virgin Islands, U.S."
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:12.613713+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ba81c29f-c4f6-4969-b4cb-0141a44d5fc9",
+  "product_name": "QA-2-4hhvljlu Tasty Steel Bike",
+  "category": "pantry",
+  "price": 27.45,
+  "stock": 0,
+  "details": {
+    "brand": "Kassulke LLC",
+    "origin": "Gibraltar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:48.141947+00:00"
+}

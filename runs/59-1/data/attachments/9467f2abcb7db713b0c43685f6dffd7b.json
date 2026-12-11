@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-usidrpw8 Ergonomic Aluminum Cheese",
+    "category": "frozen",
+    "price": 43.68,
+    "stock": 35,
+    "details": {
+      "brand": "Hoppe and Sons",
+      "origin": "Djibouti"
+    }
+  }
+}

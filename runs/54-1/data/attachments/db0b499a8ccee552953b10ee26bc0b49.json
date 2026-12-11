@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ka1nbd7u Frozen Concrete Computer",
+    "category": "beverages",
+    "price": 41.52,
+    "stock": 29,
+    "details": {
+      "brand": "King, Spinka and Lockman",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-50fsv6e4 Generic Cotton Hat",
+    "category": "household",
+    "price": 1.34,
+    "stock": 21,
+    "details": {
+      "brand": "Deckow Group",
+      "origin": "Antigua and Barbuda"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "f20adb4b-59f2-4b84-9f04-5f127cdd2e87",
+  "product_name": "QA-8-518ojqe3 sort Alpha",
+  "category": "meat-seafood",
+  "price": 18.76,
+  "stock": 20,
+  "details": {
+    "brand": "Ritchie - Tillman",
+    "origin": "Finland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:09.726654+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0r3hvvrn Recycled Bamboo Car",
+    "category": "dairy-eggs",
+    "price": 8.44,
+    "stock": 15,
+    "details": {
+      "brand": "Dare LLC",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-bsgol5ub Intelligent Silk Ball",
+    "category": "bakery",
+    "price": 25.26,
+    "stock": 25,
+    "details": {
+      "brand": "Rau LLC",
+      "origin": "Albania"
+    }
+  }
+}

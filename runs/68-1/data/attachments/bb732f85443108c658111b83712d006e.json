@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tdaky4n1 Modern Steel Bike",
+    "category": "beverages",
+    "price": 30.75,
+    "stock": 35,
+    "details": {
+      "brand": "Huel - Jacobson",
+      "origin": "Peru"
+    }
+  }
+}

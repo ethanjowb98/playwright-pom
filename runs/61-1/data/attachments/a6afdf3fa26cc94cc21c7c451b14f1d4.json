@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v8ucc6im Frozen Gold Shirt",
+    "category": "pantry",
+    "price": 10.83,
+    "stock": 19,
+    "details": {
+      "brand": "Wisoky, Jast and Ankunding",
+      "origin": "Cuba"
+    }
+  }
+}

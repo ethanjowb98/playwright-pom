@@ -1,0 +1,27 @@
+{
+  "id": "d721cfbd-328d-4212-981a-871888132353",
+  "order_number": "O63951",
+  "status": "pending",
+  "total_amount": 14.19,
+  "notes": "Leave at the door",
+  "created_at": "2026-11-25T11:55:15.342115+00:00",
+  "updated_at": "2026-11-25T11:55:15.342115+00:00",
+  "items": [
+    {
+      "product_id": "42244223-1218-411a-a920-f4440035cd01",
+      "product_name": "QA-1-nfx480i6 Recycled Bamboo Towels",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 8.51,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "ab501ad0-4199-48e1-bb0e-12658a339126",
+      "product_name": "QA-1-blkr8scn Generic Steel Salad",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 5.68,
+      "temperature_zone": null
+    }
+  ]
+}

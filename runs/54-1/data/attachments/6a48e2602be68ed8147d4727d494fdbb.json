@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-9c0bnd9g Fantastic Cotton Ball",
+    "category": "other",
+    "price": 38.75,
+    "stock": 36,
+    "details": {
+      "brand": "Mills-Murazik Inc",
+      "origin": "Ethiopia"
+    },
+    "weighted": true
+  }
+}

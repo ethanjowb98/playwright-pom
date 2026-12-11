@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3l2wwuak Handmade Bamboo Salad",
+    "category": "bakery",
+    "price": 26.51,
+    "stock": 45,
+    "details": {
+      "brand": "Jacobs, Blick and Waelchi",
+      "origin": "Morocco"
+    }
+  }
+}

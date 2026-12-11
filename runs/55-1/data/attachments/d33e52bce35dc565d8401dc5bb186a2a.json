@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xlcyel60 Gorgeous Cotton Hat",
+    "category": "bakery",
+    "price": 48.89,
+    "stock": 24,
+    "details": {
+      "brand": "Hauck Inc",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

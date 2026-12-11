@@ -1,0 +1,15 @@
+{
+  "id": "3a6f39f4-506e-49ea-a968-64f74db42a59",
+  "product_name": "QA-3-zofdbkih Bespoke Concrete Fish",
+  "category": "pantry",
+  "price": 48.04,
+  "stock": 21,
+  "details": {
+    "brand": "Murphy and Sons",
+    "origin": "Chile"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:08.266583+00:00"
+}

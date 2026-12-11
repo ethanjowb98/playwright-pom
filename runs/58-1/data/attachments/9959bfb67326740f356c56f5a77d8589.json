@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tab6pzks Incredible Granite Sausages",
+    "category": "snacks",
+    "price": 48.4,
+    "stock": 49,
+    "details": {
+      "brand": "Stracke, Haley and Baumbach",
+      "origin": "Angola"
+    }
+  }
+}

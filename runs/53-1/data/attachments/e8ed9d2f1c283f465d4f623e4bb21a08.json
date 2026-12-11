@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-sbgcu9mc Frozen Concrete Computer",
+    "category": "household",
+    "price": 39,
+    "stock": 31,
+    "details": {
+      "brand": "Wisoky - D'Amore",
+      "origin": "Bahrain"
+    },
+    "temperature_zone": "Dry"
+  }
+}

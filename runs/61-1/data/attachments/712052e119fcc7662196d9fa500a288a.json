@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-84igvwho Ergonomic Cotton Keyboard",
+    "category": "frozen",
+    "price": 47.25,
+    "stock": 29,
+    "details": {
+      "brand": "Harvey-Halvorson, Ernser and Breitenberg",
+      "origin": "Colombia"
+    }
+  }
+}

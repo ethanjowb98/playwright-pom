@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qb8080ba Handmade Concrete Keyboard",
+    "category": "household",
+    "price": 8.62,
+    "stock": 35,
+    "details": {
+      "brand": "Abernathy, Hermann and Murray",
+      "origin": "Saint Lucia"
+    }
+  }
+}

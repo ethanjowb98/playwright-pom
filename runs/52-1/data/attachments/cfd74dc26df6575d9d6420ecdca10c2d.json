@@ -1,0 +1,15 @@
+{
+  "id": "d59b36e7-3a13-4dcb-8bbd-37115aee5765",
+  "product_name": "QA-1-1a3bjhm5 Unbranded Steel Pizza",
+  "category": "snacks",
+  "price": 8.51,
+  "stock": 24,
+  "details": {
+    "brand": "Lebsack-Walker - Doyle",
+    "origin": "Iceland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:38.350987+00:00"
+}

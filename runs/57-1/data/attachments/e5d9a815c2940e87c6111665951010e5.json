@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-jzk26e5b Licensed Cotton Hat",
+    "category": "bakery",
+    "price": 16.15,
+    "stock": 44,
+    "details": {
+      "brand": "Wehner - Lowe",
+      "origin": "Central African Republic"
+    }
+  }
+}

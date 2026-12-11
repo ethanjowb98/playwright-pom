@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v7tcyjac Oriental Silk Shirt",
+    "category": "dairy-eggs",
+    "price": 3.45,
+    "stock": 40,
+    "details": {
+      "brand": "Walsh, Quigley and Bruen",
+      "origin": "Albania"
+    }
+  }
+}

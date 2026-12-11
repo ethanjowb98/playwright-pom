@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4kduqii0 Rustic Aluminum Shirt",
+    "category": "bakery",
+    "price": 46.52,
+    "stock": 37,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

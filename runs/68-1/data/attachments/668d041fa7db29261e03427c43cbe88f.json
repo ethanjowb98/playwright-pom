@@ -1,0 +1,15 @@
+{
+  "id": "f290fd04-af6f-415c-9630-425fdf7e78b7",
+  "product_name": "QA-1-qhy0vwqp Frozen Ceramic Fish",
+  "category": "dairy-eggs",
+  "price": 44.4,
+  "stock": 14,
+  "details": {
+    "brand": "Pouros, Lubowitz and Schneider",
+    "origin": "Oman"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:44:43.639864+00:00"
+}

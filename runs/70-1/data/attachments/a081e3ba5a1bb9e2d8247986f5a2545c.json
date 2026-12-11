@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ifzctkt1 Bespoke Steel Ball",
+    "category": "other",
+    "price": 11.26,
+    "stock": 2,
+    "details": {
+      "brand": "Jerde Inc",
+      "origin": "Armenia"
+    }
+  }
+}

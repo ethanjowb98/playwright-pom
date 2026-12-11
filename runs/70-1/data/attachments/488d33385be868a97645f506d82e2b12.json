@@ -1,0 +1,15 @@
+{
+  "id": "19cebb01-1b93-4279-abde-eb61b43cc87d",
+  "product_name": "QA-1-4smtb1wd Generic Ceramic Cheese",
+  "category": "fresh-produce",
+  "price": 24.04,
+  "stock": 10,
+  "details": {
+    "brand": "Quitzon - Swaniawski",
+    "origin": "Singapore"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:55:30.569397+00:00"
+}

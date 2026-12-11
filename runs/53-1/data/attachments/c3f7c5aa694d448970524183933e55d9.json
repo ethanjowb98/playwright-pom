@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-12z7kckv Handmade Gold Table",
+    "category": "other",
+    "price": 42.49,
+    "stock": 32,
+    "details": {
+      "brand": "Schiller, Mertz and Romaguera",
+      "origin": "Palestine"
+    }
+  }
+}

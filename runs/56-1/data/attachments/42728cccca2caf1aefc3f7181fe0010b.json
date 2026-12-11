@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7dtv877l Rustic Metal Shoes",
+    "category": "snacks",
+    "price": 38.49,
+    "stock": 35,
+    "details": {
+      "brand": "Parker-Prohaska, Botsford and Wolff",
+      "origin": "Bulgaria"
+    }
+  }
+}

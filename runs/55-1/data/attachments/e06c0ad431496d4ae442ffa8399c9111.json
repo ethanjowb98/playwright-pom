@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "898cd31f-b808-4fce-b45e-24e8302053d0",
+    "order_number": "O17892",
+    "status": "pending",
+    "total_amount": 81.22,
+    "created_at": "2026-11-25T11:55:09.787665+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ho7jka8a Fresh Silk Chair",
+        "category": "household",
+        "quantity": 1,
+        "price": 19.54,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-9c316lf0 Recycled Steel Towels",
+        "category": "household",
+        "quantity": 2,
+        "price": 30.84,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

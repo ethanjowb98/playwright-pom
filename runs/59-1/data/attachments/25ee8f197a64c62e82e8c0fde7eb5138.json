@@ -1,0 +1,15 @@
+{
+  "id": "0b3d7cb9-ade0-4512-90f8-1242d776cb8f",
+  "product_name": "QA-1-by6n50ut Fantastic Rubber Soap",
+  "category": "bakery",
+  "price": 38.09,
+  "stock": 42,
+  "details": {
+    "brand": "Carroll, Ward and Murazik",
+    "origin": "Namibia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:15:44.359035+00:00"
+}

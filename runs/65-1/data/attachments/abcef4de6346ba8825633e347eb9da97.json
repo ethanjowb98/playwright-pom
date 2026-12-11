@@ -1,0 +1,15 @@
+{
+  "id": "5fa4d0a5-5f63-4af2-b730-71ec8d8653dc",
+  "product_name": "QA-1-7w6gf1wl Soft Rubber Computer",
+  "category": "bakery",
+  "price": 22.48,
+  "stock": 20,
+  "details": {
+    "brand": "Kassulke - Bosco",
+    "origin": "Turks and Caicos Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:12:00.079418+00:00"
+}

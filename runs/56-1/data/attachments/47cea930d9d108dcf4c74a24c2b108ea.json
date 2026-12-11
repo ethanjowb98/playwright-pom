@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ybmt6s7i Oriental Plastic Computer",
+    "category": "fresh-produce",
+    "price": 18.03,
+    "stock": 41,
+    "details": {
+      "brand": "Durgan, Koch-Spinka and Waelchi",
+      "origin": "American Samoa"
+    }
+  }
+}

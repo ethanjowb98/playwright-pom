@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6z0jfc9o Oriental Aluminum Soap",
+    "category": "frozen",
+    "price": 39.3,
+    "stock": 24,
+    "details": {
+      "brand": "Mayert, Harris and Mitchell",
+      "origin": "South Sudan"
+    }
+  }
+}

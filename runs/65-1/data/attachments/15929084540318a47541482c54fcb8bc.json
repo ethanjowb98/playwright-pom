@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bk29sb5s Ergonomic Marble Shirt",
+    "category": "household",
+    "price": 11.15,
+    "stock": 2,
+    "details": {
+      "brand": "Moore - Glover",
+      "origin": "Eswatini"
+    }
+  }
+}

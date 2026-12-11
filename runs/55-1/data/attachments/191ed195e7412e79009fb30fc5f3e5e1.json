@@ -1,0 +1,15 @@
+{
+  "id": "9d63501e-fd85-4b42-b8b9-10a1d8eb7120",
+  "product_name": "QA-1-jmst594y Tasty Wooden Chips",
+  "category": "beverages",
+  "price": 19.64,
+  "stock": 38,
+  "details": {
+    "brand": "Abbott, Lebsack and Larson",
+    "origin": "Malawi"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:55:47.457619+00:00"
+}

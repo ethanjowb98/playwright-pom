@@ -1,0 +1,19 @@
+{
+  "id": "284f5222-0010-4950-837f-36d87cf7da3a",
+  "order_number": "O14754",
+  "status": "cancelled",
+  "total_amount": 149.19,
+  "notes": null,
+  "created_at": "2026-12-07T12:24:09.908584+00:00",
+  "updated_at": "2026-12-07T12:24:09.908584+00:00",
+  "items": [
+    {
+      "product_id": "18d02b81-77c3-424c-99d8-7a09ebc72af7",
+      "product_name": "QA-1-f1bgzobs Tasty Rubber Table",
+      "category": "beverages",
+      "quantity": 3,
+      "price": 49.73,
+      "temperature_zone": null
+    }
+  ]
+}

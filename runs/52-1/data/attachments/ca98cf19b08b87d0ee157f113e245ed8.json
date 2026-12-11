@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-87akigff Intelligent Bronze Bacon",
+    "category": "fresh-produce",
+    "price": 29.49,
+    "stock": 30,
+    "details": {
+      "brand": "Larson - Jacobi",
+      "origin": "Estonia"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b202hp3w Small Aluminum Soap",
+    "category": "beverages",
+    "price": 3.57,
+    "stock": 14,
+    "details": {
+      "brand": "Dibbert - Crooks",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

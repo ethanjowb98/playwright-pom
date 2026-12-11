@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y4bjr39i Handcrafted Aluminum Mouse",
+    "category": "beverages",
+    "price": 40.02,
+    "stock": 22,
+    "details": {
+      "brand": "Kihn-Mayert Inc",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

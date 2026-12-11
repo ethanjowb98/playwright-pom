@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-x8n4c074 Awesome Steel Chicken",
+    "category": "household",
+    "price": 32.46,
+    "stock": 19,
+    "details": {
+      "brand": "Murray - D'Amore",
+      "origin": "Lebanon"
+    }
+  }
+}

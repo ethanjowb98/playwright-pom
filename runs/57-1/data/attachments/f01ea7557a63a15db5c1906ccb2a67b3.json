@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qzqgna86 Handcrafted Rubber Chicken",
+    "category": "other",
+    "price": 13.59,
+    "stock": 29,
+    "details": {
+      "brand": "Kilback - Spencer",
+      "origin": "Burundi"
+    }
+  }
+}

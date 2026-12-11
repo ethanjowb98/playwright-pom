@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-eu0nacii Handmade Cotton Chicken",
+    "category": "frozen",
+    "price": 40.31,
+    "stock": 18,
+    "details": {
+      "brand": "Maggio, Toy and Bednar",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

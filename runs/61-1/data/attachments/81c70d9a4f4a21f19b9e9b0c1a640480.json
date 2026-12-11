@@ -1,0 +1,27 @@
+{
+  "id": "943c40c8-6a91-4ecb-8796-60b4d15e82d3",
+  "order_number": "O87507",
+  "status": "pending",
+  "total_amount": 121.17,
+  "notes": "Leave at the door",
+  "created_at": "2026-12-01T20:09:06.181849+00:00",
+  "updated_at": "2026-12-01T20:09:06.181849+00:00",
+  "items": [
+    {
+      "product_id": "ae04a755-f88c-460f-99e4-92ef24b6bb0d",
+      "product_name": "QA-1-13wnn7u8 Small Bronze Pants",
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "price": 13.29,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "4221db72-aecd-4d1e-b32d-9af8442c24e1",
+      "product_name": "QA-1-1pcw1ga5 Tasty Steel Tuna",
+      "category": "other",
+      "quantity": 2,
+      "price": 40.65,
+      "temperature_zone": null
+    }
+  ]
+}

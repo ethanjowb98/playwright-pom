@@ -1,0 +1,27 @@
+{
+  "id": "e25348df-a0be-4a99-bbb9-0596ae7b1364",
+  "order_number": "O54013",
+  "status": "pending",
+  "total_amount": 24.65,
+  "notes": null,
+  "created_at": "2026-11-24T13:06:13.628356+00:00",
+  "updated_at": "2026-11-24T13:06:13.628356+00:00",
+  "items": [
+    {
+      "product_id": "76b561a2-ebd7-4634-8810-39461a91d363",
+      "product_name": "QA-1-x42bg0ee Modern Wooden Chair",
+      "category": "snacks",
+      "quantity": 1,
+      "price": 17.21,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "07f20fbc-f8a1-4a68-8aa9-199382d7eb3b",
+      "product_name": "QA-1-q5dmxx6o Ergonomic Silk Salad",
+      "category": "meat-seafood",
+      "quantity": 1,
+      "price": 7.44,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-12k7qb9b Frozen Concrete Fish",
+    "category": "bakery",
+    "price": 39.84,
+    "stock": 27,
+    "details": {
+      "brand": "Champlin - Daniel",
+      "origin": "Argentina"
+    }
+  }
+}

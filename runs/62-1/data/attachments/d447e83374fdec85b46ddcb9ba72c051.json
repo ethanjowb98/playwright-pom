@@ -1,0 +1,15 @@
+{
+  "id": "e2bfcab7-1a51-4321-a8cb-6a59b41f07db",
+  "product_name": "QA-1-pxux1exc Intelligent Bamboo Chair",
+  "category": "pantry",
+  "price": 49.81,
+  "stock": 31,
+  "details": {
+    "brand": "Bahringer Group",
+    "origin": "Saint Barthélemy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:21:13.549123+00:00"
+}

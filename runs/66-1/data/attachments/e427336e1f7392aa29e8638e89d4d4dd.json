@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-su9xxdwx Fresh Rubber Cheese",
+    "category": "snacks",
+    "price": 23.61,
+    "stock": 33,
+    "details": {
+      "brand": "Jenkins and Sons",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

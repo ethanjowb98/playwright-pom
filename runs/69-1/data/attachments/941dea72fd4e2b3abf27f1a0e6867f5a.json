@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sva0gp3y Electronic Bamboo Bacon",
+    "category": "bakery",
+    "price": 9.68,
+    "stock": 38,
+    "details": {
+      "brand": "Heller, Schamberger and Schaefer",
+      "origin": "Micronesia"
+    }
+  }
+}

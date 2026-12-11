@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-689i70iq Elegant Marble Keyboard",
+    "category": "beverages",
+    "price": 46.26,
+    "stock": 15,
+    "details": {
+      "brand": "Renner - Parisian",
+      "origin": "Mozambique"
+    }
+  }
+}

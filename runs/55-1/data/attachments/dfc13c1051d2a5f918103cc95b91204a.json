@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ov9v0syd Electronic Gold Pants",
+    "category": "meat-seafood",
+    "price": 24.19,
+    "stock": 18,
+    "details": {
+      "brand": "Mann Inc",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

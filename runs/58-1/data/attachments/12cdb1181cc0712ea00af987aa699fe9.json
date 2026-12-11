@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a8k1ho8n Elegant Wooden Bike",
+    "category": "household",
+    "price": 36.75,
+    "stock": 12,
+    "details": {
+      "brand": "Schmeler - Cummings-Jacobson",
+      "origin": "Sint Maarten"
+    }
+  }
+}

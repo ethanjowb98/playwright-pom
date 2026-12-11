@@ -1,0 +1,15 @@
+{
+  "id": "4895b703-f2cf-404b-95a3-fbd0fac3ea41",
+  "product_name": "QA-1-jkxmhcuy Incredible Plastic Salad",
+  "category": "fresh-produce",
+  "price": 49.91,
+  "stock": 36,
+  "details": {
+    "brand": "Ledner Inc",
+    "origin": "Gabon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:23:31.897604+00:00"
+}

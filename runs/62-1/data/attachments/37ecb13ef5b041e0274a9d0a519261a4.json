@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-2w2b6c9i sort Charlie",
+    "category": "frozen",
+    "price": 28.59,
+    "stock": 40,
+    "details": {
+      "brand": "Zemlak, Hirthe and Cronin",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

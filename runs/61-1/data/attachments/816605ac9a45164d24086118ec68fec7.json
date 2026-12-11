@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-614gay6e Sleek Aluminum Fish",
+    "category": "household",
+    "price": 38.99,
+    "stock": 31,
+    "details": {
+      "brand": "Moore LLC",
+      "origin": "Czechia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ipaduw7e Elegant Silk Bike",
+    "category": "other",
+    "price": 16.15,
+    "stock": 23,
+    "details": {
+      "brand": "Schaefer, Jakubowski and Jaskolski",
+      "origin": "Eritrea"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-k1fy6wn6 Unbranded Metal Shirt",
+    "category": "household",
+    "price": 42.28,
+    "stock": 17,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

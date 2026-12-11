@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-574wle0q Bespoke Plastic Computer",
+    "category": "pantry",
+    "price": 24.38,
+    "stock": 13,
+    "details": {
+      "brand": "Weissnat and Sons",
+      "origin": "Jamaica"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

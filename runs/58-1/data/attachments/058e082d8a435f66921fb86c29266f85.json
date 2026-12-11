@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l5ikej6b Elegant Marble Sausages",
+    "category": "other",
+    "price": 13,
+    "stock": 20,
+    "details": {
+      "brand": "Kessler - Wolff",
+      "origin": "Guernsey"
+    }
+  }
+}

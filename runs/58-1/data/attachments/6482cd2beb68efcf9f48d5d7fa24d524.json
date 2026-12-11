@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-o85wcaeg Refined Ceramic Shirt",
+    "category": "snacks",
+    "price": 9.22,
+    "stock": 34,
+    "details": {
+      "brand": "Labadie - Rolfson",
+      "origin": "Falkland Islands (Malvinas)"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

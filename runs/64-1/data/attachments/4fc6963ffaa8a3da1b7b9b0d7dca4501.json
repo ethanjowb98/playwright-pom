@@ -1,0 +1,15 @@
+{
+  "id": "d5ca14c3-4524-474e-aa9e-05f62f3d1369",
+  "product_name": "QA-4-tuufwmkm Refined Concrete Chicken",
+  "category": "meat-seafood",
+  "price": 34,
+  "stock": 32,
+  "details": {
+    "brand": "Champlin - Herman",
+    "origin": "Mali"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:44.260796+00:00"
+}

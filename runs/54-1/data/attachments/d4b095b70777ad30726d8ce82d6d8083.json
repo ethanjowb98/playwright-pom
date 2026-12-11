@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ll7vbnjq Generic Concrete Pizza",
+    "category": "bakery",
+    "price": 15.93,
+    "stock": 36,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-9azwjtjz sort Alpha",
+    "category": "other",
+    "price": 34.62,
+    "stock": 47,
+    "details": {
+      "brand": "Wilkinson, Gleason and Bruen",
+      "origin": "Romania"
+    }
+  }
+}

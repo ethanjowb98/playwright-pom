@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jysy4rs1 Intelligent Bronze Car",
+    "category": "dairy-eggs",
+    "price": 36.13,
+    "stock": 2,
+    "details": {
+      "brand": "Beier - Wolff",
+      "origin": "Réunion"
+    }
+  }
+}

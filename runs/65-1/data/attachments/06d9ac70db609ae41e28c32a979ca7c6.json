@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-9ii9bi0j Sleek Wooden Sausages",
+    "category": "household",
+    "price": 47.5,
+    "stock": 36,
+    "details": {
+      "brand": "Jacobi - Walter",
+      "origin": "Kazakhstan"
+    }
+  }
+}

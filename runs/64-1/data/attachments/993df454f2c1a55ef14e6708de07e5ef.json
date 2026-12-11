@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-spkdavfr Sleek Bronze Shirt",
+    "category": "bakery",
+    "price": 26.07,
+    "stock": 13,
+    "details": {
+      "brand": "Yundt, Fritsch and Mitchell",
+      "origin": "Myanmar"
+    }
+  }
+}

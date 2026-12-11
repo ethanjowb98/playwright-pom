@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "7d892270-067e-4d69-bcc8-a7de05317198",
+      "product_id": "8ed66bc2-43c9-47fd-8dfe-f3874c22085b",
+      "product_name": "QA-1-pflc9hja Licensed Bronze Sausages",
+      "price": 15.99,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-06T11:10:30.63253+00:00",
+      "updated_at": "2026-12-06T11:10:30.63253+00:00"
+    }
+  ]
+}

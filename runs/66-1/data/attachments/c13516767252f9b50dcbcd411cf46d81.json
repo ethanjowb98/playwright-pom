@@ -1,0 +1,15 @@
+{
+  "id": "8d8e4743-309e-4bce-a0ee-c979544a1a39",
+  "product_name": "QA-1-p0x5k80j Electronic Metal Computer",
+  "category": "dairy-eggs",
+  "price": 28.23,
+  "stock": 34,
+  "details": {
+    "brand": "Abshire - Kautzer",
+    "origin": "Kazakhstan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:26:15.706272+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zgd8npnl Rustic Plastic Towels",
+    "category": "snacks",
+    "price": 15.7,
+    "stock": 12,
+    "details": {
+      "brand": "Hudson LLC",
+      "origin": "Ethiopia"
+    }
+  }
+}

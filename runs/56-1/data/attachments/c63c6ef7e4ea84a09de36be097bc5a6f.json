@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gtmjy5th Elegant Aluminum Table",
+    "category": "frozen",
+    "price": 49.91,
+    "stock": 43,
+    "details": {
+      "brand": "Baumbach and Sons",
+      "origin": "Mayotte"
+    }
+  }
+}

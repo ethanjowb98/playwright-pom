@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2fatd0a1 sort Alpha",
+    "category": "other",
+    "price": 11.94,
+    "stock": 13,
+    "details": {
+      "brand": "Kohler - MacGyver",
+      "origin": "Aruba"
+    }
+  }
+}

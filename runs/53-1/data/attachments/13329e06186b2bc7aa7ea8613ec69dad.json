@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-92hv5t8s Intelligent Bamboo Ball",
+    "category": "other",
+    "price": 18.76,
+    "stock": 32,
+    "details": {
+      "brand": "Greenfelder, O'Hara and Labadie",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "36e9031d-b9da-4ae0-8efa-6475f0dfb233",
+  "order_number": "O83981",
+  "status": "pending",
+  "total_amount": 260.91,
+  "notes": null,
+  "created_at": "2026-11-23T11:33:21.777494+00:00",
+  "updated_at": "2026-11-23T11:33:21.777494+00:00",
+  "items": [
+    {
+      "product_id": "65c5d770-09ea-45bb-ab5e-114e2b08d235",
+      "product_name": "QA-1-79h8nax5 Handcrafted Cotton Soap",
+      "category": "frozen",
+      "quantity": 3,
+      "price": 49.76,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "e82bc3e1-07e1-4499-9714-619e5f37a189",
+      "product_name": "QA-1-gzi35djx Rustic Concrete Mouse",
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "price": 37.21,
+      "temperature_zone": null
+    }
+  ]
+}

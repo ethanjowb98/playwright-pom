@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-agterf8o Handmade Silk Tuna",
+    "category": "dairy-eggs",
+    "price": 24.32,
+    "stock": -5,
+    "details": {
+      "brand": "Effertz - MacGyver",
+      "origin": "Barbados"
+    }
+  }
+}

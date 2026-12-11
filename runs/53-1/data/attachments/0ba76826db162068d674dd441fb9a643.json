@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hfb5r0s5 Unbranded Marble Tuna",
+    "category": "fresh-produce",
+    "price": 43.63,
+    "stock": 22,
+    "details": {
+      "brand": "Hartmann - Oberbrunner",
+      "origin": "Curaçao"
+    }
+  }
+}

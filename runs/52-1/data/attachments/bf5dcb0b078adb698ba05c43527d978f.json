@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "907f10ec-055b-4a2c-a596-f9c630ded94a",
+      "product_id": "b693d553-71b1-48ed-8929-96365e735ab8",
+      "product_name": "QA-1-mx2rt2fi Refined Gold Pants",
+      "price": 41.23,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-11-22T10:35:08.94223+00:00",
+      "updated_at": "2026-11-22T10:35:08.94223+00:00"
+    },
+    {
+      "id": "d107038d-0e1e-4143-b40c-726faf246ca7",
+      "product_id": "04c344f5-de5d-4883-94fc-caed871ed8eb",
+      "product_name": "QA-1-n2uegtb1 Elegant Granite Bike",
+      "price": 22.78,
+      "category": "frozen",
+      "quantity": 3,
+      "created_at": "2026-11-22T10:35:09.890098+00:00",
+      "updated_at": "2026-11-22T10:35:09.890098+00:00"
+    }
+  ]
+}

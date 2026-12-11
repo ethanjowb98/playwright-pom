@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5pbv5z89 Luxurious Metal Soap",
+    "category": "dairy-eggs",
+    "price": 46.48,
+    "stock": 18,
+    "details": {
+      "brand": "Rutherford - Nader",
+      "origin": "Russian Federation"
+    }
+  }
+}

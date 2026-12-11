@@ -1,0 +1,15 @@
+{
+  "id": "b91e998a-b887-4b1a-aed4-1d63808bd705",
+  "product_name": "QA-1-f4h5a4gd Fantastic Metal Pants",
+  "category": "frozen",
+  "price": 41.63,
+  "stock": 41,
+  "details": {
+    "brand": "Howell, Senger and Stoltenberg",
+    "origin": "Eritrea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:30:19.189345+00:00"
+}

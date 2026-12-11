@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ca7e6icc Elegant Concrete Pants",
+    "category": "fresh-produce",
+    "price": 46.2,
+    "stock": 15,
+    "details": {
+      "brand": "Bahringer - Bradtke",
+      "origin": "Macao"
+    }
+  }
+}

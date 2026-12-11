@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i0dqga5f Ergonomic Granite Gloves",
+    "category": "snacks",
+    "price": 7.33,
+    "stock": 35,
+    "details": {
+      "brand": "Dare, Bahringer-Hilpert and Dicki",
+      "origin": "Togo"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rvd5r0zz Fresh Metal Chicken",
+    "category": "bakery",
+    "price": 1.63,
+    "stock": 27,
+    "details": {
+      "brand": "O'Reilly Inc",
+      "origin": "Macao"
+    }
+  }
+}

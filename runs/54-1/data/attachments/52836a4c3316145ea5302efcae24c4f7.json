@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2q3un70s Licensed Aluminum Chair",
+    "category": "fresh-produce",
+    "price": 32.29,
+    "stock": 43,
+    "details": {
+      "brand": "Mann and Sons",
+      "origin": "Gambia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fdvlth7v Bespoke Aluminum Computer",
+    "category": "meat-seafood",
+    "price": 44.41,
+    "stock": 34,
+    "details": {
+      "brand": "Lehner-Barrows, Gerhold and Runolfsson",
+      "origin": "Cyprus"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-x289p7am Handcrafted Bronze Table",
+    "category": "fresh-produce",
+    "price": 29.17,
+    "stock": 25,
+    "details": {
+      "brand": "Ernser LLC",
+      "origin": "Åland Islands"
+    }
+  }
+}

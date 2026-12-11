@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1smydxi3 Elegant Bamboo Chicken",
+    "category": "other",
+    "price": 44.79,
+    "stock": 27,
+    "details": {
+      "brand": "Hessel, Kuphal and Bartell",
+      "origin": "Morocco"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-18lq5mvj Elegant Ceramic Bacon",
+    "category": "frozen",
+    "price": 8.97,
+    "stock": 2,
+    "details": {
+      "brand": "Harris - Schaefer-Raynor",
+      "origin": "Angola"
+    }
+  }
+}

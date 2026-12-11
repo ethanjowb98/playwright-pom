@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8w1yp1n1 Sleek Steel Soap",
+    "category": "snacks",
+    "price": 27.97,
+    "stock": 47,
+    "details": {
+      "brand": "Bogisich - Crona",
+      "origin": "Zambia"
+    }
+  }
+}

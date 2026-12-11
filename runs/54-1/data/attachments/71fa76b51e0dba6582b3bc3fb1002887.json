@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ctch8u1e Incredible Metal Car",
+    "category": "frozen",
+    "price": 11.74,
+    "stock": 10,
+    "details": {
+      "brand": "Will - Maggio",
+      "origin": "Turkmenistan"
+    }
+  }
+}

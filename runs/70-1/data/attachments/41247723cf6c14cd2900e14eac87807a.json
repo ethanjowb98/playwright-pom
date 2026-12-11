@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "c968cc97-3297-452a-bb45-99d31b5986e9",
+      "product_id": "50314dc3-8728-4ad0-b7e9-1c2c8182f7c3",
+      "product_name": "QA-1-efu0dfw4 Practical Metal Pizza",
+      "price": 15.87,
+      "category": "pantry",
+      "quantity": 2,
+      "created_at": "2026-12-11T18:54:44.497711+00:00",
+      "updated_at": "2026-12-11T18:54:44.497711+00:00"
+    },
+    {
+      "id": "20641599-d24d-47d9-af01-58ae9957b826",
+      "product_id": "7941a6b7-f6ec-4937-8158-95f9171325d3",
+      "product_name": "QA-1-jw60y1m8 Gorgeous Steel Chicken",
+      "price": 25.19,
+      "category": "household",
+      "quantity": 3,
+      "created_at": "2026-12-11T18:54:45.075092+00:00",
+      "updated_at": "2026-12-11T18:54:45.075092+00:00"
+    }
+  ]
+}

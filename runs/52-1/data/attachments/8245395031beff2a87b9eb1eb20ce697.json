@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nxjgv3fg Bespoke Gold Mouse",
+    "category": "dairy-eggs",
+    "price": 49.53,
+    "stock": 16,
+    "details": {
+      "brand": "Bashirian LLC",
+      "origin": "Timor-Leste"
+    }
+  }
+}

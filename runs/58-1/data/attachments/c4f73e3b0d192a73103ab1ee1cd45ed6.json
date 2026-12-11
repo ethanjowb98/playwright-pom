@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zb4qehzm sort Alpha",
+    "category": "pantry",
+    "price": 39.39,
+    "stock": 33,
+    "details": {
+      "brand": "Terry, Bartoletti and Bradtke",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

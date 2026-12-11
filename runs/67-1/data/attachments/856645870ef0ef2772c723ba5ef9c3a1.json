@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pibo4g1g Oriental Rubber Towels",
+    "category": "dairy-eggs",
+    "price": 5.14,
+    "stock": 37,
+    "details": {
+      "brand": "Wunsch, Jakubowski and Ruecker",
+      "origin": "Martinique"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ojc4j41a Gorgeous Wooden Tuna",
+    "category": "snacks",
+    "price": 1.38,
+    "stock": 20,
+    "details": {
+      "brand": "Monahan, Adams-Kub and Kunze",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

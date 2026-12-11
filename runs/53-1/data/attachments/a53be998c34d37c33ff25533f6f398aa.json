@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-518ojqe3 sort Charlie",
+    "category": "fresh-produce",
+    "price": 21.86,
+    "stock": 18,
+    "details": {
+      "brand": "Rippin, Wilkinson and Schoen",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

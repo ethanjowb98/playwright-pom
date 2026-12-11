@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-20zyw96a Practical Concrete Gloves",
+    "category": "other",
+    "price": 40.12,
+    "stock": 36,
+    "details": {
+      "brand": "Hills - Crist",
+      "origin": "Singapore"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

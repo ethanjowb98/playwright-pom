@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-haafhl2r Gorgeous Plastic Ball",
+    "category": "meat-seafood",
+    "price": 11.59,
+    "stock": 36,
+    "details": {
+      "brand": "Wuckert-Price, Pfannerstill and Wilkinson",
+      "origin": "Bermuda"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

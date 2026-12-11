@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zinuw1d5 Luxurious Granite Towels",
+    "category": "household",
+    "price": 30.56,
+    "stock": 44,
+    "details": {
+      "brand": "Franey - Sanford",
+      "origin": "Costa Rica"
+    }
+  }
+}

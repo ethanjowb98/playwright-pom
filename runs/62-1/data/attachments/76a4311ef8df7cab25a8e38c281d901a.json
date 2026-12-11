@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ynf4c8ut Luxurious Concrete Cheese",
+    "category": "meat-seafood",
+    "price": 5.01,
+    "stock": 24,
+    "details": {
+      "brand": "Ullrich LLC",
+      "origin": "Niue"
+    }
+  }
+}

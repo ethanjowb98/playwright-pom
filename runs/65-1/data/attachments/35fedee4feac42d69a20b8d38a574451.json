@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "b3bc1373-7386-478d-9759-d5943d650936",
+      "product_id": "9ea6a1a6-4b6e-4b79-b80f-adc0b8d8c14b",
+      "product_name": "QA-1-nbd80uac Handcrafted Concrete Keyboard",
+      "price": 13.42,
+      "category": "beverages",
+      "quantity": 2,
+      "created_at": "2026-12-06T11:10:43.610139+00:00",
+      "updated_at": "2026-12-06T11:10:43.610139+00:00"
+    },
+    {
+      "id": "a4550a82-dc78-42b6-8441-b5f05c05b26b",
+      "product_id": "eb0e9c15-fec0-452d-8e76-44444255cb21",
+      "product_name": "QA-1-il9u3l55 Frozen Plastic Chips",
+      "price": 27.26,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-12-06T11:10:44.211609+00:00",
+      "updated_at": "2026-12-06T11:10:44.211609+00:00"
+    }
+  ]
+}

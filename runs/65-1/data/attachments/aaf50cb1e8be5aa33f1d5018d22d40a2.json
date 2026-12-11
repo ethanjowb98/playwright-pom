@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ewqw4cld Rustic Rubber Pizza",
+    "category": "household",
+    "price": 19.17,
+    "stock": 19,
+    "details": {
+      "brand": "Ritchie - Okuneva",
+      "origin": "Seychelles"
+    }
+  }
+}

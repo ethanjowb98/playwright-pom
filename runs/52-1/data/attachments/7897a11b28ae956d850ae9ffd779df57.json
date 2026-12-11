@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kpgsbtop Fresh Plastic Bike",
+    "category": "pantry",
+    "price": 3.5,
+    "stock": 38,
+    "details": {
+      "brand": "Ryan - Effertz",
+      "origin": "Curaçao"
+    }
+  }
+}

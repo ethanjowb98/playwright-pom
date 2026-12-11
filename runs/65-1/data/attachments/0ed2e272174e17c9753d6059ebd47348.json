@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-z8cvx4vh Fantastic Marble Chips",
+    "category": "meat-seafood",
+    "price": 8.87,
+    "stock": 11,
+    "details": {
+      "brand": "Effertz, Walter and Crist",
+      "origin": "Côte d'Ivoire"
+    },
+    "temperature_zone": "Hot"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hxdrpn2d Electronic Bamboo Chair",
+    "category": "other",
+    "price": 49.04,
+    "stock": 42,
+    "details": {
+      "brand": "Braun, Swift and Schowalter",
+      "origin": "Uruguay"
+    }
+  }
+}

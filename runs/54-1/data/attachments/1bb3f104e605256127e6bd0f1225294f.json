@@ -1,0 +1,15 @@
+{
+  "id": "98d493d1-ba42-4a6e-86ab-69292bd10e2f",
+  "product_name": "QA-2-ctch8u1e Incredible Metal Car",
+  "category": "frozen",
+  "price": 11.74,
+  "stock": 10,
+  "details": {
+    "brand": "Will - Maggio",
+    "origin": "Turkmenistan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:05:09.705489+00:00"
+}

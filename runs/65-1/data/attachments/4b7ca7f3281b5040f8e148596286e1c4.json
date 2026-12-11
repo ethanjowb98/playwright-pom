@@ -1,0 +1,15 @@
+{
+  "id": "98e08eea-6b00-44a7-9393-efdb4e9adf90",
+  "product_name": "QA-1-1ek0kc5l Recycled Ceramic Ball",
+  "category": "meat-seafood",
+  "price": 44.23,
+  "stock": 49,
+  "details": {
+    "brand": "Cartwright Group",
+    "origin": "Democratic Republic of the Congo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:11:43.526224+00:00"
+}

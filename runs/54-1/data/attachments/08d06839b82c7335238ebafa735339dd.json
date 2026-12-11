@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zvv28nlb sort Bravo",
+    "category": "meat-seafood",
+    "price": 17.78,
+    "stock": 47,
+    "details": {
+      "brand": "Hodkiewicz Group",
+      "origin": "Belgium"
+    }
+  }
+}

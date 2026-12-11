@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-jki2e07k Incredible Bronze Cheese",
+    "category": "snacks",
+    "price": 49.77,
+    "stock": 42,
+    "details": {
+      "brand": "Sanford, Bauch and Hartmann",
+      "origin": "Japan"
+    }
+  }
+}

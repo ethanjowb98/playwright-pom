@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-7845nud2 Practical Granite Towels",
+    "category": "bakery",
+    "price": 16.94,
+    "stock": 0,
+    "details": {
+      "brand": "Schulist - Ledner",
+      "origin": "Azerbaijan"
+    }
+  }
+}

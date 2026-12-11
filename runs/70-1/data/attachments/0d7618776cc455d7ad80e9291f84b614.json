@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4smtb1wd Generic Ceramic Cheese",
+    "category": "fresh-produce",
+    "price": 24.04,
+    "stock": 10,
+    "details": {
+      "brand": "Quitzon - Swaniawski",
+      "origin": "Singapore"
+    }
+  }
+}

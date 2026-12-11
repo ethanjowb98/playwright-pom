@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-02dm5hpq Handcrafted Metal Car",
+    "category": "household",
+    "price": 39.34,
+    "stock": 2,
+    "details": {
+      "brand": "Crist - Parker",
+      "origin": "Zimbabwe"
+    }
+  }
+}

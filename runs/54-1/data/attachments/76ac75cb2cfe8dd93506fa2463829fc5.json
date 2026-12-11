@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c032b654-28bb-4ab0-bac1-d75edea2045d",
+    "order_number": "O60538",
+    "status": "pending",
+    "total_amount": 49.23,
+    "created_at": "2026-11-24T13:08:52.20817+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-5vpoyk1n Soft Ceramic Gloves",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 49.23,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

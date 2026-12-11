@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-opzxtoig Generic Concrete Sausages",
+    "category": "meat-seafood",
+    "price": 34.02,
+    "stock": 38,
+    "details": {
+      "batch": "QA-6-p1o5d83w batch"
+    }
+  }
+}

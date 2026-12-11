@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-h3rq3o3q Awesome Granite Shoes",
+    "category": "household",
+    "price": 29.48,
+    "stock": 37,
+    "details": {
+      "brand": "Bartell - Pfeffer",
+      "origin": "Maldives"
+    }
+  }
+}

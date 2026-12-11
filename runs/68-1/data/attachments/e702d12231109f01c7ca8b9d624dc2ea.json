@@ -1,0 +1,19 @@
+{
+  "id": "8313bf5f-b6e5-40e5-892d-6aff5c63342a",
+  "order_number": "O61599",
+  "status": "cancelled",
+  "total_amount": 48.63,
+  "notes": null,
+  "created_at": "2026-12-09T15:48:15.875395+00:00",
+  "updated_at": "2026-12-09T15:48:15.875395+00:00",
+  "items": [
+    {
+      "product_id": "a2deb5a3-f5c7-4696-a219-7bdc806c7ef1",
+      "product_name": "QA-1-2sm1mdkl Elegant Silk Chips",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 16.21,
+      "temperature_zone": null
+    }
+  ]
+}

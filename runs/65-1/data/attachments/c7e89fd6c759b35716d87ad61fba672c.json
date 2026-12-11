@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5lrc3xb5 Fantastic Cotton Cheese",
+    "category": "meat-seafood",
+    "price": 4.52,
+    "stock": 48,
+    "details": {
+      "brand": "Ondricka - Jacobi",
+      "origin": "French Guiana"
+    }
+  }
+}

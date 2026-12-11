@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wqaarc9d Luxurious Wooden Shirt",
+    "category": "frozen",
+    "price": 17.83,
+    "stock": 31,
+    "details": {
+      "brand": "Jaskolski, Ledner and Feest",
+      "origin": "Grenada"
+    }
+  }
+}

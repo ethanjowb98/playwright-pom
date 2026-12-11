@@ -1,0 +1,15 @@
+{
+  "id": "b31cc99f-3026-4902-8dd0-1b55f24fbe4a",
+  "product_name": "QA-2-9f00i1nc Tasty Concrete Fish",
+  "category": "meat-seafood",
+  "price": 3.59,
+  "stock": 17,
+  "details": {
+    "brand": "Gleason - Hills",
+    "origin": "Peru"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:15.669361+00:00"
+}

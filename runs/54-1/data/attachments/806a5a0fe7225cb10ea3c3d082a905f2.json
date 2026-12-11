@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zelk4tap Frozen Bronze Salad",
+    "category": "pantry",
+    "price": 2.67,
+    "stock": 2,
+    "details": {
+      "brand": "Koch - Wuckert",
+      "origin": "Lebanon"
+    }
+  }
+}

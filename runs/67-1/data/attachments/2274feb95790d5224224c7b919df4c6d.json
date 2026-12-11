@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mgp06bvq Electronic Bamboo Cheese",
+    "category": "other",
+    "price": 34.56,
+    "stock": 37,
+    "details": {
+      "brand": "Farrell Inc",
+      "origin": "Belgium"
+    }
+  }
+}

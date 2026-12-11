@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cjfnuah0 Handmade Metal Bacon",
+    "category": "snacks",
+    "price": 2.41,
+    "stock": 25,
+    "details": {
+      "brand": "Rodriguez - Mitchell",
+      "origin": "Ecuador"
+    }
+  }
+}

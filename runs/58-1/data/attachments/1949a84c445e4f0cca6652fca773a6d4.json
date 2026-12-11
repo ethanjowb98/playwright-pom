@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "abca1de9-5d58-4df4-a82b-3517509e2331",
+    "order_number": "O61299",
+    "status": "pending",
+    "total_amount": 20.85,
+    "created_at": "2026-11-28T11:06:43.676022+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-7qfgk5qb Frozen Gold Pants",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 6.95,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

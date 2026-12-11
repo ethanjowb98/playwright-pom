@@ -1,0 +1,15 @@
+{
+  "id": "ca56d2d2-5767-4355-b12b-4a92bdb1b9ff",
+  "product_name": "QA-1-1xcecmu8 Generic Bamboo Soap",
+  "category": "bakery",
+  "price": 9.48,
+  "stock": 12,
+  "details": {
+    "brand": "Bashirian, Wuckert and O'Hara",
+    "origin": "Micronesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:02.897618+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "f90cb89f-baf7-4b39-9b98-4be04e06286a",
+  "product_name": "QA-8-3cvxsecp sort Alpha",
+  "category": "snacks",
+  "price": 11.02,
+  "stock": 12,
+  "details": {
+    "brand": "Schultz-Paucek, Dach and Dibbert",
+    "origin": "Jordan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:54.002853+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xm3d1j2t Modern Plastic Pizza",
+    "category": "pantry",
+    "price": 39.05,
+    "stock": 29,
+    "details": {
+      "brand": "McClure and Sons",
+      "origin": "Canada"
+    }
+  }
+}

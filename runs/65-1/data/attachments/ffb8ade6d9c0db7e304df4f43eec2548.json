@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bxnxwb84 Ergonomic Bronze Soap",
+    "category": "frozen",
+    "price": 40.82,
+    "stock": 38,
+    "details": {
+      "brand": "Moen, Powlowski and Keeling",
+      "origin": "Gibraltar"
+    }
+  }
+}

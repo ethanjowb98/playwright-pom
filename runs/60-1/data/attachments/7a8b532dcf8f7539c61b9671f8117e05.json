@@ -1,0 +1,19 @@
+{
+  "id": "42f7dbb3-027e-46b3-8c2d-e71f2c199dc7",
+  "order_number": "O47556",
+  "status": "pending",
+  "total_amount": 76.44,
+  "notes": null,
+  "created_at": "2026-11-30T12:41:36.772541+00:00",
+  "updated_at": "2026-11-30T12:41:36.772541+00:00",
+  "items": [
+    {
+      "product_id": "4daa00f8-432a-40e3-841c-3e18673aa5c4",
+      "product_name": "QA-1-k0agziw3 Handcrafted Granite Bacon",
+      "category": "meat-seafood",
+      "quantity": 2,
+      "price": 38.22,
+      "temperature_zone": null
+    }
+  ]
+}

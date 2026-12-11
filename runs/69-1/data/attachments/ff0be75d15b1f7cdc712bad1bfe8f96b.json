@@ -1,0 +1,15 @@
+{
+  "id": "635784fb-20bb-49c7-8b69-b3996a730b6d",
+  "product_name": "QA-1-ai65bz0v Oriental Marble Shoes",
+  "category": "meat-seafood",
+  "price": 17.29,
+  "stock": 43,
+  "details": {
+    "brand": "Durgan LLC",
+    "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:28:50.377695+00:00"
+}

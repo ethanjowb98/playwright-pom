@@ -1,0 +1,15 @@
+{
+  "id": "636e96d8-a2a3-41a2-ba43-fac1a2ebd87e",
+  "product_name": "QA-1-v0g2dp1j Intelligent Granite Table",
+  "category": "meat-seafood",
+  "price": 45.43,
+  "stock": 44,
+  "details": {
+    "brand": "Becker - Bayer",
+    "origin": "Zambia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:37:12.161835+00:00"
+}

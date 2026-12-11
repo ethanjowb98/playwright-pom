@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qy85vmgd Frozen Steel Salad",
+    "category": "meat-seafood",
+    "price": 25.82,
+    "stock": 27,
+    "details": {
+      "brand": "Haag Inc",
+      "origin": "Costa Rica"
+    }
+  }
+}

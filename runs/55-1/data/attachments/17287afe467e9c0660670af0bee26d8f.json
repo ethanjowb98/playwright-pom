@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wf4umhgg Ergonomic Cotton Shoes",
+    "category": "beverages",
+    "price": 5.5,
+    "stock": 37,
+    "details": {
+      "brand": "Ruecker Inc",
+      "origin": "Spain"
+    }
+  }
+}

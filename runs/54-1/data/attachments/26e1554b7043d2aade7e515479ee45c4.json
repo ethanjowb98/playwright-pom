@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-pb9uvncu Tasty Bronze Cheese",
+    "category": "other",
+    "price": 34.86,
+    "stock": 16,
+    "details": {
+      "brand": "Lebsack Group",
+      "origin": "Myanmar"
+    }
+  }
+}

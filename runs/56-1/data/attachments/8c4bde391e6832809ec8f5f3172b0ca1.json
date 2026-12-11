@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-907itmho Unbranded Marble Soap",
+    "category": "household",
+    "price": 25.3,
+    "stock": "x",
+    "details": {
+      "brand": "Hessel - Ernser",
+      "origin": "Israel"
+    }
+  }
+}

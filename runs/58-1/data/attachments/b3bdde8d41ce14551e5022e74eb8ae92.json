@@ -1,0 +1,15 @@
+{
+  "id": "73f38768-7349-4072-86fa-10589ce15ba4",
+  "product_name": "QA-1-752i3ziv Awesome Ceramic Car",
+  "category": "pantry",
+  "price": 11.67,
+  "stock": 30,
+  "details": {
+    "brand": "Green - Lynch",
+    "origin": "Saint Lucia"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:40.665871+00:00"
+}

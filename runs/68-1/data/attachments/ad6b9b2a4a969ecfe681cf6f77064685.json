@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x3w5yy37 Rustic Concrete Towels",
+    "category": "fresh-produce",
+    "price": 48.47,
+    "stock": 16,
+    "details": {
+      "brand": "Dicki LLC",
+      "origin": "Cook Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h3ohogbn Refined Aluminum Hat",
+    "category": "meat-seafood",
+    "price": 17.6,
+    "stock": 39,
+    "details": {
+      "brand": "Gottlieb Group",
+      "origin": "Gabon"
+    }
+  }
+}

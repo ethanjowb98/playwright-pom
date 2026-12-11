@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-7o8kfqao Handcrafted Gold Cheese",
+    "category": "household",
+    "price": 20.24,
+    "stock": 48,
+    "details": {
+      "brand": "Runolfsson, Rice and Zemlak",
+      "origin": "French Southern Territories"
+    }
+  }
+}

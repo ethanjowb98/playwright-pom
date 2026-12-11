@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-mz0edxxl Modern Cotton Chips",
+    "category": "bakery",
+    "stock": 25,
+    "details": {
+      "brand": "Koss LLC",
+      "origin": "Réunion"
+    }
+  }
+}

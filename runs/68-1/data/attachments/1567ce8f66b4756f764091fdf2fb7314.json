@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8ed34sq6 Bespoke Gold Bike",
+    "category": "snacks",
+    "price": 7.14,
+    "stock": 48,
+    "details": {
+      "brand": "Franecki, Rippin-Stiedemann and Grant",
+      "origin": "Monaco"
+    }
+  }
+}

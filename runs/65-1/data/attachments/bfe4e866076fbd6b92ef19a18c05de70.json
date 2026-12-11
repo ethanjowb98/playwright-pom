@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0ta5gkes Practical Cotton Tuna",
+    "category": "snacks",
+    "price": 31.2,
+    "stock": 37,
+    "details": {
+      "brand": "Spencer, Ernser and Witting",
+      "origin": "Mexico"
+    }
+  }
+}

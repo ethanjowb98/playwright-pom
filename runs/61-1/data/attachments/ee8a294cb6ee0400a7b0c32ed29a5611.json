@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-kfde6q58 sort Charlie",
+    "category": "pantry",
+    "price": 12.99,
+    "stock": 21,
+    "details": {
+      "brand": "Stoltenberg - Heathcote",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

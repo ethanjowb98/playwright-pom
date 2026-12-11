@@ -1,0 +1,15 @@
+{
+  "id": "451e566f-75b7-419f-890c-a17881c34729",
+  "product_name": "QA-1-7a5ld97u Refined Rubber Sausages",
+  "category": "snacks",
+  "price": 1.37,
+  "stock": 46,
+  "details": {
+    "brand": "Kunze-Hilll Group",
+    "origin": "Andorra"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:32:38.15286+00:00"
+}

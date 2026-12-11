@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d52gw610 Fresh Granite Soap",
+    "category": "dairy-eggs",
+    "price": 32.83,
+    "stock": 19,
+    "details": {
+      "brand": "Jast and Sons",
+      "origin": "Macao"
+    }
+  }
+}

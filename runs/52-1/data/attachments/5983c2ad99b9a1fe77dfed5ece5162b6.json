@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "a41c4e3b-515c-4ad1-b6d5-3ea1904d0ec2",
+      "product_id": "bf7862c3-507a-47be-ab91-b3a2facbe866",
+      "product_name": "QA-1-oeuqq06h Luxurious Metal Hat",
+      "price": 17.73,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-11-22T10:34:44.060856+00:00",
+      "updated_at": "2026-11-22T10:34:44.060856+00:00"
+    },
+    {
+      "id": "ff53ab50-ef9c-46ec-85fb-4ab986bc17fb",
+      "product_id": "3b40dddc-2533-4338-838a-8a731bbcb332",
+      "product_name": "QA-1-cg607w40 Practical Rubber Fish",
+      "price": 31.73,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-11-22T10:34:44.635982+00:00",
+      "updated_at": "2026-11-22T10:34:44.635982+00:00"
+    }
+  ]
+}

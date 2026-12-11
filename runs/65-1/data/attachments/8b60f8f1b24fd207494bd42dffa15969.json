@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ymuawciu Intelligent Metal Towels",
+    "category": "bakery",
+    "price": 31,
+    "stock": 2,
+    "details": {
+      "brand": "Mante - Schaden",
+      "origin": "Australia"
+    }
+  }
+}

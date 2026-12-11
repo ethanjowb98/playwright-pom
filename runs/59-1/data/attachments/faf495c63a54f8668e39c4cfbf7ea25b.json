@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-33clhkdc Gorgeous Aluminum Cheese",
+    "category": "bakery",
+    "price": 12.85,
+    "stock": 37,
+    "details": {
+      "brand": "Oberbrunner, Towne and Leffler",
+      "origin": "Iceland"
+    }
+  }
+}

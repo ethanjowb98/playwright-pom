@@ -1,0 +1,15 @@
+{
+  "id": "b7ca6fc3-d397-4631-b157-1399c55377c8",
+  "product_name": "QA-1-v3l7s52y Awesome Metal Bacon",
+  "category": "dairy-eggs",
+  "price": 20.41,
+  "stock": 21,
+  "details": {
+    "brand": "Abbott, Dickens and Gleichner",
+    "origin": "Wallis and Futuna"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:44:26.07379+00:00"
+}

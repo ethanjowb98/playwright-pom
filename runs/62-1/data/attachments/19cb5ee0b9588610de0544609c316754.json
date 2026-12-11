@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-z196nag3 Fresh Bronze Sausages",
+    "category": "beverages",
+    "price": 45.77,
+    "stock": 37,
+    "details": {
+      "brand": "Grimes - Ruecker",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

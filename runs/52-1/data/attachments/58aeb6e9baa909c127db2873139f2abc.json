@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-aeyk3d1m Intelligent Concrete Mouse",
+    "category": "household",
+    "price": 8.37,
+    "stock": 31,
+    "details": {
+      "brand": "Altenwerth - Kshlerin",
+      "origin": "Vietnam"
+    }
+  }
+}

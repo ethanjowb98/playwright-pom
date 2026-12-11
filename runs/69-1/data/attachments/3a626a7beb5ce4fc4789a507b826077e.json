@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7n3b8bld Oriental Bronze Bike",
+    "category": "pantry",
+    "price": 1.21,
+    "stock": 49,
+    "details": {
+      "brand": "Doyle, Hyatt and Langosh",
+      "origin": "Kiribati"
+    }
+  }
+}

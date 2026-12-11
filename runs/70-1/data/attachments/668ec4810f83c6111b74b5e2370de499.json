@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dhvuvkx0 Unbranded Marble Chair",
+    "category": "frozen",
+    "price": 5.28,
+    "stock": 37,
+    "details": {
+      "brand": "Considine, Hartmann and Veum",
+      "origin": "Antarctica"
+    }
+  }
+}

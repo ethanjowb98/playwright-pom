@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wh3yjfb3 Elegant Metal Hat",
+    "category": "fresh-produce",
+    "price": 13.75,
+    "stock": 41,
+    "details": {
+      "brand": "Kunze, Rau and Franey",
+      "origin": "Dominican Republic"
+    }
+  }
+}

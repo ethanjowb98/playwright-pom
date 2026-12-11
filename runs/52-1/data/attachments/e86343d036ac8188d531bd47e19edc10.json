@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-aug7to9t Frozen Aluminum Bike",
+    "category": "pantry",
+    "price": 38.77,
+    "stock": 31,
+    "details": {
+      "brand": "Miller, Reilly and Hane",
+      "origin": "Spain"
+    }
+  }
+}

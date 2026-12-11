@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-0ilddjur Generic Cotton Sausages",
+    "category": "bakery",
+    "price": 28.62,
+    "stock": 20,
+    "details": {
+      "brand": "Fay LLC",
+      "origin": "Egypt"
+    }
+  }
+}

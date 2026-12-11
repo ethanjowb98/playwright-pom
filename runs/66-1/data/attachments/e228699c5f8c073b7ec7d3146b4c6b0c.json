@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wlxtbctl Small Granite Chips",
+    "category": "snacks",
+    "price": 17.16,
+    "stock": 47,
+    "details": {
+      "brand": "Krajcik, Lehner and Bahringer",
+      "origin": "Vietnam"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "e1f40bfc-7159-4676-8d8d-2d374df84e67",
+  "order_number": "O43228",
+  "status": "processing",
+  "total_amount": 39.28,
+  "notes": null,
+  "created_at": "2026-11-25T11:55:48.872983+00:00",
+  "updated_at": "2026-11-25T11:55:48.872983+00:00",
+  "items": [
+    {
+      "product_id": "9d63501e-fd85-4b42-b8b9-10a1d8eb7120",
+      "product_name": "QA-1-jmst594y Tasty Wooden Chips",
+      "category": "beverages",
+      "quantity": 2,
+      "price": 19.64,
+      "temperature_zone": null
+    }
+  ]
+}

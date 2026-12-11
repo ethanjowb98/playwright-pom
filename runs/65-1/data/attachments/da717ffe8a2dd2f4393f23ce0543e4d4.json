@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xhsv8d0p Gorgeous Granite Shoes",
+    "category": "dairy-eggs",
+    "price": 28.35,
+    "stock": 46,
+    "details": {
+      "brand": "Kovacek LLC",
+      "origin": "Micronesia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4u67n6e1 Small Steel Table",
+    "category": "fresh-produce",
+    "price": 26.89,
+    "stock": 25,
+    "details": {
+      "brand": "Morar Inc",
+      "origin": "Iran"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tbip9jup Frozen Granite Hat",
+    "category": "fresh-produce",
+    "price": 12.5,
+    "stock": 15,
+    "details": {
+      "brand": "Metz - Braun",
+      "origin": "Ukraine"
+    }
+  }
+}

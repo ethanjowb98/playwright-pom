@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-knbtbeum Oriental Ceramic Hat",
+    "category": "pantry",
+    "price": 13.05,
+    "stock": 26,
+    "details": {
+      "brand": "Kohler, Denesik and Moen",
+      "origin": "Nigeria"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

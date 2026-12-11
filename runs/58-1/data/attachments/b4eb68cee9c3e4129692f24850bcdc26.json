@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6qay1z1g Oriental Plastic Sausages",
+    "category": "household",
+    "price": 41.64,
+    "stock": 38,
+    "details": {
+      "brand": "Kassulke LLC",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

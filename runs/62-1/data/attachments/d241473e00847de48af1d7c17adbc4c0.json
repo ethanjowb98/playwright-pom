@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "eafad6c1-6569-4dfc-963e-ac1fa64b6a90",
+    "order_number": "O67375",
+    "status": "pending",
+    "total_amount": 20.58,
+    "created_at": "2026-12-03T01:21:28.462165+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-8opc8f66 Fresh Aluminum Hat",
+        "category": "household",
+        "quantity": 3,
+        "price": 6.86,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

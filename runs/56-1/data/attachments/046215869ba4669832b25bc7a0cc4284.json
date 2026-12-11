@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-mkfjhhho Unbranded Plastic Chair",
+    "category": "beverages",
+    "price": 17.91,
+    "stock": 25,
+    "details": {
+      "batch": "QA-6-8dx7720o batch"
+    }
+  }
+}

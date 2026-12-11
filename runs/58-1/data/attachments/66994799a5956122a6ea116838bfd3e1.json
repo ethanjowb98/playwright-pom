@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-404q1yxh Handmade Granite Pants",
+    "category": "dairy-eggs",
+    "price": 1.52,
+    "stock": 13,
+    "details": {
+      "brand": "Pagac and Sons",
+      "origin": "Jamaica"
+    }
+  }
+}

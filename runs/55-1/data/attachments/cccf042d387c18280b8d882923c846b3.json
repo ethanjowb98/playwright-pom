@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wfdwlu8q Frozen Silk Pants",
+    "category": "household",
+    "price": 36.29,
+    "stock": 23,
+    "details": {
+      "brand": "Turner LLC",
+      "origin": "Greenland"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ziwa4h6l Small Concrete Bacon",
+    "category": "pantry",
+    "price": 38.36,
+    "stock": 32,
+    "details": {
+      "brand": "Morissette - Hilll",
+      "origin": "Moldova"
+    }
+  }
+}

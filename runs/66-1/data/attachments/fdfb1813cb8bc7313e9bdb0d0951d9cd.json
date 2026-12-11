@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2jowesde Incredible Ceramic Computer",
+    "category": "bakery",
+    "price": 30.78,
+    "stock": 23,
+    "details": {
+      "brand": "Bartell, Windler and Strosin",
+      "origin": "Armenia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "aa7b72af-3735-43ed-a790-bcf99fd4bb46",
+  "product_name": "QA-1-iyhcwk70 Recycled Steel Pants",
+  "category": "beverages",
+  "price": 20.43,
+  "stock": 41,
+  "details": {
+    "brand": "Homenick, Legros and Wilderman",
+    "origin": "Singapore"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:16.470236+00:00"
+}

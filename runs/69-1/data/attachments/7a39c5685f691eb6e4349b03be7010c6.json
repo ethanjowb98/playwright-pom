@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3oxqnmma Unbranded Bronze Hat",
+    "category": "household",
+    "price": 26.25,
+    "stock": 10,
+    "details": {
+      "brand": "Larson and Sons",
+      "origin": "Slovakia"
+    }
+  }
+}

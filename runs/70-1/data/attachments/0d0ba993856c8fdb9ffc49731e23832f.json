@@ -1,0 +1,19 @@
+{
+  "id": "12ecc890-883c-4315-95e8-7167c83f73ed",
+  "order_number": "O81815",
+  "status": "cancelled",
+  "total_amount": 6.21,
+  "notes": null,
+  "created_at": "2026-12-11T18:56:19.909099+00:00",
+  "updated_at": "2026-12-11T18:56:19.909099+00:00",
+  "items": [
+    {
+      "product_id": "7dfc3ee0-9e78-492a-9d7a-be701c36cc4d",
+      "product_name": "QA-1-631x55wb Tasty Marble Chicken",
+      "category": "fresh-produce",
+      "quantity": 3,
+      "price": 2.07,
+      "temperature_zone": null
+    }
+  ]
+}

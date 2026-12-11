@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "beverages",
+    "price": 25.72,
+    "stock": 21,
+    "details": {
+      "brand": "DuBuque, Thiel and Hauck",
+      "origin": "Hungary"
+    }
+  }
+}

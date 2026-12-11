@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-io6p14sz Sleek Ceramic Mouse",
+    "category": "dairy-eggs",
+    "price": 39.01,
+    "stock": 19,
+    "details": {
+      "brand": "O'Hara, Weber and Abernathy",
+      "origin": "Andorra"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

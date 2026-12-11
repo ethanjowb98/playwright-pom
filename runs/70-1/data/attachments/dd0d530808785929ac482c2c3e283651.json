@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-bmggpd8j Unbranded Ceramic Gloves",
+    "category": "bakery",
+    "price": 31.94,
+    "stock": 34,
+    "details": {
+      "brand": "Goodwin-Witting Group",
+      "origin": "Antarctica"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

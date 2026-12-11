@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2ltp6wjc Ergonomic Metal Towels",
+    "category": "meat-seafood",
+    "price": 25.9,
+    "stock": 43,
+    "details": {
+      "brand": "Hayes - Stroman",
+      "origin": "Saint Helena"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

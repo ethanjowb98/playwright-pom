@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qmem0qxn Fantastic Plastic Pizza",
+    "category": "pantry",
+    "price": 15.45,
+    "stock": 27,
+    "details": {
+      "brand": "Conroy Inc",
+      "origin": "Vanuatu"
+    }
+  }
+}

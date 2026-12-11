@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "2949d114-c95f-439d-9ec0-e959f946b480",
+    "order_number": "O38501",
+    "status": "pending",
+    "total_amount": 87.78,
+    "created_at": "2026-12-09T15:47:55.849793+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-qze4fqsf Refined Wooden Pizza",
+        "category": "dairy-eggs",
+        "quantity": 2,
+        "price": 15.61,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-kh2bzvli Handmade Steel Gloves",
+        "category": "fresh-produce",
+        "quantity": 2,
+        "price": 28.28,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

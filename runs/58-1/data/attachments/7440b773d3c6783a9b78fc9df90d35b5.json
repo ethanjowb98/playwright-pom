@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1qlysx9d Fantastic Concrete Mouse",
+    "category": "dairy-eggs",
+    "price": 39.39,
+    "stock": 24,
+    "details": {
+      "brand": "Gerlach Inc",
+      "origin": "Montserrat"
+    }
+  }
+}

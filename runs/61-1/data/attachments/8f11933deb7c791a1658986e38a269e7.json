@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-plax9tbv Gorgeous Gold Cheese",
+    "category": "frozen",
+    "price": 29.32,
+    "stock": 32,
+    "details": {
+      "brand": "Hyatt-Haag, Barrows and Abshire",
+      "origin": "Macao"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

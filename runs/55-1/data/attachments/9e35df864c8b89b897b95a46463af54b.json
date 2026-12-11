@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mkralu77 Tasty Wooden Sausages",
+    "category": "bakery",
+    "price": 3.19,
+    "stock": 40,
+    "details": {
+      "brand": "Hirthe - Walsh",
+      "origin": "Mauritius"
+    }
+  }
+}

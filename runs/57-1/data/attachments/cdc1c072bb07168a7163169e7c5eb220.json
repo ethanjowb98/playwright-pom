@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-a9u8c955 Elegant Wooden Pants",
+    "category": "other",
+    "price": 7.27,
+    "stock": 31,
+    "details": {
+      "brand": "Wolff, Hermann and Casper",
+      "origin": "Honduras"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-do3a4ir9 Generic Bamboo Tuna",
+    "category": "pantry",
+    "price": 24.83,
+    "stock": 30,
+    "details": {
+      "brand": "Paucek LLC",
+      "origin": "Réunion"
+    }
+  }
+}

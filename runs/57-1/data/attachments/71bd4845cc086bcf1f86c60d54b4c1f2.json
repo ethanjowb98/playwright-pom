@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jt43sohk Fantastic Bamboo Table",
+    "category": "dairy-eggs",
+    "price": 3.97,
+    "stock": 28,
+    "details": {
+      "brand": "Paucek Inc",
+      "origin": "Nicaragua"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k5fa5blu Fresh Concrete Bacon",
+    "category": "dairy-eggs",
+    "price": 32.95,
+    "stock": 34,
+    "details": {
+      "brand": "Hane, Mohr and Langworth",
+      "origin": "Georgia"
+    }
+  }
+}

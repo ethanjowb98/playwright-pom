@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ludsirdo sort Bravo",
+    "category": "frozen",
+    "price": 14.69,
+    "stock": 17,
+    "details": {
+      "brand": "Baumbach - Bogisich",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

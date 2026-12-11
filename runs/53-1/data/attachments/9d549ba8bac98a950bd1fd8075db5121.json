@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-658xr6hz Handcrafted Granite Cheese",
+    "category": "frozen",
+    "price": 1.06,
+    "stock": 38,
+    "details": {
+      "brand": "Powlowski and Sons",
+      "origin": "Jordan"
+    }
+  }
+}

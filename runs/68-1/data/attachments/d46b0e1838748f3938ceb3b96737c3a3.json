@@ -1,0 +1,15 @@
+{
+  "id": "03c783bd-d26b-4051-8895-b50db1c69807",
+  "product_name": "QA-1-709ma6yv Modern Gold Ball",
+  "category": "dairy-eggs",
+  "price": 42.05,
+  "stock": 11,
+  "details": {
+    "brand": "Daniel Inc",
+    "origin": "Saint Kitts and Nevis"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:48:31.1594+00:00"
+}

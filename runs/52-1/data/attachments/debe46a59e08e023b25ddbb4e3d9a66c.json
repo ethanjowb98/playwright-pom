@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-52d62399 Intelligent Plastic Sausages",
+    "category": "dairy-eggs",
+    "price": 22.1,
+    "stock": 38,
+    "details": {
+      "brand": "Wolff - Lubowitz",
+      "origin": "Brunei Darussalam"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

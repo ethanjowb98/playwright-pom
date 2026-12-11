@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3a8aa543-1874-4120-aab3-dd71b9b9c6ba",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-qhw9ihqf sort Bravo",
+    "category": "snacks",
+    "price": 1.64,
+    "details": {
+      "brand": "Hane - Gorczany",
+      "origin": "Thailand"
+    },
+    "created_at": "2026-11-23T11:29:51.460537+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 32
+  },
+  {
+    "id": "feb29506-8739-42b9-8089-1220c653f06e",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-x44hr1da Fresh Plastic Fish",
+    "category": "snacks",
+    "price": 22.19,
+    "details": {
+      "brand": "Parker LLC",
+      "origin": "Oman"
+    },
+    "created_at": "2026-11-23T11:29:51.333347+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 28
+  },
+  {
+    "id": "e61f77ef-690f-40ad-8ff9-4d529466c3fd",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-mdezaioj sort Charlie",
+    "category": "snacks",
+    "price": 26.77,
+    "details": {
+      "brand": "Lebsack, Hahn and Aufderhar",
+      "origin": "Western Sahara"
+    },
+    "created_at": "2026-11-23T11:29:51.144408+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 35
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gyhpzk27 Recycled Plastic Bacon",
+    "category": "snacks",
+    "price": 3.13,
+    "stock": 10,
+    "details": {
+      "brand": "Hermiston - Nitzsche",
+      "origin": "Tunisia"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "beverages",
+    "price": 21.01,
+    "stock": 49,
+    "details": {
+      "brand": "Hansen - Upton",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

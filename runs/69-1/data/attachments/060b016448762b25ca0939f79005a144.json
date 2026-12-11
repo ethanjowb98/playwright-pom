@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-suu5rt4a Handmade Metal Shoes",
+    "category": "beverages",
+    "price": 11.38,
+    "stock": 49,
+    "details": {
+      "brand": "Price, Anderson and Herman",
+      "origin": "Macao"
+    }
+  }
+}

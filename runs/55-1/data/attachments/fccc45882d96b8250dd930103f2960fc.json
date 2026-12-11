@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t4afenoc Intelligent Silk Fish",
+    "category": "frozen",
+    "price": 21.53,
+    "stock": 48,
+    "details": {
+      "brand": "Hintz Group",
+      "origin": "Australia"
+    }
+  }
+}

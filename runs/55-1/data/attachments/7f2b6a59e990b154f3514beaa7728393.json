@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-80dq4jvk Recycled Granite Tuna",
+    "category": "other",
+    "price": 8.64,
+    "stock": 49,
+    "details": {
+      "brand": "Bogisich, Zboncak and Satterfield",
+      "origin": "Pakistan"
+    }
+  }
+}

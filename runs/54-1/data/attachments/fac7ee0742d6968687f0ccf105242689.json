@@ -1,0 +1,15 @@
+{
+  "id": "0f453ad7-50a8-473f-a0af-83e6314a11fb",
+  "product_name": "QA-8-ewte58vs Awesome Gold Car",
+  "category": "beverages",
+  "price": 1.74,
+  "stock": 22,
+  "details": {
+    "brand": "Kertzmann LLC",
+    "origin": "Nicaragua"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:54.523255+00:00"
+}

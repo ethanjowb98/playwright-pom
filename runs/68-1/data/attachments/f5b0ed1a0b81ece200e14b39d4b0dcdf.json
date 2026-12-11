@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "b3b5d72f-c141-4255-a3ae-d8546c82d7fc",
+      "product_id": "47975576-3413-48d8-8fcd-7b4264df66b3",
+      "product_name": "QA-1-df1c3sh8 Refined Steel Cheese",
+      "price": 39.98,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-09T15:46:17.882388+00:00",
+      "updated_at": "2026-12-09T15:46:17.882388+00:00"
+    }
+  ]
+}

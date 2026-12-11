@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-67w2764l Fresh Metal Tuna",
+    "category": "snacks",
+    "price": 26.69,
+    "stock": 11,
+    "details": {
+      "brand": "Gleason LLC",
+      "origin": "Cambodia"
+    }
+  }
+}

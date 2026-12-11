@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ykrt1mzf Oriental Concrete Shirt",
+    "category": "household",
+    "price": 21.45,
+    "stock": 45,
+    "details": {
+      "brand": "Goyette and Sons",
+      "origin": "Bangladesh"
+    }
+  }
+}

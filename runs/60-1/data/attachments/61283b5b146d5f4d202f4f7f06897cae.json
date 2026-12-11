@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-97hgnas7 sort Alpha",
+    "category": "frozen",
+    "price": 16.72,
+    "stock": 46,
+    "details": {
+      "brand": "Nikolaus - O'Kon",
+      "origin": "French Southern Territories"
+    }
+  }
+}

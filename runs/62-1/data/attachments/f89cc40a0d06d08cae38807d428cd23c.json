@@ -1,0 +1,15 @@
+{
+  "id": "cfb83e79-d185-49e2-b3c7-4cc6fb20d1b7",
+  "product_name": "QA-3-4odwkh55 Practical Cotton Cheese",
+  "category": "beverages",
+  "price": 35.75,
+  "stock": 39,
+  "details": {
+    "brand": "Feil, Jerde and Anderson",
+    "origin": "Lesotho"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:13.542761+00:00"
+}

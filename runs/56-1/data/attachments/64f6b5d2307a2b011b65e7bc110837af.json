@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tghb8gty Incredible Silk Sausages",
+    "category": "household",
+    "price": 19.59,
+    "stock": 19,
+    "details": {
+      "brand": "Kunze, O'Hara and Auer",
+      "origin": "France"
+    }
+  }
+}

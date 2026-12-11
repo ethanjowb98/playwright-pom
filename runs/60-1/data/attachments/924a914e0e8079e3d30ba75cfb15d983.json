@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fqg6btyq Handmade Silk Hat",
+    "category": "frozen",
+    "price": 13.87,
+    "stock": 32,
+    "details": {
+      "brand": "Jones, Bernier and Friesen",
+      "origin": "Malawi"
+    }
+  }
+}

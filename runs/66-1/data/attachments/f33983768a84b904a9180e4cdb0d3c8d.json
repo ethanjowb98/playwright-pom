@@ -1,0 +1,15 @@
+{
+  "id": "fa35413f-7722-4895-b0fe-7304ece49719",
+  "product_name": "QA-1-s48gm9jy Modern Granite Mouse",
+  "category": "dairy-eggs",
+  "price": 15.2,
+  "stock": 32,
+  "details": {
+    "brand": "Murray, Ortiz and King",
+    "origin": "Iceland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:23:41.917779+00:00"
+}

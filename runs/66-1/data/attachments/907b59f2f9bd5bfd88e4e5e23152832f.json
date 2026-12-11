@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-aykhqfxl Recycled Wooden Mouse",
+    "category": "other",
+    "price": 38.3,
+    "stock": 44,
+    "details": {
+      "brand": "Schmeler - Zboncak",
+      "origin": "Guinea"
+    },
+    "weighted": false
+  }
+}

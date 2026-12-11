@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ludsirdo sort Charlie",
+    "category": "pantry",
+    "price": 8.36,
+    "stock": 38,
+    "details": {
+      "brand": "Reinger - Runte",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

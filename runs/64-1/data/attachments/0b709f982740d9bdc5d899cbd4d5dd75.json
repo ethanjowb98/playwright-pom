@@ -1,0 +1,15 @@
+{
+  "id": "e80ee4a5-8ae0-4965-b764-98421a576ffb",
+  "product_name": "QA-1-63afy6ae Tasty Bamboo Computer",
+  "category": "dairy-eggs",
+  "price": 42.81,
+  "stock": 37,
+  "details": {
+    "brand": "Bednar - Grant",
+    "origin": "Tokelau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:44.535944+00:00"
+}

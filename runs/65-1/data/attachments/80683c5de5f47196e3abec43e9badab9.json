@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9nkxqkq1 Refined Metal Towels",
+    "category": "dairy-eggs",
+    "price": 48.13,
+    "stock": "x",
+    "details": {
+      "brand": "Gerlach, Herzog-Lueilwitz and Donnelly",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

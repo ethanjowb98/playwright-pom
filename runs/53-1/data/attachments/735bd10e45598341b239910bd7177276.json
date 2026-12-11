@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4vcpvzj3 Recycled Gold Soap",
+    "category": "fresh-produce",
+    "price": 43.13,
+    "stock": 40,
+    "details": {
+      "brand": "Heller, Harvey and Yundt",
+      "origin": "Vietnam"
+    }
+  }
+}

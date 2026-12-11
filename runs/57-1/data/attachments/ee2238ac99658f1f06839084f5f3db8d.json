@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6tm31xiq Generic Silk Tuna",
+    "category": "fresh-produce",
+    "price": 20.16,
+    "stock": 16,
+    "details": {
+      "brand": "Howell-Borer - O'Conner",
+      "origin": "France"
+    }
+  }
+}

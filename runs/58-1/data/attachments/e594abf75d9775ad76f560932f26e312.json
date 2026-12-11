@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-nsugcsek Awesome Rubber Pants",
+    "category": "beverages",
+    "price": 34.08,
+    "stock": 1.5,
+    "details": {
+      "brand": "Hane and Sons",
+      "origin": "Israel"
+    }
+  }
+}

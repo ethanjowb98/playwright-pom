@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xpffq82c Recycled Concrete Soap",
+    "category": "snacks",
+    "price": 31.8,
+    "stock": 47,
+    "details": {
+      "brand": "Berge Group",
+      "origin": "Maldives"
+    }
+  }
+}

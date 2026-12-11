@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1qs3zy1y Bespoke Concrete Hat",
+    "category": "beverages",
+    "price": 19.12,
+    "stock": 36,
+    "details": {
+      "brand": "Friesen, Kreiger and Tillman",
+      "origin": "South Africa"
+    }
+  }
+}

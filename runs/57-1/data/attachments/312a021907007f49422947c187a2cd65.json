@@ -1,0 +1,19 @@
+{
+  "id": "4c95e351-53c2-4a01-a877-a77996dae879",
+  "order_number": "O61877",
+  "status": "delivered",
+  "total_amount": 5.89,
+  "notes": null,
+  "created_at": "2026-11-27T11:39:20.174776+00:00",
+  "updated_at": "2026-11-27T11:39:20.174776+00:00",
+  "items": [
+    {
+      "product_id": "29a560f1-a0f6-4832-ae57-e6a38e8f49bc",
+      "product_name": "QA-1-r1klf9gg Incredible Plastic Sausages",
+      "category": "pantry",
+      "quantity": 1,
+      "price": 5.89,
+      "temperature_zone": null
+    }
+  ]
+}

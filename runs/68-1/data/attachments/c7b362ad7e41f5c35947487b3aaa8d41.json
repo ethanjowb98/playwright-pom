@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4rf8wxq6 Awesome Granite Shirt",
+    "category": "frozen",
+    "price": 9.06,
+    "stock": 41,
+    "details": {
+      "brand": "Corwin - Kilback",
+      "origin": "Singapore"
+    }
+  }
+}

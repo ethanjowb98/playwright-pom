@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p38pkz20 Small Cotton Fish",
+    "category": "beverages",
+    "price": 4.14,
+    "stock": 31,
+    "details": {
+      "brand": "Mayer - Labadie",
+      "origin": "Ireland"
+    }
+  }
+}

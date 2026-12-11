@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-mrh82hph sort Bravo",
+    "category": "household",
+    "price": 3.47,
+    "stock": 12,
+    "details": {
+      "brand": "Connelly - Padberg",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

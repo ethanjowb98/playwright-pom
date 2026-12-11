@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-psuwn0j7 Incredible Bamboo Sausages",
+    "category": "bakery",
+    "price": 37.98,
+    "stock": 46,
+    "details": {
+      "brand": "Leuschke Group",
+      "origin": "Suriname"
+    }
+  }
+}

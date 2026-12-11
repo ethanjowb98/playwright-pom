@@ -1,0 +1,19 @@
+{
+  "id": "e0aa8902-d0cc-471e-a87a-4513afbe2318",
+  "order_number": "O56842",
+  "status": "pending",
+  "total_amount": 26.04,
+  "notes": null,
+  "created_at": "2026-12-09T15:48:46.310021+00:00",
+  "updated_at": "2026-12-09T15:48:46.310021+00:00",
+  "items": [
+    {
+      "product_id": "1ab62c9e-9533-4d2d-a2c5-f640fc16ddce",
+      "product_name": "QA-1-9ern13y2 Electronic Ceramic Soap",
+      "category": "other",
+      "quantity": 2,
+      "price": 13.02,
+      "temperature_zone": null
+    }
+  ]
+}

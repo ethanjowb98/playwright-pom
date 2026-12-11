@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1dvesbug Electronic Ceramic Sausages",
+    "category": "meat-seafood",
+    "price": 49.86,
+    "stock": 16,
+    "details": {
+      "brand": "Hackett, Aufderhar and Hessel",
+      "origin": "Belarus"
+    }
+  }
+}

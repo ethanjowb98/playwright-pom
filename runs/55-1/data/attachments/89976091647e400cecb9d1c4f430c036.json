@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "eea52319-44f4-40e7-9177-935933214192",
+    "order_number": "O59298",
+    "status": "pending",
+    "total_amount": 31.12,
+    "created_at": "2026-11-25T11:56:11.130727+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-noug59cr Handcrafted Plastic Gloves",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 31.12,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

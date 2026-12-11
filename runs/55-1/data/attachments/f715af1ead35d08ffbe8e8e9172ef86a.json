@@ -1,0 +1,15 @@
+{
+  "id": "73f1c335-8e79-4033-8c33-2369027006d0",
+  "product_name": "QA-1-oq2i3xdi Elegant Plastic Tuna",
+  "category": "meat-seafood",
+  "price": 48.08,
+  "stock": 2,
+  "details": {
+    "brand": "Mitchell LLC",
+    "origin": "Switzerland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:31.574853+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-r91nrdi6 sort Alpha",
+    "category": "frozen",
+    "price": 18.09,
+    "stock": 10,
+    "details": {
+      "brand": "Heathcote Group",
+      "origin": "Romania"
+    }
+  }
+}

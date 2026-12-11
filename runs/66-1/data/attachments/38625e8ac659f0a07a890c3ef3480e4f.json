@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zqqocs9t Modern Bamboo Chair",
+    "category": "snacks",
+    "price": 24.81,
+    "stock": 32,
+    "details": {
+      "brand": "Weimann LLC",
+      "origin": "Portugal"
+    }
+  }
+}

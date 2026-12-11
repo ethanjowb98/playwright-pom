@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6qam4kba Frozen Wooden Shirt",
+    "category": "snacks",
+    "price": 45.38,
+    "stock": 39,
+    "details": {
+      "brand": "Bauch Group",
+      "origin": "Mali"
+    }
+  }
+}

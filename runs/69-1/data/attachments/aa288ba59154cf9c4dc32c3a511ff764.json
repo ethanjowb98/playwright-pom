@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "household",
+    "price": 12.1,
+    "stock": 31,
+    "details": {
+      "brand": "Emmerich Inc",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

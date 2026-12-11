@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-knbck6hy Unbranded Bronze Pants",
+    "category": "fresh-produce",
+    "price": 11.16,
+    "stock": 23,
+    "details": {
+      "brand": "Schimmel-Cruickshank - Howe",
+      "origin": "Bahrain"
+    }
+  }
+}

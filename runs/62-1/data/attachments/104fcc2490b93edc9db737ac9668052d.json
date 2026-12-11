@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-s8fspwfi Handcrafted Cotton Chips",
+    "category": "beverages",
+    "price": 28.58,
+    "stock": 44,
+    "details": {
+      "batch": "QA-6-ngguaohb batch"
+    }
+  }
+}

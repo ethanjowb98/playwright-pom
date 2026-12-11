@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-qbjbajwp Gorgeous Silk Gloves",
+    "category": "bakery",
+    "price": 3.73,
+    "stock": 31,
+    "details": {
+      "brand": "Graham, Boyer and Crooks",
+      "origin": "Turks and Caicos Islands"
+    }
+  }
+}

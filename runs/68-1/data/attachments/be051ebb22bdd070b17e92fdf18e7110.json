@@ -1,0 +1,15 @@
+{
+  "id": "feda11f6-69df-4ffb-b735-0dfa0021f1c1",
+  "product_name": "QA-3-5et3ppbg sort Charlie",
+  "category": "snacks",
+  "price": 30.81,
+  "stock": 46,
+  "details": {
+    "brand": "Russel and Sons",
+    "origin": "Malta"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:26.661461+00:00"
+}

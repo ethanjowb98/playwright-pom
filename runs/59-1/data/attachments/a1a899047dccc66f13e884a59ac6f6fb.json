@@ -1,0 +1,15 @@
+{
+  "id": "d17bc2e1-9c8c-465d-bdf2-1928ee4fe4c2",
+  "product_name": "QA-8-ltw7hs0s sort Charlie",
+  "category": "pantry",
+  "price": 14.99,
+  "stock": 11,
+  "details": {
+    "brand": "Ondricka Group",
+    "origin": "New Caledonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:14:23.236588+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tbv71elj Frozen Wooden Keyboard",
+    "category": "pantry",
+    "price": 39.63,
+    "stock": 24,
+    "details": {
+      "brand": "Kohler - Pfeffer",
+      "origin": "Lesotho"
+    }
+  }
+}

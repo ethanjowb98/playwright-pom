@@ -1,0 +1,15 @@
+{
+  "id": "164cc010-4dc2-4ffb-8863-3e5cc0a8398d",
+  "product_name": "QA-1-i95yv9cz Unbranded Marble Computer",
+  "category": "beverages",
+  "price": 37.14,
+  "stock": 47,
+  "details": {
+    "brand": "Dibbert and Sons",
+    "origin": "Côte d'Ivoire"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:44:38.078828+00:00"
+}

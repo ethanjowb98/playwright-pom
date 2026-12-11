@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ibaj0va4 Small Wooden Gloves",
+    "category": "frozen",
+    "price": 5.07,
+    "stock": 50,
+    "details": {
+      "brand": "Lowe - Osinski",
+      "origin": "Brazil"
+    }
+  }
+}

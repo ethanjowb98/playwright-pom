@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-eles7z7c Frozen Wooden Hat",
+    "category": "meat-seafood",
+    "price": 41.27,
+    "stock": 14,
+    "details": {
+      "brand": "Quitzon Group",
+      "origin": "Pakistan"
+    }
+  }
+}

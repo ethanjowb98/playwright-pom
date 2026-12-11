@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "d4525de6-8a9a-4ccd-9b2f-a7398eab3c80",
+    "order_number": "O95566",
+    "status": "pending",
+    "total_amount": 99.08,
+    "created_at": "2026-12-09T15:46:23.288637+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-qovd3y1m Incredible Wooden Sausages",
+        "category": "pantry",
+        "quantity": 2,
+        "price": 49.54,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

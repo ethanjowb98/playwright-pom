@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qrxaflg8 sort Bravo",
+    "category": "household",
+    "price": 2.47,
+    "stock": 35,
+    "details": {
+      "brand": "Morar - Renner",
+      "origin": "Grenada"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "8c04a450-2e0d-46d6-b07a-e0b84bd7c29e",
+      "product_id": "6c890d94-0bfe-4363-b2f6-cdb15ff62f5c",
+      "product_name": "QA-1-ao9kqb92 Elegant Cotton Tuna",
+      "price": 30.43,
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "created_at": "2026-11-26T11:45:11.571553+00:00",
+      "updated_at": "2026-11-26T11:45:11.571553+00:00"
+    },
+    {
+      "id": "40492648-1a99-4a67-a10a-cac605e75154",
+      "product_id": "ff0e730b-d1e5-474a-895a-19fcd1a2e8bd",
+      "product_name": "QA-1-0e7fpf53 Practical Bamboo Bike",
+      "price": 22.47,
+      "category": "pantry",
+      "quantity": 3,
+      "created_at": "2026-11-26T11:45:12.39319+00:00",
+      "updated_at": "2026-11-26T11:45:12.39319+00:00"
+    }
+  ]
+}

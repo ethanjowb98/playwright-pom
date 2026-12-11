@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-as27bt8g Unbranded Rubber Shirt",
+    "category": "other",
+    "price": 26.71,
+    "stock": 23,
+    "details": {
+      "brand": "Greenholt, Torphy and Rippin",
+      "origin": "Kuwait"
+    }
+  }
+}

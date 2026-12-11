@@ -1,0 +1,15 @@
+{
+  "id": "9a88538a-f509-41a7-837f-e64948cf7ab4",
+  "product_name": "QA-1-obr9sviq Fresh Silk Hat",
+  "category": "dairy-eggs",
+  "price": 40.82,
+  "stock": 41,
+  "details": {
+    "brand": "Christiansen - Murphy",
+    "origin": "Sri Lanka"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:11:10.819913+00:00"
+}

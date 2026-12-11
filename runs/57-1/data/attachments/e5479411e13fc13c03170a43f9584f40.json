@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jy5s1ln2 Practical Marble Pants",
+    "category": "frozen",
+    "price": 42.24,
+    "stock": 28,
+    "details": {
+      "brand": "Gutmann - Wiegand",
+      "origin": "Japan"
+    }
+  }
+}

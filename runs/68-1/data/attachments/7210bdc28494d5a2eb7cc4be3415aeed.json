@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mg0zo6ef Sleek Ceramic Chicken",
+    "category": "meat-seafood",
+    "price": 39.98,
+    "stock": 12,
+    "details": {
+      "brand": "Rowe - Reilly",
+      "origin": "Monaco"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "50ec56ea-a300-4e0a-b93e-9ccceb517509",
+    "order_number": "O63340",
+    "status": "pending",
+    "total_amount": 127.71,
+    "created_at": "2026-12-10T17:29:56.529034+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-gah6auut Bespoke Gold Chips",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 42.57,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

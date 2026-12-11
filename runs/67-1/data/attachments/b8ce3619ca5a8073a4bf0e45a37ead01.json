@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "44747a57-5ceb-434c-b912-288bd9907de8",
+    "order_number": "O55874",
+    "status": "pending",
+    "total_amount": 68.52,
+    "created_at": "2026-12-08T13:52:40.276082+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-fpdzzfjk Refined Rubber Pizza",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 22.84,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

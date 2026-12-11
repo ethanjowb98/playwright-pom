@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-mqmu46v8 Recycled Gold Computer",
+    "category": "meat-seafood",
+    "price": 49.78,
+    "stock": 0,
+    "details": {
+      "brand": "Schulist, Hills and Baumbach",
+      "origin": "Armenia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-btxr4xiv Tasty Plastic Pants",
+    "category": "dairy-eggs",
+    "price": 30.79,
+    "stock": 28,
+    "details": {
+      "brand": "Olson, Terry and Bernhard",
+      "origin": "Venezuela"
+    }
+  }
+}

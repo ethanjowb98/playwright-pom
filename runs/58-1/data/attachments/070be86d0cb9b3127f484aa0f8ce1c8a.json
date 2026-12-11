@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v9gxkgqp Gorgeous Silk Tuna",
+    "category": "meat-seafood",
+    "price": 48.19,
+    "stock": 20,
+    "details": {
+      "brand": "Schiller and Sons",
+      "origin": "Cambodia"
+    }
+  }
+}

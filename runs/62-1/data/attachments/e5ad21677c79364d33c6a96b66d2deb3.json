@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-y1viu17c Fresh Aluminum Tuna",
+    "category": "beverages",
+    "price": 14.67,
+    "stock": 35,
+    "details": {
+      "brand": "Lueilwitz LLC",
+      "origin": "Japan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-bvxkyso8 Soft Plastic Soap",
+    "category": "meat-seafood",
+    "price": 16.54,
+    "stock": 25,
+    "details": {
+      "brand": "Deckow, Schaefer and Wolff",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

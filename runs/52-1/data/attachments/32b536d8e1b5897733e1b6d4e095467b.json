@@ -1,0 +1,15 @@
+{
+  "id": "ebb43663-e038-48a8-a281-65ddf9fc1684",
+  "product_name": "QA-1-3dykt11g Handmade Gold Hat",
+  "category": "meat-seafood",
+  "price": 41.06,
+  "stock": 10,
+  "details": {
+    "brand": "Moen LLC",
+    "origin": "Madagascar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:34:03.351305+00:00"
+}

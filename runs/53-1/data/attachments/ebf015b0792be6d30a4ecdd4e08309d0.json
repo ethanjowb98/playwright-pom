@@ -1,0 +1,15 @@
+{
+  "id": "8b73725e-1e28-4457-ae16-e50f1c56e05a",
+  "product_name": "QA-1-udm43zuk Licensed Silk Fish",
+  "category": "pantry",
+  "price": 43.51,
+  "stock": 20,
+  "details": {
+    "brand": "Christiansen - Nolan",
+    "origin": "Guyana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:32:31.788852+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kbfwh8qx Soft Gold Pizza",
+    "category": "beverages",
+    "price": 31.29,
+    "stock": 12,
+    "details": {
+      "brand": "Jerde - Wiegand",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

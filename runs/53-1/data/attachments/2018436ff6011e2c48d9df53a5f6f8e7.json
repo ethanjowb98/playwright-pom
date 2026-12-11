@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "760c4d43-71cb-4212-a8b7-7f1d7a431e73",
+      "product_id": "54bcfb29-84e7-41de-aa09-f29391f51b0a",
+      "product_name": "QA-1-9k6nl7g2 Incredible Bronze Table",
+      "price": 43.74,
+      "category": "frozen",
+      "quantity": 3,
+      "created_at": "2026-11-23T11:33:10.118443+00:00",
+      "updated_at": "2026-11-23T11:33:10.118443+00:00"
+    },
+    {
+      "id": "2193d0d6-086d-48a3-a708-d22fba504d2c",
+      "product_id": "a2f9ac30-0054-4c5a-a8e1-01992c5a74b9",
+      "product_name": "QA-1-92hv5t8s Intelligent Bamboo Ball",
+      "price": 18.76,
+      "category": "other",
+      "quantity": 3,
+      "created_at": "2026-11-23T11:33:09.204318+00:00",
+      "updated_at": "2026-11-23T11:33:09.204318+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cj7zrha3 Rustic Bronze Mouse",
+    "category": "household",
+    "price": 32.46,
+    "stock": 42,
+    "details": {
+      "brand": "Kilback - Morissette",
+      "origin": "Isle of Man"
+    }
+  }
+}

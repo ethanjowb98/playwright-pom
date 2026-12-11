@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mbfv2xqf Frozen Cotton Soap",
+    "category": "fresh-produce",
+    "price": 37.67,
+    "stock": 34,
+    "details": {
+      "brand": "Flatley - McGlynn",
+      "origin": "Thailand"
+    }
+  }
+}

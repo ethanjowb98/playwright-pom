@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-vcfnaqj2 Rustic Steel Hat",
+    "category": "dairy-eggs",
+    "price": 35.42,
+    "stock": 32,
+    "details": {
+      "brand": "Hickle - Turcotte",
+      "origin": "Mali"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

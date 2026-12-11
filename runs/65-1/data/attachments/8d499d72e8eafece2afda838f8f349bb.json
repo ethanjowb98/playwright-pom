@@ -1,0 +1,62 @@
+[
+  {
+    "id": "e7eed421-5883-4bc5-b0fa-824055596656",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-2fatd0a1 sort Bravo",
+    "category": "snacks",
+    "price": 44.82,
+    "details": {
+      "brand": "Padberg Group",
+      "origin": "Anguilla"
+    },
+    "created_at": "2026-12-06T11:08:05.179408+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 24
+  },
+  {
+    "id": "777eba0a-5cd9-4fc2-8811-da639cca42c8",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-a1cqt0sr Elegant Silk Chicken",
+    "category": "snacks",
+    "price": 16.06,
+    "details": {
+      "brand": "Kassulke - Murazik",
+      "origin": "Sweden"
+    },
+    "created_at": "2026-12-06T11:08:05.269485+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 30
+  },
+  {
+    "id": "220a5097-a397-446b-be50-1ba95bc95eef",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-8kvucgib sort Alpha",
+    "category": "snacks",
+    "price": 31.47,
+    "details": {
+      "brand": "Farrell - Stokes",
+      "origin": "Madagascar"
+    },
+    "created_at": "2026-12-06T11:08:04.724125+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 35
+  },
+  {
+    "id": "0a2bb2c8-1337-4d12-acdf-3ab85c551e6d",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-8kvucgib sort Charlie",
+    "category": "snacks",
+    "price": 27.7,
+    "details": {
+      "brand": "Watsica - Mitchell",
+      "origin": "Svalbard & Jan Mayen Islands"
+    },
+    "created_at": "2026-12-06T11:08:04.933747+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 13
+  }
+]

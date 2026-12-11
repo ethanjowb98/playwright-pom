@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ll7p350k Licensed Wooden Sausages",
+    "category": "bakery",
+    "price": 29.74,
+    "stock": 18,
+    "details": {
+      "brand": "Zemlak and Sons",
+      "origin": "Serbia"
+    }
+  }
+}

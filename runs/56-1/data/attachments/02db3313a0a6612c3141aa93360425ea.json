@@ -1,0 +1,15 @@
+{
+  "id": "9974c737-2a26-4654-87a4-c5802989fc41",
+  "product_name": "QA-8-s82bc193 sort Bravo",
+  "category": "pantry",
+  "price": 44.94,
+  "stock": 12,
+  "details": {
+    "brand": "Gleichner and Sons",
+    "origin": "Uganda"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:48.645887+00:00"
+}

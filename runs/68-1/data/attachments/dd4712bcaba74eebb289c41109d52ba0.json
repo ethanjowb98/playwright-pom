@@ -1,0 +1,15 @@
+{
+  "id": "c40022f6-641f-430b-b957-66cac65fc7f0",
+  "product_name": "QA-2-7dwgm31c Sleek Granite Gloves",
+  "category": "bakery",
+  "price": 26.96,
+  "stock": 29,
+  "details": {
+    "brand": "Kuvalis Group",
+    "origin": "Namibia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:55.899429+00:00"
+}

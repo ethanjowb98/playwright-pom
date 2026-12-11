@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-panlpqtb Bespoke Silk Tuna",
+    "category": "frozen",
+    "price": 11.88,
+    "stock": 17,
+    "details": {
+      "brand": "Murray - Connelly",
+      "origin": "Cook Islands"
+    }
+  }
+}

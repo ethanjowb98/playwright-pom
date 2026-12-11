@@ -1,0 +1,15 @@
+{
+  "id": "c998a4c3-e6c9-49f8-b152-b8f5eb9f620d",
+  "product_name": "QA-2-1qf1oori Tasty Bronze Chair",
+  "category": "fresh-produce",
+  "price": 22.69,
+  "stock": 0,
+  "details": {
+    "brand": "Stroman, Price and Torphy",
+    "origin": "Solomon Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:29.223666+00:00"
+}

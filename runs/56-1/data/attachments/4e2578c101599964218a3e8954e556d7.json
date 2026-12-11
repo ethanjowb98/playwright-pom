@@ -1,0 +1,27 @@
+{
+  "id": "74219182-9560-458f-814f-44e2802a8bc2",
+  "order_number": "O37214",
+  "status": "pending",
+  "total_amount": 106.29,
+  "notes": null,
+  "created_at": "2026-11-26T11:44:02.438087+00:00",
+  "updated_at": "2026-11-26T11:44:02.438087+00:00",
+  "items": [
+    {
+      "product_id": "889f7100-fb1a-405c-a2fb-a66ca5fd25ca",
+      "product_name": "QA-1-vanuzhia Gorgeous Cotton Pants",
+      "category": "beverages",
+      "quantity": 2,
+      "price": 14.19,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "3f19fc47-91bf-4495-aaa2-f14fc9ba2efe",
+      "product_name": "QA-1-e2rvcswz Small Bamboo Ball",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 25.97,
+      "temperature_zone": null
+    }
+  ]
+}

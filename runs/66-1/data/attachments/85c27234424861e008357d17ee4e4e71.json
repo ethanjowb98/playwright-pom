@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-r9gcvbyq Handcrafted Plastic Gloves",
+    "category": "pantry",
+    "price": 47.74,
+    "stock": 35,
+    "details": {
+      "brand": "Adams, Renner and Weissnat",
+      "origin": "Belgium"
+    }
+  }
+}

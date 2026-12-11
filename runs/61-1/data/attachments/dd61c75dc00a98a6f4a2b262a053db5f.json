@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vo6x9mww Gorgeous Cotton Pants",
+    "category": "bakery",
+    "price": 5.22,
+    "stock": 22,
+    "details": {
+      "brand": "Collins-Conn and Sons",
+      "origin": "United States of America"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ftn12csz Modern Aluminum Computer",
+    "category": "bakery",
+    "price": 19.96,
+    "stock": 50,
+    "details": {
+      "brand": "Hilpert - Schneider",
+      "origin": "Madagascar"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-etq0l0zx Unbranded Aluminum Table",
+    "category": "bakery",
+    "price": 14.66,
+    "stock": 2,
+    "details": {
+      "brand": "Prosacco, Herman and Lynch",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

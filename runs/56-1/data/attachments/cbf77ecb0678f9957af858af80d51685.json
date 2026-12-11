@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kj3x3xmn Refined Ceramic Cheese",
+    "category": "frozen",
+    "price": 5.44,
+    "stock": 26,
+    "details": {
+      "brand": "Feest and Sons",
+      "origin": "Ethiopia"
+    }
+  }
+}

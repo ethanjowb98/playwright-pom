@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vy5cekhu sort Charlie",
+    "category": "bakery",
+    "price": 19.99,
+    "stock": 22,
+    "details": {
+      "brand": "Schumm-Wyman, Feeney and Harris",
+      "origin": "Slovenia"
+    }
+  }
+}

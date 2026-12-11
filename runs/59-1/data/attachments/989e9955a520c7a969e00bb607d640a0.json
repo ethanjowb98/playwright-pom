@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2dwgqwrt Fantastic Granite Ball",
+    "category": "dairy-eggs",
+    "price": 49.68,
+    "stock": 16,
+    "details": {
+      "brand": "Lind and Sons",
+      "origin": "Brazil"
+    }
+  }
+}

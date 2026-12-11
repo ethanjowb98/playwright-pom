@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4p2dop5w Modern Metal Towels",
+    "category": "fresh-produce",
+    "price": 44.81,
+    "stock": 46,
+    "details": {
+      "brand": "Barrows, Heaney and Kassulke",
+      "origin": "Cuba"
+    }
+  }
+}

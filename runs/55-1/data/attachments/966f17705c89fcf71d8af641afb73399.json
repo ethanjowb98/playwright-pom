@@ -1,0 +1,19 @@
+{
+  "id": "e325b0ae-621b-40f8-bfb9-3b5b5a941b10",
+  "order_number": "O47449",
+  "status": "cancelled",
+  "total_amount": 17.83,
+  "notes": null,
+  "created_at": "2026-11-25T11:56:04.620636+00:00",
+  "updated_at": "2026-11-25T11:56:04.620636+00:00",
+  "items": [
+    {
+      "product_id": "1974a208-bd16-47b8-a8f9-7f2675901bf8",
+      "product_name": "QA-1-wqaarc9d Luxurious Wooden Shirt",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 17.83,
+      "temperature_zone": null
+    }
+  ]
+}

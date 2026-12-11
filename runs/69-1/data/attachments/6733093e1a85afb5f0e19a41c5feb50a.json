@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dtg72s34 Soft Steel Pants",
+    "category": "fresh-produce",
+    "price": 17.87,
+    "stock": 39,
+    "details": {
+      "brand": "Gutmann LLC",
+      "origin": "Fiji"
+    }
+  }
+}

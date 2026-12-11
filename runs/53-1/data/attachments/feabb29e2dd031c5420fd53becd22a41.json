@@ -1,0 +1,15 @@
+{
+  "id": "4e9909a3-1cbe-49f6-b588-d00fc3a9cb8f",
+  "product_name": "QA-1-8skvuch5 Oriental Metal Fish",
+  "category": "meat-seafood",
+  "price": 15.79,
+  "stock": 42,
+  "details": {
+    "brand": "Hartmann - Heaney",
+    "origin": "Eritrea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:32:15.021148+00:00"
+}

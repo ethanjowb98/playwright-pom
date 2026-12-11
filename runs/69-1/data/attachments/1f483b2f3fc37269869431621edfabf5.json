@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-blp1oz1c Frozen Steel Tuna",
+    "category": "meat-seafood",
+    "price": 42.61,
+    "stock": 33,
+    "details": {
+      "brand": "Brakus-Buckridge - Lang",
+      "origin": "Niger"
+    }
+  }
+}

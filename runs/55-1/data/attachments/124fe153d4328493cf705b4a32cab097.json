@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "d3992a21-6ec6-45bb-9157-397e4b98450f",
+      "product_id": "b5a62d9e-9f94-4d24-8418-ab5c05213077",
+      "product_name": "QA-1-7aoj0v4a Licensed Concrete Chicken",
+      "price": 45.28,
+      "category": "pantry",
+      "quantity": 2,
+      "created_at": "2026-11-25T11:55:22.827521+00:00",
+      "updated_at": "2026-11-25T11:55:22.827521+00:00"
+    },
+    {
+      "id": "f8ce5c02-f67e-48d9-aa09-57ab047c25c8",
+      "product_id": "e0518fd6-c70d-42d4-b6b6-1a1e6218eca8",
+      "product_name": "QA-1-gyj312xn Intelligent Aluminum Keyboard",
+      "price": 5.64,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-11-25T11:55:21.093777+00:00",
+      "updated_at": "2026-11-25T11:55:21.093777+00:00"
+    }
+  ]
+}

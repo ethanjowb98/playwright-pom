@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c21w3xjb Ergonomic Metal Mouse",
+    "category": "bakery",
+    "price": 2.15,
+    "stock": 16,
+    "details": {
+      "brand": "Maggio-Kassulke LLC",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

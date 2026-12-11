@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zcz90oks Gorgeous Plastic Shoes",
+    "category": "household",
+    "price": 44.39,
+    "stock": 35,
+    "details": {
+      "brand": "Kshlerin - Yundt",
+      "origin": "Taiwan"
+    }
+  }
+}

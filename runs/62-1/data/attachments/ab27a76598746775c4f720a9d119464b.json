@@ -1,0 +1,15 @@
+{
+  "id": "cbcdfe9a-c200-44b9-b4d2-1082ab7018b9",
+  "product_name": "QA-1-t4kfr6fw Luxurious Wooden Table",
+  "category": "meat-seafood",
+  "price": 21.05,
+  "stock": 44,
+  "details": {
+    "brand": "Sauer LLC",
+    "origin": "Réunion"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:20:40.512975+00:00"
+}

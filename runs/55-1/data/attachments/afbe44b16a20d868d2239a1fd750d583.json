@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-rcruzip7 Oriental Bronze Towels",
+    "category": "fresh-produce",
+    "price": 26.71,
+    "stock": 30,
+    "details": {
+      "brand": "Walter, Christiansen and Gerlach",
+      "origin": "United Arab Emirates"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

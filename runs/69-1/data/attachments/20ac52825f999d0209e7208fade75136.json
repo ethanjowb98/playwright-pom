@@ -1,0 +1,17 @@
+[
+  {
+    "id": "d1d84847-3377-4035-aeae-4c8a47e442cd",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-b4mh3v3y Recycled Aluminum Tuna",
+    "category": "frozen",
+    "price": 41.73,
+    "details": {
+      "brand": "Cummerata Inc",
+      "origin": "Kiribati"
+    },
+    "created_at": "2026-12-10T17:28:48.15153+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": true,
+    "stock": 42
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v6kl2a8f Modern Plastic Soap",
+    "category": "dairy-eggs",
+    "price": 49.68,
+    "stock": 26,
+    "details": {
+      "brand": "Mertz, Mertz and Nikolaus",
+      "origin": "Haiti"
+    }
+  }
+}

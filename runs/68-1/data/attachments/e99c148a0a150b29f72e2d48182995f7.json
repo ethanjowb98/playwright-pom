@@ -1,0 +1,15 @@
+{
+  "id": "2bcfc025-a5ab-4508-b761-0d98b90f61a0",
+  "product_name": "QA-5-6u5hkuv6 sort Bravo",
+  "category": "beverages",
+  "price": 30.51,
+  "stock": 19,
+  "details": {
+    "brand": "Bartoletti - Lehner",
+    "origin": "Bahrain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:48.548235+00:00"
+}

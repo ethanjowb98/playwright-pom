@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-u195d99i Practical Ceramic Ball",
+    "category": "pantry",
+    "price": 20.86,
+    "stock": 31,
+    "details": {
+      "brand": "Mohr Inc",
+      "origin": "Peru"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

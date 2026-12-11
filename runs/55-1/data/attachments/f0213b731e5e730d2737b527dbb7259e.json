@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r1wvmka7 Refined Rubber Shirt",
+    "category": "snacks",
+    "price": 40.15,
+    "stock": 44,
+    "details": {
+      "brand": "Satterfield, Emmerich and Wintheiser",
+      "origin": "Czechia"
+    }
+  }
+}

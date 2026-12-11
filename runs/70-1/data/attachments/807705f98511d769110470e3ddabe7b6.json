@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "16f8d3c2-e7fd-42a5-9086-d19710803333",
+    "order_number": "O10956",
+    "status": "pending",
+    "total_amount": 43.93,
+    "created_at": "2026-12-11T18:54:18.723545+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-5r9y49hy Luxurious Cotton Gloves",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 43.93,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

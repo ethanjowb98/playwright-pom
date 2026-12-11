@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-72iq28wu Incredible Bronze Mouse",
+    "category": "household",
+    "stock": 29,
+    "details": {
+      "brand": "Keeling, Lockman and Daniel",
+      "origin": "Tuvalu"
+    }
+  }
+}

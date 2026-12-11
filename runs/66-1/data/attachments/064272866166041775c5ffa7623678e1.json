@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d7fclmxl Unbranded Plastic Soap",
+    "category": "meat-seafood",
+    "price": 12.56,
+    "stock": 42,
+    "details": {
+      "brand": "Morar, Welch and Smith",
+      "origin": "French Southern Territories"
+    }
+  }
+}

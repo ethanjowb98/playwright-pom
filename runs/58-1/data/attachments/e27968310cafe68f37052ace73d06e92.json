@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hcycj45m Rustic Steel Towels",
+    "category": "other",
+    "price": 28.71,
+    "stock": 11,
+    "details": {
+      "brand": "Crooks Group",
+      "origin": "Israel"
+    }
+  }
+}

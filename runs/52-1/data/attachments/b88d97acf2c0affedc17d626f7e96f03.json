@@ -1,0 +1,15 @@
+{
+  "id": "83ad5c22-6cc4-4dea-bbb8-edd532ceeced",
+  "product_name": "QA-1-31d3m8u1 Oriental Steel Pizza",
+  "category": "bakery",
+  "price": 42.2,
+  "stock": 34,
+  "details": {
+    "brand": "Labadie - Mosciski",
+    "origin": "Austria"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:32:32.135896+00:00"
+}

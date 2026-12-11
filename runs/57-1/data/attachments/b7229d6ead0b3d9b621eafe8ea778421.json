@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-rxyqkqwg sort Bravo",
+    "category": "household",
+    "price": 28.39,
+    "stock": 34,
+    "details": {
+      "brand": "Klocko and Sons",
+      "origin": "Monaco"
+    }
+  }
+}

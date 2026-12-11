@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ehf5ukp4 Modern Cotton Hat",
+    "category": "beverages",
+    "price": 25.47,
+    "stock": 10,
+    "details": {
+      "brand": "Balistreri Inc",
+      "origin": "Slovenia"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5b4167a5-741f-463b-8922-5919e1ab4dbf",
+  "product_name": "QA-1-uj5iw5rc Intelligent Cotton Chair",
+  "category": "bakery",
+  "price": 15.4,
+  "stock": 10,
+  "details": {
+    "brand": "Prosacco Inc",
+    "origin": "Trinidad and Tobago"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:56:36.38695+00:00"
+}

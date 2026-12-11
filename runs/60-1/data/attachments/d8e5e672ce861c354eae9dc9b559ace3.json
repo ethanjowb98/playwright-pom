@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-hb6sdl2t Handcrafted Concrete Sausages",
+    "category": "meat-seafood",
+    "stock": 27,
+    "details": {
+      "brand": "Bednar - Gutmann",
+      "origin": "Dominica"
+    }
+  }
+}

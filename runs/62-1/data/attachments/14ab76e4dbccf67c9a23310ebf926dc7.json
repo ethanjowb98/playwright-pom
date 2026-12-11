@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6zmgfqz6 Gorgeous Bamboo Towels",
+    "category": "meat-seafood",
+    "price": 24.36,
+    "stock": 2,
+    "details": {
+      "brand": "O'Connell, Beier and Nolan",
+      "origin": "Sierra Leone"
+    }
+  }
+}

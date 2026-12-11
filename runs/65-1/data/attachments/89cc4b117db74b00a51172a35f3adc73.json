@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "202f3869-c922-4280-8bb9-a7887ef31201",
+    "order_number": "O19734",
+    "status": "pending",
+    "total_amount": 85.05,
+    "created_at": "2026-12-06T11:10:27.454311+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-xhsv8d0p Gorgeous Granite Shoes",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 28.35,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

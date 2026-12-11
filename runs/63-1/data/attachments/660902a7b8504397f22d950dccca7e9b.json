@@ -1,0 +1,15 @@
+{
+  "id": "2e77bbb1-740a-4a40-9912-a45e10599ab4",
+  "product_name": "QA-7-6fqnyi1y sort Alpha",
+  "category": "beverages",
+  "price": 21.21,
+  "stock": 36,
+  "details": {
+    "brand": "Langosh Group",
+    "origin": "Guinea-Bissau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:48.54798+00:00"
+}

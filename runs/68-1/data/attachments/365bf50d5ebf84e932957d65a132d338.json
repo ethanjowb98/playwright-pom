@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sj95fq97 sort Bravo",
+    "category": "meat-seafood",
+    "price": 5.35,
+    "stock": 10,
+    "details": {
+      "brand": "Keebler - Graham",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

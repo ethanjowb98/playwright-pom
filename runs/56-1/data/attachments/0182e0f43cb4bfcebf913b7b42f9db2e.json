@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ir9o5hb7 Fresh Silk Bike",
+    "category": "snacks",
+    "price": 25.29,
+    "stock": 11,
+    "details": {
+      "brand": "Murphy, Blick and Lind",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

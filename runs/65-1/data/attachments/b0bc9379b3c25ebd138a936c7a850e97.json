@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qaaka44l Practical Cotton Table",
+    "category": "fresh-produce",
+    "price": 24.27,
+    "stock": 34,
+    "details": {
+      "brand": "O'Kon, Bauch and Schuster",
+      "origin": "Tokelau"
+    }
+  }
+}

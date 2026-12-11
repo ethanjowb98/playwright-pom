@@ -1,0 +1,15 @@
+{
+  "id": "16938a8c-ca1e-4f22-b23d-4f9dbdcbef9a",
+  "product_name": "QA-1-0ujkvykq Luxurious Plastic Chicken",
+  "category": "fresh-produce",
+  "price": 27.2,
+  "stock": 48,
+  "details": {
+    "brand": "Dooley Inc",
+    "origin": "Djibouti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:32:06.951294+00:00"
+}

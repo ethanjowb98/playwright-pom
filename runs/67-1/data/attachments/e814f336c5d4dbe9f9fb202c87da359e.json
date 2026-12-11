@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-xt8r1sj0 sort Charlie",
+    "category": "other",
+    "price": 3.86,
+    "stock": 48,
+    "details": {
+      "brand": "Parisian, Prosacco and Kutch",
+      "origin": "Tuvalu"
+    }
+  }
+}

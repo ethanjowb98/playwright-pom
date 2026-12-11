@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dsaoulh4 Frozen Silk Pants",
+    "category": "dairy-eggs",
+    "price": 4.42,
+    "stock": 11,
+    "details": {
+      "brand": "Dooley - Beer",
+      "origin": "Liechtenstein"
+    }
+  }
+}

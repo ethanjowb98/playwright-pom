@@ -1,0 +1,15 @@
+{
+  "id": "66e4f521-ba6e-4146-89a2-bd06596a156f",
+  "product_name": "QA-1-1m86y2pi Fresh Bamboo Chips",
+  "category": "fresh-produce",
+  "price": 39.78,
+  "stock": 25,
+  "details": {
+    "brand": "King - Bechtelar",
+    "origin": "Sierra Leone"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:47:23.674248+00:00"
+}

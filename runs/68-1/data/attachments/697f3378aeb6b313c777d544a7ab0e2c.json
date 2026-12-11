@@ -1,0 +1,15 @@
+{
+  "id": "6e3c2b44-250b-46e5-b31a-2e04ec256221",
+  "product_name": "QA-3-157o7mew Oriental Wooden Pants",
+  "category": "other",
+  "price": 9.7,
+  "stock": 28,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:57.804228+00:00"
+}

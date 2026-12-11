@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7g4z1vvs Gorgeous Gold Bacon",
+    "category": "meat-seafood",
+    "price": 28.77,
+    "stock": 24,
+    "details": {
+      "brand": "Schimmel, Hand and Schiller",
+      "origin": "Latvia"
+    }
+  }
+}

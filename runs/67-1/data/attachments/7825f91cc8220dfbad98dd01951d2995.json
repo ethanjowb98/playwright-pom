@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jnll57i9 Sleek Silk Pants",
+    "category": "meat-seafood",
+    "price": 42.7,
+    "stock": 50,
+    "details": {
+      "brand": "Rau - Morissette",
+      "origin": "Gabon"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jdi2wxb0 Intelligent Silk Salad",
+    "category": "pantry",
+    "price": 37.07,
+    "stock": 2,
+    "details": {
+      "brand": "Williamson - Kunde",
+      "origin": "Taiwan"
+    }
+  }
+}

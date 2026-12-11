@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9nicxqmu Practical Granite Mouse",
+    "category": "dairy-eggs",
+    "price": 1.46,
+    "stock": 20,
+    "details": {
+      "brand": "Schmitt Group",
+      "origin": "Uruguay"
+    }
+  }
+}

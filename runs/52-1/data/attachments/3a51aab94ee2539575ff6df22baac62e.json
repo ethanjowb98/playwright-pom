@@ -1,0 +1,19 @@
+{
+  "id": "451f047d-8472-4cae-a952-96f2edda32b6",
+  "order_number": "O87592",
+  "status": "processing",
+  "total_amount": 28.11,
+  "notes": null,
+  "created_at": "2026-11-22T10:32:47.756035+00:00",
+  "updated_at": "2026-11-22T10:32:47.756035+00:00",
+  "items": [
+    {
+      "product_id": "34da23fd-667d-4805-96ad-8da16c711a50",
+      "product_name": "QA-1-g6wxxqv4 Bespoke Metal Salad",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 28.11,
+      "temperature_zone": null
+    }
+  ]
+}

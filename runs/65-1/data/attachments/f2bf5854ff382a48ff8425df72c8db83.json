@@ -1,0 +1,15 @@
+{
+  "id": "0360798a-ce6b-4a0c-a4b5-1786291293d7",
+  "product_name": "QA-1-wdvdglj0 Bespoke Bronze Pizza",
+  "category": "fresh-produce",
+  "price": 46.72,
+  "stock": 38,
+  "details": {
+    "brand": "Purdy, Quitzon and Howell",
+    "origin": "Cocos (Keeling) Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:31.99626+00:00"
+}

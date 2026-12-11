@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3hn8bk31 Intelligent Silk Bacon",
+    "category": "fresh-produce",
+    "price": 12.31,
+    "stock": 19,
+    "details": {
+      "brand": "D'Amore, Mosciski and Anderson",
+      "origin": "Niue"
+    }
+  }
+}

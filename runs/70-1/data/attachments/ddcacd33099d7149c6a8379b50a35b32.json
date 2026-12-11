@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-p7bwzbt5 Gorgeous Granite Gloves",
+    "category": "bakery",
+    "stock": 44,
+    "details": {
+      "brand": "Will - Purdy",
+      "origin": "Åland Islands"
+    }
+  }
+}

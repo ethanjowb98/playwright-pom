@@ -1,0 +1,15 @@
+{
+  "id": "692d9194-ce69-43f5-b271-1d6e4b9bcdfc",
+  "product_name": "QA-2-pd2s3ljj Sleek Bamboo Pizza",
+  "category": "bakery",
+  "price": 33.09,
+  "stock": 30,
+  "details": {
+    "brand": "Yundt, Waters and Keebler",
+    "origin": "Tanzania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:01.058305+00:00"
+}

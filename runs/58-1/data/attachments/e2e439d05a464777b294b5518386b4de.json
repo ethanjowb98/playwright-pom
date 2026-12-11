@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f44ai7tp Refined Cotton Chips",
+    "category": "household",
+    "price": 24.15,
+    "stock": 23,
+    "details": {
+      "brand": "Fritsch - Schimmel",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

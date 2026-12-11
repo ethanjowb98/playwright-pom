@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9n777poh Gorgeous Bamboo Computer",
+    "category": "snacks",
+    "price": 3.35,
+    "stock": 39,
+    "details": {
+      "brand": "Gislason - Davis",
+      "origin": "Sri Lanka"
+    }
+  }
+}

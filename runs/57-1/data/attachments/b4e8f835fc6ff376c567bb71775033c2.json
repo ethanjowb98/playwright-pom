@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-gl4zil4k Generic Silk Ball",
+    "category": "frozen",
+    "price": 21.52,
+    "stock": 32,
+    "details": {
+      "brand": "Lockman Inc",
+      "origin": "India"
+    },
+    "temperature_zone": "Dry"
+  }
+}

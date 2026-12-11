@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-rxofppnw Small Cotton Hat",
+    "category": "meat-seafood",
+    "price": 46.38,
+    "stock": 22,
+    "details": {
+      "brand": "Kerluke, McLaughlin and Sipes",
+      "origin": "Svalbard & Jan Mayen Islands"
+    },
+    "weighted": true
+  }
+}

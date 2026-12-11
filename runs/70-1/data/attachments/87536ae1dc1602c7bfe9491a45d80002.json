@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-2eydu1tf Unbranded Aluminum Pants",
+    "category": "household",
+    "price": 5.19,
+    "stock": "x",
+    "details": {
+      "brand": "Rolfson-Tillman and Sons",
+      "origin": "Paraguay"
+    }
+  }
+}

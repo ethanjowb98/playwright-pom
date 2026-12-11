@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0xfbgecm Practical Cotton Keyboard",
+    "category": "other",
+    "price": 33.16,
+    "stock": 30,
+    "details": {
+      "brand": "Klein, Conn and Kuhn",
+      "origin": "Belize"
+    }
+  }
+}

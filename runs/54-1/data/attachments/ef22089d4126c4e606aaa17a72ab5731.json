@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-v59i0a5c sort Bravo",
+    "category": "pantry",
+    "price": 7.97,
+    "stock": 10,
+    "details": {
+      "brand": "Osinski, Rowe and Donnelly",
+      "origin": "Montenegro"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mo2wpfiz Unbranded Concrete Mouse",
+    "category": "household",
+    "price": 12.46,
+    "stock": 11,
+    "details": {
+      "brand": "Koch - Rosenbaum",
+      "origin": "Honduras"
+    }
+  }
+}

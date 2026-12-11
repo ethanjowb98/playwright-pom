@@ -1,0 +1,15 @@
+{
+  "id": "bd741c6a-c271-4253-a124-d8b17b6b36c6",
+  "product_name": "QA-1-vxirsdfp Generic Metal Car",
+  "category": "other",
+  "price": 17.73,
+  "stock": 39,
+  "details": {
+    "brand": "Gusikowski - Schmidt-Volkman",
+    "origin": "Marshall Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:35.97708+00:00"
+}

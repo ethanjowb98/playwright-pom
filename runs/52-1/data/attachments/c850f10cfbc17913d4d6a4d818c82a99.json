@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sonxlmoo Intelligent Bamboo Pants",
+    "category": "pantry",
+    "price": 32.58,
+    "stock": 23,
+    "details": {
+      "brand": "Koch LLC",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "c023c64e-dbf8-49b5-9b22-e12750c9a4a2",
+  "order_number": "O67793",
+  "status": "pending",
+  "total_amount": 44.49,
+  "notes": "updated",
+  "created_at": "2026-11-24T13:07:17.160202+00:00",
+  "updated_at": "2026-11-24T13:07:17.160202+00:00",
+  "items": [
+    {
+      "product_id": "eff5a81b-a679-4ac6-a490-c6cdc328ce6f",
+      "product_name": "QA-1-b0248hrc Fantastic Steel Hat",
+      "category": "frozen",
+      "quantity": 3,
+      "price": 14.83,
+      "temperature_zone": null
+    }
+  ]
+}

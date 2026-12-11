@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "e444f30b-3828-45dc-9814-62a2d9802074",
+    "order_number": "O53259",
+    "status": "pending",
+    "total_amount": 145.28,
+    "created_at": "2026-11-23T11:32:22.344316+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-oubg43ld Licensed Silk Salad",
+        "category": "other",
+        "quantity": 2,
+        "price": 30.4,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-cwm5pjex Recycled Gold Sausages",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 28.16,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

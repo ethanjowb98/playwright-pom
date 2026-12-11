@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-pymg2evc sort Bravo",
+    "category": "dairy-eggs",
+    "price": 5.57,
+    "stock": 32,
+    "details": {
+      "brand": "Stark, Reichert and Hilll",
+      "origin": "United States of America"
+    }
+  }
+}

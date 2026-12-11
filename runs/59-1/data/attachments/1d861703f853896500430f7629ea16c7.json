@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-du6pnx33 Fresh Gold Cheese",
+    "category": "dairy-eggs",
+    "price": 20.4,
+    "stock": 35,
+    "details": {
+      "brand": "Abernathy - Frami",
+      "origin": "Canada"
+    }
+  }
+}

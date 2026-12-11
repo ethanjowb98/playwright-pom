@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-z9h0y7mo Recycled Steel Ball",
+    "category": "pantry",
+    "price": 27.56,
+    "stock": 49,
+    "details": {
+      "brand": "Nikolaus-Konopelski - O'Conner",
+      "origin": "Dominican Republic"
+    },
+    "weighted": false
+  }
+}

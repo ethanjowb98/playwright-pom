@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-xcbuz8ni Modern Ceramic Towels",
+    "category": "bakery",
+    "price": 45.95,
+    "stock": 44,
+    "details": {
+      "brand": "Raynor LLC",
+      "origin": "Isle of Man"
+    }
+  }
+}

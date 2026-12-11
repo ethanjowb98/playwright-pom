@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oeuqq06h Luxurious Metal Hat",
+    "category": "fresh-produce",
+    "price": 17.73,
+    "stock": 15,
+    "details": {
+      "brand": "Crooks - King",
+      "origin": "Slovenia"
+    }
+  }
+}

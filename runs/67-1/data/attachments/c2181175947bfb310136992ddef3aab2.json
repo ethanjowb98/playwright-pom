@@ -1,0 +1,15 @@
+{
+  "id": "a5687f72-a291-41c6-abf0-da77c1b1fc07",
+  "product_name": "QA-8-esv6kxwr sort Charlie",
+  "category": "bakery",
+  "price": 38,
+  "stock": 23,
+  "details": {
+    "brand": "Schmeler - Funk",
+    "origin": "Central African Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:46.890166+00:00"
+}

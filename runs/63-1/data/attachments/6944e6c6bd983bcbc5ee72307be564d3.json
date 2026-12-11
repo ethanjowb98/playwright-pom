@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-isnepgeq Electronic Aluminum Keyboard",
+    "category": "bakery",
+    "price": 9.32,
+    "stock": 48,
+    "details": {
+      "brand": "Heathcote and Sons",
+      "origin": "Lebanon"
+    }
+  }
+}

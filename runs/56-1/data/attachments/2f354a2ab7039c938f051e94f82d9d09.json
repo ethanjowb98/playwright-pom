@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-zx50prx3 sort Charlie",
+    "category": "other",
+    "price": 46.98,
+    "stock": 30,
+    "details": {
+      "brand": "Rohan LLC",
+      "origin": "Timor-Leste"
+    }
+  }
+}

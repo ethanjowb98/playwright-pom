@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0sw66pu7 Ergonomic Bamboo Ball",
+    "category": "fresh-produce",
+    "price": 26.45,
+    "stock": 43,
+    "details": {
+      "brand": "Veum, Hackett-Cummerata and Deckow",
+      "origin": "Nicaragua"
+    }
+  }
+}

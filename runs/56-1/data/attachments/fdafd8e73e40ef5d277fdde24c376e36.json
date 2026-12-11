@@ -1,0 +1,15 @@
+{
+  "id": "d6051f57-9f3c-4636-a74b-24b764da8a36",
+  "product_name": "QA-5-c1zkdc7d Modern Bamboo Chips",
+  "category": "bakery",
+  "price": 2.05,
+  "stock": 14,
+  "details": {
+    "brand": "Beahan, Greenfelder and Strosin",
+    "origin": "Denmark"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:42:52.98174+00:00"
+}

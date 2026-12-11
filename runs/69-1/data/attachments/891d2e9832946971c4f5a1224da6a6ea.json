@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5yznqpdu Rustic Metal Cheese",
+    "category": "other",
+    "price": 8.74,
+    "stock": 37,
+    "details": {
+      "brand": "Ferry, Stokes and Harvey",
+      "origin": "Guam"
+    }
+  }
+}

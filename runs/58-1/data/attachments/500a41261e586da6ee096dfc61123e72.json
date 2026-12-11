@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "80e8d1f4-15d7-4fcd-b0c2-980af539cc16",
+    "order_number": "O86662",
+    "status": "pending",
+    "total_amount": 98.31,
+    "created_at": "2026-11-28T11:08:08.514615+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-5am0zs6s Bespoke Rubber Chips",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 21.12,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-ansnigdr Rustic Gold Table",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 25.73,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

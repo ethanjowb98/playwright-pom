@@ -1,0 +1,15 @@
+{
+  "id": "e51f8278-929a-49f5-9795-62c52376926b",
+  "product_name": "QA-6-9iqvhhka Rustic Steel Cheese",
+  "category": "snacks",
+  "price": 43.04,
+  "stock": 39,
+  "details": {
+    "brand": "Veum, Sipes and Bogisich",
+    "origin": "Ecuador"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:18.537541+00:00"
+}

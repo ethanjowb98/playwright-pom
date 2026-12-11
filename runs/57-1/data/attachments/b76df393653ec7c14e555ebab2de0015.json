@@ -1,0 +1,15 @@
+{
+  "id": "f803ca1a-049f-427c-bbd1-53dd5f4d1e85",
+  "product_name": "QA-1-o6of1itc Electronic Silk Car",
+  "category": "frozen",
+  "price": 12.3,
+  "stock": 28,
+  "details": {
+    "brand": "Kozey, Murray and Herzog",
+    "origin": "Vietnam"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:15.572404+00:00"
+}

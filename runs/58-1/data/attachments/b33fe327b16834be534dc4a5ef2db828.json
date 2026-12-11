@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p99u0ak7 Tasty Aluminum Chips",
+    "category": "pantry",
+    "price": 37.35,
+    "stock": 22,
+    "details": {
+      "brand": "Baumbach Inc",
+      "origin": "Moldova"
+    }
+  }
+}

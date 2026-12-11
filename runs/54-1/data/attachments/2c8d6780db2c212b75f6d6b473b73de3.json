@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-t7onze90 Intelligent Gold Bacon",
+    "category": "bakery",
+    "price": 35.42,
+    "stock": 46,
+    "details": {
+      "brand": "Rutherford LLC",
+      "origin": "Tokelau"
+    }
+  }
+}

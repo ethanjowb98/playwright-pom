@@ -1,0 +1,15 @@
+{
+  "id": "479e34bc-909f-4238-95a3-91bd01611245",
+  "product_name": "QA-1-r2ofyll9 Refined Rubber Chips",
+  "category": "beverages",
+  "price": 15.79,
+  "stock": 46,
+  "details": {
+    "brand": "Metz, Runolfsson and Kihn",
+    "origin": "Puerto Rico"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:17:36.266686+00:00"
+}

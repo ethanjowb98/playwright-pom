@@ -1,0 +1,15 @@
+{
+  "id": "f56dd0b9-5913-4d78-ad0d-1836e2b8c78b",
+  "product_name": "QA-1-ce53cpcd Sleek Concrete Table",
+  "category": "bakery",
+  "price": 17.26,
+  "stock": 21,
+  "details": {
+    "brand": "Jakubowski - Steuber",
+    "origin": "Guam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:23:16.370964+00:00"
+}

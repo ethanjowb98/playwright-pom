@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nhplthl4 Tasty Wooden Salad",
+    "category": "pantry",
+    "price": 8.44,
+    "stock": 10,
+    "details": {
+      "brand": "Weimann - Sauer",
+      "origin": "Portugal"
+    }
+  }
+}

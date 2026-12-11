@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-dgced0xp Luxurious Gold Pizza",
+    "category": "beverages",
+    "price": 14.83,
+    "stock": 37,
+    "details": {
+      "brand": "Bogan - Bashirian",
+      "origin": "Chile"
+    },
+    "weighted": true
+  }
+}

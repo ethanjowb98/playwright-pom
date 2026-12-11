@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-2w2b6c9i sort Alpha",
+    "category": "meat-seafood",
+    "price": 8.58,
+    "stock": 45,
+    "details": {
+      "brand": "Reynolds - Dietrich",
+      "origin": "Macao"
+    }
+  }
+}

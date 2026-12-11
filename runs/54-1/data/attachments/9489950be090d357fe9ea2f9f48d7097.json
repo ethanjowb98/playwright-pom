@@ -1,0 +1,15 @@
+{
+  "id": "ea2ad3e0-7abb-4c68-a726-bdf7f9dc7398",
+  "product_name": "QA-3-g2jquyby Rustic Bamboo Pizza",
+  "category": "snacks",
+  "price": 38.03,
+  "stock": 31,
+  "details": {
+    "brand": "Marquardt-Corkery, Torp and Skiles",
+    "origin": "Mozambique"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:46.462307+00:00"
+}

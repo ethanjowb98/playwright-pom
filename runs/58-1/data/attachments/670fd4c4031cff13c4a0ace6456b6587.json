@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fsrvtj8b Intelligent Wooden Bacon",
+    "category": "frozen",
+    "price": 26.96,
+    "stock": 22,
+    "details": {
+      "brand": "Labadie - Volkman",
+      "origin": "Cambodia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-6u5hkuv6 sort Alpha",
+    "category": "frozen",
+    "price": 12.68,
+    "stock": 36,
+    "details": {
+      "brand": "O'Keefe Group",
+      "origin": "Nauru"
+    }
+  }
+}

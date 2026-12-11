@@ -1,0 +1,15 @@
+{
+  "id": "9b0059fe-00ac-47f4-824b-265ae66581cc",
+  "product_name": "QA-1-psmn0lzy Recycled Concrete Chicken",
+  "category": "beverages",
+  "price": 48.79,
+  "stock": 12,
+  "details": {
+    "brand": "Littel - Shanahan",
+    "origin": "Eswatini"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:24:38.780072+00:00"
+}

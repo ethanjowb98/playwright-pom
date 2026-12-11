@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "7e09015f-6785-447c-ad2e-e009c1e3aaa0",
+      "product_id": "7b153ca4-87db-4e03-814c-8c7f0755c6d7",
+      "product_name": "QA-1-kjh0rkez Gorgeous Aluminum Chips",
+      "price": 8.91,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-08T13:52:52.63006+00:00",
+      "updated_at": "2026-12-08T13:52:52.63006+00:00"
+    },
+    {
+      "id": "ad8b6d22-e8ce-43c1-b832-85d3b73474c9",
+      "product_id": "b011f7a8-80b9-451f-bbd8-4bfb7c8fb4ec",
+      "product_name": "QA-1-rs0p2sps Sleek Silk Shoes",
+      "price": 7.26,
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "created_at": "2026-12-08T13:52:52.056135+00:00",
+      "updated_at": "2026-12-08T13:52:52.056135+00:00"
+    }
+  ]
+}

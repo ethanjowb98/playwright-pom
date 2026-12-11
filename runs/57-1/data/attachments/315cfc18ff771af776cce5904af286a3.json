@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-81oxyxti Unbranded Aluminum Mouse",
+    "category": "snacks",
+    "price": 34.05,
+    "stock": 33,
+    "details": {
+      "brand": "Wilkinson, Wilderman and Hessel",
+      "origin": "Samoa"
+    }
+  }
+}

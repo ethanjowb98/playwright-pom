@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-zja8848d Incredible Marble Table",
+    "category": "frozen",
+    "price": 25.29,
+    "stock": 36,
+    "details": {
+      "brand": "Quitzon - Sawayn",
+      "origin": "Ghana"
+    }
+  }
+}

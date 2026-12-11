@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-g0f5f3vo Small Silk Gloves",
+    "category": "snacks",
+    "price": 33.74,
+    "stock": 48,
+    "details": {
+      "brand": "Ryan LLC",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

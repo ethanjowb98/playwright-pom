@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "d7c17b3b-ba96-4a0c-ae5e-3e55967d7716",
+      "order_number": "O65944",
+      "status": "pending",
+      "total_amount": 5.18,
+      "notes": null,
+      "created_at": "2026-12-04T03:45:27.206392+00:00",
+      "updated_at": "2026-12-04T03:45:27.206392+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-guvh54c9 Small Gold Chips",
+          "category": "meat-seafood",
+          "quantity": 1,
+          "price": 5.18,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

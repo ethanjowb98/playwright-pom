@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z1yje2fm Recycled Aluminum Computer",
+    "category": "household",
+    "price": 14.16,
+    "stock": 42,
+    "details": {
+      "brand": "Swaniawski - Anderson-Crona",
+      "origin": "Tuvalu"
+    }
+  }
+}

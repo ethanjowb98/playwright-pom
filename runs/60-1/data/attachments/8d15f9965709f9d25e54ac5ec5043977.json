@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-0ga4y5cj Oriental Silk Table",
+    "category": "frozen",
+    "price": 7.18,
+    "stock": 43,
+    "details": {
+      "brand": "Lockman Group",
+      "origin": "Lebanon"
+    },
+    "weighted": true
+  }
+}

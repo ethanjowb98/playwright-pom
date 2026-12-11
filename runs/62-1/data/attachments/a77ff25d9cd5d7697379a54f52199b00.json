@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p6fsxw4z Gorgeous Rubber Tuna",
+    "category": "meat-seafood",
+    "price": 15.53,
+    "stock": 13,
+    "details": {
+      "brand": "Padberg-Harvey, Williamson and Ratke",
+      "origin": "Israel"
+    }
+  }
+}

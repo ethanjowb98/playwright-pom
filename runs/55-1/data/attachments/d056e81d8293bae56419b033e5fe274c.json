@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u3r1fhg8 Refined Rubber Pants",
+    "category": "fresh-produce",
+    "price": 2.91,
+    "stock": 49,
+    "details": {
+      "brand": "O'Kon Inc",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

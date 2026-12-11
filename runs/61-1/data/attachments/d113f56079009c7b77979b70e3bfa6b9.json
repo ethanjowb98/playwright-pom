@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-s4hjdl24 Oriental Rubber Car",
+    "category": "meat-seafood",
+    "price": 29.03,
+    "stock": 34,
+    "details": {
+      "brand": "Kreiger, Fritsch and Donnelly",
+      "origin": "South Sudan"
+    }
+  }
+}

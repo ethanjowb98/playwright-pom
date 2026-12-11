@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-16da9ui0 Luxurious Bronze Fish",
+    "category": "snacks",
+    "price": 17.02,
+    "stock": 32,
+    "details": {
+      "brand": "Mosciski - Terry",
+      "origin": "Kazakhstan"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

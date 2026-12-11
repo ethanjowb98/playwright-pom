@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "pantry",
+    "price": 28.29,
+    "stock": 25,
+    "details": {
+      "brand": "Emmerich, Thompson and Miller",
+      "origin": "Zambia"
+    }
+  }
+}

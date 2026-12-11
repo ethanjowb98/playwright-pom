@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rijdp9lq Luxurious Bronze Gloves",
+    "category": "snacks",
+    "price": 29.13,
+    "stock": 14,
+    "details": {
+      "brand": "Lindgren - Herzog",
+      "origin": "France"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1wniyjed Unbranded Cotton Pants",
+    "category": "household",
+    "price": 19.07,
+    "stock": 24,
+    "details": {
+      "brand": "Jenkins, Rohan and Davis",
+      "origin": "Moldova"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p91c8zyv Ergonomic Ceramic Soap",
+    "category": "fresh-produce",
+    "price": 40.06,
+    "stock": 46,
+    "details": {
+      "brand": "Russel LLC",
+      "origin": "Slovenia"
+    }
+  }
+}

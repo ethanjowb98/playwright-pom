@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rgi88lgt Ergonomic Aluminum Gloves",
+    "category": "fresh-produce",
+    "price": 25.55,
+    "stock": 20,
+    "details": {
+      "brand": "Hane-Bahringer, Cormier and Stehr",
+      "origin": "Chad"
+    }
+  }
+}

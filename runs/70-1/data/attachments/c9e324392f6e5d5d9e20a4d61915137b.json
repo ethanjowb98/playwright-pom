@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-umvsm2h0 Generic Bamboo Car",
+    "category": "other",
+    "price": 25.09,
+    "stock": 47,
+    "details": {
+      "brand": "Walter, D'Amore and Moore",
+      "origin": "Liechtenstein"
+    }
+  }
+}

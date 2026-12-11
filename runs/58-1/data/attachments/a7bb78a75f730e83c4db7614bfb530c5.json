@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-wgmktdzj Bespoke Bamboo Soap",
+    "category": "meat-seafood",
+    "price": 27.69,
+    "stock": 49,
+    "details": {
+      "brand": "Predovic - Beatty",
+      "origin": "Guyana"
+    },
+    "weighted": true
+  }
+}

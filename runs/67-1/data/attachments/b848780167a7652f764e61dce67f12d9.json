@@ -1,0 +1,19 @@
+{
+  "id": "4a960547-11be-40c0-8d99-a53fa8d455eb",
+  "order_number": "O27880",
+  "status": "processing",
+  "total_amount": 26.44,
+  "notes": null,
+  "created_at": "2026-12-08T13:50:32.155+00:00",
+  "updated_at": "2026-12-08T13:50:32.155+00:00",
+  "items": [
+    {
+      "product_id": "345f90e5-b2f3-4e53-9525-80608b81eacc",
+      "product_name": "QA-1-209vfmkz Practical Gold Soap",
+      "category": "pantry",
+      "quantity": 1,
+      "price": 26.44,
+      "temperature_zone": null
+    }
+  ]
+}

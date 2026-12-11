@@ -1,0 +1,15 @@
+{
+  "id": "2b907148-d4d5-453a-8f5d-29db415394ee",
+  "product_name": "QA-3-x4lhzbxf Oriental Metal Pants",
+  "category": "fresh-produce",
+  "price": 1.5,
+  "stock": 16,
+  "details": {
+    "brand": "Lynch Group",
+    "origin": "Cuba"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:06.686992+00:00"
+}

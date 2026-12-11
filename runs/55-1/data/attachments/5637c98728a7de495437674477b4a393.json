@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-73lrforo Bespoke Aluminum Table",
+    "category": "other",
+    "price": 19.14,
+    "stock": 16,
+    "details": {
+      "brand": "Schuppe, Hermiston-Schuppe and Macejkovic",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

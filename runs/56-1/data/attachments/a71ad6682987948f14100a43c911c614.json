@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5nhjodhe sort Bravo",
+    "category": "pantry",
+    "price": 25.1,
+    "stock": 18,
+    "details": {
+      "brand": "O'Connell Group",
+      "origin": "Germany"
+    }
+  }
+}

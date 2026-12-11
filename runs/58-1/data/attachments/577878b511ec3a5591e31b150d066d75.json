@@ -1,0 +1,15 @@
+{
+  "id": "4dbfaf90-54ec-4d27-9ec6-c26f40f7479a",
+  "product_name": "QA-7-fp8lag8j Awesome Wooden Shoes",
+  "category": "household",
+  "price": 5.61,
+  "stock": 19,
+  "details": {
+    "brand": "Greenholt - Mills",
+    "origin": "Thailand"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:57.52197+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-t7g1q979 Small Cotton Mouse",
+    "category": "other",
+    "price": 16.87,
+    "stock": 22,
+    "details": {
+      "brand": "Barton and Sons",
+      "origin": "Bahamas"
+    }
+  }
+}

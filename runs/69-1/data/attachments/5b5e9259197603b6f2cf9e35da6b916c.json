@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-1xjs5s53 Modern Concrete Pants",
+    "category": "snacks",
+    "price": 20.62,
+    "stock": 30,
+    "details": {
+      "brand": "Stiedemann, Lesch and Smitham",
+      "origin": "French Polynesia"
+    }
+  }
+}

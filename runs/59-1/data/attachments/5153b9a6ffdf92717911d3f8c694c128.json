@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8rkk68hy Fresh Silk Pants",
+    "category": "fresh-produce",
+    "price": 19.95,
+    "stock": 33,
+    "details": {
+      "brand": "Grady - Ernser",
+      "origin": "Iceland"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-f9kkgtih Electronic Gold Shoes",
+    "category": "bakery",
+    "price": 13.79,
+    "stock": 18,
+    "details": {
+      "brand": "Okuneva - Wilderman",
+      "origin": "Saint Helena"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4iefk2hf Practical Granite Computer",
+    "category": "meat-seafood",
+    "price": 6.44,
+    "stock": 38,
+    "details": {
+      "brand": "Friesen - Sawayn",
+      "origin": "Mayotte"
+    }
+  }
+}

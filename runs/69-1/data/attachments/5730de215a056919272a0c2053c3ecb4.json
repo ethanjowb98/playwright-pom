@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6m7n5v9r Soft Bamboo Hat",
+    "category": "fresh-produce",
+    "price": 31.4,
+    "stock": 45,
+    "details": {
+      "brand": "Franecki, Jacobi and Baumbach",
+      "origin": "Liberia"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "cab68d35-8088-4e7d-ba90-21a5c3eb4c8b",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "pending",
+    "total_amount": 63.6,
+    "notes": "updated",
+    "created_at": "2026-11-23T11:32:05.276569+00:00",
+    "updated_at": "2026-11-23T11:32:05.276569+00:00",
+    "order_number": "O79815"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-g4hp06xc Practical Cotton Towels",
+    "category": "meat-seafood",
+    "price": 16.92,
+    "stock": 15,
+    "details": {
+      "brand": "Sanford, Hayes and Pollich",
+      "origin": "Iraq"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

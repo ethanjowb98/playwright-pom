@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-0fqettkf Generic Wooden Cheese",
+    "category": "pantry",
+    "price": 5.25,
+    "stock": 11,
+    "details": {
+      "brand": "Hirthe, Zemlak and Feest",
+      "origin": "Republic of Korea"
+    },
+    "weighted": true
+  }
+}

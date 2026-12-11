@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5e0vilol Frozen Cotton Computer",
+    "category": "household",
+    "price": 16.88,
+    "stock": 28,
+    "details": {
+      "brand": "Herzog - Blick",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

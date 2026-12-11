@@ -1,0 +1,15 @@
+{
+  "id": "5192faef-fcb7-4f63-894b-ad837c64a692",
+  "product_name": "QA-1-occnmosb Elegant Steel Table",
+  "category": "other",
+  "price": 1.12,
+  "stock": 26,
+  "details": {
+    "brand": "O'Conner, Bernier and Macejkovic",
+    "origin": "Cook Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:34:11.554629+00:00"
+}

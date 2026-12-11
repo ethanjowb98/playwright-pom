@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ugcg2zs3 Rustic Metal Chips",
+    "category": "beverages",
+    "price": 14.95,
+    "stock": 36,
+    "details": {
+      "brand": "Hauck, Abshire and Russel",
+      "origin": "Netherlands"
+    },
+    "temperature_zone": "Dry"
+  }
+}

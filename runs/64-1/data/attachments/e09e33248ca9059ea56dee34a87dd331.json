@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-d3risod2 Ergonomic Steel Ball",
+    "category": "bakery",
+    "price": 12.81,
+    "stock": 34,
+    "details": {
+      "brand": "Goldner Group",
+      "origin": "Montserrat"
+    },
+    "weighted": true
+  }
+}

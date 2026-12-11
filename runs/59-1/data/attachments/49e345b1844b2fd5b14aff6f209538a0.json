@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-ltw7hs0s sort Charlie",
+    "category": "pantry",
+    "price": 14.99,
+    "stock": 11,
+    "details": {
+      "brand": "Ondricka Group",
+      "origin": "New Caledonia"
+    }
+  }
+}

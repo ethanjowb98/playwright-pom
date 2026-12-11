@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0xwnrsfm Fantastic Aluminum Bike",
+    "category": "household",
+    "price": 29.32,
+    "stock": 33,
+    "details": {
+      "brand": "Hand Group",
+      "origin": "Myanmar"
+    }
+  }
+}

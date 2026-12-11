@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s854pbot Generic Concrete Pants",
+    "category": "bakery",
+    "price": 13.54,
+    "stock": 16,
+    "details": {
+      "brand": "Stokes Group",
+      "origin": "Niger"
+    }
+  }
+}

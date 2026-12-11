@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0fyfhcq2 Handmade Granite Gloves",
+    "category": "meat-seafood",
+    "price": 4.88,
+    "stock": 2,
+    "details": {
+      "brand": "Bergstrom, Windler and Langworth",
+      "origin": "Somalia"
+    }
+  }
+}

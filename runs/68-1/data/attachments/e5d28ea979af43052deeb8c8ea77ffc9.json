@@ -1,0 +1,15 @@
+{
+  "id": "fb9efb6c-c1f2-4310-a566-7006ac4dedcf",
+  "product_name": "QA-1-8chz6607 Refined Steel Fish",
+  "category": "frozen",
+  "price": 34.05,
+  "stock": 18,
+  "details": {
+    "brand": "Wisozk, Connelly and Rogahn",
+    "origin": "Tonga"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:30.846053+00:00"
+}

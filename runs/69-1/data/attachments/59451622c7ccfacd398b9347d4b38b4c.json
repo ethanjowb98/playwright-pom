@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-49g0zb56 Generic Bamboo Bacon",
+    "category": "dairy-eggs",
+    "price": 31.54,
+    "stock": 22,
+    "details": {
+      "brand": "Nienow - Kshlerin",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

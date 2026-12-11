@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ajg7mu3z Licensed Bronze Sausages",
+    "category": "meat-seafood",
+    "price": 8.14,
+    "stock": 48,
+    "details": {
+      "brand": "Schaden - Osinski",
+      "origin": "Belgium"
+    }
+  }
+}

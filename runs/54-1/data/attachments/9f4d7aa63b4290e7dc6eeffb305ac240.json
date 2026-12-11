@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-90zpzkm4 Awesome Gold Ball",
+    "category": "bakery",
+    "price": 29.62,
+    "stock": 41,
+    "details": {
+      "brand": "Jacobson - Jenkins",
+      "origin": "Christmas Island"
+    }
+  }
+}

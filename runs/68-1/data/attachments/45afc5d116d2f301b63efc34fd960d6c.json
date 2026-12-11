@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-5et3ppbg sort Alpha",
+    "category": "pantry",
+    "price": 35.27,
+    "stock": 38,
+    "details": {
+      "brand": "Renner - Hackett",
+      "origin": "Morocco"
+    }
+  }
+}

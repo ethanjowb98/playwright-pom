@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s66ppq91 Recycled Gold Bacon",
+    "category": "dairy-eggs",
+    "price": 47.85,
+    "stock": 23,
+    "details": {
+      "brand": "Beer Inc",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

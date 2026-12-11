@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "356b227c-f2b2-4f9f-ab22-ed49266fb550",
+      "product_id": "4734f3db-7604-43a8-b53d-175b865cde53",
+      "product_name": "QA-1-1nagmyeb Elegant Bamboo Pizza",
+      "price": 39.69,
+      "category": "bakery",
+      "quantity": 3,
+      "created_at": "2026-11-25T11:55:26.517194+00:00",
+      "updated_at": "2026-11-25T11:55:26.517194+00:00"
+    }
+  ]
+}

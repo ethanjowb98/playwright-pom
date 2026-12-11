@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c7m4fczg Gorgeous Plastic Car",
+    "category": "other",
+    "price": 39.05,
+    "stock": 13,
+    "details": {
+      "brand": "Mayert, Huel and Daugherty",
+      "origin": "Dominica"
+    }
+  }
+}

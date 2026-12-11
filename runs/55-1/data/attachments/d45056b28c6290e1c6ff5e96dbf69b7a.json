@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-wnleqc1b sort Alpha",
+    "category": "other",
+    "price": 14.73,
+    "stock": 21,
+    "details": {
+      "brand": "Jerde Group",
+      "origin": "Belize"
+    }
+  }
+}

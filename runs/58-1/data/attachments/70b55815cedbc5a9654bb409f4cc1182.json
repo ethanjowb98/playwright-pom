@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-vypmis37 Luxurious Marble Fish",
+    "category": "other",
+    "price": 6.72,
+    "stock": 13,
+    "details": {
+      "brand": "Schimmel, Daniel and Nitzsche",
+      "origin": "Malta"
+    },
+    "weighted": false
+  }
+}

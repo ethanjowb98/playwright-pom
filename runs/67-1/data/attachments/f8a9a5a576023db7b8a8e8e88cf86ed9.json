@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "2e3125f0-4eb8-4da8-ae26-3a6f742cc76b",
+      "product_id": "f9829d2c-a848-477a-96ec-39bcd1d5ae87",
+      "product_name": "QA-1-9xq1efci Unbranded Wooden Table",
+      "price": 24.19,
+      "category": "beverages",
+      "quantity": 2,
+      "created_at": "2026-12-08T13:52:10.446993+00:00",
+      "updated_at": "2026-12-08T13:52:10.446993+00:00"
+    },
+    {
+      "id": "1dacdd5d-a840-49b3-b799-6e73b04208c0",
+      "product_id": "08e3c24f-817c-4cf9-946f-0b0e1cbe0c0d",
+      "product_name": "QA-1-92np84kr Tasty Plastic Chips",
+      "price": 22.4,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-12-08T13:52:11.007674+00:00",
+      "updated_at": "2026-12-08T13:52:11.007674+00:00"
+    }
+  ]
+}

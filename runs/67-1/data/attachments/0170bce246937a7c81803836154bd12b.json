@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k963mm3p Recycled Metal Ball",
+    "category": "frozen",
+    "price": 24.73,
+    "stock": 2,
+    "details": {
+      "brand": "Dibbert, Dicki and Stark",
+      "origin": "India"
+    }
+  }
+}

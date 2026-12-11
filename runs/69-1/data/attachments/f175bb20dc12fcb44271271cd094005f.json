@@ -1,0 +1,19 @@
+{
+  "id": "6aa61c70-b111-4035-a394-b15c87f90bbc",
+  "order_number": "O43931",
+  "status": "pending",
+  "total_amount": 1.47,
+  "notes": null,
+  "created_at": "2026-12-10T17:33:12.357176+00:00",
+  "updated_at": "2026-12-10T17:33:12.357176+00:00",
+  "items": [
+    {
+      "product_id": "0f8eb37c-bd6c-421f-a28e-d82f045d3902",
+      "product_name": "QA-1-6tejxoak Electronic Aluminum Pizza",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 1.47,
+      "temperature_zone": null
+    }
+  ]
+}

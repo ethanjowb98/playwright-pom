@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-zngrzrwu Electronic Bamboo Car",
+    "category": "fresh-produce",
+    "price": 8.13,
+    "stock": 36,
+    "details": {
+      "brand": "Schumm, Hudson-Fadel and Prohaska",
+      "origin": "Eritrea"
+    }
+  }
+}

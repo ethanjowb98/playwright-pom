@@ -1,0 +1,27 @@
+{
+  "id": "9a750212-9e27-49cf-a34c-a8345a771b2e",
+  "order_number": "O29139",
+  "status": "pending",
+  "total_amount": 128.92,
+  "notes": null,
+  "created_at": "2026-12-08T13:50:20.218021+00:00",
+  "updated_at": "2026-12-08T13:50:20.218021+00:00",
+  "items": [
+    {
+      "product_id": "60f48123-7d29-4811-96eb-066eec4f6c01",
+      "product_name": "QA-1-1iykaha4 Licensed Granite Sausages",
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "price": 38.59,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "705ab9ce-dcde-490c-826d-369362f46113",
+      "product_name": "QA-1-hc5z11ah Rustic Concrete Sausages",
+      "category": "other",
+      "quantity": 1,
+      "price": 13.15,
+      "temperature_zone": null
+    }
+  ]
+}

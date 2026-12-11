@@ -1,0 +1,27 @@
+{
+  "id": "0a175183-a00b-4449-9e5b-e30261300736",
+  "order_number": "O19931",
+  "status": "pending",
+  "total_amount": 69.8,
+  "notes": "Leave at the door",
+  "created_at": "2026-12-10T17:30:07.404017+00:00",
+  "updated_at": "2026-12-10T17:30:07.404017+00:00",
+  "items": [
+    {
+      "product_id": "b2b07d19-8260-44c2-a74a-c5f7a6e4ac0d",
+      "product_name": "QA-1-3guh712i Unbranded Wooden Pants",
+      "category": "beverages",
+      "quantity": 2,
+      "price": 11.35,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "d8d15f6f-ffef-4879-874a-303c11eac1be",
+      "product_name": "QA-1-zgd8npnl Rustic Plastic Towels",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 15.7,
+      "temperature_zone": null
+    }
+  ]
+}

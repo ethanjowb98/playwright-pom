@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6u2x9rd9 Incredible Plastic Computer",
+    "category": "dairy-eggs",
+    "price": 28.17,
+    "stock": 48,
+    "details": {
+      "brand": "Borer, Parker and Homenick",
+      "origin": "Monaco"
+    }
+  }
+}

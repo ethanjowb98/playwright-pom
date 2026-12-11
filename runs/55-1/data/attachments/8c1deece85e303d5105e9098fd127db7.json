@@ -1,0 +1,15 @@
+{
+  "id": "f0392fea-5f7e-4cef-aacb-32a3612791a2",
+  "product_name": "QA-3-n1dly6hw Awesome Gold Tuna",
+  "category": "snacks",
+  "price": 9.87,
+  "stock": 41,
+  "details": {
+    "brand": "Smith and Sons",
+    "origin": "Egypt"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:04.11156+00:00"
+}

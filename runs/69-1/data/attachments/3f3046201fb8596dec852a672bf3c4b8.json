@@ -1,0 +1,15 @@
+{
+  "id": "7755f523-8158-4d63-88ce-84eaecc76857",
+  "product_name": "QA-1-rdl3iq9q Elegant Silk Fish",
+  "category": "meat-seafood",
+  "price": 34.64,
+  "stock": 14,
+  "details": {
+    "brand": "Abernathy Inc",
+    "origin": "Central African Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:32:48.974546+00:00"
+}

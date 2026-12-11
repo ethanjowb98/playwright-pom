@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ffcp4jo8 Luxurious Aluminum Gloves",
+    "category": "pantry",
+    "price": 46.1,
+    "stock": "x",
+    "details": {
+      "brand": "Kunze, Adams and Wiza",
+      "origin": "Tuvalu"
+    }
+  }
+}

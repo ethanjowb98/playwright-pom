@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-946zwg5u sort Bravo",
+    "category": "dairy-eggs",
+    "price": 38,
+    "stock": 20,
+    "details": {
+      "brand": "McGlynn Group",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

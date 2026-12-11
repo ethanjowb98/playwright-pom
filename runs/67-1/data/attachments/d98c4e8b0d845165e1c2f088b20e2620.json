@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bckqw7lx Electronic Wooden Towels",
+    "category": "dairy-eggs",
+    "price": 16.38,
+    "stock": 2,
+    "details": {
+      "brand": "Kshlerin - Windler",
+      "origin": "New Zealand"
+    }
+  }
+}

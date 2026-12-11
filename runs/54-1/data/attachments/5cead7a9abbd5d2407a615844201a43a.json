@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-kchyesdx sort Bravo",
+    "category": "frozen",
+    "price": 17.76,
+    "stock": 50,
+    "details": {
+      "brand": "Thompson Inc",
+      "origin": "Afghanistan"
+    }
+  }
+}

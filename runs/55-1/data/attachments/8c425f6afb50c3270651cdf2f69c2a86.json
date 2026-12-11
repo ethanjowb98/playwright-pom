@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a687w65a Tasty Marble Shirt",
+    "category": "dairy-eggs",
+    "price": 18.56,
+    "stock": 45,
+    "details": {
+      "brand": "Boehm Group",
+      "origin": "Canada"
+    }
+  }
+}

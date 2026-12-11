@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-of9naunl Ergonomic Ceramic Salad",
+    "category": "pantry",
+    "price": 32.16,
+    "stock": 26,
+    "details": {
+      "brand": "Dietrich, Schroeder and Blanda",
+      "origin": "Portugal"
+    }
+  }
+}

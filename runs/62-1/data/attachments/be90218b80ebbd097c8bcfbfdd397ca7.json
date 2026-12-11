@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2tcuisy9 Unbranded Granite Chair",
+    "category": "fresh-produce",
+    "price": 11.05,
+    "stock": 38,
+    "details": {
+      "brand": "Beahan and Sons",
+      "origin": "Ireland"
+    }
+  }
+}

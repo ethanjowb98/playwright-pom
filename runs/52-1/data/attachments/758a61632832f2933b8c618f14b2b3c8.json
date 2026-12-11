@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3bqd6dtz Small Steel Gloves",
+    "category": "frozen",
+    "price": 43.18,
+    "stock": 16,
+    "details": {
+      "brand": "Pfannerstill - Cartwright",
+      "origin": "Benin"
+    }
+  }
+}

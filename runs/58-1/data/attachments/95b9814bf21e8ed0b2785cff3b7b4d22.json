@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-loru6c0m Intelligent Bronze Chicken",
+    "category": "bakery",
+    "price": 41.93,
+    "stock": 33,
+    "details": {
+      "brand": "Batz Group",
+      "origin": "American Samoa"
+    }
+  }
+}

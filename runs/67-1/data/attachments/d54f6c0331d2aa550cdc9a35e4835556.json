@@ -1,0 +1,27 @@
+{
+  "id": "46c4dfe5-0a7b-4ad8-9211-28c957feb61a",
+  "order_number": "O94934",
+  "status": "pending",
+  "total_amount": 59.67,
+  "notes": "Leave at the door",
+  "created_at": "2026-12-08T13:50:11.441358+00:00",
+  "updated_at": "2026-12-08T13:50:11.441358+00:00",
+  "items": [
+    {
+      "product_id": "c1cb2845-7b61-4999-bef7-b0b39dbec642",
+      "product_name": "QA-1-k2g9jen8 Generic Granite Car",
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "price": 10.72,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "00464460-1585-4ac4-9b69-ae7f262b409f",
+      "product_name": "QA-1-q6alf789 Handcrafted Cotton Ball",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 48.95,
+      "temperature_zone": null
+    }
+  ]
+}

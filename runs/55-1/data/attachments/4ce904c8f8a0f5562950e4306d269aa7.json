@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j0mze7cf Fresh Rubber Table",
+    "category": "pantry",
+    "price": 25.46,
+    "stock": 15,
+    "details": {
+      "brand": "Stracke, Dietrich and Hilpert",
+      "origin": "Romania"
+    }
+  }
+}

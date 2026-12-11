@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-3kqpxl9v sort Charlie",
+    "category": "snacks",
+    "price": 9.36,
+    "stock": 25,
+    "details": {
+      "brand": "Kling, Abbott and Spencer",
+      "origin": "Réunion"
+    }
+  }
+}

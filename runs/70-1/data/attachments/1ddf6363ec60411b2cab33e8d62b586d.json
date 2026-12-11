@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ekgtey4u Fantastic Ceramic Pizza",
+    "category": "household",
+    "price": 42.75,
+    "stock": 31,
+    "details": {
+      "brand": "Nienow and Sons",
+      "origin": "North Macedonia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4ogi51tt Practical Bamboo Towels",
+    "category": "other",
+    "price": "abc",
+    "stock": 11,
+    "details": {
+      "brand": "Nicolas - White",
+      "origin": "Turkey"
+    }
+  }
+}

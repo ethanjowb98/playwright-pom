@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-5et3ppbg sort Charlie",
+    "category": "snacks",
+    "price": 30.81,
+    "stock": 46,
+    "details": {
+      "brand": "Russel and Sons",
+      "origin": "Malta"
+    }
+  }
+}

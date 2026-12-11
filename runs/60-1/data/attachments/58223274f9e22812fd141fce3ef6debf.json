@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1l92br51 Fresh Ceramic Towels",
+    "category": "household",
+    "price": 8.91,
+    "stock": 42,
+    "details": {
+      "brand": "O'Connell, Rippin and Balistreri",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

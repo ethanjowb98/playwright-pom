@@ -1,0 +1,15 @@
+{
+  "id": "70e2bc6b-ab02-4d9e-a504-bee39054108e",
+  "product_name": "QA-3-xcbuz8ni Modern Ceramic Towels",
+  "category": "bakery",
+  "price": 45.95,
+  "stock": 44,
+  "details": {
+    "brand": "Raynor LLC",
+    "origin": "Isle of Man"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-25T11:54:04.23644+00:00"
+}

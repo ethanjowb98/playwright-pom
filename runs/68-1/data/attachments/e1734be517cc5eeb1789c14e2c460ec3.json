@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "70a21678-289b-457a-bcab-9843318fddc6",
+    "order_number": "O58751",
+    "status": "pending",
+    "total_amount": 55.14,
+    "created_at": "2026-12-09T15:45:43.518774+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-8ujk2bfb Luxurious Granite Salad",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 18.38,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

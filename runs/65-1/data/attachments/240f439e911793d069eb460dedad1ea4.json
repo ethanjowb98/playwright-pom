@@ -1,0 +1,15 @@
+{
+  "id": "11fa8f45-147e-47d8-96d7-7f9af7bd8117",
+  "product_name": "QA-1-cjucef93 Recycled Concrete Chair",
+  "category": "bakery",
+  "price": 14.49,
+  "stock": 11,
+  "details": {
+    "brand": "Homenick LLC",
+    "origin": "Georgia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:09:16.476082+00:00"
+}

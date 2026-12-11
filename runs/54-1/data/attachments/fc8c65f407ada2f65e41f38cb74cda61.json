@@ -1,0 +1,15 @@
+{
+  "id": "10ed0f1a-a751-4d4f-b3da-247b76f0a235",
+  "product_name": "QA-1-x4fqnm67 Tasty Wooden Pizza",
+  "category": "frozen",
+  "price": 49.48,
+  "stock": 14,
+  "details": {
+    "brand": "Streich, Bergstrom and Langworth",
+    "origin": "Ecuador"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:08:45.343179+00:00"
+}

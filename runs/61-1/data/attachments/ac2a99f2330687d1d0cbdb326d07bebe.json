@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z8near7f Modern Aluminum Towels",
+    "category": "dairy-eggs",
+    "price": 19.32,
+    "stock": 18,
+    "details": {
+      "brand": "Herman - Fisher",
+      "origin": "Madagascar"
+    }
+  }
+}

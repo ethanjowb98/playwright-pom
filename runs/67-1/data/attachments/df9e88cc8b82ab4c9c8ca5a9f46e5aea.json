@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-esv6kxwr sort Alpha",
+    "category": "other",
+    "price": 45.9,
+    "stock": 42,
+    "details": {
+      "brand": "Strosin, Pollich and Cormier",
+      "origin": "Slovakia"
+    }
+  }
+}

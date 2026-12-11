@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-3k5yemqk Gorgeous Bamboo Shoes",
+    "category": "snacks",
+    "price": 38.37,
+    "stock": 1.5,
+    "details": {
+      "brand": "Price, Kunde and Hodkiewicz",
+      "origin": "Greenland"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v0hrdvqx Tasty Cotton Soap",
+    "category": "fresh-produce",
+    "price": 4.7,
+    "stock": 14,
+    "details": {
+      "brand": "Bradtke, Frami and Veum",
+      "origin": "Heard Island and McDonald Islands"
+    },
+    "weighted": true
+  }
+}

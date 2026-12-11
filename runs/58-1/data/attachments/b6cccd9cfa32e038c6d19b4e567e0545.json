@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ozfn8kwu Tasty Ceramic Salad",
+    "category": "pantry",
+    "price": 33.75,
+    "stock": 44,
+    "details": {
+      "brand": "Breitenberg - Farrell",
+      "origin": "Panama"
+    }
+  }
+}

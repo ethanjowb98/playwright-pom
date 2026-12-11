@@ -1,0 +1,15 @@
+{
+  "id": "c8301c65-9357-4be4-b807-86f2cfc7b1bd",
+  "product_name": "QA-8-pymg2evc sort Alpha",
+  "category": "dairy-eggs",
+  "price": 27.8,
+  "stock": 26,
+  "details": {
+    "brand": "Goodwin, Lebsack and Blanda",
+    "origin": "Serbia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:48.160762+00:00"
+}

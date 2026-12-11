@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-whs4x5fd Incredible Ceramic Fish",
+    "category": "pantry",
+    "price": 40.25,
+    "stock": 45,
+    "details": {
+      "brand": "Walsh - Rath",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "9ed2311e-1eeb-4ad5-a28b-9e8bf66cda04",
+  "order_number": "O29303",
+  "status": "shipped",
+  "total_amount": 16.67,
+  "notes": null,
+  "created_at": "2026-11-22T10:32:51.874688+00:00",
+  "updated_at": "2026-11-22T10:32:51.874688+00:00",
+  "items": [
+    {
+      "product_id": "ede240cb-12e7-4cec-8b15-92e8426ef7bd",
+      "product_name": "QA-1-90zxhtp2 Tasty Concrete Bacon",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 16.67,
+      "temperature_zone": null
+    }
+  ]
+}

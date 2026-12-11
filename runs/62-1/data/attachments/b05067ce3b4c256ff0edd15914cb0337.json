@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-l659ln0p Soft Plastic Fish",
+    "category": "pantry",
+    "price": 29.9,
+    "stock": 43,
+    "details": {
+      "brand": "Blick, Heller and Harber",
+      "origin": "Georgia"
+    }
+  }
+}

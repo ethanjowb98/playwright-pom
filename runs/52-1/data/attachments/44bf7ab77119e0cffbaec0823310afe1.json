@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "other",
+    "price": 40.94,
+    "stock": 48,
+    "details": {
+      "brand": "Kub Inc",
+      "origin": "Guatemala"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-ikxmxq2d Elegant Bamboo Shoes",
+    "category": "meat-seafood",
+    "price": 38.13,
+    "stock": 50,
+    "details": {
+      "brand": "Hyatt - Romaguera",
+      "origin": "Bolivia"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

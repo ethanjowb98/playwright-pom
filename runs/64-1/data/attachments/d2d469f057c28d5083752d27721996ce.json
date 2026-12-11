@@ -1,0 +1,15 @@
+{
+  "id": "1026b829-90b1-472b-91df-d69e85473677",
+  "product_name": "QA-1-9zgccaf1 Electronic Plastic Car",
+  "category": "bakery",
+  "price": 4.35,
+  "stock": 13,
+  "details": {
+    "brand": "Crist - Pacocha",
+    "origin": "Angola"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:24:34.000193+00:00"
+}

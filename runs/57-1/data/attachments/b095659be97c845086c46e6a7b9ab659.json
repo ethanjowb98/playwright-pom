@@ -1,0 +1,19 @@
+{
+  "id": "f65d2f90-2a75-429a-a810-6fabe3d3b080",
+  "order_number": "O24346",
+  "status": "processing",
+  "total_amount": 32.82,
+  "notes": null,
+  "created_at": "2026-11-27T11:39:13.944181+00:00",
+  "updated_at": "2026-11-27T11:39:13.944181+00:00",
+  "items": [
+    {
+      "product_id": "93801640-83af-4918-be16-0342dfb81b8c",
+      "product_name": "QA-1-le3v590i Recycled Bronze Bacon",
+      "category": "frozen",
+      "quantity": 3,
+      "price": 10.94,
+      "temperature_zone": null
+    }
+  ]
+}

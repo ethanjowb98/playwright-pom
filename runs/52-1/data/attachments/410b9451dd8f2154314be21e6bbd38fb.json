@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n2uegtb1 Elegant Granite Bike",
+    "category": "frozen",
+    "price": 22.78,
+    "stock": 14,
+    "details": {
+      "brand": "Batz, Stracke and Fisher",
+      "origin": "United Kingdom"
+    }
+  }
+}

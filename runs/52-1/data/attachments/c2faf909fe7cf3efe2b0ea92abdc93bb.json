@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qf49sw32 Small Rubber Gloves",
+    "category": "fresh-produce",
+    "price": 30.37,
+    "stock": 35,
+    "details": {
+      "brand": "Little Inc",
+      "origin": "Ecuador"
+    }
+  }
+}

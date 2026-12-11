@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mzvqo09f Practical Cotton Sausages",
+    "category": "snacks",
+    "price": 24.16,
+    "stock": 16,
+    "details": {
+      "brand": "Hettinger, Glover and Dickens",
+      "origin": "Kuwait"
+    }
+  }
+}

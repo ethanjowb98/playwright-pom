@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-nhr202v7 sort Alpha",
+    "category": "pantry",
+    "price": 33.89,
+    "stock": 36,
+    "details": {
+      "brand": "Bernhard - Wolf",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h60z1bf3 Modern Steel Cheese",
+    "category": "beverages",
+    "price": 8.52,
+    "stock": 36,
+    "details": {
+      "brand": "Kohler Group",
+      "origin": "Ukraine"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "e2e48d89-b656-40e1-9950-775764021723",
+  "product_name": "QA-1-bn7vo7ny Incredible Concrete Cheese",
+  "category": "bakery",
+  "price": 17.02,
+  "stock": 34,
+  "details": {
+    "brand": "Bartell - Beer",
+    "origin": "Svalbard & Jan Mayen Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:23.855677+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "a91d0be8-c516-44ba-930e-b24ea5db2160",
+  "product_name": "QA-5-6lwzyjba sort Alpha",
+  "category": "household",
+  "price": 42.96,
+  "stock": 37,
+  "details": {
+    "brand": "Wintheiser and Sons",
+    "origin": "Svalbard & Jan Mayen Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:35.265446+00:00"
+}

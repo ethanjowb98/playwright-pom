@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ntmq7wfh Elegant Gold Soap",
+    "price": 49.32,
+    "stock": 33,
+    "details": {
+      "brand": "Hoppe, Murray and Klein",
+      "origin": "Micronesia"
+    }
+  }
+}

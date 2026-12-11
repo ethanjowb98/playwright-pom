@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fvws88pn Electronic Bamboo Pizza",
+    "category": "snacks",
+    "price": 43.67,
+    "stock": 39,
+    "details": {
+      "brand": "Johnston - Pagac",
+      "origin": "Cameroon"
+    }
+  }
+}

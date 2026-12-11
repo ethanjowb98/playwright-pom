@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-awwkqucw Modern Ceramic Pizza",
+    "category": "snacks",
+    "price": 12.08,
+    "stock": 32,
+    "details": {
+      "brand": "Bernier-Franecki, Baumbach and Pollich-O'Connell",
+      "origin": "Hungary"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-hhi4cunc Awesome Steel Bacon",
+    "category": "frozen",
+    "price": "abc",
+    "stock": 42,
+    "details": {
+      "brand": "Purdy, Senger and Walsh-Brekke",
+      "origin": "Cuba"
+    }
+  }
+}

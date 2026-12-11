@@ -1,0 +1,15 @@
+{
+  "id": "b70e3ad5-0a39-4003-9eed-bc9ed2cf28ef",
+  "product_name": "QA-1-kx1vjrsx Fresh Wooden Pizza",
+  "category": "frozen",
+  "price": 39.71,
+  "stock": 2,
+  "details": {
+    "brand": "Thiel - Friesen",
+    "origin": "Israel"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:06:06.524009+00:00"
+}

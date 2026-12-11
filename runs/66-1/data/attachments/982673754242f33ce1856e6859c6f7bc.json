@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-dxv1aahh Small Metal Ball",
+    "category": "fresh-produce",
+    "price": 3.33,
+    "stock": 44,
+    "details": {
+      "brand": "West Group",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

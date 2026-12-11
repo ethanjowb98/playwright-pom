@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-yk9hmace Handmade Ceramic Towels",
+    "category": "household",
+    "price": 41.02,
+    "stock": 48,
+    "details": {
+      "brand": "Frami - Gerlach",
+      "origin": "Benin"
+    },
+    "weighted": true
+  }
+}

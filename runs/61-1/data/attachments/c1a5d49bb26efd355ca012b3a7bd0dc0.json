@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-0bdnfhwz Oriental Metal Ball",
+    "category": "fresh-produce",
+    "price": 1.51,
+    "stock": 44,
+    "details": {
+      "brand": "Parker and Sons",
+      "origin": "Estonia"
+    }
+  }
+}

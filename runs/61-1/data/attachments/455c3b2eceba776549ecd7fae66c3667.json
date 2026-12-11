@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-88i1l1zx Gorgeous Gold Ball",
+    "category": "meat-seafood",
+    "price": 32.59,
+    "stock": 15,
+    "details": {
+      "brand": "Johnston - Hagenes",
+      "origin": "Belize"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

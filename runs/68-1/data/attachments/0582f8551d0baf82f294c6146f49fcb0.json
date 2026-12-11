@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x4j8jl3c Fresh Gold Chair",
+    "category": "bakery",
+    "price": 4.5,
+    "stock": 20,
+    "details": {
+      "brand": "Hartmann-Cummings Group",
+      "origin": "China"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-45xbuuxv Ergonomic Marble Chicken",
+    "category": "household",
+    "price": 15.98,
+    "stock": 30,
+    "details": {
+      "brand": "Mitchell and Sons",
+      "origin": "Tuvalu"
+    }
+  }
+}

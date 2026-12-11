@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jibcc0fx Handcrafted Marble Mouse",
+    "category": "snacks",
+    "price": 8.52,
+    "stock": 43,
+    "details": {
+      "brand": "Mills, Rogahn and Daniel",
+      "origin": "Brazil"
+    }
+  }
+}

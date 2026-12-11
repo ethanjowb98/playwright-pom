@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-xddwu9gd Licensed Bamboo Car",
+    "category": "other",
+    "price": 48.1,
+    "stock": 23,
+    "details": {
+      "brand": "Stracke Inc",
+      "origin": "Greece"
+    }
+  }
+}

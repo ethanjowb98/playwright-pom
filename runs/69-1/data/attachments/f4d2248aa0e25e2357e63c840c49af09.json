@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7ivponkn Recycled Gold Hat",
+    "category": "bakery",
+    "price": 48.31,
+    "stock": 49,
+    "details": {
+      "brand": "Schulist - Jones",
+      "origin": "Grenada"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zp255qvq Frozen Concrete Soap",
+    "category": "household",
+    "price": 42.84,
+    "stock": 23,
+    "details": {
+      "brand": "Jaskolski Inc",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

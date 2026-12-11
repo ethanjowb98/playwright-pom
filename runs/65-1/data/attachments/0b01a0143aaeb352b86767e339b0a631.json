@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-qkxzjl7x Bespoke Aluminum Cheese",
+    "category": "bakery",
+    "price": 8.97,
+    "stock": 29,
+    "details": {
+      "brand": "Cormier, Zulauf and Stamm",
+      "origin": "Niger"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

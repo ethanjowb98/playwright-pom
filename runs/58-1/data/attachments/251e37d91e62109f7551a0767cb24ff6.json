@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fuhxs8nk Intelligent Rubber Hat",
+    "category": "household",
+    "price": 40.37,
+    "stock": 23,
+    "details": {
+      "brand": "Rolfson, Mraz and Batz",
+      "origin": "Bulgaria"
+    }
+  }
+}

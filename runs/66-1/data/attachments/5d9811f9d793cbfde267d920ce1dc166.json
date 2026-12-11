@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qsd9rktl Sleek Silk Chicken",
+    "category": "other",
+    "price": 11.22,
+    "stock": 42,
+    "details": {
+      "brand": "Gislason - Jacobs",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

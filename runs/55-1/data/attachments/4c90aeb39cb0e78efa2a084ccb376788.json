@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "71e8ce13-f319-48e9-b6cd-59afadd21556",
+    "order_number": "O97012",
+    "status": "pending",
+    "total_amount": 46.8,
+    "created_at": "2026-11-25T11:56:18.57217+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-0qdi3lxz Soft Silk Pizza",
+        "category": "household",
+        "quantity": 2,
+        "price": 23.4,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

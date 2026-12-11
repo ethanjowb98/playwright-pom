@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-raqiylo5 Unbranded Bronze Pants",
+    "category": "meat-seafood",
+    "price": 35.38,
+    "stock": 15,
+    "details": {
+      "brand": "Pfeffer - Klocko",
+      "origin": "Guam"
+    }
+  }
+}

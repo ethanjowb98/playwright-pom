@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-of2l7ai6 Ergonomic Metal Tuna",
+    "category": "other",
+    "price": 26.98,
+    "stock": 22,
+    "details": {
+      "brand": "Erdman, Zboncak and Grimes",
+      "origin": "Myanmar"
+    }
+  }
+}

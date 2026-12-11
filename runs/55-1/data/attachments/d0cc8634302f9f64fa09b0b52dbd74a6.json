@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-wnleqc1b sort Bravo",
+    "category": "bakery",
+    "price": 47.66,
+    "stock": 28,
+    "details": {
+      "brand": "Mueller, Baumbach and Lind",
+      "origin": "Georgia"
+    }
+  }
+}

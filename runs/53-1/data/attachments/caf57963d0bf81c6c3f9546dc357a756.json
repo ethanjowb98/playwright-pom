@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-26k8kr9c Handmade Aluminum Towels",
+    "category": "frozen",
+    "price": 29.96,
+    "stock": 32,
+    "details": {
+      "brand": "Schimmel, Lehner and Hartmann",
+      "origin": "Hungary"
+    }
+  }
+}

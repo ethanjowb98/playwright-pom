@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-si1l8suo sort Charlie",
+    "category": "beverages",
+    "price": 6.73,
+    "stock": 24,
+    "details": {
+      "brand": "Mraz - Smitham",
+      "origin": "Canada"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dgjtol22 Handcrafted Bronze Salad",
+    "category": "fresh-produce",
+    "price": 17.75,
+    "stock": 47,
+    "details": {
+      "brand": "Pouros - Rempel",
+      "origin": "Greece"
+    }
+  }
+}

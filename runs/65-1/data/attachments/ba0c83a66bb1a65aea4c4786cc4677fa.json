@@ -1,0 +1,15 @@
+{
+  "id": "2ceb8c06-5c92-448a-887b-2c3df2c58b3a",
+  "product_name": "QA-6-kb4wvl37 Refined Bamboo Salad",
+  "category": "dairy-eggs",
+  "price": 10.95,
+  "stock": 32,
+  "details": {
+    "brand": "Kassulke-Homenick LLC",
+    "origin": "Pitcairn Islands"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:35.55598+00:00"
+}

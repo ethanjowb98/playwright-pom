@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "aec095d8-d9cc-49f0-b68f-35d6898d122f",
+      "product_id": "3fae5595-0b72-4080-a7ae-2d14a34df19a",
+      "product_name": "QA-1-xtdaqtr1 Tasty Aluminum Chair",
+      "price": 47.92,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-12-11T18:55:42.2211+00:00",
+      "updated_at": "2026-12-11T18:55:42.2211+00:00"
+    },
+    {
+      "id": "73464d40-71c8-4a6e-831f-9ea0eede4594",
+      "product_id": "3d05c1ef-78da-4d79-840a-97c7638b5eaa",
+      "product_name": "QA-1-52oswo0i Ergonomic Bamboo Fish",
+      "price": 26.9,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-12-11T18:55:42.807521+00:00",
+      "updated_at": "2026-12-11T18:55:42.807521+00:00"
+    }
+  ]
+}

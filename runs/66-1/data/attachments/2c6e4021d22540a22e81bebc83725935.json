@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5fdd40bb-4fbb-4bfb-9fc6-d75a73dd4377",
+    "order_number": "O19292",
+    "status": "pending",
+    "total_amount": 1.43,
+    "created_at": "2026-12-07T12:23:34.181373+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-gu12lepk Generic Wooden Chair",
+        "category": "pantry",
+        "quantity": 1,
+        "price": 1.43,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

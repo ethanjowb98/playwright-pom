@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hv85d44c Electronic Metal Towels",
+    "category": "dairy-eggs",
+    "price": 6.06,
+    "stock": 31,
+    "details": {
+      "brand": "Willms, Kirlin and Greenholt",
+      "origin": "San Marino"
+    }
+  }
+}

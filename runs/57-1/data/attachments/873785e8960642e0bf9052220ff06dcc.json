@@ -1,0 +1,15 @@
+{
+  "id": "071aa3cd-0d70-4d23-8740-ce894f47520a",
+  "product_name": "QA-8-uecaujfd sort Bravo",
+  "category": "pantry",
+  "price": 14.54,
+  "stock": 20,
+  "details": {
+    "brand": "Hamill, Howe and Wisoky",
+    "origin": "Argentina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:28.412641+00:00"
+}

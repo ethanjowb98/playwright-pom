@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "10ee3ac4-3405-4263-836a-cdac95bd8442",
+    "order_number": "O46234",
+    "status": "pending",
+    "total_amount": 189,
+    "created_at": "2026-12-06T11:09:12.100085+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-fuwq6b0r Bespoke Bronze Shoes",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 2.54,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-owtwv2rg Modern Steel Keyboard",
+        "category": "other",
+        "quantity": 3,
+        "price": 45.58,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-ot2wocol Fresh Gold Sausages",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 44.64,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

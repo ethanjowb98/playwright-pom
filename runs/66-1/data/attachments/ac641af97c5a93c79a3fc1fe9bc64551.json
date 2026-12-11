@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-12d2ztlc Modern Cotton Ball",
+    "category": "fresh-produce",
+    "price": 33.81,
+    "stock": 22,
+    "details": {
+      "brand": "Willms, Corwin and McGlynn",
+      "origin": "Nauru"
+    }
+  }
+}

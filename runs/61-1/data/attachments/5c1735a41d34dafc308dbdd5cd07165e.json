@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-j8yrmirj Frozen Bronze Mouse",
+    "category": "pantry",
+    "price": 26.92,
+    "stock": 34,
+    "details": {
+      "brand": "Dicki and Sons",
+      "origin": "Pakistan"
+    }
+  }
+}

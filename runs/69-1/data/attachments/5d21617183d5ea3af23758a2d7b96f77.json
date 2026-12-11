@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-bkhciopi Sleek Plastic Keyboard",
+    "category": "fresh-produce",
+    "price": 33.78,
+    "stock": 40,
+    "details": {
+      "brand": "Prosacco, Rodriguez and Rice",
+      "origin": "Ireland"
+    }
+  }
+}

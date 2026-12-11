@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h0ynm4t8 Gorgeous Steel Tuna",
+    "category": "pantry",
+    "price": 24.43,
+    "stock": 36,
+    "details": {
+      "brand": "Tromp and Sons",
+      "origin": "Sudan"
+    }
+  }
+}

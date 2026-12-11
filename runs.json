@@ -1,0 +1,362 @@
+[
+  {
+    "id": "70-1",
+    "publishedAt": "2026-12-11T18:57:57.791Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/48851609802",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "69-1",
+    "publishedAt": "2026-12-10T17:39:37.126Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/48604094665",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "68-1",
+    "publishedAt": "2026-12-09T15:49:51.361Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/48339453201",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "67-1",
+    "publishedAt": "2026-12-08T13:54:23.280Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/48073842947",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "66-1",
+    "publishedAt": "2026-12-07T12:27:50.908Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/47818907781",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "65-1",
+    "publishedAt": "2026-12-06T11:13:49.624Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/47641942347",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "64-1",
+    "publishedAt": "2026-12-05T11:26:37.380Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/47513770236",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "63-1",
+    "publishedAt": "2026-12-04T03:49:50.036Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/47261054428",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "62-1",
+    "publishedAt": "2026-12-03T01:23:27.745Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/47009980475",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "61-1",
+    "publishedAt": "2026-12-01T20:14:45.800Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/46733695326",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 1,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "60-1",
+    "publishedAt": "2026-11-30T12:43:01.909Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/46420048155",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "59-1",
+    "publishedAt": "2026-11-29T11:20:07.819Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/46256025693",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "58-1",
+    "publishedAt": "2026-11-28T11:11:25.650Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/46138043672",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "57-1",
+    "publishedAt": "2026-11-27T11:41:08.541Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/45991381923",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "56-1",
+    "publishedAt": "2026-11-26T11:48:31.757Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/45812651145",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "55-1",
+    "publishedAt": "2026-11-25T11:59:23.773Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/45608281585",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "54-1",
+    "publishedAt": "2026-11-24T13:10:51.631Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/45399344574",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "53-1",
+    "publishedAt": "2026-11-23T11:35:35.030Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/45165433928",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "52-1",
+    "publishedAt": "2026-11-22T10:37:11.072Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/45012617478",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  },
+  {
+    "id": "51-1",
+    "publishedAt": "2026-11-21T10:33:45.778Z",
+    "branch": "main",
+    "commit": "4637b86ebc166cf18a308705cf135f89fbef7fe4",
+    "event": "schedule",
+    "suite": "all",
+    "runUrl": "https://github.com/ethanjowb98/playwright-pom/actions/runs/44894258106",
+    "summary": {
+      "tests": 178,
+      "passed": 163,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 15,
+      "knownDefects": 15,
+      "clusters": 0
+    }
+  }
+]

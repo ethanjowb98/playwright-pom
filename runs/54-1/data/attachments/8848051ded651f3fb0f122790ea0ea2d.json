@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yo9vmjxd Frozen Silk Computer",
+    "category": "pantry",
+    "price": 37.78,
+    "stock": 37,
+    "details": {
+      "brand": "Klocko, Ritchie and Bogan",
+      "origin": "Malta"
+    }
+  }
+}

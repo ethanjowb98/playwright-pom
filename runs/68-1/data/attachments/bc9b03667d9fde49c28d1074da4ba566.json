@@ -1,0 +1,15 @@
+{
+  "id": "47975576-3413-48d8-8fcd-7b4264df66b3",
+  "product_name": "QA-1-df1c3sh8 Refined Steel Cheese",
+  "category": "beverages",
+  "price": 39.98,
+  "stock": 14,
+  "details": {
+    "brand": "O'Connell Inc",
+    "origin": "Lithuania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:46:17.235763+00:00"
+}

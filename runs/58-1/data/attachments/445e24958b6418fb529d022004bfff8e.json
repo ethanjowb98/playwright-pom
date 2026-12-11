@@ -1,0 +1,15 @@
+{
+  "id": "1861635f-5304-4bb1-b426-8be690fe91da",
+  "product_name": "QA-2-il2kq0vo Intelligent Rubber Cheese",
+  "category": "meat-seafood",
+  "price": 39.28,
+  "stock": 33,
+  "details": {
+    "brand": "Greenholt and Sons",
+    "origin": "Saint Barthélemy"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:36.645824+00:00"
+}

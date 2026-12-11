@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-fepdk0ao sort Bravo",
+    "category": "pantry",
+    "price": 37.97,
+    "stock": 48,
+    "details": {
+      "brand": "Stroman Group",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

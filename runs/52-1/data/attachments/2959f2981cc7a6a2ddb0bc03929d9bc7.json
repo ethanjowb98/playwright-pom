@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0gwpzcph Luxurious Rubber Towels",
+    "category": "household",
+    "price": 20.67,
+    "stock": 50,
+    "details": {
+      "brand": "Altenwerth-Von Group",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

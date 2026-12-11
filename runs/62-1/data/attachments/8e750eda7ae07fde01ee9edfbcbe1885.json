@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sgl3a7ux Elegant Granite Pants",
+    "category": "dairy-eggs",
+    "price": 6.26,
+    "stock": 25,
+    "details": {
+      "brand": "Gleason - Borer",
+      "origin": "Christmas Island"
+    }
+  }
+}

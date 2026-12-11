@@ -1,0 +1,27 @@
+{
+  "id": "e4626962-8695-4fae-b9a0-ea5704539a75",
+  "order_number": "O64419",
+  "status": "pending",
+  "total_amount": 280.74,
+  "notes": null,
+  "created_at": "2026-11-30T12:38:48.07862+00:00",
+  "updated_at": "2026-11-30T12:38:48.07862+00:00",
+  "items": [
+    {
+      "product_id": "121c666d-eb9e-4eeb-bb97-dbcdf03ca637",
+      "product_name": "QA-1-j3ghkkhn Fantastic Concrete Fish",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 48.58,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "12217147-3dc2-433d-8ca8-ab29335602de",
+      "product_name": "QA-1-94pluu7n Ergonomic Bronze Cheese",
+      "category": "fresh-produce",
+      "quantity": 3,
+      "price": 45,
+      "temperature_zone": null
+    }
+  ]
+}

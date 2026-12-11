@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-ile8mwa6 Recycled Plastic Table",
+    "category": "household",
+    "price": 46.73,
+    "stock": 17,
+    "details": {
+      "brand": "Davis - Wehner",
+      "origin": "Taiwan"
+    }
+  }
+}

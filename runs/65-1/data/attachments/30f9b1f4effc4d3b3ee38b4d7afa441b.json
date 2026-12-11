@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-pdidob33 Handcrafted Ceramic Towels",
+    "category": "snacks",
+    "price": 42.98,
+    "stock": 39,
+    "details": {
+      "brand": "Howell, Gislason and Kertzmann",
+      "origin": "Russian Federation"
+    }
+  }
+}

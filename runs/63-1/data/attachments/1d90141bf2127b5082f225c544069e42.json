@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-id8kjopl Incredible Gold Bacon",
+    "category": "household",
+    "price": 30.91,
+    "stock": 33,
+    "details": {
+      "brand": "Mohr-Boyle LLC",
+      "origin": "Turkmenistan"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "47892a0a-43c8-43a7-8d8e-d1698a96ffe1",
+  "product_name": "QA-1-810uw1kn Generic Rubber Ball",
+  "category": "beverages",
+  "price": 36.15,
+  "stock": 49,
+  "details": {
+    "brand": "Padberg, VonRueden and Hansen",
+    "origin": "Guatemala"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:36:07.600159+00:00"
+}

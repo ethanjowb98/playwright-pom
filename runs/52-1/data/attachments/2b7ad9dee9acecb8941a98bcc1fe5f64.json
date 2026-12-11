@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "9fb327dd-6e7e-4ab5-8ce8-708630b3c58c",
+    "order_number": "O28795",
+    "status": "pending",
+    "total_amount": 1.59,
+    "created_at": "2026-11-22T10:35:30.767279+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-m44a63lq Fresh Bamboo Chair",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 1.59,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

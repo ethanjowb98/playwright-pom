@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y2gvhjmv Refined Silk Bike",
+    "category": "household",
+    "price": 7.54,
+    "stock": 34,
+    "details": {
+      "brand": "Luettgen - Baumbach",
+      "origin": "Slovakia"
+    }
+  }
+}

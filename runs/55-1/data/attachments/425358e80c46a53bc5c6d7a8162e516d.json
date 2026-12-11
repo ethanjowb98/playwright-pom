@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zkmcnehb Unbranded Marble Table",
+    "category": "household",
+    "price": 22.45,
+    "stock": 37,
+    "details": {
+      "brand": "Dietrich, Kessler and Daniel",
+      "origin": "Finland"
+    }
+  }
+}

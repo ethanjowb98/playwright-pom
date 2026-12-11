@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-izq0vx07 sort Alpha",
+    "category": "household",
+    "price": 47.19,
+    "stock": 32,
+    "details": {
+      "brand": "Wolff - Kozey",
+      "origin": "French Polynesia"
+    }
+  }
+}

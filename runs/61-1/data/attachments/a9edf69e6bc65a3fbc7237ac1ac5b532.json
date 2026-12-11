@@ -1,0 +1,15 @@
+{
+  "id": "4262c11e-6008-4d54-a9c4-fcd24c559794",
+  "product_name": "QA-1-9mwzf9m6 Fresh Silk Salad",
+  "category": "beverages",
+  "price": 4.38,
+  "stock": 26,
+  "details": {
+    "brand": "Hansen Inc",
+    "origin": "Holy See (Vatican City State)"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:09.443045+00:00"
+}

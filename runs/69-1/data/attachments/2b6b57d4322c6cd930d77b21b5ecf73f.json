@@ -1,0 +1,15 @@
+{
+  "id": "4ea84f18-0e14-4f9d-819c-8c824275c960",
+  "product_name": "QA-1-23ey7aj6 Recycled Ceramic Salad",
+  "category": "snacks",
+  "price": 13.11,
+  "stock": 16,
+  "details": {
+    "brand": "Tillman Inc",
+    "origin": "Eswatini"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:32:09.19425+00:00"
+}

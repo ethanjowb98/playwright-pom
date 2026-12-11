@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-17hfw45j Licensed Wooden Table",
+    "category": "frozen",
+    "price": 22.97,
+    "stock": 28,
+    "details": {
+      "brand": "Nitzsche, Turcotte and Mertz",
+      "origin": "French Southern Territories"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

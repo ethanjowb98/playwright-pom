@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-1a5nss39 Ergonomic Aluminum Pants",
+    "category": "household",
+    "price": 14.18,
+    "stock": 50,
+    "details": {
+      "brand": "Welch - Stracke",
+      "origin": "Saint Martin"
+    }
+  }
+}

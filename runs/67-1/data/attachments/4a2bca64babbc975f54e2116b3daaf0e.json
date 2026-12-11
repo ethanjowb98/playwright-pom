@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-91tz5im8 Generic Marble Car",
+    "category": "household",
+    "price": 12.15,
+    "stock": 25,
+    "details": {
+      "brand": "Franey - Lueilwitz-Weber",
+      "origin": "Iceland"
+    }
+  }
+}

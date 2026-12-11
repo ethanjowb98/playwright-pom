@@ -1,0 +1,15 @@
+{
+  "id": "7a2f4efa-cb7f-4399-a270-b75a979eda46",
+  "product_name": "QA-1-slodwn1w Oriental Rubber Bacon",
+  "category": "snacks",
+  "price": 31.95,
+  "stock": 27,
+  "details": {
+    "brand": "Feest LLC",
+    "origin": "American Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:32:55.309584+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t9u5oyi6 Elegant Granite Car",
+    "category": "pantry",
+    "price": 25.02,
+    "stock": 2,
+    "details": {
+      "brand": "Kihn - Carroll",
+      "origin": "Philippines"
+    }
+  }
+}

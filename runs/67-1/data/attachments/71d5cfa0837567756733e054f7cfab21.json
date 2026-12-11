@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-h5dhz4nb Awesome Bamboo Keyboard",
+    "category": "other",
+    "price": 10.16,
+    "stock": 28,
+    "details": {
+      "brand": "Considine Inc",
+      "origin": "Barbados"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

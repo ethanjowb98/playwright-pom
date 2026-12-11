@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d8b68ag2 Rustic Silk Salad",
+    "category": "pantry",
+    "price": 4.96,
+    "stock": 35,
+    "details": {
+      "brand": "Kozey, Jenkins and Powlowski",
+      "origin": "Palau"
+    }
+  }
+}

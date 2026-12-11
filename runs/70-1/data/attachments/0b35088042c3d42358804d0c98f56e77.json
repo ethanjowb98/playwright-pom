@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-t9skfxwq Intelligent Ceramic Soap",
+    "category": "snacks",
+    "price": 44.27,
+    "stock": 18,
+    "details": {
+      "brand": "Hauck, Funk and Altenwerth",
+      "origin": "Belgium"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v9sz34l1 Licensed Rubber Gloves",
+    "category": "snacks",
+    "price": 11.94,
+    "stock": 43,
+    "details": {
+      "brand": "Jones Group",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

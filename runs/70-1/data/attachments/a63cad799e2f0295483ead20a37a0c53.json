@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-8gd1ve5r Tasty Steel Chicken",
+    "category": "dairy-eggs",
+    "price": 6.02,
+    "stock": 35,
+    "details": {
+      "brand": "Keeling, Fay and Bashirian",
+      "origin": "Northern Mariana Islands"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qza3h649 Incredible Aluminum Pants",
+    "category": "dairy-eggs",
+    "price": 44.12,
+    "stock": 10,
+    "details": {
+      "brand": "Purdy - Klein-Bruen",
+      "origin": "Croatia"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k65664x6 Handcrafted Bamboo Sausages",
+    "category": "other",
+    "price": 28.28,
+    "stock": 17,
+    "details": {
+      "brand": "Bailey and Sons",
+      "origin": "Norway"
+    }
+  }
+}

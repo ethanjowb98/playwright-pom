@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-bip2dkpd Luxurious Aluminum Gloves",
+    "category": "bakery",
+    "price": 7.89,
+    "stock": 44,
+    "details": {
+      "brand": "Hammes, Rodriguez and Mills",
+      "origin": "Uruguay"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xx8rl9oy Bespoke Ceramic Chicken",
+    "category": "household",
+    "price": 8.31,
+    "stock": 38,
+    "details": {
+      "brand": "Stanton and Sons",
+      "origin": "Burkina Faso"
+    }
+  }
+}

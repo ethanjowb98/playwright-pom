@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-revqjdnd Sleek Cotton Car",
+    "category": "dairy-eggs",
+    "price": 17.98,
+    "stock": 13,
+    "details": {
+      "brand": "Hettinger, Fisher and Treutel",
+      "origin": "Dominican Republic"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

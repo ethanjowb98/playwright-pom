@@ -1,0 +1,15 @@
+{
+  "id": "df2b5ab7-43f9-472c-86b6-ed77c05b11c8",
+  "product_name": "QA-1-ajgzu9o7 Small Granite Salad",
+  "category": "frozen",
+  "price": 37.88,
+  "stock": 38,
+  "details": {
+    "brand": "Kessler and Sons",
+    "origin": "Christmas Island"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:48.819674+00:00"
+}

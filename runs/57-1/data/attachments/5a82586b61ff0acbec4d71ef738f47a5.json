@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kd06hdri Intelligent Bronze Towels",
+    "category": "dairy-eggs",
+    "price": 7.17,
+    "stock": 12,
+    "details": {
+      "brand": "Pacocha and Sons",
+      "origin": "Belgium"
+    }
+  }
+}

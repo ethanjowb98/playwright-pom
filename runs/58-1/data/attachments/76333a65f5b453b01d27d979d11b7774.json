@@ -1,0 +1,15 @@
+{
+  "id": "219a2dfc-7479-485e-ac68-7fe24fe752d0",
+  "product_name": "QA-1-v6kl2a8f Modern Plastic Soap",
+  "category": "dairy-eggs",
+  "price": 49.68,
+  "stock": 26,
+  "details": {
+    "brand": "Mertz, Mertz and Nikolaus",
+    "origin": "Haiti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:07:31.278624+00:00"
+}

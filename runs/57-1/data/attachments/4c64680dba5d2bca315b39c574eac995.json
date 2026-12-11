@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-v9ppulwz Modern Metal Pizza",
+    "category": "other",
+    "price": 41.62,
+    "stock": 11,
+    "details": {
+      "brand": "Satterfield Inc",
+      "origin": "Luxembourg"
+    },
+    "weighted": false
+  }
+}

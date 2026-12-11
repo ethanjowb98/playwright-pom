@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-64he0h8c Soft Bronze Tuna",
+    "category": "fresh-produce",
+    "price": 46.06,
+    "stock": 13,
+    "details": {
+      "brand": "Erdman-Bartoletti, Reynolds and Marvin",
+      "origin": "Faroe Islands"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-sjh2gqvl Licensed Bamboo Chair",
+    "category": "meat-seafood",
+    "stock": 18,
+    "details": {
+      "brand": "Franey - Morar",
+      "origin": "Eritrea"
+    }
+  }
+}

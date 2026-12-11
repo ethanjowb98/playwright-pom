@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-6ct30fgj Licensed Wooden Ball",
+    "category": "frozen",
+    "price": 37.69,
+    "stock": 24,
+    "details": {
+      "brand": "Christiansen Inc",
+      "origin": "Virgin Islands, U.S."
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

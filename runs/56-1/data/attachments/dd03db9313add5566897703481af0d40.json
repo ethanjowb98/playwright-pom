@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j6vifp6r Gorgeous Metal Ball",
+    "category": "frozen",
+    "price": 36.66,
+    "stock": 41,
+    "details": {
+      "brand": "Zboncak, Gottlieb and Rutherford",
+      "origin": "Malawi"
+    },
+    "weighted": true
+  }
+}

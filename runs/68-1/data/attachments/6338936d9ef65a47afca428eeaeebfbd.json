@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-87fc6zxc Handmade Concrete Sausages",
+    "category": "household",
+    "price": 40.75,
+    "stock": 46,
+    "details": {
+      "brand": "Williamson - Pacocha",
+      "origin": "Western Sahara"
+    }
+  }
+}

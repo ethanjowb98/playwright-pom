@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zxf8oypb Unbranded Bamboo Bike",
+    "category": "bakery",
+    "price": 40.81,
+    "stock": 33,
+    "details": {
+      "brand": "Murray LLC",
+      "origin": "Angola"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

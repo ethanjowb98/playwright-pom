@@ -1,0 +1,15 @@
+{
+  "id": "0233e309-3950-4bac-913f-0eeaf428aa64",
+  "product_name": "QA-2-an0o0cow Incredible Silk Chair",
+  "category": "frozen",
+  "price": 27.01,
+  "stock": 42,
+  "details": {
+    "brand": "Baumbach, Goldner and Raynor",
+    "origin": "Brazil"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:46.084973+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "481c7fd3-a3de-4ca3-93e2-45c0df1bee34",
+      "product_id": "b70291ea-cbe5-4227-b00c-509a5c46fdd2",
+      "product_name": "QA-1-tu8cuw2n Electronic Metal Salad",
+      "price": 18.6,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-12-10T17:30:01.01639+00:00",
+      "updated_at": "2026-12-10T17:30:01.01639+00:00"
+    },
+    {
+      "id": "f09d79ba-2e81-41d5-9de4-93ab5b493aa7",
+      "product_id": "720bba04-2cdd-4942-9f08-3824efd2a95e",
+      "product_name": "QA-1-48dphanl Intelligent Bronze Shoes",
+      "price": 37.65,
+      "category": "other",
+      "quantity": 1,
+      "created_at": "2026-12-10T17:30:00.347393+00:00",
+      "updated_at": "2026-12-10T17:30:00.347393+00:00"
+    }
+  ]
+}

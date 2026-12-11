@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "eae73008-a649-4c18-a994-9bc9968f0292",
+    "order_number": "O63948",
+    "status": "pending",
+    "total_amount": 42.6,
+    "created_at": "2026-12-08T13:51:12.618588+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-0itkavi1 Practical Metal Shirt",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 42.6,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

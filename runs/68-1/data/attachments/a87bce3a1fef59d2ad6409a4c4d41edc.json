@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-o0wzxpqn Fresh Marble Chair",
+    "category": "frozen",
+    "price": 43.49,
+    "stock": 16,
+    "details": {
+      "brand": "Bartoletti Inc",
+      "origin": "Faroe Islands"
+    }
+  }
+}

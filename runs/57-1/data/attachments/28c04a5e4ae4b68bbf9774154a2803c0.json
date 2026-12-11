@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-heae7ohq Sleek Rubber Bike",
+    "category": "dairy-eggs",
+    "price": 15.05,
+    "stock": 36,
+    "details": {
+      "brand": "Beatty - Frami",
+      "origin": "Montserrat"
+    }
+  }
+}

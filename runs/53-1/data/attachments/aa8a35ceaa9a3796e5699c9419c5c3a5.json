@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5db347c0-a570-4b0f-86d0-90bdef4d7760",
+    "order_number": "O27420",
+    "status": "pending",
+    "total_amount": 21.94,
+    "created_at": "2026-11-23T11:32:09.464726+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-2p17nmwy Handmade Bronze Chips",
+        "category": "frozen",
+        "quantity": 2,
+        "price": 10.97,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

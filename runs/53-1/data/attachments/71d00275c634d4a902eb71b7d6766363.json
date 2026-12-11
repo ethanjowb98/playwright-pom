@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "388ac68d-ec08-436a-bbb3-e0cf3b39c7d5",
+    "order_number": "O31377",
+    "status": "pending",
+    "total_amount": 112.41,
+    "created_at": "2026-11-23T11:31:01.083103+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-9zam5ffl Fresh Marble Hat",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 37.47,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

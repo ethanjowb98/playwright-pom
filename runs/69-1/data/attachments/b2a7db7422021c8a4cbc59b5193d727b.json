@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ndcjm84d Licensed Ceramic Pizza",
+    "category": "pantry",
+    "price": 14.11,
+    "stock": 40,
+    "details": {
+      "brand": "Wolf - Monahan",
+      "origin": "Aruba"
+    }
+  }
+}

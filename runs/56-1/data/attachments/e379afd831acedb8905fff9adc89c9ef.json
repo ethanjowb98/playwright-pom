@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-3whfew8d Incredible Aluminum Hat",
+    "category": "meat-seafood",
+    "price": 38.18,
+    "stock": 47,
+    "details": {
+      "brand": "Bauch-Murazik Inc",
+      "origin": "Macao"
+    },
+    "temperature_zone": "Hot"
+  }
+}

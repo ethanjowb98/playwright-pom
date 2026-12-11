@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p0x5k80j Electronic Metal Computer",
+    "category": "dairy-eggs",
+    "price": 28.23,
+    "stock": 34,
+    "details": {
+      "brand": "Abshire - Kautzer",
+      "origin": "Kazakhstan"
+    }
+  }
+}

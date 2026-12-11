@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zyg0m6fg Rustic Marble Mouse",
+    "category": "frozen",
+    "price": 15.31,
+    "stock": 16,
+    "details": {
+      "brand": "Ferry - Pfannerstill",
+      "origin": "Bahamas"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

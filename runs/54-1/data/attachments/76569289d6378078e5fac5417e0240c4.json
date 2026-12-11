@@ -1,0 +1,15 @@
+{
+  "id": "8dbcc88f-bed1-49af-aef0-db297a90df17",
+  "product_name": "QA-2-l0nxofq3 sort Alpha",
+  "category": "bakery",
+  "price": 15.87,
+  "stock": 22,
+  "details": {
+    "brand": "Herzog Inc",
+    "origin": "North Macedonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-24T13:04:46.081182+00:00"
+}

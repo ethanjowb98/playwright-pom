@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5vpoyk1n Soft Ceramic Gloves",
+    "category": "meat-seafood",
+    "price": 49.23,
+    "stock": 20,
+    "details": {
+      "brand": "Ledner - Hodkiewicz",
+      "origin": "Tuvalu"
+    }
+  }
+}

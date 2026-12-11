@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qd7iggrw Practical Plastic Car",
+    "category": "bakery",
+    "price": 34.1,
+    "stock": 2,
+    "details": {
+      "brand": "Corkery, Ward and Reinger",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

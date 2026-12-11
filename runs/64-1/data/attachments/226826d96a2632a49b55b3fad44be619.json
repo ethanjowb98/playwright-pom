@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fp1ypu1r Fresh Bamboo Hat",
+    "category": "pantry",
+    "price": 37.5,
+    "stock": 30,
+    "details": {
+      "brand": "Dare Inc",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jbx0iwrn Small Bamboo Hat",
+    "category": "bakery",
+    "price": 41.54,
+    "stock": 25,
+    "details": {
+      "brand": "Wunsch Inc",
+      "origin": "Switzerland"
+    }
+  }
+}

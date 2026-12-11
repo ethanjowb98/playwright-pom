@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "ae5fda0d-4476-4650-b6c3-a91cd939153f",
+    "order_number": "O51339",
+    "status": "pending",
+    "total_amount": 45.71,
+    "created_at": "2026-12-04T03:46:25.892848+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-mcfs3txy Frozen Wooden Car",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 45.71,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

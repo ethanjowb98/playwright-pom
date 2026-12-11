@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-h2e5bmwn Fantastic Ceramic Bike",
+    "category": "dairy-eggs",
+    "price": 43.47,
+    "stock": 14,
+    "details": {
+      "brand": "Rowe - Feil",
+      "origin": "Canada"
+    }
+  }
+}

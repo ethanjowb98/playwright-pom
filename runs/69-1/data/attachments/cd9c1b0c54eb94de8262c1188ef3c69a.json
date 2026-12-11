@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-f4ol8bni Oriental Cotton Sausages",
+    "category": "bakery",
+    "price": 22.89,
+    "stock": 42,
+    "details": {
+      "brand": "Adams, Lueilwitz and Moen",
+      "origin": "El Salvador"
+    }
+  }
+}

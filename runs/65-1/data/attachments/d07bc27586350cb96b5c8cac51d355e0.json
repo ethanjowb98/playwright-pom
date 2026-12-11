@@ -1,0 +1,15 @@
+{
+  "id": "34d465a2-dba0-445c-84b2-8758eafa86bc",
+  "product_name": "QA-1-g2a1h5ni Bespoke Wooden Shirt",
+  "category": "beverages",
+  "price": 30,
+  "stock": 23,
+  "details": {
+    "brand": "Kris, McGlynn and Klocko",
+    "origin": "Vietnam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:29.008622+00:00"
+}

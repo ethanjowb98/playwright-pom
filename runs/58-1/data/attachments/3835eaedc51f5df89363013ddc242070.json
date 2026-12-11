@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-gr4vvfh6 Licensed Concrete Pants",
+    "category": "snacks",
+    "price": 45.67,
+    "stock": 31,
+    "details": {
+      "brand": "Harvey and Sons",
+      "origin": "Mongolia"
+    },
+    "temperature_zone": "Dry"
+  }
+}

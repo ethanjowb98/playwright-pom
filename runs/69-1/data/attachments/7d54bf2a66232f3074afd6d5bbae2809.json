@@ -1,0 +1,15 @@
+{
+  "id": "ab30c308-41c7-4d52-996c-95c0458bf215",
+  "product_name": "QA-2-g0l7dsd7 Rustic Bronze Sausages",
+  "category": "fresh-produce",
+  "price": 23.03,
+  "stock": 24,
+  "details": {
+    "brand": "Hintz - Altenwerth",
+    "origin": "Kuwait"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:28:46.287916+00:00"
+}

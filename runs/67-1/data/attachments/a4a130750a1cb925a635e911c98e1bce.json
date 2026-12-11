@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pf6lqg5w Electronic Wooden Hat",
+    "category": "snacks",
+    "price": 45.92,
+    "stock": 35,
+    "details": {
+      "brand": "Pagac, Zboncak and Wyman",
+      "origin": "French Guiana"
+    }
+  }
+}

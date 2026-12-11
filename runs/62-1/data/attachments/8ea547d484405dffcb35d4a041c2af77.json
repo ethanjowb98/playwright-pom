@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-pd2s3ljj Sleek Bamboo Pizza",
+    "category": "bakery",
+    "price": 33.09,
+    "stock": 30,
+    "details": {
+      "brand": "Yundt, Waters and Keebler",
+      "origin": "Tanzania"
+    }
+  }
+}

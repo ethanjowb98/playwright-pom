@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v560mq3d Tasty Marble Keyboard",
+    "category": "dairy-eggs",
+    "price": 20.8,
+    "stock": 15,
+    "details": {
+      "brand": "Kunze-Vandervort - Leuschke",
+      "origin": "Kazakhstan"
+    }
+  }
+}

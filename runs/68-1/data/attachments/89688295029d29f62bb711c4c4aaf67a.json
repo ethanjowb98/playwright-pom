@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "ca5899f1-1e7a-48b7-b30b-9ee508e68537",
+      "order_number": "O48379",
+      "status": "pending",
+      "total_amount": 78.51,
+      "notes": null,
+      "created_at": "2026-12-09T15:47:49.3609+00:00",
+      "updated_at": "2026-12-09T15:47:49.3609+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-k8zs3pam Rustic Silk Chips",
+          "category": "pantry",
+          "quantity": 3,
+          "price": 26.17,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

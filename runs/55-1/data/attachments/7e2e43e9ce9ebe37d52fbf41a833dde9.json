@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-oolac25l Practical Silk Soap",
+    "category": "frozen",
+    "price": 37.72,
+    "stock": "x",
+    "details": {
+      "brand": "Lubowitz Inc",
+      "origin": "Chad"
+    }
+  }
+}

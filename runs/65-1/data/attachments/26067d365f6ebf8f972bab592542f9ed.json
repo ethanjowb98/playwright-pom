@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-5j6u3lqq Small Wooden Shoes",
+    "category": "dairy-eggs",
+    "price": 2.96,
+    "stock": 30,
+    "details": {
+      "brand": "Dach - Murphy",
+      "origin": "Romania"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uiwq7iai Electronic Silk Table",
+    "category": "other",
+    "price": 49.54,
+    "stock": 10,
+    "details": {
+      "brand": "Kunze - Heller",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

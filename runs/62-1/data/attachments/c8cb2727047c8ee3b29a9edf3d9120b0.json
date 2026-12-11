@@ -1,0 +1,15 @@
+{
+  "id": "e4bd5e39-23a8-4037-8aa5-4d9002f8b144",
+  "product_name": "QA-1-9j8wq1u1 Generic Concrete Shirt",
+  "category": "bakery",
+  "price": 3.81,
+  "stock": 31,
+  "details": {
+    "brand": "Homenick, Schamberger and Walter",
+    "origin": "Tanzania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:21.978387+00:00"
+}

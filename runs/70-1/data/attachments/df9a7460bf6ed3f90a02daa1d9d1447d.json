@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wskwf3jm Oriental Cotton Car",
+    "category": "fresh-produce",
+    "price": 32.47,
+    "stock": 34,
+    "details": {
+      "brand": "Hirthe, Hyatt and Brakus-Bechtelar",
+      "origin": "Monaco"
+    }
+  }
+}

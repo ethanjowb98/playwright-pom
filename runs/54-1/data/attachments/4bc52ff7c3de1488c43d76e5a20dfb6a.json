@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "980e0286-764b-43d0-957d-e84d26634f48",
+    "order_number": "O58494",
+    "status": "pending",
+    "total_amount": 135.18,
+    "created_at": "2026-11-24T13:08:58.098991+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-p6vhogfm Refined Silk Computer",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 45.06,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

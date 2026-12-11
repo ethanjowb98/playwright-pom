@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ohlw7rka Refined Steel Gloves",
+    "category": "household",
+    "price": 6.14,
+    "stock": 25,
+    "details": {
+      "brand": "Hills - Conroy",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

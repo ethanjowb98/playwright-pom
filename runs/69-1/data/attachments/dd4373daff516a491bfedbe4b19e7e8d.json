@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1poqrurj Licensed Marble Pants",
+    "category": "fresh-produce",
+    "price": 24.44,
+    "stock": 47,
+    "details": {
+      "brand": "Cormier, Hilpert-Beier and O'Kon",
+      "origin": "Costa Rica"
+    }
+  }
+}

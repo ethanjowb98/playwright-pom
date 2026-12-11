@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "e354d5f1-2a49-4575-85a3-4aad0f7efb26",
+    "order_number": "O87593",
+    "status": "pending",
+    "total_amount": 16.81,
+    "created_at": "2026-12-09T15:45:01.216172+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-3hn8bk31 Intelligent Silk Bacon",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 12.31,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-x4j8jl3c Fresh Gold Chair",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 4.5,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "124900e0-3f3f-489a-8b7d-04761a56811d",
+    "order_number": "O68631",
+    "status": "pending",
+    "total_amount": 16.87,
+    "created_at": "2026-11-23T11:31:38.763319+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-5pjfd5ha Rustic Silk Towels",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 16.87,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

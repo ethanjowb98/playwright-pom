@@ -1,0 +1,15 @@
+{
+  "id": "5f5874b9-3907-4bf1-9d74-bd260b93aaa8",
+  "product_name": "QA-1-79zvj1kj Elegant Plastic Gloves",
+  "category": "bakery",
+  "price": 44,
+  "stock": 30,
+  "details": {
+    "brand": "Barton - Crona-Gusikowski",
+    "origin": "Luxembourg"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-26T11:44:08.382314+00:00"
+}

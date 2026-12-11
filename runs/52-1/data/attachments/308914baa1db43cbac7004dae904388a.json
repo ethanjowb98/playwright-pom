@@ -1,0 +1,15 @@
+{
+  "id": "d1f698b4-4025-4d17-970f-63ef58a79fd9",
+  "product_name": "QA-1-qf49sw32 Small Rubber Gloves",
+  "category": "fresh-produce",
+  "price": 30.37,
+  "stock": 35,
+  "details": {
+    "brand": "Little Inc",
+    "origin": "Ecuador"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:34:48.966454+00:00"
+}

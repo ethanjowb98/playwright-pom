@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-6653l6xe Refined Ceramic Bacon",
+    "category": "snacks",
+    "price": 25.97,
+    "stock": 38,
+    "details": {
+      "brand": "O'Conner Inc",
+      "origin": "Nicaragua"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

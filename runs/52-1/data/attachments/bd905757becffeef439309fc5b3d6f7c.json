@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-us7cx0kl Licensed Silk Salad",
+    "category": "frozen",
+    "price": 40.25,
+    "stock": -5,
+    "details": {
+      "brand": "Bradtke - Boyer",
+      "origin": "China"
+    }
+  }
+}

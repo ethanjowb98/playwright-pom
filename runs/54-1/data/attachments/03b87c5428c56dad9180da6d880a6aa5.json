@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ddgcx65l Recycled Cotton Bike",
+    "category": "pantry",
+    "price": 26.73,
+    "stock": 39,
+    "details": {
+      "brand": "Bode, Nader and Bailey",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

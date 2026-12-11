@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-u8qfba9s Practical Gold Bike",
+    "category": "pantry",
+    "price": 47.35,
+    "stock": 24,
+    "details": {
+      "brand": "Rice - Johnson",
+      "origin": "French Guiana"
+    },
+    "weighted": true
+  }
+}

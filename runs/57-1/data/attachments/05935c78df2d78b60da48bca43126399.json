@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-6vq71rw4 Electronic Plastic Tuna",
+    "category": "dairy-eggs",
+    "price": 14.56,
+    "stock": 46,
+    "details": {
+      "brand": "Morissette, Kunze and Stehr",
+      "origin": "Sudan"
+    },
+    "temperature_zone": "Dry"
+  }
+}

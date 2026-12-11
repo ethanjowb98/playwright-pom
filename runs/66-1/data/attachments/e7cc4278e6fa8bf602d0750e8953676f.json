@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g7ynw02n Unbranded Bronze Computer",
+    "category": "dairy-eggs",
+    "price": 19.24,
+    "stock": 35,
+    "details": {
+      "brand": "Sipes, Streich and Gulgowski",
+      "origin": "Thailand"
+    }
+  }
+}

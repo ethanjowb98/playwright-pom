@@ -1,0 +1,15 @@
+{
+  "id": "c7acc100-8295-4912-8cba-ccf657dfea80",
+  "product_name": "QA-3-8ja5ue1x Oriental Metal Shoes",
+  "category": "household",
+  "price": 9.12,
+  "stock": 38,
+  "details": {
+    "brand": "Stehr Inc",
+    "origin": "Andorra"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:38.187116+00:00"
+}

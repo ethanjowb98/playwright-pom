@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-vvjzc18w Elegant Bronze Chair",
+    "category": "dairy-eggs",
+    "price": 6.49,
+    "stock": 43,
+    "details": {
+      "brand": "Shanahan - Windler",
+      "origin": "Poland"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

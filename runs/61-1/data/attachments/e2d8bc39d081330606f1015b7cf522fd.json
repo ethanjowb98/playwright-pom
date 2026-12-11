@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-37hda7gq Refined Plastic Tuna",
+    "category": "bakery",
+    "price": 3.92,
+    "stock": 46,
+    "details": {
+      "brand": "Krajcik - Botsford",
+      "origin": "Marshall Islands"
+    }
+  }
+}

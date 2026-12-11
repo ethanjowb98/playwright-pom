@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j1gyc3qt Modern Bamboo Keyboard",
+    "category": "bakery",
+    "price": 48.36,
+    "stock": 31,
+    "details": {
+      "brand": "Mayer - Dickinson",
+      "origin": "Pakistan"
+    }
+  }
+}

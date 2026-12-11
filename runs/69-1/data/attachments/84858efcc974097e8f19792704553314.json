@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-passnh20 Bespoke Aluminum Table",
+    "category": "other",
+    "price": 36.18,
+    "stock": 10,
+    "details": {
+      "brand": "Moore Inc",
+      "origin": "Saint Vincent and the Grenadines"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "17ab4ac8-b880-4172-9433-f0c8744c81c1",
+  "product_name": "QA-1-5tg72ior Luxurious Concrete Pants",
+  "category": "frozen",
+  "price": 21.2,
+  "stock": 28,
+  "details": {
+    "brand": "Rogahn - Vandervort",
+    "origin": "Namibia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:32:03.83117+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-4nckillz Sleek Wooden Chicken",
+    "category": "meat-seafood",
+    "price": 44.35,
+    "stock": 16,
+    "details": {
+      "batch": "QA-6-q79bzp89 batch"
+    }
+  }
+}

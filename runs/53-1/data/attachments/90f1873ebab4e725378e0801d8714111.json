@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qhw9ihqf sort Alpha",
+    "category": "beverages",
+    "price": 30.95,
+    "stock": 19,
+    "details": {
+      "brand": "Schowalter-Tromp, Lang and O'Hara",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

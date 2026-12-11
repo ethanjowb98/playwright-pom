@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-dk811sye Generic Cotton Shirt",
+    "category": "meat-seafood",
+    "price": 24.24,
+    "stock": 36,
+    "details": {
+      "brand": "Sauer-Orn Inc",
+      "origin": "Western Sahara"
+    },
+    "weighted": false
+  }
+}

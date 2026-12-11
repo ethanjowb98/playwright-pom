@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h6wsytva Licensed Plastic Chips",
+    "category": "pantry",
+    "price": 29.2,
+    "stock": 13,
+    "details": {
+      "brand": "Zulauf - Hane",
+      "origin": "Kuwait"
+    }
+  }
+}

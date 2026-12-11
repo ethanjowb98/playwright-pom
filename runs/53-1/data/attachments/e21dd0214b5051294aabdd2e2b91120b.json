@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "95e168e6-0319-4b34-b949-1c58b2aeb231",
+    "order_number": "O81699",
+    "status": "pending",
+    "total_amount": 100.14,
+    "created_at": "2026-11-23T11:31:06.0993+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-7gnq19xv Intelligent Bronze Hat",
+        "category": "frozen",
+        "quantity": 1,
+        "price": 28.72,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-eow53zsx Small Silk Soap",
+        "category": "household",
+        "quantity": 2,
+        "price": 35.71,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

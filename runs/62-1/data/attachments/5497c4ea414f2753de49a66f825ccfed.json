@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o3g8fn2m Tasty Silk Hat",
+    "category": "fresh-produce",
+    "price": 19.5,
+    "stock": 38,
+    "details": {
+      "brand": "Shanahan and Sons",
+      "origin": "Zambia"
+    }
+  }
+}

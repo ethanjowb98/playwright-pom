@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "bc71df63-5507-4f45-92e9-e62c43edde1b",
+    "order_number": "O10379",
+    "status": "pending",
+    "total_amount": 133.61,
+    "created_at": "2026-11-28T11:06:48.72011+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-tbip9jup Frozen Granite Hat",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 12.5,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-fuhxs8nk Intelligent Rubber Hat",
+        "category": "household",
+        "quantity": 3,
+        "price": 40.37,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

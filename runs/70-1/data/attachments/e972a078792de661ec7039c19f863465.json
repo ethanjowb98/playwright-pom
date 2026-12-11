@@ -1,0 +1,15 @@
+{
+  "id": "116ed6e2-d53f-4d54-acaa-720c8f358bd3",
+  "product_name": "QA-1-a0upc9x6 Practical Concrete Shoes",
+  "category": "dairy-eggs",
+  "price": 29.33,
+  "stock": 13,
+  "details": {
+    "brand": "Gibson Inc",
+    "origin": "Republic of Korea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:53:42.216498+00:00"
+}

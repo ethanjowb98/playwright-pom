@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "91b445e0-3bd0-43d9-a020-d2d04e2a327d",
+    "order_number": "O13392",
+    "status": "pending",
+    "total_amount": 27.29,
+    "created_at": "2026-12-06T11:10:35.415377+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-d84h7lp4 Soft Bamboo Car",
+        "category": "other",
+        "quantity": 1,
+        "price": 27.29,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

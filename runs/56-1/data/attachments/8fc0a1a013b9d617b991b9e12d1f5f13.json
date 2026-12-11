@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "80ab2922-b4ea-4d59-bd6f-7e827c0b8b0c",
+      "order_number": "O68840",
+      "status": "pending",
+      "total_amount": 36.56,
+      "notes": null,
+      "created_at": "2026-11-26T11:44:06.408337+00:00",
+      "updated_at": "2026-11-26T11:44:06.408337+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-vx9rv11e Bespoke Bamboo Car",
+          "category": "fresh-produce",
+          "quantity": 1,
+          "price": 36.56,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

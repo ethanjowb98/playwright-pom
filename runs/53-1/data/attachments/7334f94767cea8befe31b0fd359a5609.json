@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-o7u8ufjd Rustic Silk Chicken",
+    "category": "frozen",
+    "price": 22.35,
+    "stock": 25,
+    "details": {
+      "brand": "Huel, O'Keefe and Shields",
+      "origin": "Malta"
+    }
+  }
+}

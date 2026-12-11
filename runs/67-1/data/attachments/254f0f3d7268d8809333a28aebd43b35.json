@@ -1,0 +1,15 @@
+{
+  "id": "249b2740-a43c-429a-b58e-94babbc07317",
+  "product_name": "QA-6-rqein1n7 Oriental Silk Computer",
+  "category": "bakery",
+  "price": 26.48,
+  "stock": 25,
+  "details": {
+    "brand": "Grady, O'Reilly and Little",
+    "origin": "Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:51.908232+00:00"
+}

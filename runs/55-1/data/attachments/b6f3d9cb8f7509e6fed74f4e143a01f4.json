@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-57w6bfui Recycled Granite Shoes",
+    "category": "dairy-eggs",
+    "price": 13.75,
+    "stock": 18,
+    "details": {
+      "brand": "Gerhold, Schinner and Ondricka",
+      "origin": "Jersey"
+    }
+  }
+}

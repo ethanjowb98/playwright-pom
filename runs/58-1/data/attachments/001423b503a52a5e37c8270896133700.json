@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-whw5h76v Rustic Concrete Pizza",
+    "category": "pantry",
+    "price": 28.26,
+    "stock": 36,
+    "details": {
+      "brand": "Ankunding, Turcotte and Quitzon",
+      "origin": "South Africa"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-fea5hlzb Handcrafted Bamboo Bike",
+    "category": "beverages",
+    "price": 42.3,
+    "stock": 34,
+    "details": {
+      "brand": "Wunsch and Sons",
+      "origin": "Dominican Republic"
+    },
+    "temperature_zone": "Dry"
+  }
+}

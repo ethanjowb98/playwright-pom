@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-dqrs1ey2 Bespoke Plastic Fish",
+    "category": "frozen",
+    "price": 8.43,
+    "stock": 16,
+    "details": {
+      "brand": "Grant, Cole and Leuschke",
+      "origin": "New Caledonia"
+    },
+    "temperature_zone": "Dry"
+  }
+}

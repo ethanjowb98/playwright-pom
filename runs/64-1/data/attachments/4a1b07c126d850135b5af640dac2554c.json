@@ -1,0 +1,15 @@
+{
+  "id": "da1f271c-c862-488a-9c9c-45b1c78d8ea7",
+  "product_name": "QA-1-hgnlqjzv Modern Bamboo Car",
+  "category": "beverages",
+  "price": 34.02,
+  "stock": 2,
+  "details": {
+    "brand": "Glover Group",
+    "origin": "Ghana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:23:36.356792+00:00"
+}

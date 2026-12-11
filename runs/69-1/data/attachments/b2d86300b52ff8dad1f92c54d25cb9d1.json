@@ -1,0 +1,15 @@
+{
+  "id": "8a625e9d-a051-4da3-ac16-e28a39e3705f",
+  "product_name": "QA-1-zc3kntoy Awesome Aluminum Shirt",
+  "category": "dairy-eggs",
+  "price": 46.48,
+  "stock": 2,
+  "details": {
+    "brand": "Haag, Larson and Mohr",
+    "origin": "Azerbaijan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:24.755398+00:00"
+}

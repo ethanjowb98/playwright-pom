@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-bvizwv1r Fresh Metal Gloves",
+    "category": "dairy-eggs",
+    "price": 22.19,
+    "stock": 18,
+    "details": {
+      "brand": "Mann Inc",
+      "origin": "Algeria"
+    }
+  }
+}

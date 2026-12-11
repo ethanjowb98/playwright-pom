@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-5cnthent Luxurious Silk Salad",
+    "category": "fresh-produce",
+    "price": 9.33,
+    "stock": 43,
+    "details": {
+      "brand": "Hills, McClure and Wyman",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

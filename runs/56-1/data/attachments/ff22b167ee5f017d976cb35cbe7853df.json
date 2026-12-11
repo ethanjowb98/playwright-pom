@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-lagr9pon Rustic Cotton Bacon",
+    "category": "household",
+    "price": 24.07,
+    "stock": 1.5,
+    "details": {
+      "brand": "Bayer, Quitzon and Buckridge",
+      "origin": "Iraq"
+    }
+  }
+}

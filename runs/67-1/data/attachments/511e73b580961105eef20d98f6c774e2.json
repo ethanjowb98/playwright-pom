@@ -1,0 +1,15 @@
+{
+  "id": "58bbb68c-75dc-4778-900e-72fa8c001d0b",
+  "product_name": "QA-1-uom7g512 Small Metal Shoes",
+  "category": "meat-seafood",
+  "price": 1.51,
+  "stock": 31,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:49:16.910179+00:00"
+}

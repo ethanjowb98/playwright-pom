@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9rsdtthn Elegant Plastic Keyboard",
+    "category": "pantry",
+    "price": 39.57,
+    "stock": 31,
+    "details": {
+      "brand": "Wisozk, Kulas and Ortiz",
+      "origin": "Azerbaijan"
+    }
+  }
+}

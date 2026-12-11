@@ -1,0 +1,19 @@
+{
+  "id": "3bb0092c-a2c2-420e-a0a0-5f233f966954",
+  "order_number": "O33582",
+  "status": "pending",
+  "total_amount": 82.74,
+  "notes": null,
+  "created_at": "2026-12-10T17:33:24.725423+00:00",
+  "updated_at": "2026-12-10T17:33:24.725423+00:00",
+  "items": [
+    {
+      "product_id": "29d32b4f-24dd-4759-b912-c981c6e42c5f",
+      "product_name": "QA-1-8tlud0df Elegant Wooden Towels",
+      "category": "beverages",
+      "quantity": 3,
+      "price": 27.58,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7uhbccjz Licensed Plastic Car",
+    "category": "bakery",
+    "price": 12.07,
+    "stock": 10,
+    "details": {
+      "brand": "Schulist - Hayes",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

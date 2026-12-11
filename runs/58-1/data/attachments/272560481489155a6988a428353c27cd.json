@@ -1,0 +1,15 @@
+{
+  "id": "e7a38c7f-d3e6-4544-a054-b2ec430630c3",
+  "product_name": "QA-3-7nqcjo20 Fresh Granite Bike",
+  "category": "beverages",
+  "price": 2.43,
+  "stock": 0,
+  "details": {
+    "brand": "Padberg-Collins, Rippin and Goldner-Price",
+    "origin": "Norfolk Island"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:59.232716+00:00"
+}

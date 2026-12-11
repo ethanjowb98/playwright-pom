@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-15huaplw Recycled Aluminum Bacon",
+    "category": "other",
+    "price": 7.77,
+    "stock": 11,
+    "details": {
+      "brand": "Bernier and Sons",
+      "origin": "China"
+    }
+  }
+}

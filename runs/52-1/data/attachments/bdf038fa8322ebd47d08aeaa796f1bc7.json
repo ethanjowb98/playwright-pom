@@ -1,0 +1,15 @@
+{
+  "id": "161ff777-3289-4dc1-acf2-34069fe7e8d8",
+  "product_name": "QA-7-w65r3fts Elegant Silk Chicken",
+  "category": "frozen",
+  "price": 24.92,
+  "stock": 32,
+  "details": {
+    "brand": "Jakubowski and Sons",
+    "origin": "Saint Kitts and Nevis"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-22T10:31:07.440875+00:00"
+}

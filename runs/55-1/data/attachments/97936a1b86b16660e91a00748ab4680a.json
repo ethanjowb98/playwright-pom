@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nusfhek6 Fresh Concrete Salad",
+    "category": "pantry",
+    "price": 15,
+    "stock": 22,
+    "details": {
+      "brand": "Predovic - Ondricka",
+      "origin": "Tunisia"
+    }
+  }
+}

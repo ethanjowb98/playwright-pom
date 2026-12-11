@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-1srim9sq Elegant Cotton Chips",
+    "category": "beverages",
+    "price": 7.04,
+    "stock": 34,
+    "details": {
+      "brand": "Becker, Wisoky and Stoltenberg",
+      "origin": "Martinique"
+    }
+  }
+}

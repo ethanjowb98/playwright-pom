@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-oz84l9pz Elegant Gold Cheese",
+    "category": "bakery",
+    "price": 9.13,
+    "stock": 13,
+    "details": {
+      "brand": "Casper, Morissette and Reichert",
+      "origin": "Cuba"
+    }
+  }
+}

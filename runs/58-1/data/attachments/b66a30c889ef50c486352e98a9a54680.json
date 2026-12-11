@@ -1,0 +1,15 @@
+{
+  "id": "ddc36fda-cd79-4635-b5f3-4d4b92ca07f8",
+  "product_name": "QA-2-zb4qehzm sort Alpha",
+  "category": "pantry",
+  "price": 39.39,
+  "stock": 33,
+  "details": {
+    "brand": "Terry, Bartoletti and Bradtke",
+    "origin": "Saint Barthélemy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:33.718701+00:00"
+}

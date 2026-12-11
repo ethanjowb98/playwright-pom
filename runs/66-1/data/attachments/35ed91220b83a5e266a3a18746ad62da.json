@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xxz2cf72 Handcrafted Granite Chair",
+    "category": "household",
+    "price": 29.55,
+    "stock": 2,
+    "details": {
+      "brand": "Bernier, Bogisich and Rohan",
+      "origin": "Argentina"
+    }
+  }
+}

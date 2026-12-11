@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "fresh-produce",
+    "price": 8.85,
+    "stock": 24,
+    "details": {
+      "brand": "Skiles and Sons",
+      "origin": "Switzerland"
+    }
+  }
+}

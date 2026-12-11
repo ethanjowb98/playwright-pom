@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b4po7h1g Recycled Metal Shoes",
+    "category": "beverages",
+    "price": 12.73,
+    "stock": 44,
+    "details": {
+      "brand": "D'Amore LLC",
+      "origin": "Central African Republic"
+    },
+    "temperature_zone": "Hot"
+  }
+}

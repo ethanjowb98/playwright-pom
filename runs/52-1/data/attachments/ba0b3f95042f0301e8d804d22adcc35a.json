@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-i6hjisgg Awesome Aluminum Sausages",
+    "category": "household",
+    "price": 16.18,
+    "stock": 49,
+    "details": {
+      "brand": "Quitzon Group",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

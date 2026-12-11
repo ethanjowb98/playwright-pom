@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q4qbzl1q Modern Marble Soap",
+    "category": "bakery",
+    "price": 7.46,
+    "stock": 15,
+    "details": {
+      "brand": "McCullough, Grimes and Bernier",
+      "origin": "Montenegro"
+    }
+  }
+}

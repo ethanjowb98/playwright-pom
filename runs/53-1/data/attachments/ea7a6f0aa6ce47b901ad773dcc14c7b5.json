@@ -1,0 +1,15 @@
+{
+  "id": "d8ee0a22-f752-406f-ae33-4e9ddadf42e9",
+  "product_name": "QA-1-kpem60oj Generic Silk Computer",
+  "category": "snacks",
+  "price": 24.81,
+  "stock": 17,
+  "details": {
+    "brand": "Toy and Sons",
+    "origin": "Congo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:30:05.049586+00:00"
+}

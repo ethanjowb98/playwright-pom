@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3dykt11g Handmade Gold Hat",
+    "category": "meat-seafood",
+    "price": 41.06,
+    "stock": 10,
+    "details": {
+      "brand": "Moen LLC",
+      "origin": "Madagascar"
+    }
+  }
+}

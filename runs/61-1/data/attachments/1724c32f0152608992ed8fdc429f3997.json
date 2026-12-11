@@ -1,0 +1,15 @@
+{
+  "id": "92eedbdb-2ac3-4536-acb5-5b04cdeb997c",
+  "product_name": "QA-2-plpakerf Luxurious Gold Hat",
+  "category": "snacks",
+  "price": 25.15,
+  "stock": 18,
+  "details": {
+    "brand": "Hegmann-Bruen and Sons",
+    "origin": "Guinea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:07:50.033779+00:00"
+}

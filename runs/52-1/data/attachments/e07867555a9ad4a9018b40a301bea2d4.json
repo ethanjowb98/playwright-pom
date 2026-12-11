@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-26bli7bh Recycled Granite Pizza",
+    "category": "pantry",
+    "price": "abc",
+    "stock": 41,
+    "details": {
+      "brand": "Schowalter, Zemlak and Kerluke",
+      "origin": "Lebanon"
+    }
+  }
+}

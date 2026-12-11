@@ -1,0 +1,11 @@
+{
+  "message": "Item added to basket",
+  "data": {
+    "id": "430b5d7d-c0b9-41b6-9900-4c85b0dc7f08",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "product_id": "2c785163-4db4-48a5-8ac2-082e8e222542",
+    "quantity": 2,
+    "created_at": "2026-11-25T11:56:44.134592+00:00",
+    "updated_at": "2026-11-25T11:56:44.134592+00:00"
+  }
+}

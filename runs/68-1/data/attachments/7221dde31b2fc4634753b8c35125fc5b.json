@@ -1,0 +1,19 @@
+{
+  "id": "181e64bb-2356-4197-a067-d3f369fe1df6",
+  "order_number": "O85840",
+  "status": "pending",
+  "total_amount": 42.05,
+  "notes": null,
+  "created_at": "2026-12-09T15:48:32.726772+00:00",
+  "updated_at": "2026-12-09T15:48:32.726772+00:00",
+  "items": [
+    {
+      "product_id": "03c783bd-d26b-4051-8895-b50db1c69807",
+      "product_name": "QA-1-709ma6yv Modern Gold Ball",
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "price": 42.05,
+      "temperature_zone": null
+    }
+  ]
+}

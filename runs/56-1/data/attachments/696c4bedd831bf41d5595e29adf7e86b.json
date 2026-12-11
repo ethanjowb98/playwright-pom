@@ -1,0 +1,19 @@
+{
+  "id": "1484796a-0ba2-48e6-a0ca-639363f3c8e3",
+  "order_number": "O52439",
+  "status": "shipped",
+  "total_amount": 11.11,
+  "notes": null,
+  "created_at": "2026-11-26T11:44:35.615482+00:00",
+  "updated_at": "2026-11-26T11:44:35.615482+00:00",
+  "items": [
+    {
+      "product_id": "25e94651-aa07-45ed-b5e2-d0686e6cb950",
+      "product_name": "QA-1-p83h01oo Bespoke Granite Mouse",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 11.11,
+      "temperature_zone": null
+    }
+  ]
+}

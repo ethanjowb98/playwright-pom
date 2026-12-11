@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e0bo6kz5 Bespoke Cotton Mouse",
+    "category": "pantry",
+    "price": 33.16,
+    "stock": 49,
+    "details": {
+      "brand": "Haag - Heathcote",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

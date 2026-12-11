@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v929qyzk Frozen Rubber Soap",
+    "category": "frozen",
+    "price": 8.36,
+    "stock": 49,
+    "details": {
+      "brand": "Cormier, Trantow and Ullrich",
+      "origin": "Lebanon"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

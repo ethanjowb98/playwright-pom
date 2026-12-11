@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kb06lggl Luxurious Cotton Car",
+    "category": "meat-seafood",
+    "price": 15.26,
+    "stock": 42,
+    "details": {
+      "brand": "Reynolds - Berge",
+      "origin": "Iran"
+    }
+  }
+}

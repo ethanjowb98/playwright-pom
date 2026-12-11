@@ -1,0 +1,15 @@
+{
+  "id": "22c79ac5-9511-4aff-8551-d63a442c1540",
+  "product_name": "QA-1-i4jd8clh Elegant Wooden Shoes",
+  "category": "meat-seafood",
+  "price": 4.33,
+  "stock": 11,
+  "details": {
+    "brand": "Schowalter - Schmitt",
+    "origin": "Saint Kitts and Nevis"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:30.448677+00:00"
+}

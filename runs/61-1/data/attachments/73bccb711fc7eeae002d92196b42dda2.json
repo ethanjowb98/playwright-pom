@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tknqq5i1 Practical Rubber Hat",
+    "category": "bakery",
+    "price": 7.1,
+    "stock": 14,
+    "details": {
+      "brand": "Graham - Kuhlman",
+      "origin": "Italy"
+    }
+  }
+}

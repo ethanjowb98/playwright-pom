@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-4rrm49uu Tasty Marble Shoes",
+    "category": "bakery",
+    "price": 21.76,
+    "stock": 18,
+    "details": {
+      "batch": "QA-6-lpeowz8r batch"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-g1wmr2ql Gorgeous Granite Ball",
+    "category": "pantry",
+    "price": 14.9,
+    "stock": 19,
+    "details": {
+      "brand": "Wolf, Gutkowski and Abshire",
+      "origin": "Gabon"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "snacks",
+    "price": 4.37,
+    "stock": 44,
+    "details": {
+      "brand": "Kemmer, Nikolaus-Leannon and Jakubowski-Deckow",
+      "origin": "Seychelles"
+    }
+  }
+}

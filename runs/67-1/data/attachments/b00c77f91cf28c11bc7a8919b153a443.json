@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-f1u9geui Ergonomic Bronze Bacon",
+    "category": "other",
+    "price": 24.32,
+    "stock": 40,
+    "details": {
+      "brand": "Denesik - Kshlerin",
+      "origin": "Chile"
+    }
+  }
+}

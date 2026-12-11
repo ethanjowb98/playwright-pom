@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5eton7cl Sleek Bamboo Towels",
+    "category": "fresh-produce",
+    "price": 17.14,
+    "stock": 24,
+    "details": {
+      "brand": "Hirthe LLC",
+      "origin": "Suriname"
+    }
+  }
+}

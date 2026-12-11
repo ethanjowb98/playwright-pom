@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1f61do4l Practical Cotton Cheese",
+    "category": "meat-seafood",
+    "price": 13.09,
+    "stock": 16,
+    "details": {
+      "brand": "Fadel, Rosenbaum and Kozey",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

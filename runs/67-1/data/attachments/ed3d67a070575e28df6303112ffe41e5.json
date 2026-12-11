@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "3591f8db-fa8a-415a-90b2-468879bb29ac",
+    "order_number": "O84876",
+    "status": "pending",
+    "total_amount": 139.23,
+    "created_at": "2026-12-08T13:53:00.104389+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-3yi5tkip Generic Wooden Mouse",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 46.41,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rdgtcrnv Soft Ceramic Table",
+    "category": "other",
+    "price": 36.37,
+    "stock": 49,
+    "details": {
+      "brand": "Cronin - Wunsch-West",
+      "origin": "Argentina"
+    }
+  }
+}

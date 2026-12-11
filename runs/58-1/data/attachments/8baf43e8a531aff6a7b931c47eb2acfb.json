@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sfnixdbc Soft Granite Computer",
+    "category": "household",
+    "price": 31.27,
+    "stock": 46,
+    "details": {
+      "brand": "Deckow LLC",
+      "origin": "Comoros"
+    }
+  }
+}

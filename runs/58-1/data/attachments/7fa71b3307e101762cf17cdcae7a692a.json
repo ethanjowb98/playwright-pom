@@ -1,0 +1,15 @@
+{
+  "id": "97f380b6-94d3-4e6c-b05b-33a7765e97c6",
+  "product_name": "QA-7-2gfaenxf Intelligent Steel Fish",
+  "category": "bakery",
+  "price": 35.38,
+  "stock": 16,
+  "details": {
+    "brand": "Lowe-Keebler, Ziemann and Hills",
+    "origin": "French Polynesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-28T11:05:57.542602+00:00"
+}

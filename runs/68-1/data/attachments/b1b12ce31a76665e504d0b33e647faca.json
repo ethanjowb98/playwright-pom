@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-157o7mew Oriental Wooden Pants",
+    "category": "other",
+    "price": 9.7,
+    "stock": 28,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

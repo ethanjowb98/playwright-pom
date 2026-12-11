@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ocibhf2s Incredible Cotton Towels",
+    "category": "frozen",
+    "price": 6.5,
+    "stock": 38,
+    "details": {
+      "brand": "Koepp - Veum",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

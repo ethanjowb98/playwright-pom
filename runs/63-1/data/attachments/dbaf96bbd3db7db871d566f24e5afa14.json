@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nhwxypil Handcrafted Ceramic Chair",
+    "category": "household",
+    "price": 10.71,
+    "stock": 47,
+    "details": {
+      "brand": "Howell LLC",
+      "origin": "Jordan"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

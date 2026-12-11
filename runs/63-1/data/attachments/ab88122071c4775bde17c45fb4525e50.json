@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-az4ouqsv Soft Bronze Keyboard",
+    "category": "other",
+    "price": 28.42,
+    "stock": 44,
+    "details": {
+      "brand": "Bernhard and Sons",
+      "origin": "French Guiana"
+    }
+  }
+}

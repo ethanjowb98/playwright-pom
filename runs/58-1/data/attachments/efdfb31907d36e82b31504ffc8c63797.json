@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ooo3xs4k Incredible Concrete Gloves",
+    "category": "pantry",
+    "price": 6.47,
+    "stock": 50,
+    "details": {
+      "brand": "Welch, Mohr and Raynor",
+      "origin": "Finland"
+    }
+  }
+}

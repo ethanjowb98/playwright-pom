@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-sgkuep2h sort Alpha",
+    "category": "household",
+    "price": 24.26,
+    "stock": 33,
+    "details": {
+      "brand": "Auer LLC",
+      "origin": "Western Sahara"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fuwq6b0r Bespoke Bronze Shoes",
+    "category": "bakery",
+    "price": 2.54,
+    "stock": 44,
+    "details": {
+      "brand": "Nitzsche - McClure",
+      "origin": "Tajikistan"
+    }
+  }
+}

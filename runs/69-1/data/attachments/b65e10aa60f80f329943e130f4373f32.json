@@ -1,0 +1,27 @@
+{
+  "id": "ffe1fb53-6f77-418d-a60a-36ed32cac159",
+  "order_number": "O45274",
+  "status": "pending",
+  "total_amount": 233.52,
+  "notes": null,
+  "created_at": "2026-12-10T17:32:24.035858+00:00",
+  "updated_at": "2026-12-10T17:32:24.035858+00:00",
+  "items": [
+    {
+      "product_id": "6174c76c-ccd6-4848-a462-07a6cdd796a4",
+      "product_name": "QA-1-4ym6pq48 Awesome Granite Hat",
+      "category": "bakery",
+      "quantity": 3,
+      "price": 42.19,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "3c0153d1-2330-4397-94ad-0f94e3685b66",
+      "product_name": "QA-1-59ls7v9l Fantastic Bronze Bike",
+      "category": "pantry",
+      "quantity": 3,
+      "price": 35.65,
+      "temperature_zone": null
+    }
+  ]
+}

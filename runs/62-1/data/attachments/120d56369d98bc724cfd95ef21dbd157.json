@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-02um2dmp Unbranded Metal Bacon",
+    "category": "frozen",
+    "price": 36.69,
+    "stock": -5,
+    "details": {
+      "brand": "Ondricka, Hane and Pfeffer",
+      "origin": "Tokelau"
+    }
+  }
+}

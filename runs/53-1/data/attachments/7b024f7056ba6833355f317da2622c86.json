@@ -1,0 +1,15 @@
+{
+  "id": "98f89993-2d69-4c09-90b3-8d14096dbc38",
+  "product_name": "QA-1-g2w2eho1 Elegant Granite Fish",
+  "category": "fresh-produce",
+  "price": 13.86,
+  "stock": 15,
+  "details": {
+    "brand": "Auer, Medhurst and Wolff",
+    "origin": "Tonga"
+  },
+  "temperature_zone": "Dry",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-23T11:29:56.115666+00:00"
+}

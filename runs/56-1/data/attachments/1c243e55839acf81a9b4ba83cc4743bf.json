@@ -1,0 +1,19 @@
+{
+  "id": "01b5b794-da71-41ae-8ceb-82c8378e4ae5",
+  "order_number": "O68568",
+  "status": "shipped",
+  "total_amount": 24.29,
+  "notes": null,
+  "created_at": "2026-11-26T11:44:15.514086+00:00",
+  "updated_at": "2026-11-26T11:44:15.514086+00:00",
+  "items": [
+    {
+      "product_id": "a3aee65b-cd55-4a52-8e69-a5626c398b63",
+      "product_name": "QA-1-qxfl2mfe Luxurious Silk Bacon",
+      "category": "meat-seafood",
+      "quantity": 1,
+      "price": 24.29,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-5xkjgk5i Modern Cotton Fish",
+    "category": "snacks",
+    "price": 2.41,
+    "stock": 16,
+    "details": {
+      "brand": "McDermott, Frami and Larkin",
+      "origin": "Turks and Caicos Islands"
+    }
+  }
+}

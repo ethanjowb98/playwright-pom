@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-mudkxmg1 Luxurious Concrete Soap",
+    "price": 2.01,
+    "stock": 26,
+    "details": {
+      "brand": "Runolfsson - Hickle",
+      "origin": "Dominican Republic"
+    }
+  }
+}

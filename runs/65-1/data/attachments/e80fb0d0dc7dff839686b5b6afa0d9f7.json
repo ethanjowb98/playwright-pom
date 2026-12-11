@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-qibq5pau Frozen Gold Keyboard",
+    "category": "meat-seafood",
+    "price": 29.46,
+    "stock": 42,
+    "details": {
+      "brand": "Hermiston, Murazik and Homenick",
+      "origin": "Portugal"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-x0enfo7g Handcrafted Cotton Soap",
+    "category": "snacks",
+    "price": 37.89,
+    "stock": 46,
+    "details": {
+      "brand": "Kuvalis, Smitham and Borer",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "47518922-319b-48c9-86fb-7b104fd1a25f",
+  "product_name": "QA-2-dxv1aahh Small Metal Ball",
+  "category": "fresh-produce",
+  "price": 3.33,
+  "stock": 44,
+  "details": {
+    "brand": "West Group",
+    "origin": "Democratic Republic of the Congo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:21:53.385712+00:00"
+}

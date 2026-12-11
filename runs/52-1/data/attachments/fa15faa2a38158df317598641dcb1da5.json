@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1a37f74d-6c33-45e6-bc39-7705d524ad1b",
+    "order_number": "O98613",
+    "status": "pending",
+    "total_amount": 20.45,
+    "created_at": "2026-11-22T10:33:01.805234+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-zagp14w0 Handmade Aluminum Mouse",
+        "category": "frozen",
+        "quantity": 1,
+        "price": 20.45,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

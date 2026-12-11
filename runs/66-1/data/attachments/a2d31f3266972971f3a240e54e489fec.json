@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-thniuvm2 Unbranded Ceramic Shirt",
+    "category": "dairy-eggs",
+    "price": "abc",
+    "stock": 43,
+    "details": {
+      "brand": "Kuhic - Cormier",
+      "origin": "Cyprus"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1c384e7b-57d3-4d84-a5d2-5f2be32d62e7",
+  "product_name": "QA-5-022funj7 Fresh Bamboo Shoes",
+  "category": "snacks",
+  "price": 1.68,
+  "stock": 26,
+  "details": {
+    "brand": "Fritsch, Will and Paucek",
+    "origin": "Mauritius"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-27T11:35:29.200298+00:00"
+}

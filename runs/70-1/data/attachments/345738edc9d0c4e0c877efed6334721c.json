@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-j6ymb174 Recycled Steel Bike",
+    "category": "frozen",
+    "price": 23.83,
+    "stock": 37,
+    "details": {
+      "brand": "Barrows, Schroeder and Schmidt",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ycprdd3t Electronic Rubber Chips",
+    "category": "snacks",
+    "price": 19.83,
+    "stock": 1.5,
+    "details": {
+      "brand": "Powlowski - Weber",
+      "origin": "Belarus"
+    }
+  }
+}

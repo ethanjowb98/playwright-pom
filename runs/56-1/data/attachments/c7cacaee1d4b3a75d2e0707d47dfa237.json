@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "b7e94acf-1c41-4a6c-81dd-4f159410d805",
+      "product_id": "2f29d1b6-93ba-463e-b818-6d785ac6d9d2",
+      "product_name": "QA-1-ohfs6po1 Gorgeous Wooden Bike",
+      "price": 28.67,
+      "category": "household",
+      "quantity": 1,
+      "created_at": "2026-11-26T11:43:49.689033+00:00",
+      "updated_at": "2026-11-26T11:43:49.689033+00:00"
+    },
+    {
+      "id": "773842fc-47c3-44eb-99ce-5eee9ebb4d2f",
+      "product_id": "cd1c166d-80e3-45b8-b769-d2bbee6ecad9",
+      "product_name": "QA-1-dhg9s1dm Frozen Granite Bacon",
+      "price": 46.91,
+      "category": "pantry",
+      "quantity": 1,
+      "created_at": "2026-11-26T11:43:50.332684+00:00",
+      "updated_at": "2026-11-26T11:43:50.332684+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-s7bpg8iq Unbranded Metal Chair",
+    "category": "frozen",
+    "price": 29.32,
+    "stock": 42,
+    "details": {
+      "brand": "Boyer - Gutkowski",
+      "origin": "Eswatini"
+    }
+  }
+}

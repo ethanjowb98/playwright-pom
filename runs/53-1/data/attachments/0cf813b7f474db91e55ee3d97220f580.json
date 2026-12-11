@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7gnq19xv Intelligent Bronze Hat",
+    "category": "frozen",
+    "price": 28.72,
+    "stock": 24,
+    "details": {
+      "brand": "Grimes - Bahringer",
+      "origin": "Germany"
+    }
+  }
+}

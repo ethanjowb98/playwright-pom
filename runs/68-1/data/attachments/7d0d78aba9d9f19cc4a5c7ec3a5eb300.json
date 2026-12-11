@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-yeo68xq8 Practical Metal Ball",
+    "category": "household",
+    "price": "abc",
+    "stock": 15,
+    "details": {
+      "brand": "Nader - Lebsack",
+      "origin": "Denmark"
+    }
+  }
+}

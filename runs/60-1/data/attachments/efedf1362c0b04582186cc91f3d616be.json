@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zm3veegw Recycled Wooden Mouse",
+    "category": "snacks",
+    "price": 16.65,
+    "stock": 22,
+    "details": {
+      "brand": "Halvorson - Murray",
+      "origin": "Zimbabwe"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

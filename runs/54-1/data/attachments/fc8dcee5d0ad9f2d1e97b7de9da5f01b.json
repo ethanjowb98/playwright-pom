@@ -1,0 +1,19 @@
+{
+  "id": "8a945edb-7445-469b-bd4c-438205240d66",
+  "order_number": "O91624",
+  "status": "pending",
+  "total_amount": 139.62,
+  "notes": null,
+  "created_at": "2026-11-24T13:07:21.412311+00:00",
+  "updated_at": "2026-11-24T13:07:21.412311+00:00",
+  "items": [
+    {
+      "product_id": "e5337a46-6920-495a-acfa-0d6e2964ed3e",
+      "product_name": "QA-1-tsurh7t8 Tasty Aluminum Salad",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 46.54,
+      "temperature_zone": null
+    }
+  ]
+}

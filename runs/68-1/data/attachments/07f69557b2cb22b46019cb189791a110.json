@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mghhvabk Intelligent Aluminum Table",
+    "category": "beverages",
+    "price": 23.72,
+    "stock": 39,
+    "details": {
+      "brand": "Ankunding Group",
+      "origin": "Poland"
+    }
+  }
+}

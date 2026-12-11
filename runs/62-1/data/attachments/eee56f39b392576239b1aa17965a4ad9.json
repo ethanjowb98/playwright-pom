@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-4odwkh55 Practical Cotton Cheese",
+    "category": "beverages",
+    "price": 35.75,
+    "stock": 39,
+    "details": {
+      "brand": "Feil, Jerde and Anderson",
+      "origin": "Lesotho"
+    }
+  }
+}

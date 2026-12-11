@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-d8jfzedl Gorgeous Plastic Sausages",
+    "category": "household",
+    "stock": 12,
+    "details": {
+      "brand": "Kertzmann, Fritsch and Buckridge",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-sfnrwsra Gorgeous Gold Shirt",
+    "category": "pantry",
+    "price": 41.65,
+    "stock": 35,
+    "details": {
+      "brand": "Botsford - Ernser",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

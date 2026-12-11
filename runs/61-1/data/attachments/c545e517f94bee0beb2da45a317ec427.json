@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-fc65hihq Oriental Ceramic Cheese",
+    "category": "bakery",
+    "price": 8.33,
+    "stock": 37,
+    "details": {
+      "brand": "Bins - Bechtelar",
+      "origin": "China"
+    }
+  }
+}
