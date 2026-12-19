@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ylb2qbw6 Soft Plastic Table",
+    "category": "bakery",
+    "price": 28.86,
+    "stock": 2,
+    "details": {
+      "brand": "Walker, Conn and Lemke",
+      "origin": "Cook Islands"
+    }
+  }
+}

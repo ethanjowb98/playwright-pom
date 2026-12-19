@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "f7fd6766-c0ae-45d5-8286-728c090df6b6",
+    "order_number": "O59792",
+    "status": "pending",
+    "total_amount": 130.02,
+    "created_at": "2026-12-15T22:24:52.627268+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-j2b6zjfo Refined Ceramic Soap",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 43.34,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z0cdkisz Generic Cotton Ball",
+    "category": "snacks",
+    "price": 21.31,
+    "stock": 35,
+    "details": {
+      "brand": "Turner, Friesen and Reichel",
+      "origin": "Gibraltar"
+    }
+  }
+}

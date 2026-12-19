@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ev33jfhz Handcrafted Marble Soap",
+    "category": "dairy-eggs",
+    "price": 49.4,
+    "stock": 31,
+    "details": {
+      "brand": "Hilll, Bogan and Boehm",
+      "origin": "Algeria"
+    }
+  }
+}

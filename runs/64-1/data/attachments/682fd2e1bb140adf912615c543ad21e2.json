@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "10259f19-e04c-438d-adc9-e411c79465be",
+    "order_number": "O42934",
+    "status": "pending",
+    "total_amount": 26.07,
+    "created_at": "2026-12-05T11:25:17.011141+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-spkdavfr Sleek Bronze Shirt",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 26.07,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

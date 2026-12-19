@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kiiom500 Soft Steel Bike",
+    "category": "fresh-produce",
+    "price": 26.87,
+    "stock": 33,
+    "details": {
+      "brand": "Lakin, Gleason and Robel",
+      "origin": "Spain"
+    }
+  }
+}

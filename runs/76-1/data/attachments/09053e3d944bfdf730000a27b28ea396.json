@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-czutf6by Rustic Silk Towels",
+    "category": "household",
+    "price": 17.77,
+    "stock": 13,
+    "details": {
+      "brand": "Yost - Koepp",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

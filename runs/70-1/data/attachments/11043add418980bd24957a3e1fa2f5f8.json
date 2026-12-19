@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gt0zf2c2 Fantastic Marble Car",
+    "category": "snacks",
+    "price": 19.17,
+    "stock": 21,
+    "details": {
+      "brand": "Wiegand Inc",
+      "origin": "Mongolia"
+    }
+  }
+}

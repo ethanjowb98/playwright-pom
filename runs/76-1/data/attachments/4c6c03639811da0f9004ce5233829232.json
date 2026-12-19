@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cwvjtlhp Sleek Granite Chips",
+    "category": "household",
+    "price": 23.68,
+    "stock": 48,
+    "details": {
+      "brand": "Grant, Sipes and Kirlin",
+      "origin": "Cook Islands"
+    }
+  }
+}

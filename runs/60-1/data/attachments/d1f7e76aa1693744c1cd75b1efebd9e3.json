@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-97hgnas7 sort Bravo",
+    "category": "fresh-produce",
+    "price": 34.89,
+    "stock": 42,
+    "details": {
+      "brand": "Lang, Pollich-Waters and Roberts",
+      "origin": "Uzbekistan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a3805mlc Rustic Aluminum Chair",
+    "category": "meat-seafood",
+    "price": 38.87,
+    "stock": 12,
+    "details": {
+      "brand": "Reinger and Sons",
+      "origin": "Greece"
+    }
+  }
+}

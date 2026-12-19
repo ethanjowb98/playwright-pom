@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-vfuiendz Intelligent Granite Bike",
+    "category": "other",
+    "price": 15.47,
+    "stock": 12,
+    "details": {
+      "brand": "Kovacek - Pacocha",
+      "origin": "Azerbaijan"
+    }
+  }
+}

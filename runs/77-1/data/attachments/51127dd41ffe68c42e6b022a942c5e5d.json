@@ -1,0 +1,15 @@
+{
+  "id": "f71bde12-8906-436d-883b-fdf366145c84",
+  "product_name": "QA-1-ge6euea1 sort Bravo",
+  "category": "other",
+  "price": 47.12,
+  "stock": 50,
+  "details": {
+    "brand": "Koepp - Mosciski",
+    "origin": "Gibraltar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:02.71683+00:00"
+}

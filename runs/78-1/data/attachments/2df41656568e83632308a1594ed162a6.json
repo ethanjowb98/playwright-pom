@@ -1,0 +1,15 @@
+{
+  "id": "dbef42ef-2fa6-48bd-84ef-6a0a616440a1",
+  "product_name": "QA-3-837gawzb sort Bravo",
+  "category": "fresh-produce",
+  "price": 3.88,
+  "stock": 31,
+  "details": {
+    "brand": "Farrell, Rolfson and Hudson",
+    "origin": "Qatar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:05.726972+00:00"
+}

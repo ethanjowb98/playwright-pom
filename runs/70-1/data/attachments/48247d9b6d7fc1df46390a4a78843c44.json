@@ -1,0 +1,15 @@
+{
+  "id": "39243a56-5e53-4efb-b5df-3c13e92ba3f4",
+  "product_name": "QA-1-ir1sfjs6 Licensed Gold Chicken",
+  "category": "frozen",
+  "price": 6,
+  "stock": 40,
+  "details": {
+    "brand": "Klocko Inc",
+    "origin": "Pakistan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:53:28.042793+00:00"
+}

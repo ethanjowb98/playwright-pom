@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xrvc3v2v Generic Plastic Car",
+    "category": "bakery",
+    "price": 17.47,
+    "stock": 37,
+    "details": {
+      "brand": "Steuber, Wolff and Ankunding",
+      "origin": "Greece"
+    },
+    "temperature_zone": "Dry"
+  }
+}

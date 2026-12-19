@@ -1,0 +1,15 @@
+{
+  "id": "999f2d7d-e178-4eb0-b345-598b83e48f04",
+  "product_name": "QA-1-r73vxlb3 Elegant Cotton Shoes",
+  "category": "bakery",
+  "price": 38.14,
+  "stock": 30,
+  "details": {
+    "brand": "Boyer - Dickens",
+    "origin": "Micronesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:15.898183+00:00"
+}

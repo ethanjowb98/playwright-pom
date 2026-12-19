@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xnz8adv7 Modern Wooden Towels",
+    "category": "dairy-eggs",
+    "price": 37.08,
+    "stock": 39,
+    "details": {
+      "brand": "Considine, Hegmann and Labadie",
+      "origin": "Vietnam"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jp3k4pvz Sleek Metal Towels",
+    "category": "other",
+    "price": 47,
+    "stock": 26,
+    "details": {
+      "brand": "Pouros and Sons",
+      "origin": "Malaysia"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

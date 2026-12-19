@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fyowz1s0 Bespoke Metal Computer",
+    "category": "bakery",
+    "price": 42.93,
+    "stock": 50,
+    "details": {
+      "brand": "Kautzer, Collins and Stroman",
+      "origin": "Oman"
+    }
+  }
+}

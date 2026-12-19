@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3dbzp45g Licensed Rubber Soap",
+    "category": "bakery",
+    "price": 10.67,
+    "stock": 10,
+    "details": {
+      "brand": "Auer - Langworth",
+      "origin": "Comoros"
+    }
+  }
+}

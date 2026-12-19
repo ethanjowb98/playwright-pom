@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2ax2z81n Intelligent Steel Soap",
+    "category": "frozen",
+    "price": 5.38,
+    "stock": 38,
+    "details": {
+      "brand": "Dach - Marquardt",
+      "origin": "Turks and Caicos Islands"
+    }
+  }
+}

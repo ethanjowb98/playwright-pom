@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-5et3ppbg sort Bravo",
+    "category": "other",
+    "price": 40.07,
+    "stock": 34,
+    "details": {
+      "brand": "Abshire - Denesik",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

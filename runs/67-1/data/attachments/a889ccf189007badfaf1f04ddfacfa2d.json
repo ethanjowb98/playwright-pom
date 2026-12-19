@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-qm3n33ml Modern Bronze Tuna",
+    "category": "snacks",
+    "price": 4.78,
+    "stock": "x",
+    "details": {
+      "brand": "Purdy - McLaughlin",
+      "origin": "Myanmar"
+    }
+  }
+}

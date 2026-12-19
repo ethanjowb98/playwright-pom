@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jl3v5h7c Bespoke Bamboo Chicken",
+    "category": "pantry",
+    "price": 4.63,
+    "stock": 14,
+    "details": {
+      "brand": "Nienow Inc",
+      "origin": "Mauritius"
+    },
+    "weighted": true
+  }
+}

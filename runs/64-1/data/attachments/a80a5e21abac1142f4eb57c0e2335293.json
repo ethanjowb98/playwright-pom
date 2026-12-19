@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-tptdw2so Ergonomic Plastic Sausages",
+    "category": "beverages",
+    "price": 5.96,
+    "stock": 10,
+    "details": {
+      "brand": "Wuckert and Sons",
+      "origin": "Mali"
+    }
+  }
+}

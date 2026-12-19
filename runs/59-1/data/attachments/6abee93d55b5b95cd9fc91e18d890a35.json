@@ -1,0 +1,15 @@
+{
+  "id": "b1663fe2-ce44-45c8-916d-0ea16e5ca872",
+  "product_name": "QA-1-3rbas2zu Electronic Ceramic Chair",
+  "category": "household",
+  "price": 47.33,
+  "stock": 14,
+  "details": {
+    "brand": "Powlowski, MacGyver and Halvorson",
+    "origin": "Virgin Islands, U.S."
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:17:41.106952+00:00"
+}

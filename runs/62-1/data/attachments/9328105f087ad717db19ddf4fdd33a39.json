@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-szof1enb Electronic Rubber Towels",
+    "category": "bakery",
+    "price": 17.5,
+    "stock": 50,
+    "details": {
+      "brand": "Rippin - Bosco",
+      "origin": "Fiji"
+    }
+  }
+}

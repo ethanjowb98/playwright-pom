@@ -1,0 +1,15 @@
+{
+  "id": "e9ceb825-2417-4249-af12-31d13410480b",
+  "product_name": "QA-1-7cm37p60 Awesome Metal Bike",
+  "category": "fresh-produce",
+  "price": 42.93,
+  "stock": 38,
+  "details": {
+    "brand": "Predovic - Langworth",
+    "origin": "Gabon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:44:03.058459+00:00"
+}

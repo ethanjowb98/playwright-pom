@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-pils1m21 Incredible Bronze Hat",
+    "category": "fresh-produce",
+    "price": 46.24,
+    "stock": 16,
+    "details": {
+      "brand": "Will - Hartmann",
+      "origin": "Cayman Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p2tvrn68 Handcrafted Granite Hat",
+    "category": "snacks",
+    "price": 11.36,
+    "stock": 49,
+    "details": {
+      "brand": "Moen - Schuster",
+      "origin": "Haiti"
+    }
+  }
+}

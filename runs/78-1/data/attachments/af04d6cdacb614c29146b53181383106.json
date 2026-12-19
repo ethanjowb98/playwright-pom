@@ -1,0 +1,15 @@
+{
+  "id": "794de9ab-fe00-4105-8fcb-bdfed4c644cc",
+  "product_name": "QA-1-besd5tk3 Generic Rubber Car",
+  "category": "other",
+  "price": 4.83,
+  "stock": 10,
+  "details": {
+    "brand": "Shields, Schmeler and Lang",
+    "origin": "United Kingdom"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:51.279163+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bej5r50v Unbranded Bamboo Fish",
+    "category": "beverages",
+    "price": 26.36,
+    "stock": 14,
+    "details": {
+      "brand": "Macejkovic, Cremin and Hirthe",
+      "origin": "Sierra Leone"
+    }
+  }
+}

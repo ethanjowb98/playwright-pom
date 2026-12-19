@@ -1,0 +1,19 @@
+{
+  "id": "e0792bdd-3b36-444c-91a7-7bb870c9e7dd",
+  "order_number": "O10252",
+  "status": "delivered",
+  "total_amount": 5.6,
+  "notes": null,
+  "created_at": "2026-12-12T17:34:36.287874+00:00",
+  "updated_at": "2026-12-12T17:34:36.287874+00:00",
+  "items": [
+    {
+      "product_id": "e4874150-d449-46da-9ac7-7839810f6bda",
+      "product_name": "QA-1-nnojlrt6 Bespoke Concrete Shoes",
+      "category": "other",
+      "quantity": 1,
+      "price": 5.6,
+      "temperature_zone": null
+    }
+  ]
+}

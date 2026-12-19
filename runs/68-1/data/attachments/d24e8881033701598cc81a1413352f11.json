@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qovd3y1m Incredible Wooden Sausages",
+    "category": "pantry",
+    "price": 49.54,
+    "stock": 27,
+    "details": {
+      "brand": "Windler LLC",
+      "origin": "Gabon"
+    }
+  }
+}

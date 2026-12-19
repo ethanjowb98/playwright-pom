@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "household",
+    "price": 24.85,
+    "stock": 33,
+    "details": {
+      "brand": "Roob - Jacobson",
+      "origin": "Poland"
+    }
+  }
+}

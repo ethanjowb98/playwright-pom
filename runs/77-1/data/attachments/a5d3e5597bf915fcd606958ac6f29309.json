@@ -1,0 +1,15 @@
+{
+  "id": "ee235dc5-7594-4783-bf62-40e0e88bb073",
+  "product_name": "QA-5-ow0k0a9m Handmade Bronze Salad",
+  "category": "frozen",
+  "price": 20.55,
+  "stock": 16,
+  "details": {
+    "brand": "Rice, Walter and Morissette",
+    "origin": "Niger"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:29.680661+00:00"
+}

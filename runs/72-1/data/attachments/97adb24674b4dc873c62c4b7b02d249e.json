@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wzwpmfok Handmade Plastic Keyboard",
+    "category": "meat-seafood",
+    "price": 33.55,
+    "stock": 25,
+    "details": {
+      "brand": "Windler - Johns",
+      "origin": "Mexico"
+    }
+  }
+}

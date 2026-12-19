@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-oxlwjsuq Generic Plastic Shoes",
+    "category": "fresh-produce",
+    "price": 2.09,
+    "stock": 26,
+    "details": {
+      "brand": "Rohan - Schinner",
+      "origin": "Sudan"
+    }
+  }
+}

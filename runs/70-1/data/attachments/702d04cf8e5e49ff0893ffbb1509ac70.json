@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ir1sfjs6 Licensed Gold Chicken",
+    "category": "frozen",
+    "price": 6,
+    "stock": 40,
+    "details": {
+      "brand": "Klocko Inc",
+      "origin": "Pakistan"
+    }
+  }
+}

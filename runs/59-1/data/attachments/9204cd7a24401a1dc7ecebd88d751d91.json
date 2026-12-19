@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-k7f778ud Handmade Concrete Hat",
+    "category": "household",
+    "price": 26.53,
+    "stock": 36,
+    "details": {
+      "brand": "Rippin - Thompson",
+      "origin": "North Macedonia"
+    }
+  }
+}

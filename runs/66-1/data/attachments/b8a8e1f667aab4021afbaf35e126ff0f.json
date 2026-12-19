@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-a9oqccs7 Incredible Silk Hat",
+    "category": "meat-seafood",
+    "price": 24.03,
+    "stock": 18,
+    "details": {
+      "brand": "Reinger - Dicki",
+      "origin": "Honduras"
+    },
+    "weighted": false
+  }
+}

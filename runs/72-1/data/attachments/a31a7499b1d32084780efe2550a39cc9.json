@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qbkx7zd5 Gorgeous Metal Cheese",
+    "category": "bakery",
+    "price": 42.77,
+    "stock": 25,
+    "details": {
+      "brand": "Dach - Crona",
+      "origin": "Ghana"
+    }
+  }
+}

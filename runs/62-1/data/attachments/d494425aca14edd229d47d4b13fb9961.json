@@ -1,0 +1,15 @@
+{
+  "id": "53be2949-c050-41a8-b04b-279da573c1e5",
+  "product_name": "QA-3-v49ora3k Handcrafted Granite Cheese",
+  "category": "meat-seafood",
+  "price": 7.07,
+  "stock": 34,
+  "details": {
+    "brand": "Torp Inc",
+    "origin": "Guernsey"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:26.68875+00:00"
+}

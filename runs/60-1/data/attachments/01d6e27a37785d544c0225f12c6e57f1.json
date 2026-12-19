@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vsy9yagz Incredible Granite Chair",
+    "category": "beverages",
+    "price": 39.71,
+    "stock": 46,
+    "details": {
+      "brand": "Rowe LLC",
+      "origin": "Curaçao"
+    }
+  }
+}

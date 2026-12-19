@@ -1,0 +1,15 @@
+{
+  "id": "6a9aca3d-a931-441c-a115-ea60b5763332",
+  "product_name": "QA-3-576monbv sort Bravo",
+  "category": "dairy-eggs",
+  "price": 20.94,
+  "stock": 36,
+  "details": {
+    "brand": "Rogahn, Jones and Hyatt",
+    "origin": "Serbia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:01.323832+00:00"
+}

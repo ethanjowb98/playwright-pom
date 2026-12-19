@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8s4gowjd Recycled Rubber Chair",
+    "category": "beverages",
+    "price": 45.91,
+    "stock": 29,
+    "details": {
+      "brand": "Kunze and Sons",
+      "origin": "Guadeloupe"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-48k2nyhx Oriental Bronze Chair",
+    "category": "other",
+    "stock": 49,
+    "details": {
+      "brand": "Ward - Gerhold",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

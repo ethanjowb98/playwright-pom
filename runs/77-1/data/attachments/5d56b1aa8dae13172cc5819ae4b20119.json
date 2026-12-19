@@ -1,0 +1,15 @@
+{
+  "id": "c7babdad-ee9d-4ed9-92bd-cf7a290bf673",
+  "product_name": "QA-5-8gxviy5u Electronic Rubber Computer",
+  "category": "meat-seafood",
+  "price": 35.85,
+  "stock": 39,
+  "details": {
+    "brand": "Koelpin, Rau and Dooley",
+    "origin": "Nigeria"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:25.492207+00:00"
+}

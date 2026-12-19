@@ -1,0 +1,15 @@
+{
+  "id": "7ea52e04-0335-4458-842a-831f1dd4c3ea",
+  "product_name": "QA-1-wic2htvn Sleek Bronze Soap",
+  "category": "pantry",
+  "price": 8.35,
+  "stock": 45,
+  "details": {
+    "brand": "Kris and Sons",
+    "origin": "Netherlands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:17:46.489224+00:00"
+}

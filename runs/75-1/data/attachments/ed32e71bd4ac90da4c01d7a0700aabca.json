@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m4y4mtxs Luxurious Granite Ball",
+    "category": "fresh-produce",
+    "price": 27.69,
+    "stock": 22,
+    "details": {
+      "brand": "Wuckert Group",
+      "origin": "Nauru"
+    }
+  }
+}

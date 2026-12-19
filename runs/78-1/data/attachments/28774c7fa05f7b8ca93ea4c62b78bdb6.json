@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-inmu9o1g Awesome Ceramic Bike",
+    "category": "frozen",
+    "price": 9.76,
+    "stock": 25,
+    "details": {
+      "brand": "Franecki - Kirlin",
+      "origin": "Barbados"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

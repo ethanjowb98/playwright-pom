@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-85fu4x2b Gorgeous Aluminum Towels",
+    "category": "beverages",
+    "price": 24.65,
+    "stock": 19,
+    "details": {
+      "brand": "Schaden, Waelchi and Kuhlman",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

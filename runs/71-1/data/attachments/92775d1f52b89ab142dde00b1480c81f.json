@@ -1,0 +1,15 @@
+{
+  "id": "c2553fd4-0c9f-452c-b484-bee8fee3d5b2",
+  "product_name": "QA-1-4h6naae2 Oriental Rubber Gloves",
+  "category": "household",
+  "price": 24.46,
+  "stock": 11,
+  "details": {
+    "brand": "Emmerich - Swift",
+    "origin": "Guatemala"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:33:05.003651+00:00"
+}

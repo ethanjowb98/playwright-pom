@@ -1,0 +1,19 @@
+{
+  "id": "ca7c33b5-2225-4d33-907d-c6f8c0e6c55e",
+  "order_number": "O98956",
+  "status": "delivered",
+  "total_amount": 63.38,
+  "notes": null,
+  "created_at": "2026-12-14T18:12:59.416039+00:00",
+  "updated_at": "2026-12-14T18:12:59.416039+00:00",
+  "items": [
+    {
+      "product_id": "7f0a1eea-bec8-4f47-a860-a2520e7de7c4",
+      "product_name": "QA-1-7562ffhc Intelligent Steel Computer",
+      "category": "beverages",
+      "quantity": 2,
+      "price": 31.69,
+      "temperature_zone": null
+    }
+  ]
+}

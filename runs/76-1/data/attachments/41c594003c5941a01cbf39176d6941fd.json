@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-dkpuvr2o Rustic Ceramic Mouse",
+    "category": "snacks",
+    "price": 49.03,
+    "stock": 33,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

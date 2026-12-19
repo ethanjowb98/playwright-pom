@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vsanlfkj Handcrafted Cotton Car",
+    "category": "frozen",
+    "price": 43.09,
+    "stock": 12,
+    "details": {
+      "brand": "Boehm Group",
+      "origin": "Saint Kitts and Nevis"
+    },
+    "temperature_zone": "Dry"
+  }
+}

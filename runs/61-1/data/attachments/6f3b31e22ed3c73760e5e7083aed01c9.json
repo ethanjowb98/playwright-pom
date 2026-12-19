@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-wa85vfnx Gorgeous Plastic Chair",
+    "category": "other",
+    "price": 5.8,
+    "stock": 28,
+    "details": {
+      "brand": "Kiehn Group",
+      "origin": "Pakistan"
+    },
+    "weighted": true
+  }
+}

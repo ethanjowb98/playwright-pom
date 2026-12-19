@@ -1,0 +1,15 @@
+{
+  "id": "b011f7a8-80b9-451f-bbd8-4bfb7c8fb4ec",
+  "product_name": "QA-1-rs0p2sps Sleek Silk Shoes",
+  "category": "dairy-eggs",
+  "price": 7.26,
+  "stock": 19,
+  "details": {
+    "brand": "Jenkins, Armstrong and Zboncak",
+    "origin": "Hungary"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:52:51.469249+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8vpqxu2x Awesome Bamboo Keyboard",
+    "category": "frozen",
+    "price": 6.94,
+    "stock": 13,
+    "details": {
+      "brand": "Kris Inc",
+      "origin": "Serbia"
+    }
+  }
+}

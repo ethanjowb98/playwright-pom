@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fpe49cnb Luxurious Silk Gloves",
+    "category": "frozen",
+    "price": 43.25,
+    "stock": 32,
+    "details": {
+      "brand": "Langosh, Harris and Kautzer",
+      "origin": "Saint Martin"
+    }
+  }
+}

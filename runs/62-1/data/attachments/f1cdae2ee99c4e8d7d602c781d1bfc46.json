@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hiwi4xf3 Handcrafted Ceramic Gloves",
+    "category": "pantry",
+    "price": 45,
+    "stock": 37,
+    "details": {
+      "brand": "Denesik - Turcotte",
+      "origin": "New Caledonia"
+    }
+  }
+}

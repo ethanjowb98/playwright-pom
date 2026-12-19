@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oyytygd1 Refined Bamboo Gloves",
+    "category": "other",
+    "price": 17.06,
+    "stock": 29,
+    "details": {
+      "brand": "Quitzon, Lowe and Koepp",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

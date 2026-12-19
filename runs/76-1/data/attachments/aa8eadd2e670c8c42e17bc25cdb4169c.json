@@ -1,0 +1,15 @@
+{
+  "id": "80633cfc-67e0-4ef8-8bce-e3bd421412f1",
+  "product_name": "QA-5-9zy8fwmv Awesome Cotton Chicken",
+  "category": "household",
+  "price": 20.83,
+  "stock": 44,
+  "details": {
+    "brand": "Klein, Mohr and Larson",
+    "origin": "Libyan Arab Jamahiriya"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:20.110777+00:00"
+}

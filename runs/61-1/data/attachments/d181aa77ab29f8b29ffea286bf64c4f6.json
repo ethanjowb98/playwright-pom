@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t3g4r5ru Electronic Wooden Towels",
+    "category": "household",
+    "price": 45.52,
+    "stock": 40,
+    "details": {
+      "brand": "Konopelski-Nicolas - Johnson",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

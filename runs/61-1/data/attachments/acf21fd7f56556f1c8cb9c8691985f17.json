@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-81f73g8m Refined Gold Tuna",
+    "category": "dairy-eggs",
+    "price": 12.2,
+    "stock": 22,
+    "details": {
+      "brand": "Feil, Bode and Murazik",
+      "origin": "Brunei Darussalam"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

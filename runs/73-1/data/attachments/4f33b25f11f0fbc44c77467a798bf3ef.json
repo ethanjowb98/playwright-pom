@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c8l0unlg Practical Concrete Bike",
+    "category": "frozen",
+    "price": 19.53,
+    "stock": 45,
+    "details": {
+      "brand": "West LLC",
+      "origin": "Åland Islands"
+    }
+  }
+}

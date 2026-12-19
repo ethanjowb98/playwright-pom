@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3guh712i Unbranded Wooden Pants",
+    "category": "beverages",
+    "price": 11.35,
+    "stock": 26,
+    "details": {
+      "brand": "Cummings LLC",
+      "origin": "Bulgaria"
+    }
+  }
+}

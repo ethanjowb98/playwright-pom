@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-svaof8km Bespoke Rubber Ball",
+    "category": "snacks",
+    "price": 31.35,
+    "stock": 31,
+    "details": {
+      "brand": "Kreiger, Considine and Hane",
+      "origin": "Macao"
+    }
+  }
+}

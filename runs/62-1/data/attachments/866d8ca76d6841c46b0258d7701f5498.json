@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j7l4wnti Soft Concrete Shoes",
+    "category": "fresh-produce",
+    "price": 35.31,
+    "stock": 2,
+    "details": {
+      "brand": "Klocko LLC",
+      "origin": "Iceland"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "5cad5920-61a8-4ee6-a476-e050abfba9e8",
+      "product_id": "a3360546-5c7d-414d-91be-22d84fffc76c",
+      "product_name": "QA-1-stdg07ib Small Bamboo Shirt",
+      "price": 11.76,
+      "category": "bakery",
+      "quantity": 3,
+      "created_at": "2026-12-18T09:01:53.108381+00:00",
+      "updated_at": "2026-12-18T09:01:53.108381+00:00"
+    }
+  ]
+}

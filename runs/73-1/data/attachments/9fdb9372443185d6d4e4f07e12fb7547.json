@@ -1,0 +1,15 @@
+{
+  "id": "24a32833-a7ee-4330-ae6d-4f2494740982",
+  "product_name": "QA-4-gk9buvcx Licensed Silk Pizza",
+  "category": "beverages",
+  "price": 30.22,
+  "stock": 37,
+  "details": {
+    "brand": "Kunze, Zieme and Glover",
+    "origin": "Grenada"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:35.482422+00:00"
+}

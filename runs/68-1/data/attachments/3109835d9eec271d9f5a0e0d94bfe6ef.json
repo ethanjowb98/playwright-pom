@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-mfujkw3j Electronic Cotton Shoes",
+    "category": "fresh-produce",
+    "price": 5.06,
+    "stock": 47,
+    "details": {
+      "brand": "Pagac, Volkman and Hahn-Wisoky",
+      "origin": "Niue"
+    },
+    "weighted": false
+  }
+}

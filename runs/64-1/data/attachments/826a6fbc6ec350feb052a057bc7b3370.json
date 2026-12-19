@@ -1,0 +1,15 @@
+{
+  "id": "b68f1ace-4ffc-482a-bac2-076e6559adfd",
+  "product_name": "QA-1-w9f4y014 Fresh Aluminum Bike",
+  "category": "pantry",
+  "price": 36.1,
+  "stock": 14,
+  "details": {
+    "brand": "Jenkins, White and McKenzie",
+    "origin": "Bolivia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:22:10.12223+00:00"
+}

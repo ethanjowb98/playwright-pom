@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e2gkqngl Fantastic Ceramic Sausages",
+    "category": "other",
+    "price": 30.47,
+    "stock": 46,
+    "details": {
+      "brand": "Hegmann, Harris and Jaskolski",
+      "origin": "Mexico"
+    }
+  }
+}

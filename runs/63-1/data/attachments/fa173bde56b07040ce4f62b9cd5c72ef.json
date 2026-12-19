@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-6fqnyi1y sort Charlie",
+    "category": "bakery",
+    "price": 4.86,
+    "stock": 23,
+    "details": {
+      "brand": "Cartwright, Bernhard and Christiansen",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yf05pqp3 Recycled Ceramic Towels",
+    "category": "household",
+    "price": 49.86,
+    "stock": 20,
+    "details": {
+      "brand": "McCullough, Bashirian and Rice",
+      "origin": "Saint Lucia"
+    }
+  }
+}

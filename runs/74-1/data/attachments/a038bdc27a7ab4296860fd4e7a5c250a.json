@@ -1,0 +1,15 @@
+{
+  "id": "6ff62685-2de3-456f-8b88-d2a51b54ce77",
+  "product_name": "QA-8-0kv6ifrs sort Alpha",
+  "category": "pantry",
+  "price": 17.83,
+  "stock": 38,
+  "details": {
+    "brand": "Lueilwitz - Konopelski",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:33.862221+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "a18b578e-89cb-47f0-a1ab-a4a187ae6e9a",
+  "product_name": "QA-1-q2sg5m06 Bespoke Wooden Salad",
+  "category": "fresh-produce",
+  "price": 13.43,
+  "stock": 42,
+  "details": {
+    "brand": "Koss - Hettinger",
+    "origin": "Curaçao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:15:06.346248+00:00"
+}

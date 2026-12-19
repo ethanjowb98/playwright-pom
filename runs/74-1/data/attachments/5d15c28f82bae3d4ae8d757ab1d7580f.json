@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-nrncabta Gorgeous Aluminum Cheese",
+    "category": "pantry",
+    "stock": 12,
+    "details": {
+      "brand": "King, Cummings and Cremin",
+      "origin": "Cameroon"
+    }
+  }
+}

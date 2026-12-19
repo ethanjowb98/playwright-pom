@@ -1,0 +1,15 @@
+{
+  "id": "90abee33-c835-4cfe-b6dd-4fb6c14d3749",
+  "product_name": "QA-1-dttsn9so Unbranded Ceramic Shirt",
+  "category": "meat-seafood",
+  "price": 29.8,
+  "stock": 20,
+  "details": {
+    "brand": "Wilkinson, Blanda and Sawayn",
+    "origin": "Bahrain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:35:26.238992+00:00"
+}

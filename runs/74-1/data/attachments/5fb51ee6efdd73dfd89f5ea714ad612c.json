@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vfvs022l Soft Cotton Table",
+    "category": "bakery",
+    "price": 31.47,
+    "stock": 16,
+    "details": {
+      "brand": "Rogahn - Rippin-Jerde",
+      "origin": "Austria"
+    }
+  }
+}

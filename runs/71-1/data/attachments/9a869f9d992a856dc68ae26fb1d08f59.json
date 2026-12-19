@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sfn724is Recycled Rubber Computer",
+    "category": "dairy-eggs",
+    "price": 48.79,
+    "stock": 29,
+    "details": {
+      "brand": "Steuber, McLaughlin and Ondricka-Ernser",
+      "origin": "Saint Lucia"
+    }
+  }
+}

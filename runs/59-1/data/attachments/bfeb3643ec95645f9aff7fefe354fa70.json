@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-paoc6ebl Handcrafted Gold Keyboard",
+    "category": "snacks",
+    "price": 40.39,
+    "stock": 27,
+    "details": {
+      "brand": "Fadel-Rath LLC",
+      "origin": "Switzerland"
+    }
+  }
+}

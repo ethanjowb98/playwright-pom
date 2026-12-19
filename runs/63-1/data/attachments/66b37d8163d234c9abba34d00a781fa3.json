@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "73d03fb9-4fce-4069-bf13-cafa3b559e5b",
+    "order_number": "O39641",
+    "status": "pending",
+    "total_amount": 120.24,
+    "created_at": "2026-12-04T03:46:36.156741+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ten7a96r Handcrafted Wooden Table",
+        "category": "other",
+        "quantity": 2,
+        "price": 18.37,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-d9nm2niy Recycled Cotton Hat",
+        "category": "beverages",
+        "quantity": 2,
+        "price": 41.75,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

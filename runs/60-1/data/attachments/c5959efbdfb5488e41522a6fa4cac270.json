@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-94pluu7n Ergonomic Bronze Cheese",
+    "category": "fresh-produce",
+    "price": 45,
+    "stock": 42,
+    "details": {
+      "brand": "Lehner Inc",
+      "origin": "Thailand"
+    }
+  }
+}

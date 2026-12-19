@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-fd2hfyjc Ergonomic Cotton Chair",
+    "category": "frozen",
+    "price": 45.55,
+    "stock": 36,
+    "details": {
+      "brand": "Casper - Weissnat",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

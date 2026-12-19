@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jvp4jysg Intelligent Wooden Chair",
+    "category": "bakery",
+    "price": 37.31,
+    "stock": 29,
+    "details": {
+      "brand": "Rempel - Tremblay",
+      "origin": "Macao"
+    }
+  }
+}

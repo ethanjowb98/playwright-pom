@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-iv0uu013 Elegant Cotton Cheese",
+    "category": "snacks",
+    "price": 45.56,
+    "stock": 25,
+    "details": {
+      "brand": "Lockman, Bins and Koss",
+      "origin": "Madagascar"
+    }
+  }
+}

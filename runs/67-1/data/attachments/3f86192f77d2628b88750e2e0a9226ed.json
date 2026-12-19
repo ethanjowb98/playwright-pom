@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hzgn8ouq Elegant Silk Keyboard",
+    "category": "other",
+    "price": 36.21,
+    "stock": 34,
+    "details": {
+      "brand": "Rice, Cummerata and Wilkinson",
+      "origin": "Cameroon"
+    }
+  }
+}

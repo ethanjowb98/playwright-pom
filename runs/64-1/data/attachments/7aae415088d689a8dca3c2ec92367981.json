@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vuhifwf6 Frozen Wooden Pizza",
+    "category": "bakery",
+    "price": 38.14,
+    "stock": 49,
+    "details": {
+      "brand": "Larson, Schmeler and Schulist-Sipes",
+      "origin": "Saint Lucia"
+    }
+  }
+}

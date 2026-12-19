@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "4b9c6fad-8956-48e7-82ad-ae3a1240d9f1",
+      "product_id": "3eec6ff8-63ba-4eca-97c8-94a21c190324",
+      "product_name": "QA-1-37n0q7h8 Sleek Steel Shirt",
+      "price": 9.07,
+      "category": "fresh-produce",
+      "quantity": 1,
+      "created_at": "2026-12-05T11:24:06.849346+00:00",
+      "updated_at": "2026-12-05T11:24:06.849346+00:00"
+    },
+    {
+      "id": "937cdf33-f9b4-429e-890e-069adcb45394",
+      "product_id": "2df5de8e-de7a-4307-9e5a-3015961a78b3",
+      "product_name": "QA-1-seqzw972 Bespoke Silk Mouse",
+      "price": 8.28,
+      "category": "frozen",
+      "quantity": 1,
+      "created_at": "2026-12-05T11:24:07.647457+00:00",
+      "updated_at": "2026-12-05T11:24:07.647457+00:00"
+    }
+  ]
+}

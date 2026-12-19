@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l95pj3a9 Refined Steel Bacon",
+    "category": "fresh-produce",
+    "price": 7.7,
+    "stock": 14,
+    "details": {
+      "brand": "Goodwin LLC",
+      "origin": "Moldova"
+    }
+  }
+}

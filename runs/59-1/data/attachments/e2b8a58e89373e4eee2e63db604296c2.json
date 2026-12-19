@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cs4lrefi Electronic Steel Hat",
+    "category": "fresh-produce",
+    "price": 47.63,
+    "stock": 34,
+    "details": {
+      "brand": "Lowe - Lakin",
+      "origin": "New Zealand"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-d3sff30e Frozen Bronze Tuna",
+    "category": "beverages",
+    "price": 41.51,
+    "stock": 28,
+    "details": {
+      "brand": "Strosin - Conroy",
+      "origin": "Dominica"
+    },
+    "weighted": false
+  }
+}

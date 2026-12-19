@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-5q1u8o4k sort Bravo",
+    "category": "snacks",
+    "price": 9.01,
+    "stock": 29,
+    "details": {
+      "brand": "Predovic Group",
+      "origin": "Ireland"
+    }
+  }
+}

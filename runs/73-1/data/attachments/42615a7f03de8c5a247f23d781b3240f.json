@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zj65sf8j Gorgeous Aluminum Salad",
+    "category": "bakery",
+    "price": "abc",
+    "stock": 37,
+    "details": {
+      "brand": "Mueller Inc",
+      "origin": "Saint Helena"
+    }
+  }
+}

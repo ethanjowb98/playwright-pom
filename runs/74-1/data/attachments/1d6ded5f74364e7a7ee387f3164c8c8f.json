@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c5c8ecd1-a9cd-4ec0-9b4d-d49c54b16a94",
+    "order_number": "O42807",
+    "status": "pending",
+    "total_amount": 30.55,
+    "created_at": "2026-12-15T22:24:58.106688+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-9bmwq4u0 Modern Silk Keyboard",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 30.55,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

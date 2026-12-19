@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-0ggzf7fi Rustic Ceramic Chips",
+    "category": "other",
+    "price": 49.64,
+    "stock": 40,
+    "details": {
+      "brand": "Grady Inc",
+      "origin": "Sri Lanka"
+    }
+  }
+}

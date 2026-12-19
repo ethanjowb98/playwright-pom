@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-b2vlcwnt Incredible Gold Keyboard",
+    "category": "snacks",
+    "price": 17.88,
+    "stock": 16,
+    "details": {
+      "brand": "Skiles-Hintz, Kulas and Williamson",
+      "origin": "Saint Lucia"
+    }
+  }
+}

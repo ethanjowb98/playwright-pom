@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-faoznqu4 Handcrafted Gold Shoes",
+    "category": "bakery",
+    "price": 17.45,
+    "stock": 20,
+    "details": {
+      "brand": "Collier Group",
+      "origin": "Marshall Islands"
+    }
+  }
+}

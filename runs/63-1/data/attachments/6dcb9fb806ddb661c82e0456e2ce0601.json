@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g0sohrvr Electronic Ceramic Hat",
+    "category": "meat-seafood",
+    "price": 32.25,
+    "stock": 2,
+    "details": {
+      "brand": "Hodkiewicz - Hahn",
+      "origin": "Peru"
+    }
+  }
+}

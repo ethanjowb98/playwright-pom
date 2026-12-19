@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "1eb8bdc1-3b46-4ec4-94be-1a36b834744b",
+      "product_id": "2fb9d5fe-416f-4e1e-a12f-7a7aba29e0c5",
+      "product_name": "QA-1-s206vqhm Tasty Bronze Cheese",
+      "price": 21.47,
+      "category": "household",
+      "quantity": 1,
+      "created_at": "2026-12-19T08:50:30.589732+00:00",
+      "updated_at": "2026-12-19T08:50:30.589732+00:00"
+    }
+  ]
+}

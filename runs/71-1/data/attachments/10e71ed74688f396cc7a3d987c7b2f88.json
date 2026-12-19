@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4g9gmkty Incredible Gold Gloves",
+    "category": "snacks",
+    "price": 39.68,
+    "stock": 18,
+    "details": {
+      "brand": "Terry - Spencer",
+      "origin": "Romania"
+    }
+  }
+}

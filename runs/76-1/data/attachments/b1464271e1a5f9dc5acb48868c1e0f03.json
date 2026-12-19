@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tmnlvgym Bespoke Plastic Table",
+    "category": "snacks",
+    "price": 10.73,
+    "stock": 39,
+    "details": {
+      "brand": "Schimmel - Klocko",
+      "origin": "Jordan"
+    }
+  }
+}

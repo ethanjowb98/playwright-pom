@@ -1,0 +1,15 @@
+{
+  "id": "3bfd1142-d3cf-4505-89da-35bde54c0a52",
+  "product_name": "QA-1-6espnd0a Generic Metal Fish",
+  "category": "bakery",
+  "price": 32.99,
+  "stock": 11,
+  "details": {
+    "brand": "Bartoletti - Raynor",
+    "origin": "Australia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:21.984996+00:00"
+}

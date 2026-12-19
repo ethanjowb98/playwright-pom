@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-6hsf0f3y Modern Concrete Sausages",
+    "category": "other",
+    "price": 30.74,
+    "stock": 14,
+    "details": {
+      "brand": "Konopelski - Mayer",
+      "origin": "Russian Federation"
+    }
+  }
+}

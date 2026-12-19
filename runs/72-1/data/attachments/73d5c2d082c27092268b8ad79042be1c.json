@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "97a6509a-0abf-4d1e-b9f3-b755125cd8ab",
+      "product_id": "04cfefb0-e846-4510-801f-b867ca323c4e",
+      "product_name": "QA-1-35xe6n7c Unbranded Steel Cheese",
+      "price": 27.84,
+      "category": "household",
+      "quantity": 1,
+      "created_at": "2026-12-13T16:52:50.237755+00:00",
+      "updated_at": "2026-12-13T16:52:50.237755+00:00"
+    },
+    {
+      "id": "1c48106a-c961-4de4-838c-8e824ca0b06a",
+      "product_id": "8f63c88d-8e95-4a90-afbb-d236f064de15",
+      "product_name": "QA-1-xkn8rive Ergonomic Rubber Computer",
+      "price": 49.65,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-13T16:52:50.83689+00:00",
+      "updated_at": "2026-12-13T16:52:50.83689+00:00"
+    }
+  ]
+}

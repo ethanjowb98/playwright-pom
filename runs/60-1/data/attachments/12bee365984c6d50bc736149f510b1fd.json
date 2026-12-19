@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zvra4crr Gorgeous Concrete Pants",
+    "category": "beverages",
+    "price": 23.92,
+    "stock": 12,
+    "details": {
+      "brand": "Gleason - Jaskolski",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

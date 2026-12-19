@@ -1,0 +1,15 @@
+{
+  "id": "6c9ca45a-2e23-4294-beb7-5b433a88f0cf",
+  "product_name": "QA-1-tlb7y8rl Rustic Rubber Gloves",
+  "category": "bakery",
+  "price": 23.88,
+  "stock": 24,
+  "details": {
+    "brand": "Bergstrom Inc",
+    "origin": "Åland Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:46:41.187838+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o3wl9lob Unbranded Steel Mouse",
+    "category": "fresh-produce",
+    "price": 47.44,
+    "stock": 45,
+    "details": {
+      "brand": "Feil, Little and Pagac",
+      "origin": "Kuwait"
+    }
+  }
+}

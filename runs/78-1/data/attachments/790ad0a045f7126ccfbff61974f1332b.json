@@ -1,0 +1,15 @@
+{
+  "id": "c8ceaaaf-4844-41b8-8c51-466ba08b0de8",
+  "product_name": "QA-1-t5fagiut Fresh Bamboo Pants",
+  "category": "fresh-produce",
+  "price": 29.17,
+  "stock": 30,
+  "details": {
+    "brand": "Trantow and Sons",
+    "origin": "Nepal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:13.282104+00:00"
+}

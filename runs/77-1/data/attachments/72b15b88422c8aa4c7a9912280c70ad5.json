@@ -1,0 +1,15 @@
+{
+  "id": "e6cc5ae0-3d0c-4c2f-9f99-19319d845ccd",
+  "product_name": "QA-1-5j3tytg6 Awesome Ceramic Bacon",
+  "category": "household",
+  "price": 17.93,
+  "stock": 20,
+  "details": {
+    "brand": "Hammes, Herzog and Kshlerin",
+    "origin": "Monaco"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:29.296819+00:00"
+}

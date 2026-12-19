@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-qw0da3mk Handcrafted Metal Soap",
+    "category": "snacks",
+    "price": 15.67,
+    "stock": 34,
+    "details": {
+      "brand": "Muller, Schuppe and Skiles",
+      "origin": "Greenland"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "859c4fff-3cb3-487b-9733-c3eceb0bf1c7",
+  "product_name": "QA-1-p6u6odvv Tasty Gold Chair",
+  "category": "household",
+  "price": 5.1,
+  "stock": 31,
+  "details": {
+    "brand": "Schaefer - Torp",
+    "origin": "Argentina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:47.504782+00:00"
+}

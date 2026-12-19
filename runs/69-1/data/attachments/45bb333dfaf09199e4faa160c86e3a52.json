@@ -1,0 +1,15 @@
+{
+  "id": "828fa05d-a016-4c1f-8d0e-43fbba9c2fcd",
+  "product_name": "QA-1-gah6auut Bespoke Gold Chips",
+  "category": "bakery",
+  "price": 42.57,
+  "stock": 34,
+  "details": {
+    "brand": "O'Reilly - Legros",
+    "origin": "Luxembourg"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:55.060478+00:00"
+}

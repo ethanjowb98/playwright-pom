@@ -1,0 +1,15 @@
+{
+  "id": "f73cc505-cb81-47e7-a9e2-65aa38c7c3d2",
+  "product_name": "QA-1-01tshlmj Licensed Plastic Chicken",
+  "category": "snacks",
+  "price": 36.15,
+  "stock": 11,
+  "details": {
+    "brand": "Kuhic and Sons",
+    "origin": "Slovenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:48.867074+00:00"
+}

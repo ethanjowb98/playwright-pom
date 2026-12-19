@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-lu7sb247 Fresh Granite Salad",
+    "category": "household",
+    "price": 29.53,
+    "stock": 16,
+    "details": {
+      "brand": "Farrell Inc",
+      "origin": "Malta"
+    }
+  }
+}

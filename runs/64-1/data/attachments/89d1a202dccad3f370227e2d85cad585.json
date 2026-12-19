@@ -1,0 +1,15 @@
+{
+  "id": "3799d753-77bf-4785-8e16-34f35185bfa4",
+  "product_name": "QA-1-7nzcleph Bespoke Plastic Computer",
+  "category": "bakery",
+  "price": 45.94,
+  "stock": 21,
+  "details": {
+    "brand": "King - Toy",
+    "origin": "El Salvador"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:23:26.867505+00:00"
+}

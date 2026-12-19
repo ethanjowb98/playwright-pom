@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z1bp3r5p Refined Gold Soap",
+    "category": "bakery",
+    "price": 13.31,
+    "stock": 49,
+    "details": {
+      "brand": "Borer Group",
+      "origin": "Kuwait"
+    }
+  }
+}

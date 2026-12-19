@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-lsb58f1m Tasty Bronze Gloves",
+    "category": "frozen",
+    "price": 30.69,
+    "stock": 12,
+    "details": {
+      "brand": "Corkery LLC",
+      "origin": "Malawi"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3fae5595-0b72-4080-a7ae-2d14a34df19a",
+  "product_name": "QA-1-xtdaqtr1 Tasty Aluminum Chair",
+  "category": "frozen",
+  "price": 47.92,
+  "stock": 50,
+  "details": {
+    "brand": "Ward - Jerde",
+    "origin": "Brazil"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:55:41.425035+00:00"
+}

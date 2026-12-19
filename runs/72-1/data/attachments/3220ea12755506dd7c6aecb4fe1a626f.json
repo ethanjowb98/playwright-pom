@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-l1t2x7z7 Handcrafted Marble Chips",
+    "category": "pantry",
+    "price": 41.02,
+    "stock": -5,
+    "details": {
+      "brand": "Armstrong - Hartmann",
+      "origin": "Albania"
+    }
+  }
+}

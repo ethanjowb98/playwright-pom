@@ -1,0 +1,15 @@
+{
+  "id": "6f190a5e-38a6-4b96-933e-5c96deb418c3",
+  "product_name": "QA-1-sgzkx3of Awesome Bamboo Gloves",
+  "category": "bakery",
+  "price": 32.9,
+  "stock": 13,
+  "details": {
+    "brand": "King - Lindgren",
+    "origin": "Philippines"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:46:49.892732+00:00"
+}

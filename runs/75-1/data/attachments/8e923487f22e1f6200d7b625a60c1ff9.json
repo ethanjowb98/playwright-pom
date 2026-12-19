@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "a22d9ec0-255f-48e1-a6d0-3555ce34e5df",
+    "order_number": "O55375",
+    "status": "pending",
+    "total_amount": 135.84,
+    "created_at": "2026-12-16T13:54:16.020035+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-inhonch5 Oriental Rubber Bike",
+        "category": "other",
+        "quantity": 3,
+        "price": 45.28,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

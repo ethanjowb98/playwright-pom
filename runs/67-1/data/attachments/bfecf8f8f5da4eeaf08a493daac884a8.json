@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jhcgtq2q Fresh Steel Bike",
+    "category": "snacks",
+    "price": 17.72,
+    "stock": 37,
+    "details": {
+      "brand": "Runte LLC",
+      "origin": "Bhutan"
+    }
+  }
+}

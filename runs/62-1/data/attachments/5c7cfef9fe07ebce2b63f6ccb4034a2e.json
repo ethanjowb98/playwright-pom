@@ -1,0 +1,15 @@
+{
+  "id": "6cbcb05a-b3ab-49c0-8760-788bbe5a6723",
+  "product_name": "QA-1-akhjhr5e Tasty Ceramic Salad",
+  "category": "pantry",
+  "price": 14.1,
+  "stock": 20,
+  "details": {
+    "brand": "Schuppe, Farrell and Rutherford",
+    "origin": "Mayotte"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:18:16.0142+00:00"
+}

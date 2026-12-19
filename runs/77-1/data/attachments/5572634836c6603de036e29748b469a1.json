@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wjehhlpw Rustic Metal Keyboard",
+    "category": "other",
+    "price": 33.39,
+    "stock": 28,
+    "details": {
+      "brand": "Schmidt - Cremin",
+      "origin": "Colombia"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

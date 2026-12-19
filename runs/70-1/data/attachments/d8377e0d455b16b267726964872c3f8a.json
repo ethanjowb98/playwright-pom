@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tgjt723s Fresh Granite Shoes",
+    "category": "fresh-produce",
+    "price": 12.87,
+    "stock": 31,
+    "details": {
+      "brand": "Crist, Schaden and Champlin",
+      "origin": "Finland"
+    }
+  }
+}

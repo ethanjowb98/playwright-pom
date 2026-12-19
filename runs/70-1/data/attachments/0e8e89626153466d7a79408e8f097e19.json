@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-hzv9yltt Handmade Steel Ball",
+    "category": "household",
+    "price": 3.49,
+    "stock": 27,
+    "details": {
+      "brand": "Harber, Ebert and Gleichner",
+      "origin": "Guadeloupe"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

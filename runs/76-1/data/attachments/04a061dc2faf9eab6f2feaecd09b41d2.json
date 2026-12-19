@@ -1,0 +1,7 @@
+{
+  "method": "PUT",
+  "path": "/api/orders/3fa8e4d1-905b-4cfb-af34-fd1b357be559",
+  "body": {
+    "notes": "updated"
+  }
+}

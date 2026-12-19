@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xzg2p6ki Recycled Steel Chips",
+    "category": "frozen",
+    "price": 29.86,
+    "stock": 34,
+    "details": {
+      "brand": "Fadel LLC",
+      "origin": "Slovakia"
+    }
+  }
+}

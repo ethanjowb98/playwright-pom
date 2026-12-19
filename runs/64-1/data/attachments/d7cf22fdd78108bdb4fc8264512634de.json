@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "20d9e884-a983-498c-a7f9-c7a48fea0451",
+    "order_number": "O28104",
+    "status": "pending",
+    "total_amount": 134.85,
+    "created_at": "2026-12-05T11:25:02.886292+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-enuw3rht Rustic Plastic Mouse",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 40.94,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-so4bb4lf Luxurious Wooden Sausages",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 12.03,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

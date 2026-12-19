@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-0ea4hn9t Gorgeous Wooden Shoes",
+    "category": "meat-seafood",
+    "price": 5.72,
+    "stock": 32,
+    "details": {
+      "brand": "Weber and Sons",
+      "origin": "Micronesia"
+    }
+  }
+}

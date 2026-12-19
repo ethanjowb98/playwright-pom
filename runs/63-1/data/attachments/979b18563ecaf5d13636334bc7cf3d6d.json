@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hcnq9du4 Small Steel Mouse",
+    "category": "beverages",
+    "price": 32.82,
+    "stock": 26,
+    "details": {
+      "brand": "Bartell, Carter and Gibson",
+      "origin": "Ecuador"
+    }
+  }
+}

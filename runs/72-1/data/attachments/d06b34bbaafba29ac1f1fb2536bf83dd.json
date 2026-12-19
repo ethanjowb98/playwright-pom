@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "bakery",
+    "price": 5.17,
+    "stock": 11,
+    "details": {
+      "brand": "Hills, Larkin and Grant",
+      "origin": "Tuvalu"
+    }
+  }
+}

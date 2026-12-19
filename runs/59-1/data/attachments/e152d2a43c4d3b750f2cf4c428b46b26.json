@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i7wcl3wv Fresh Bamboo Ball",
+    "category": "pantry",
+    "price": 47.73,
+    "stock": 31,
+    "details": {
+      "brand": "Hodkiewicz - Runte",
+      "origin": "Christmas Island"
+    }
+  }
+}

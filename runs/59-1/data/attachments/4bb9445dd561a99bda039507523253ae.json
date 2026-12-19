@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lt29eafe Ergonomic Metal Fish",
+    "category": "other",
+    "price": 45.96,
+    "stock": 35,
+    "details": {
+      "brand": "Reichert - Braun",
+      "origin": "Bolivia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6gpw518x Refined Rubber Gloves",
+    "category": "snacks",
+    "price": 36.24,
+    "stock": 23,
+    "details": {
+      "brand": "Grady-Collins, Nader and Stanton",
+      "origin": "Seychelles"
+    }
+  }
+}

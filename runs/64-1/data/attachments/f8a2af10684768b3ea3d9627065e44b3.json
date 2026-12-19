@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t2fcachr Unbranded Marble Chair",
+    "category": "fresh-produce",
+    "price": 43.47,
+    "stock": 38,
+    "details": {
+      "brand": "Friesen - Miller",
+      "origin": "Uruguay"
+    }
+  }
+}

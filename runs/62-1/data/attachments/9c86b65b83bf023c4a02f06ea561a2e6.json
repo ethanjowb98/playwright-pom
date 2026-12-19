@@ -1,0 +1,15 @@
+{
+  "id": "a84cac54-5331-4fec-bd49-fe83d5afd742",
+  "product_name": "QA-1-veqmp028 Unbranded Wooden Cheese",
+  "category": "snacks",
+  "price": 11.34,
+  "stock": 44,
+  "details": {
+    "brand": "Kertzmann LLC",
+    "origin": "Saint Kitts and Nevis"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:58.166133+00:00"
+}

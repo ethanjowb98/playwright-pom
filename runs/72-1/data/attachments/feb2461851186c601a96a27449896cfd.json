@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rakzn4qy Generic Gold Towels",
+    "category": "dairy-eggs",
+    "price": 33.17,
+    "stock": 37,
+    "details": {
+      "brand": "Littel, Reinger and Strosin",
+      "origin": "Nigeria"
+    }
+  }
+}

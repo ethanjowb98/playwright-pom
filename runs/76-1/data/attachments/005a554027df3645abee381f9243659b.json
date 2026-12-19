@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-pf7o2uxg sort Alpha",
+    "category": "snacks",
+    "price": 29.03,
+    "stock": 33,
+    "details": {
+      "brand": "Weimann - Legros",
+      "origin": "Jamaica"
+    }
+  }
+}

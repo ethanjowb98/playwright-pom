@@ -1,0 +1,27 @@
+{
+  "id": "dd538363-615a-4fd4-877c-b810f0584ab3",
+  "order_number": "O17640",
+  "status": "pending",
+  "total_amount": 20.5,
+  "notes": "Leave at the door",
+  "created_at": "2026-12-12T17:33:48.167695+00:00",
+  "updated_at": "2026-12-12T17:33:48.167695+00:00",
+  "items": [
+    {
+      "product_id": "d9682071-a5bc-4d0e-af2e-8e76becc2e16",
+      "product_name": "QA-1-gu7sq2vm Luxurious Wooden Chicken",
+      "category": "pantry",
+      "quantity": 2,
+      "price": 6.93,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "1174cc2f-85f2-4e89-ba54-74e43ece9857",
+      "product_name": "QA-1-377ebe13 Handmade Gold Shirt",
+      "category": "frozen",
+      "quantity": 2,
+      "price": 3.32,
+      "temperature_zone": null
+    }
+  ]
+}

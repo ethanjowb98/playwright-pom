@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t0zlqu3f Licensed Concrete Keyboard",
+    "category": "snacks",
+    "price": 18.72,
+    "stock": 33,
+    "details": {
+      "brand": "Jakubowski, Powlowski and Schuppe",
+      "origin": "South Sudan"
+    }
+  }
+}

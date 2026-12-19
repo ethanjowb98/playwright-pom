@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zgneu3u9 Incredible Ceramic Shoes",
+    "category": "bakery",
+    "price": 3.04,
+    "stock": 20,
+    "details": {
+      "brand": "Luettgen, Medhurst and Schuster",
+      "origin": "Zambia"
+    }
+  }
+}

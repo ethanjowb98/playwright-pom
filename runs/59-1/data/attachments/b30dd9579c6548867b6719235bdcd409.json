@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5jvtecvt Sleek Rubber Sausages",
+    "category": "meat-seafood",
+    "price": 3.38,
+    "stock": 35,
+    "details": {
+      "brand": "Kilback, Dickens and Bartoletti",
+      "origin": "Greenland"
+    }
+  }
+}

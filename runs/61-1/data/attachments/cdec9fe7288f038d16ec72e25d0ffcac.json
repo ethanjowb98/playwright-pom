@@ -1,0 +1,15 @@
+{
+  "id": "1e896e94-6db3-472b-9db3-7798e352f69f",
+  "product_name": "QA-2-dgced0xp Luxurious Gold Pizza",
+  "category": "beverages",
+  "price": 14.83,
+  "stock": 37,
+  "details": {
+    "brand": "Bogan - Bashirian",
+    "origin": "Chile"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:07:45.035239+00:00"
+}

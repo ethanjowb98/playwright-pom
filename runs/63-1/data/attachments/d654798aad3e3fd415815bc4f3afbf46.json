@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zrklckm5 Licensed Plastic Car",
+    "category": "other",
+    "price": 42.64,
+    "stock": 37,
+    "details": {
+      "brand": "Bradtke and Sons",
+      "origin": "Georgia"
+    }
+  }
+}

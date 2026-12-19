@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9qfmhncp Refined Metal Soap",
+    "category": "snacks",
+    "price": "abc",
+    "stock": 25,
+    "details": {
+      "brand": "Smitham LLC",
+      "origin": "Monaco"
+    }
+  }
+}

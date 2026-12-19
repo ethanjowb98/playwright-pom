@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "a2c8c80d-915f-4883-940e-6e6438487f9b",
+    "order_number": "O13511",
+    "status": "pending",
+    "total_amount": 90.42,
+    "created_at": "2026-12-10T17:30:24.74275+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-dsk1pzjz Frozen Aluminum Tuna",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 30.14,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

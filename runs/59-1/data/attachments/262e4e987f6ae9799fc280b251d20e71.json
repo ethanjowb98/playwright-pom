@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wmqv2y8d Intelligent Cotton Gloves",
+    "category": "frozen",
+    "price": 42.24,
+    "stock": 40,
+    "details": {
+      "brand": "Luettgen Group",
+      "origin": "Christmas Island"
+    }
+  }
+}

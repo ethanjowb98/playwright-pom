@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-59ls7v9l Fantastic Bronze Bike",
+    "category": "pantry",
+    "price": 35.65,
+    "stock": 44,
+    "details": {
+      "brand": "Cassin, Schuppe and White",
+      "origin": "Slovenia"
+    }
+  }
+}

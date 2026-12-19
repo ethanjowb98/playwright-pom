@@ -1,0 +1,15 @@
+{
+  "id": "f00660d7-cb23-435f-9fe9-a8c74d60ee41",
+  "product_name": "QA-4-8s0c6mz6 sort Alpha",
+  "category": "meat-seafood",
+  "price": 45.42,
+  "stock": 45,
+  "details": {
+    "brand": "Goldner, Keeling and Johns",
+    "origin": "Lebanon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:07:40.78212+00:00"
+}

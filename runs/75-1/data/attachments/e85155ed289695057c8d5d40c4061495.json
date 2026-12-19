@@ -1,0 +1,15 @@
+{
+  "id": "07ec34e3-f422-48ab-b1e7-994fe0c523b9",
+  "product_name": "QA-1-afka7xhc Fantastic Marble Bike",
+  "category": "meat-seafood",
+  "price": 36.44,
+  "stock": 40,
+  "details": {
+    "brand": "Schmitt and Sons",
+    "origin": "Burkina Faso"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:52:55.289752+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-knaa873f Frozen Rubber Car",
+    "category": "frozen",
+    "price": 13.13,
+    "stock": 46,
+    "details": {
+      "brand": "Deckow and Sons",
+      "origin": "Ukraine"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

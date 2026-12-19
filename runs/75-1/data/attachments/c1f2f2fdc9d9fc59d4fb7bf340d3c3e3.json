@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1bb434f7-0be7-48d3-b450-77eb0bd20d33",
+    "order_number": "O42540",
+    "status": "pending",
+    "total_amount": 105.18,
+    "created_at": "2026-12-16T13:56:21.884889+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-j1ekvx6i Sleek Cotton Hat",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 35.06,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

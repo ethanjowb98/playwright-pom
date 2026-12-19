@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v82vzt1c Oriental Steel Hat",
+    "category": "other",
+    "price": 36.71,
+    "stock": 10,
+    "details": {
+      "brand": "McDermott - Kuvalis",
+      "origin": "Taiwan"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

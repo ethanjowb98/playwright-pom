@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rkoxd3jg Tasty Rubber Mouse",
+    "category": "snacks",
+    "price": 38.18,
+    "stock": 19,
+    "details": {
+      "brand": "Klocko - Cole",
+      "origin": "Bermuda"
+    }
+  }
+}

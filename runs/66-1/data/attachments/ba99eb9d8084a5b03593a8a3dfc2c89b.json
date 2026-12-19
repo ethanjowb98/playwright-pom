@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-4gm8brdo Electronic Wooden Tuna",
+    "category": "fresh-produce",
+    "price": 24.81,
+    "stock": 50,
+    "details": {
+      "batch": "QA-6-8d90619z batch"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b9u4o92e Small Ceramic Table",
+    "category": "household",
+    "price": 41.14,
+    "stock": 30,
+    "details": {
+      "brand": "Breitenberg Inc",
+      "origin": "Republic of Korea"
+    }
+  }
+}

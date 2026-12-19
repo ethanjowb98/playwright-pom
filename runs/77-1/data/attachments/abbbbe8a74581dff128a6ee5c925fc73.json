@@ -1,0 +1,15 @@
+{
+  "id": "125de8cb-060a-4837-b050-56b3fdfc4d09",
+  "product_name": "QA-4-yzlr01v9 Refined Gold Bacon",
+  "category": "meat-seafood",
+  "price": 44.86,
+  "stock": 26,
+  "details": {
+    "brand": "Johnson-Kemmer and Sons",
+    "origin": "El Salvador"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:05.54223+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dae415d4-5519-45d0-8457-c21ad4142741",
+  "product_name": "QA-1-3ki66kqx Oriental Concrete Bike",
+  "category": "fresh-produce",
+  "price": 12.09,
+  "stock": 22,
+  "details": {
+    "brand": "Rippin LLC",
+    "origin": "Japan"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:35.919727+00:00"
+}

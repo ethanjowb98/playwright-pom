@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tkgramqw Frozen Rubber Bike",
+    "category": "dairy-eggs",
+    "price": 30.84,
+    "stock": 31,
+    "details": {
+      "brand": "Dietrich - Jaskolski-Hane",
+      "origin": "Equatorial Guinea"
+    }
+  }
+}

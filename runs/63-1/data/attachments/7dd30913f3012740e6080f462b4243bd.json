@@ -1,0 +1,15 @@
+{
+  "id": "7bc36065-12fa-488f-a68c-b0a94da9d874",
+  "product_name": "QA-8-7tdkqz2y Licensed Granite Hat",
+  "category": "fresh-produce",
+  "price": 6.83,
+  "stock": 43,
+  "details": {
+    "brand": "Corkery LLC",
+    "origin": "South Africa"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:51.087935+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gmqp52gq Incredible Wooden Mouse",
+    "category": "other",
+    "price": 36.84,
+    "stock": 45,
+    "details": {
+      "brand": "Rolfson and Sons",
+      "origin": "Romania"
+    }
+  }
+}

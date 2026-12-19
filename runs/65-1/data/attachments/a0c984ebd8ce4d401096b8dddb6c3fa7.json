@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-15m9tw2z Fresh Rubber Table",
+    "category": "bakery",
+    "price": 4.83,
+    "stock": 19,
+    "details": {
+      "brand": "Goyette Inc",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

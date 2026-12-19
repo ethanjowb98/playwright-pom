@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "f64e5594-94e3-4c35-8df7-e3a2ac5f27b0",
+      "product_id": "25dc0feb-4038-4f7e-bcca-b3fb8d509f5b",
+      "product_name": "QA-1-szu8klvb Elegant Cotton Chips",
+      "price": 2.19,
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "created_at": "2026-12-11T18:56:01.548193+00:00",
+      "updated_at": "2026-12-11T18:56:01.548193+00:00"
+    },
+    {
+      "id": "9cba7603-c9b5-4722-8b59-ba82391cb637",
+      "product_id": "d8e08e84-7064-4056-a6c2-e21d89e5e17e",
+      "product_name": "QA-1-c3oiy7no Awesome Silk Salad",
+      "price": 8.82,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-11T18:56:02.131244+00:00",
+      "updated_at": "2026-12-11T18:56:02.131244+00:00"
+    }
+  ]
+}

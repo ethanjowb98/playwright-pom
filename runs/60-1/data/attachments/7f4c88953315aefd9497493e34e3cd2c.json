@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8linvcsv Incredible Cotton Hat",
+    "category": "bakery",
+    "price": 1.61,
+    "stock": 25,
+    "details": {
+      "brand": "Orn, Frami and Jones",
+      "origin": "Egypt"
+    }
+  }
+}

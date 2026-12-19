@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u9c6iqx2 Incredible Metal Ball",
+    "category": "bakery",
+    "price": 26.02,
+    "stock": 21,
+    "details": {
+      "brand": "Gerhold - Becker-Becker",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

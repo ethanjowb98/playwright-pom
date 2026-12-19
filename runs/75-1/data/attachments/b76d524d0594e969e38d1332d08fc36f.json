@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i1nrpobc Electronic Gold Sausages",
+    "category": "household",
+    "price": 38.54,
+    "stock": 30,
+    "details": {
+      "brand": "Christiansen, Towne and Gleichner",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

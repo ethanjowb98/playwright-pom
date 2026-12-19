@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tw025eyz Unbranded Wooden Pizza",
+    "category": "dairy-eggs",
+    "price": 22.67,
+    "stock": 37,
+    "details": {
+      "brand": "Christiansen-O'Connell - Donnelly",
+      "origin": "Rwanda"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l7x944i2 Gorgeous Silk Tuna",
+    "category": "other",
+    "price": 40.45,
+    "stock": 29,
+    "details": {
+      "brand": "Weber - Block",
+      "origin": "Christmas Island"
+    }
+  }
+}

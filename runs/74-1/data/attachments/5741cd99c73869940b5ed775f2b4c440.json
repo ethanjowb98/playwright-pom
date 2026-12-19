@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xe4yc22w Tasty Marble Shirt",
+    "category": "other",
+    "price": 19.68,
+    "stock": 25,
+    "details": {
+      "brand": "Abbott LLC",
+      "origin": "Tunisia"
+    }
+  }
+}

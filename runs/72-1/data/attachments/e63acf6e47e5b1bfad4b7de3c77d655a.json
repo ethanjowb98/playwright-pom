@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n7bhi5wu Rustic Concrete Table",
+    "category": "fresh-produce",
+    "price": 40.38,
+    "stock": 30,
+    "details": {
+      "brand": "Bauch - Nitzsche",
+      "origin": "Central African Republic"
+    }
+  }
+}

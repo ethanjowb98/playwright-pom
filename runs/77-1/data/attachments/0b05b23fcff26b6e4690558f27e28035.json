@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-mu9rh2ak Intelligent Granite Pants",
+    "category": "bakery",
+    "price": 39.58,
+    "stock": 22,
+    "details": {
+      "brand": "Spencer - O'Conner",
+      "origin": "Latvia"
+    }
+  }
+}

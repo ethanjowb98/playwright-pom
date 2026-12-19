@@ -1,0 +1,15 @@
+{
+  "id": "85fb122a-9fe9-494f-aa81-c300d2cb0aa4",
+  "product_name": "QA-1-e2gkqngl Fantastic Ceramic Sausages",
+  "category": "other",
+  "price": 30.47,
+  "stock": 46,
+  "details": {
+    "brand": "Hegmann, Harris and Jaskolski",
+    "origin": "Mexico"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:24.525495+00:00"
+}

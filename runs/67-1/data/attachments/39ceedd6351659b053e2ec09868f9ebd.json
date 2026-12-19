@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x4nopyr8 Licensed Metal Bike",
+    "category": "pantry",
+    "price": 16.98,
+    "stock": 23,
+    "details": {
+      "brand": "Veum-Reilly and Sons",
+      "origin": "Jamaica"
+    }
+  }
+}

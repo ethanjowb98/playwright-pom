@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-u7mmum7p Tasty Cotton Chair",
+    "category": "fresh-produce",
+    "price": 23.58,
+    "stock": 16,
+    "details": {
+      "brand": "Deckow, Harber and Yost",
+      "origin": "Guyana"
+    },
+    "weighted": true
+  }
+}

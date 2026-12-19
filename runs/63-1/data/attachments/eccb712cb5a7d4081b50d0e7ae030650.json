@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v3bhk5xg Incredible Marble Towels",
+    "category": "bakery",
+    "price": 31.8,
+    "stock": 27,
+    "details": {
+      "brand": "Ullrich Group",
+      "origin": "Taiwan"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "973b272d-b778-43de-922c-0525a6b3de0d",
+  "product_name": "QA-1-sj95fq97 sort Charlie",
+  "category": "fresh-produce",
+  "price": 21.23,
+  "stock": 32,
+  "details": {
+    "brand": "Kessler and Sons",
+    "origin": "Holy See (Vatican City State)"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:26.108561+00:00"
+}

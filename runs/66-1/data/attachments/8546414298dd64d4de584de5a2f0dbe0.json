@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lqe4m8v7 Recycled Marble Car",
+    "category": "household",
+    "price": 45.91,
+    "stock": 14,
+    "details": {
+      "brand": "Jacobs - Nienow-Gerhold",
+      "origin": "Thailand"
+    }
+  }
+}

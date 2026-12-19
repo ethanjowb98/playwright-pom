@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jh9nk1u9 Tasty Marble Table",
+    "category": "dairy-eggs",
+    "price": 38.65,
+    "stock": 29,
+    "details": {
+      "brand": "Bernhard, Bruen and Feest",
+      "origin": "Costa Rica"
+    }
+  }
+}

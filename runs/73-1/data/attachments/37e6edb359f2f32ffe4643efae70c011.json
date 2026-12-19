@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-b9qo96w4 sort Alpha",
+    "category": "fresh-produce",
+    "price": 33.47,
+    "stock": 30,
+    "details": {
+      "brand": "Cassin - Gleichner",
+      "origin": "Switzerland"
+    }
+  }
+}

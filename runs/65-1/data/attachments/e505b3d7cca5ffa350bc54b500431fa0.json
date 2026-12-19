@@ -1,0 +1,15 @@
+{
+  "id": "b9e2a29c-236e-4f2a-a915-00d47e02c7b7",
+  "product_name": "QA-3-itomtmd7 Handmade Steel Chicken",
+  "category": "other",
+  "price": 9.27,
+  "stock": 13,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:29.840161+00:00"
+}

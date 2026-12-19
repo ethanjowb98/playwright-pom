@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gqwkcxrw Frozen Bamboo Shoes",
+    "category": "fresh-produce",
+    "price": 39.89,
+    "stock": 45,
+    "details": {
+      "brand": "Marvin, Dickinson and Nicolas",
+      "origin": "France"
+    }
+  }
+}

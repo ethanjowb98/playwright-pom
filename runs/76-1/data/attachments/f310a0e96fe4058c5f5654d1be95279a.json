@@ -1,0 +1,15 @@
+{
+  "id": "46b5647c-2d32-48b2-a92d-fa3aee11f1cb",
+  "product_name": "QA-1-jpjmx8xv Tasty Bamboo Bike",
+  "category": "frozen",
+  "price": 39.78,
+  "stock": 14,
+  "details": {
+    "brand": "Ziemann LLC",
+    "origin": "Haiti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:04:17.302185+00:00"
+}

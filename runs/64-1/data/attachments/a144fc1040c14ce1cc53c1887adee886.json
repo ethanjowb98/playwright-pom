@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1xk7hthb Luxurious Ceramic Computer",
+    "category": "pantry",
+    "price": 29.53,
+    "stock": 17,
+    "details": {
+      "brand": "Schulist LLC",
+      "origin": "Zambia"
+    }
+  }
+}

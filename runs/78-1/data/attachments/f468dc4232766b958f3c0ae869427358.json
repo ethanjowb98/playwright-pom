@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-vgi1hsus Recycled Aluminum Mouse",
+    "category": "household",
+    "price": 33.7,
+    "stock": 27,
+    "details": {
+      "brand": "Runolfsson - Koepp",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

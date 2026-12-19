@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-em2cejpf Licensed Rubber Ball",
+    "category": "frozen",
+    "price": 38.61,
+    "stock": 37,
+    "details": {
+      "brand": "Wuckert Inc",
+      "origin": "Timor-Leste"
+    }
+  }
+}

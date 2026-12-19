@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dzybm5wb Refined Rubber Pants",
+    "category": "fresh-produce",
+    "price": 37.54,
+    "stock": 21,
+    "details": {
+      "brand": "Swift LLC",
+      "origin": "Rwanda"
+    }
+  }
+}

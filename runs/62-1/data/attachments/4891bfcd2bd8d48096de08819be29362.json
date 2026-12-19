@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6f01w86z Rustic Metal Pizza",
+    "category": "snacks",
+    "price": 32.08,
+    "stock": 17,
+    "details": {
+      "brand": "Corwin and Sons",
+      "origin": "Zimbabwe"
+    }
+  }
+}

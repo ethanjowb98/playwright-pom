@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wmpiz58b Frozen Marble Gloves",
+    "category": "fresh-produce",
+    "price": 3.03,
+    "stock": 1.5,
+    "details": {
+      "brand": "Yundt - Wilderman",
+      "origin": "Cyprus"
+    }
+  }
+}

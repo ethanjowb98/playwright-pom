@@ -1,0 +1,15 @@
+{
+  "id": "63c09145-23be-42d2-9094-d7b9e69db324",
+  "product_name": "QA-1-yfe7tmr3 Soft Granite Shirt",
+  "category": "dairy-eggs",
+  "price": 17.67,
+  "stock": 22,
+  "details": {
+    "brand": "Purdy, Wolff and Reilly",
+    "origin": "Thailand"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:18:51.452968+00:00"
+}

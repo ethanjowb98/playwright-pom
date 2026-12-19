@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-9mr0w6u5 Incredible Marble Cheese",
+    "category": "frozen",
+    "price": 25.63,
+    "stock": 34,
+    "details": {
+      "brand": "Cormier, Barton and Schmitt",
+      "origin": "Montenegro"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

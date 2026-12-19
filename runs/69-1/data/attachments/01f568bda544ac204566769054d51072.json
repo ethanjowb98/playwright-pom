@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jsajq2xa Incredible Cotton Pizza",
+    "category": "fresh-produce",
+    "price": 8.7,
+    "stock": 34,
+    "details": {
+      "brand": "Thompson, Wyman and Schowalter",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

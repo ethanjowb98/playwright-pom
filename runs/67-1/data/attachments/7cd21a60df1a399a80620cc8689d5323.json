@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p9hy7trh Recycled Metal Soap",
+    "category": "beverages",
+    "price": 23.28,
+    "stock": 28,
+    "details": {
+      "brand": "Carroll, Leannon and O'Reilly-Klocko",
+      "origin": "Taiwan"
+    }
+  }
+}

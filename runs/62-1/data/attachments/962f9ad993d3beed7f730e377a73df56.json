@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bxt81txu Ergonomic Steel Towels",
+    "category": "other",
+    "price": 47.91,
+    "stock": 17,
+    "details": {
+      "brand": "Ratke, Medhurst and Schiller",
+      "origin": "Guinea"
+    }
+  }
+}

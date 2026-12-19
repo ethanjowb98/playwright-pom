@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-3t1uk9hb Awesome Gold Fish",
+    "category": "snacks",
+    "price": 11.58,
+    "stock": 43,
+    "details": {
+      "brand": "Mayer - Kovacek",
+      "origin": "Mauritius"
+    },
+    "weighted": true
+  }
+}

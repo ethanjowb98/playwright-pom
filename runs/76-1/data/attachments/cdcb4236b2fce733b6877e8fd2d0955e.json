@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0366mv5u Generic Rubber Sausages",
+    "category": "other",
+    "price": 28.13,
+    "stock": 19,
+    "details": {
+      "brand": "Johns, Bruen and Schmitt",
+      "origin": "Japan"
+    }
+  }
+}

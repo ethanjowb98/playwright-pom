@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "35a0528a-5d35-4e06-a21b-f825eb0f57a6",
+    "order_number": "O30215",
+    "status": "pending",
+    "total_amount": 17.74,
+    "created_at": "2026-12-12T17:33:59.605093+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ogqps2k0 Handcrafted Silk Shoes",
+        "category": "dairy-eggs",
+        "quantity": 2,
+        "price": 8.87,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

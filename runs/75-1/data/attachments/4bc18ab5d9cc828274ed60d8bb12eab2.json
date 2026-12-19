@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hnv1jzte Soft Aluminum Pants",
+    "category": "beverages",
+    "price": 32.72,
+    "stock": 13,
+    "details": {
+      "brand": "Ortiz, Weimann and Kunze",
+      "origin": "Armenia"
+    }
+  }
+}

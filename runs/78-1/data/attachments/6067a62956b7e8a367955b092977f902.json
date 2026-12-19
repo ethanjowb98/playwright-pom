@@ -1,0 +1,7 @@
+{
+  "method": "PUT",
+  "path": "/api/products/ef770c00-31f0-4b13-838d-e13728340f7e",
+  "body": {
+    "stock": 1.5
+  }
+}

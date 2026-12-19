@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e64xgpcn Handcrafted Metal Pants",
+    "category": "bakery",
+    "price": 20.74,
+    "stock": 28,
+    "details": {
+      "brand": "Morissette - Mayer",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "aabda29d-8eed-4962-b931-7cc6a0c209d2",
+  "order_number": "O74557",
+  "status": "delivered",
+  "total_amount": 9.06,
+  "notes": null,
+  "created_at": "2026-12-09T15:48:08.3827+00:00",
+  "updated_at": "2026-12-09T15:48:08.3827+00:00",
+  "items": [
+    {
+      "product_id": "9baf101e-5ac0-4abf-802f-093d8862022f",
+      "product_name": "QA-1-4rf8wxq6 Awesome Granite Shirt",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 9.06,
+      "temperature_zone": null
+    }
+  ]
+}

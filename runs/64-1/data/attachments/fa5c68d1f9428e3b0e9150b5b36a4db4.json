@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5ieqr68p Small Metal Table",
+    "category": "other",
+    "price": 13.59,
+    "stock": 47,
+    "details": {
+      "brand": "Metz - Dooley",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

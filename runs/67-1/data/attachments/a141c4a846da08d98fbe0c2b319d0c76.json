@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cqn4yix6 Handmade Granite Cheese",
+    "category": "household",
+    "price": 29.29,
+    "stock": 33,
+    "details": {
+      "brand": "Huels, Schinner and Hills",
+      "origin": "Guinea"
+    }
+  }
+}

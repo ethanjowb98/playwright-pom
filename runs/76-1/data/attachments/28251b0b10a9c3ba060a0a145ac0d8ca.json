@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-fp62ygkt Tasty Wooden Pizza",
+    "category": "frozen",
+    "price": 35.84,
+    "stock": 27,
+    "details": {
+      "brand": "Pfannerstill LLC",
+      "origin": "Luxembourg"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

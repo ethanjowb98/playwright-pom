@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-1d3i1z22 Sleek Aluminum Fish",
+    "category": "beverages",
+    "price": 8.96,
+    "stock": 29,
+    "details": {
+      "brand": "Moore - Schuppe",
+      "origin": "Guernsey"
+    },
+    "weighted": true
+  }
+}

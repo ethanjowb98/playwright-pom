@@ -1,0 +1,15 @@
+{
+  "id": "da4a65d9-fe30-45e8-af7d-fb9868a3069e",
+  "product_name": "QA-1-b55j7h3m Fresh Steel Salad",
+  "category": "fresh-produce",
+  "price": 34.97,
+  "stock": 16,
+  "details": {
+    "brand": "Jenkins - Abernathy",
+    "origin": "Kenya"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:12:30.048539+00:00"
+}

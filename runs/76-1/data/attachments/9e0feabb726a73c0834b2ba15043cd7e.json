@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uxmyjycy Small Cotton Chair",
+    "category": "fresh-produce",
+    "price": 39.81,
+    "stock": 37,
+    "details": {
+      "brand": "Walker - Braun",
+      "origin": "Russian Federation"
+    }
+  }
+}

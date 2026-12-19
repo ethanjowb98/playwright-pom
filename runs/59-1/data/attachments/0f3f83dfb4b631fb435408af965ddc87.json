@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-fca8jlc1 Handcrafted Cotton Sausages",
+    "category": "snacks",
+    "price": 6.89,
+    "stock": 45,
+    "details": {
+      "brand": "Metz Group",
+      "origin": "Paraguay"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "36ced96c-d719-496e-9f86-d4d58346bf0d",
+    "order_number": "O18426",
+    "status": "pending",
+    "total_amount": 78.54,
+    "created_at": "2026-12-03T01:19:06.24128+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-wrhwuu3g Recycled Silk Chicken",
+        "category": "household",
+        "quantity": 3,
+        "price": 26.18,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5jr0rfxw Handmade Gold Shirt",
+    "category": "other",
+    "price": 47.58,
+    "stock": 20,
+    "details": {
+      "brand": "Block - Stoltenberg",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

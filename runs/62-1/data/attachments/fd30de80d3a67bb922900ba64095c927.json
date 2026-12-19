@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n0hstjee Refined Bamboo Chicken",
+    "category": "meat-seafood",
+    "price": 45.78,
+    "stock": 48,
+    "details": {
+      "brand": "Schaden - Bauch",
+      "origin": "Puerto Rico"
+    }
+  }
+}

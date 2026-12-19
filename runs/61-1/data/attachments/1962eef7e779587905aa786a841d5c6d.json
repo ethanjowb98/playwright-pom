@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jq2r2h0c Handcrafted Ceramic Gloves",
+    "category": "other",
+    "price": 27.17,
+    "stock": 36,
+    "details": {
+      "brand": "Conn - Smitham",
+      "origin": "Guatemala"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

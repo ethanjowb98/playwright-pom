@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-3u04yzm2 Soft Wooden Chips",
+    "category": "bakery",
+    "price": 30.49,
+    "stock": 46,
+    "details": {
+      "brand": "Walter and Sons",
+      "origin": "Nauru"
+    }
+  }
+}

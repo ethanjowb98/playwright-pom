@@ -1,0 +1,15 @@
+{
+  "id": "6cba9fad-ee00-4c94-b40b-0eca2e474765",
+  "product_name": "QA-1-4xrew2zr Soft Ceramic Soap",
+  "category": "bakery",
+  "price": 40.77,
+  "stock": 16,
+  "details": {
+    "brand": "Wehner LLC",
+    "origin": "Pitcairn Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:20:03.233576+00:00"
+}

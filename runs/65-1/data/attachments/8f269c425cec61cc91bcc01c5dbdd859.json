@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-s6sawr68 sort Alpha",
+    "category": "household",
+    "price": 31.96,
+    "stock": 29,
+    "details": {
+      "brand": "Hoeger-Ondricka - Langosh",
+      "origin": "Algeria"
+    }
+  }
+}

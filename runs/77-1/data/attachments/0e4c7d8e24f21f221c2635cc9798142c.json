@@ -1,0 +1,15 @@
+{
+  "id": "129942d5-77c3-4a98-b30e-2d13314ce57d",
+  "product_name": "QA-1-q2nwx002 Oriental Bamboo Chair",
+  "category": "snacks",
+  "price": 8.65,
+  "stock": 12,
+  "details": {
+    "brand": "Deckow - Bogisich",
+    "origin": "Japan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:01:33.725654+00:00"
+}

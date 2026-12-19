@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-8re0j7ir Fresh Metal Fish",
+    "category": "snacks",
+    "price": 11.77,
+    "stock": 16,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

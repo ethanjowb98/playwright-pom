@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-45n3iayv Handmade Marble Towels",
+    "category": "household",
+    "price": 9.41,
+    "stock": 32,
+    "details": {
+      "brand": "Erdman and Sons",
+      "origin": "Jersey"
+    }
+  }
+}

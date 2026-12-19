@@ -1,0 +1,15 @@
+{
+  "id": "2b86c052-d101-437d-b808-f91e5a652eec",
+  "product_name": "QA-1-on6418ja Ergonomic Wooden Shirt",
+  "category": "bakery",
+  "price": 33.82,
+  "stock": 24,
+  "details": {
+    "brand": "Pagac - Kuhic-Ortiz",
+    "origin": "Niger"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:10.02364+00:00"
+}

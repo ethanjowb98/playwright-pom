@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z1wsms4h Awesome Rubber Tuna",
+    "category": "fresh-produce",
+    "price": 20.47,
+    "stock": 25,
+    "details": {
+      "brand": "Mills, Volkman and Krajcik",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

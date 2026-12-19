@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s5w2j0oi Electronic Bronze Chips",
+    "category": "other",
+    "price": 13.18,
+    "stock": 11,
+    "details": {
+      "brand": "Pouros Inc",
+      "origin": "Estonia"
+    }
+  }
+}

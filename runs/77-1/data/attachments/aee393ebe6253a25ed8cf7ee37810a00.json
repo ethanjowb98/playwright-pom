@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a3z4lpoy Rustic Rubber Pizza",
+    "category": "frozen",
+    "price": 36.91,
+    "stock": 42,
+    "details": {
+      "brand": "Moen-Howell Group",
+      "origin": "Greece"
+    }
+  }
+}

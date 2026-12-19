@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vclugfd4 Refined Silk Keyboard",
+    "category": "bakery",
+    "price": 38.1,
+    "stock": 23,
+    "details": {
+      "brand": "Fay Group",
+      "origin": "Portugal"
+    }
+  }
+}

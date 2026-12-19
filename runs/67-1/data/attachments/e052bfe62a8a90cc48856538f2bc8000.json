@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-bzx5d05f Gorgeous Bronze Bike",
+    "category": "dairy-eggs",
+    "price": 12.08,
+    "stock": 34,
+    "details": {
+      "brand": "Hane and Sons",
+      "origin": "Northern Mariana Islands"
+    },
+    "weighted": false
+  }
+}

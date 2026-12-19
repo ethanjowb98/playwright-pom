@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-6seiusxd Gorgeous Steel Chicken",
+    "category": "bakery",
+    "price": 35.64,
+    "stock": 24,
+    "details": {
+      "brand": "Gutmann - Schowalter",
+      "origin": "Cape Verde"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "cea10ebd-c721-43cf-9ee0-5e5e4577c996",
+  "product_name": "QA-2-1t08jwo1 Sleek Aluminum Hat",
+  "category": "snacks",
+  "price": 31.82,
+  "stock": 23,
+  "details": {
+    "brand": "Denesik - Considine",
+    "origin": "Jersey"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:33.240323+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9b9k8po7 Handcrafted Metal Fish",
+    "category": "meat-seafood",
+    "price": 24,
+    "stock": 1.5,
+    "details": {
+      "brand": "Marvin and Sons",
+      "origin": "Spain"
+    }
+  }
+}

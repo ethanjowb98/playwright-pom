@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yeii29kp Refined Bamboo Pizza",
+    "category": "bakery",
+    "price": 25.65,
+    "stock": 39,
+    "details": {
+      "brand": "Effertz, Johnston and Pfannerstill",
+      "origin": "Yemen"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-1dfotn6z Tasty Marble Pizza",
+    "category": "dairy-eggs",
+    "price": 14.91,
+    "stock": 38,
+    "details": {
+      "brand": "Schultz, Hodkiewicz and Langosh",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

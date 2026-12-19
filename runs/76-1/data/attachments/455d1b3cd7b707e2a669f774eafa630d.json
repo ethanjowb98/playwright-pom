@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bd6r0myx Rustic Concrete Computer",
+    "category": "bakery",
+    "price": 7.63,
+    "stock": 29,
+    "details": {
+      "brand": "Beer - Quitzon",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

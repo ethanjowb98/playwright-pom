@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-am1xxf4p Luxurious Rubber Pants",
+    "category": "bakery",
+    "price": 5,
+    "stock": 44,
+    "details": {
+      "brand": "Langworth, Jacobson and Lesch",
+      "origin": "Bangladesh"
+    }
+  }
+}

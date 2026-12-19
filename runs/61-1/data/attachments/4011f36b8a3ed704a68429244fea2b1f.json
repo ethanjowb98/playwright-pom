@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ea7qeg84 Bespoke Rubber Computer",
+    "category": "household",
+    "price": 37.58,
+    "stock": 2,
+    "details": {
+      "brand": "Hamill, Jacobi and Trantow",
+      "origin": "Denmark"
+    }
+  }
+}

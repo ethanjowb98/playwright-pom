@@ -1,0 +1,15 @@
+{
+  "id": "1a5a4ae5-7488-4202-a0f4-5d5c3d0c0d3b",
+  "product_name": "QA-1-mcfs3txy Frozen Wooden Car",
+  "category": "beverages",
+  "price": 45.71,
+  "stock": 33,
+  "details": {
+    "brand": "Farrell LLC",
+    "origin": "Eritrea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:46:24.308861+00:00"
+}

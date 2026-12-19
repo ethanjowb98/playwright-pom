@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6rhb1w0o Tasty Concrete Towels",
+    "category": "beverages",
+    "price": 26.44,
+    "stock": 10,
+    "details": {
+      "brand": "Heaney, Lindgren and Jenkins",
+      "origin": "Chile"
+    }
+  }
+}

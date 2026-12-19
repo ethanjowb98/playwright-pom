@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-z25csp4j Tasty Granite Hat",
+    "category": "frozen",
+    "price": 37.38,
+    "stock": 21,
+    "details": {
+      "brand": "Anderson, Rice and Walker",
+      "origin": "Central African Republic"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zgm8358v Generic Granite Bike",
+    "category": "frozen",
+    "price": 3.49,
+    "stock": 34,
+    "details": {
+      "brand": "Abbott - Fadel",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-tv4getq4 Awesome Bronze Bike",
+    "category": "household",
+    "price": 25.82,
+    "stock": 37,
+    "details": {
+      "brand": "Maggio Group",
+      "origin": "Angola"
+    }
+  }
+}

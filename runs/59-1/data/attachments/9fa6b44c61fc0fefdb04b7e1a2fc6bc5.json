@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-xz34wh2w Refined Ceramic Soap",
+    "category": "bakery",
+    "price": 11.62,
+    "stock": -5,
+    "details": {
+      "brand": "Luettgen and Sons",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

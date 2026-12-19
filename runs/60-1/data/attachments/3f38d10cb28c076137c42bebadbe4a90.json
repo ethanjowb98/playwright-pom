@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9ychzcvn Awesome Steel Shirt",
+    "category": "meat-seafood",
+    "price": 40.85,
+    "stock": 2,
+    "details": {
+      "brand": "Steuber - Kilback",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

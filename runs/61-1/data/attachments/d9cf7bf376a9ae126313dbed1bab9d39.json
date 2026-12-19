@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zgcw6284 Luxurious Rubber Towels",
+    "category": "fresh-produce",
+    "price": 30.19,
+    "stock": 10,
+    "details": {
+      "brand": "Funk - Lebsack",
+      "origin": "United Kingdom"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-wm6tkaj7 Refined Rubber Table",
+    "category": "snacks",
+    "price": "abc",
+    "stock": 39,
+    "details": {
+      "brand": "Kiehn-Zemlak, Osinski and Schmeler",
+      "origin": "Niger"
+    }
+  }
+}

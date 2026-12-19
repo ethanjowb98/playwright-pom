@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b5x5i1c1 Frozen Steel Keyboard",
+    "category": "beverages",
+    "price": 27.81,
+    "stock": 34,
+    "details": {
+      "brand": "Robel - Willms",
+      "origin": "North Macedonia"
+    }
+  }
+}

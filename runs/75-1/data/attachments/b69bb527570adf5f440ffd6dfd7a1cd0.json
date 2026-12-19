@@ -1,0 +1,15 @@
+{
+  "id": "5745728d-9380-4f87-b9a2-4f034ed0b8dc",
+  "product_name": "QA-8-tdxrjybi Modern Bronze Tuna",
+  "category": "beverages",
+  "price": 34.49,
+  "stock": 49,
+  "details": {
+    "brand": "Rempel and Sons",
+    "origin": "Christmas Island"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:52.002357+00:00"
+}

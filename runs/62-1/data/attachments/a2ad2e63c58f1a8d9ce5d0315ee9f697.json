@@ -1,0 +1,15 @@
+{
+  "id": "e9be5305-2808-441f-88f4-46831b933946",
+  "product_name": "QA-1-cbks5jb4 sort Charlie",
+  "category": "fresh-produce",
+  "price": 10.94,
+  "stock": 48,
+  "details": {
+    "brand": "Hackett and Sons",
+    "origin": "Estonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:01.10531+00:00"
+}

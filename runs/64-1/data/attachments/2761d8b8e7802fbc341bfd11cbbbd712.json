@@ -1,0 +1,15 @@
+{
+  "id": "c1ebeabc-48e7-46ce-a37b-f6acab5eaadb",
+  "product_name": "QA-1-enuw3rht Rustic Plastic Mouse",
+  "category": "fresh-produce",
+  "price": 40.94,
+  "stock": 11,
+  "details": {
+    "brand": "Reynolds - Durgan",
+    "origin": "Yemen"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:25:00.667733+00:00"
+}

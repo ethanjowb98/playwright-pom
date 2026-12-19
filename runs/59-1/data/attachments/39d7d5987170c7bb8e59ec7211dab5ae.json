@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-o206dyc6 Practical Wooden Salad",
+    "category": "beverages",
+    "price": 31.04,
+    "stock": 26,
+    "details": {
+      "brand": "Hoppe - Mann",
+      "origin": "Australia"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

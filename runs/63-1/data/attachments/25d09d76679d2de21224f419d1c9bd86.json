@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "5b4cf54b-e966-41d7-9a50-b57f07697683",
+      "product_id": "c36e0db8-3ae9-4ff4-84f5-71de459a5908",
+      "product_name": "QA-1-l95pj3a9 Refined Steel Bacon",
+      "price": 7.7,
+      "category": "fresh-produce",
+      "quantity": 1,
+      "created_at": "2026-12-04T03:45:20.506516+00:00",
+      "updated_at": "2026-12-04T03:45:20.506516+00:00"
+    },
+    {
+      "id": "e4ccaa5c-20a3-42e8-b324-ee05e09c8027",
+      "product_id": "6e32f3ad-1b84-451a-8eb6-2939b9807d27",
+      "product_name": "QA-1-mnm7pyhk Oriental Wooden Mouse",
+      "price": 1.36,
+      "category": "other",
+      "quantity": 3,
+      "created_at": "2026-12-04T03:45:21.320517+00:00",
+      "updated_at": "2026-12-04T03:45:21.320517+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t9efuv78 Tasty Cotton Tuna",
+    "category": "meat-seafood",
+    "price": 28.75,
+    "stock": 36,
+    "details": {
+      "brand": "Jacobson, Crooks and Walsh",
+      "origin": "Qatar"
+    }
+  }
+}

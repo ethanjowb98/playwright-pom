@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-u3y1koas sort Charlie",
+    "category": "frozen",
+    "price": 7.23,
+    "stock": 25,
+    "details": {
+      "brand": "Hirthe Inc",
+      "origin": "Greenland"
+    }
+  }
+}

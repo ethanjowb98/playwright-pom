@@ -1,0 +1,15 @@
+{
+  "id": "80252cf4-1e57-4ceb-8f26-89f57492f076",
+  "product_name": "QA-7-50j3z7ss sort Charlie",
+  "category": "frozen",
+  "price": 11.23,
+  "stock": 36,
+  "details": {
+    "brand": "Huels - McClure",
+    "origin": "Tuvalu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:50.40343+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-e29bo0tx sort Bravo",
+    "category": "snacks",
+    "price": 13.45,
+    "stock": 31,
+    "details": {
+      "brand": "O'Reilly, Rowe and Stehr",
+      "origin": "Réunion"
+    }
+  }
+}

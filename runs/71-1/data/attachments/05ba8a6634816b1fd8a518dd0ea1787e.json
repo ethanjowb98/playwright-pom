@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-3b6xjk7g Generic Wooden Shoes",
+    "category": "beverages",
+    "price": 16.28,
+    "stock": 29,
+    "details": {
+      "batch": "QA-6-ndbdiee9 batch"
+    }
+  }
+}

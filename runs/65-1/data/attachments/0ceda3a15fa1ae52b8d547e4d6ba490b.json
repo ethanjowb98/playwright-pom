@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-3fm45atv Practical Steel Shirt",
+    "category": "frozen",
+    "price": 7.09,
+    "stock": 18,
+    "details": {
+      "brand": "Dicki LLC",
+      "origin": "Dominica"
+    }
+  }
+}

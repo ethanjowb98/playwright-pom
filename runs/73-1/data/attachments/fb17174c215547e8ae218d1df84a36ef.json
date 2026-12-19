@@ -1,0 +1,15 @@
+{
+  "id": "a02ffcb8-84ae-43c3-a57c-e574eff0c1b3",
+  "product_name": "QA-1-ak4lvhtl Oriental Silk Tuna",
+  "category": "frozen",
+  "price": 11.15,
+  "stock": 26,
+  "details": {
+    "brand": "Bartoletti, Tremblay and Ernser",
+    "origin": "Greece"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:13:40.953622+00:00"
+}

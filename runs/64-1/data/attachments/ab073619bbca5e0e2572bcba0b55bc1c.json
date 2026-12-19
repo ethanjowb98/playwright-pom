@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "eb0afcda-f689-4ab6-9f8a-4e599d8f6819",
+    "order_number": "O82246",
+    "status": "pending",
+    "total_amount": 43.89,
+    "created_at": "2026-12-05T11:21:44.087372+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-x2g9p6fp Bespoke Rubber Fish",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 11.11,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-aetthz2w Frozen Wooden Mouse",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 28.94,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-6dxwgkta Tasty Cotton Gloves",
+        "category": "other",
+        "quantity": 2,
+        "price": 1.92,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

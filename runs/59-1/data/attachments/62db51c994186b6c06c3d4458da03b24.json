@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-j3nmc1ic Gorgeous Concrete Hat",
+    "category": "dairy-eggs",
+    "price": 38.14,
+    "stock": 18,
+    "details": {
+      "brand": "Ratke LLC",
+      "origin": "Mexico"
+    },
+    "temperature_zone": "Dry"
+  }
+}

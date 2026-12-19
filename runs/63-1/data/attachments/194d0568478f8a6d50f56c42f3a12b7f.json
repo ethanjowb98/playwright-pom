@@ -1,0 +1,15 @@
+{
+  "id": "cee0148d-46a3-415d-bef4-c27e23e83a88",
+  "product_name": "QA-3-6tztxzri Sleek Rubber Keyboard",
+  "category": "beverages",
+  "price": 18.29,
+  "stock": 20,
+  "details": {
+    "brand": "Becker and Sons",
+    "origin": "Benin"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:54.475947+00:00"
+}

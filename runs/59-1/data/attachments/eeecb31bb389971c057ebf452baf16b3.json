@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zp4qyfoq Frozen Gold Pizza",
+    "category": "snacks",
+    "price": 41.1,
+    "stock": 35,
+    "details": {
+      "brand": "Jakubowski-Jacobs LLC",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

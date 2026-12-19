@@ -1,0 +1,15 @@
+{
+  "id": "3ad7e40b-e0e5-4edb-bb46-e2659746b6e7",
+  "product_name": "QA-3-udnmug17 Gorgeous Wooden Fish",
+  "category": "bakery",
+  "price": 33.99,
+  "stock": 41,
+  "details": {
+    "brand": "Cruickshank-Cummings, D'Amore and Pacocha",
+    "origin": "Azerbaijan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:06.870077+00:00"
+}

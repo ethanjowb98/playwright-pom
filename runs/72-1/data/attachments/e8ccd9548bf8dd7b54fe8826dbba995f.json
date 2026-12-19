@@ -1,0 +1,15 @@
+{
+  "id": "46635098-27e9-4800-a955-abd1d1d3b7be",
+  "product_name": "QA-5-igi0frbe Fantastic Cotton Soap",
+  "category": "snacks",
+  "price": 42.31,
+  "stock": 17,
+  "details": {
+    "brand": "Feeney and Sons",
+    "origin": "Morocco"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:52:05.968677+00:00"
+}

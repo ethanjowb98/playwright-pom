@@ -1,0 +1,15 @@
+{
+  "id": "42206a81-0ad9-4717-aa65-95fc706c2ddd",
+  "product_name": "QA-8-s6sawr68 sort Bravo",
+  "category": "bakery",
+  "price": 1.76,
+  "stock": 20,
+  "details": {
+    "brand": "Reilly, Lind and Hills",
+    "origin": "United Arab Emirates"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:34.606664+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-s4pk7vyf Unbranded Cotton Chair",
+    "category": "bakery",
+    "price": 46.05,
+    "stock": 24,
+    "details": {
+      "brand": "Walter Inc",
+      "origin": "Argentina"
+    }
+  }
+}

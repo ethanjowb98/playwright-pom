@@ -1,0 +1,15 @@
+{
+  "id": "9bc57639-b10a-464a-bce0-141d2386c3d8",
+  "product_name": "QA-1-80va5esm Tasty Bamboo Shirt",
+  "category": "dairy-eggs",
+  "price": 35.16,
+  "stock": 33,
+  "details": {
+    "brand": "Wehner - Schuster",
+    "origin": "Slovenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:36:57.916862+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rc7n5jyn Generic Ceramic Hat",
+    "category": "meat-seafood",
+    "price": 26.51,
+    "stock": 19,
+    "details": {
+      "brand": "Keeling, Witting and Lesch",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

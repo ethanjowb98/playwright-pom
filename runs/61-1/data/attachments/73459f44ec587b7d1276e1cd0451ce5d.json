@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ihqo8tfl Electronic Silk Pizza",
+    "category": "beverages",
+    "price": 38.15,
+    "stock": 44,
+    "details": {
+      "brand": "Rice Group",
+      "origin": "Maldives"
+    }
+  }
+}

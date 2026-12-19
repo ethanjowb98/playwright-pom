@@ -1,0 +1,15 @@
+{
+  "id": "907219d5-09c9-4cb1-9f00-4e15e81cff69",
+  "product_name": "QA-2-bd9wn0su Rustic Marble Shirt",
+  "category": "beverages",
+  "price": 20.65,
+  "stock": 28,
+  "details": {
+    "brand": "Keeling, Rempel and Waelchi",
+    "origin": "Democratic Republic of the Congo"
+  },
+  "temperature_zone": "Dry",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:49.59949+00:00"
+}

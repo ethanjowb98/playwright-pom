@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-8s0c6mz6 sort Bravo",
+    "category": "dairy-eggs",
+    "price": 24.51,
+    "stock": 46,
+    "details": {
+      "brand": "Mohr-Bode Inc",
+      "origin": "New Caledonia"
+    }
+  }
+}

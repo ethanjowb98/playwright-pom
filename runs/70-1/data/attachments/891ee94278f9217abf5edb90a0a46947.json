@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "3a196c02-7696-4fb2-823f-9bd3388a9a52",
+    "order_number": "O43798",
+    "status": "pending",
+    "total_amount": 46.2,
+    "created_at": "2026-12-11T18:56:37.759227+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-uj5iw5rc Intelligent Cotton Chair",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 15.4,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

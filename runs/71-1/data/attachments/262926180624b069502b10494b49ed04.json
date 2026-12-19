@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-wrquau6j Elegant Silk Pizza",
+    "category": "snacks",
+    "price": 28.83,
+    "stock": 48,
+    "details": {
+      "brand": "Zulauf, Lebsack and Cummerata",
+      "origin": "Lebanon"
+    }
+  }
+}

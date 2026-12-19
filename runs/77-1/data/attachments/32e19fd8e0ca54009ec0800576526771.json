@@ -1,0 +1,15 @@
+{
+  "id": "876b7572-c6f4-4808-a0f5-e4f5d965d2ba",
+  "product_name": "QA-1-zm60mwqn Electronic Granite Cheese",
+  "category": "dairy-eggs",
+  "price": 28.32,
+  "stock": 27,
+  "details": {
+    "brand": "Johns, Stehr and Hamill",
+    "origin": "United Kingdom"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:02:01.31865+00:00"
+}

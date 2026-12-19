@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-a6m33rab Bespoke Silk Bike",
+    "price": 18.05,
+    "stock": 47,
+    "details": {
+      "brand": "Huels, Lowe and Gutkowski",
+      "origin": "Gabon"
+    }
+  }
+}

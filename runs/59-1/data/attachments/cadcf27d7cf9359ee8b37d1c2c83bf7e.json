@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-adw8jc60 Tasty Bronze Gloves",
+    "category": "pantry",
+    "price": 6.55,
+    "stock": 23,
+    "details": {
+      "brand": "Becker Inc",
+      "origin": "Sudan"
+    }
+  }
+}

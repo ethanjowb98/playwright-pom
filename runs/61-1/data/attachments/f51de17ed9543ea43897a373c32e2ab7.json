@@ -1,0 +1,15 @@
+{
+  "id": "05c00e5c-5627-4dd3-8818-2ad1d2e186ec",
+  "product_name": "QA-6-psoj7b7i Awesome Steel Chips",
+  "category": "snacks",
+  "price": 45.01,
+  "stock": 15,
+  "details": {
+    "brand": "Towne - Metz",
+    "origin": "Pitcairn Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:21.060512+00:00"
+}

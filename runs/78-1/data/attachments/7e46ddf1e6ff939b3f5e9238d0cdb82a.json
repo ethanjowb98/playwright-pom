@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0u954c5z Fresh Plastic Ball",
+    "category": "bakery",
+    "price": 21.09,
+    "stock": 17,
+    "details": {
+      "brand": "Hickle - Stracke",
+      "origin": "Central African Republic"
+    }
+  }
+}

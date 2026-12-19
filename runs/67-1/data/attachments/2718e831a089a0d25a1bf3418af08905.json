@@ -1,0 +1,19 @@
+{
+  "id": "b3690541-14e8-48e7-a472-45c7120aeda8",
+  "order_number": "O48131",
+  "status": "pending",
+  "total_amount": 34.56,
+  "notes": "updated",
+  "created_at": "2026-12-08T13:51:08.47452+00:00",
+  "updated_at": "2026-12-08T13:51:08.47452+00:00",
+  "items": [
+    {
+      "product_id": "322d6521-20b3-4dde-af22-f03691f409f6",
+      "product_name": "QA-1-mgp06bvq Electronic Bamboo Cheese",
+      "category": "other",
+      "quantity": 1,
+      "price": 34.56,
+      "temperature_zone": null
+    }
+  ]
+}

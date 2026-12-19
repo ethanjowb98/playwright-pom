@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0jp3teiy Sleek Plastic Computer",
+    "category": "frozen",
+    "price": 9.13,
+    "stock": 40,
+    "details": {
+      "brand": "Mante, Rice and Lemke",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

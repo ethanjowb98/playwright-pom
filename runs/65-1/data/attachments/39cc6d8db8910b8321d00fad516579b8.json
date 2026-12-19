@@ -1,0 +1,15 @@
+{
+  "id": "07f0e871-06de-42db-9987-179a1a0101d4",
+  "product_name": "QA-8-s6sawr68 sort Alpha",
+  "category": "household",
+  "price": 31.96,
+  "stock": 29,
+  "details": {
+    "brand": "Hoeger-Ondricka - Langosh",
+    "origin": "Algeria"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:34.653196+00:00"
+}

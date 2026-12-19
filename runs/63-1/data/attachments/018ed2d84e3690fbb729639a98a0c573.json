@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5gume2fq Practical Concrete Fish",
+    "category": "fresh-produce",
+    "price": 46.94,
+    "stock": 28,
+    "details": {
+      "brand": "King-Schneider, Mayer and Kuvalis",
+      "origin": "San Marino"
+    }
+  }
+}

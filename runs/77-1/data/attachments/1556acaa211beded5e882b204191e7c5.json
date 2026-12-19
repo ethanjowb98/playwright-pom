@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-6slrbo9z sort Bravo",
+    "category": "meat-seafood",
+    "price": 37.9,
+    "stock": 47,
+    "details": {
+      "brand": "Boyer, West and King",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

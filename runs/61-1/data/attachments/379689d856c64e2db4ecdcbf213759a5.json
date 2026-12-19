@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-42arlm4f Gorgeous Wooden Table",
+    "category": "bakery",
+    "price": 1.67,
+    "stock": 31,
+    "details": {
+      "brand": "Lockman, Cassin and O'Connell-Marks",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

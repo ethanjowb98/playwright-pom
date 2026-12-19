@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-1y5wj62r Ergonomic Rubber Keyboard",
+    "category": "household",
+    "price": 27.25,
+    "stock": 12,
+    "details": {
+      "brand": "Schaefer Inc",
+      "origin": "Tajikistan"
+    }
+  }
+}

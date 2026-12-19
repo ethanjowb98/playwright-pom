@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jt9egcbn Unbranded Metal Table",
+    "category": "frozen",
+    "price": 44.49,
+    "stock": 37,
+    "details": {
+      "brand": "Conn and Sons",
+      "origin": "Vietnam"
+    },
+    "weighted": false
+  }
+}

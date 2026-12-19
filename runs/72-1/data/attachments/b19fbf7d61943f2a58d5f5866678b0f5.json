@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-fdt43jlh Fantastic Metal Keyboard",
+    "category": "bakery",
+    "price": 41.01,
+    "stock": 33,
+    "details": {
+      "brand": "Ryan - Gerlach",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wgguocsm Luxurious Plastic Computer",
+    "category": "frozen",
+    "price": 17.4,
+    "stock": 39,
+    "details": {
+      "brand": "Sporer, Gleason and Frami",
+      "origin": "Venezuela"
+    }
+  }
+}

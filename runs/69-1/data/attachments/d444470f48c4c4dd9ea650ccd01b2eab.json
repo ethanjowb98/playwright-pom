@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ehqz6kqa Fantastic Bamboo Pizza",
+    "category": "other",
+    "price": 16.06,
+    "stock": 42,
+    "details": {
+      "brand": "Gusikowski Inc",
+      "origin": "Andorra"
+    }
+  }
+}

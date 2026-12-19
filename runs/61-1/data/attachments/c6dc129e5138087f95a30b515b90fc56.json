@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-vy7gle8g Soft Silk Shirt",
+    "category": "frozen",
+    "price": 19.4,
+    "stock": 31,
+    "details": {
+      "batch": "QA-6-psguebwg batch"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "9e14ea88-b664-47a2-be4a-7e18d56db028",
+  "product_name": "QA-1-d4ogw5zr sort Alpha",
+  "category": "pantry",
+  "price": 28.42,
+  "stock": 15,
+  "details": {
+    "brand": "Bruen - Dietrich",
+    "origin": "Malaysia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:14:15.09925+00:00"
+}

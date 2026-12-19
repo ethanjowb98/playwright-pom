@@ -1,0 +1,15 @@
+{
+  "id": "399dc6f6-f66f-42e0-9328-9a5cb0449bc7",
+  "product_name": "QA-2-cqe0798y Rustic Wooden Mouse",
+  "category": "beverages",
+  "price": 6.16,
+  "stock": 39,
+  "details": {
+    "brand": "Emmerich, Nikolaus and Kreiger",
+    "origin": "Eritrea"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:36.040296+00:00"
+}

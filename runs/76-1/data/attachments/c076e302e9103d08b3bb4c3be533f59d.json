@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-kk6qdhre Elegant Cotton Chips",
+    "category": "household",
+    "price": 31.51,
+    "stock": 32,
+    "details": {
+      "brand": "Ryan - Dibbert",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qzoqr67s Intelligent Wooden Mouse",
+    "category": "pantry",
+    "price": 18.87,
+    "stock": 35,
+    "details": {
+      "brand": "Towne, Moen and Schoen",
+      "origin": "Ghana"
+    }
+  }
+}

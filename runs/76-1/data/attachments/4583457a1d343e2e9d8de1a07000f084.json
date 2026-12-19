@@ -1,0 +1,19 @@
+{
+  "id": "860a243c-ae93-4979-8efa-7a9bcaa4aa55",
+  "order_number": "O35614",
+  "status": "pending",
+  "total_amount": 13.18,
+  "notes": null,
+  "created_at": "2026-12-17T09:07:15.728737+00:00",
+  "updated_at": "2026-12-17T09:07:15.728737+00:00",
+  "items": [
+    {
+      "product_id": "9a3e4fa9-357e-4b8e-9dfc-91609a37ce36",
+      "product_name": "QA-1-s5w2j0oi Electronic Bronze Chips",
+      "category": "other",
+      "quantity": 1,
+      "price": 13.18,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "50ff6241-0ab7-4f6c-9901-1863e588131a",
+    "order_number": "O13250",
+    "status": "pending",
+    "total_amount": 17.67,
+    "created_at": "2026-11-29T11:18:53.04677+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-yfe7tmr3 Soft Granite Shirt",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 17.67,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

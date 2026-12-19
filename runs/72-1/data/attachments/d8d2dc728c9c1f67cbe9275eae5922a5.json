@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-mcpfg7zw Incredible Silk Chair",
+    "category": "bakery",
+    "price": 24.98,
+    "stock": 13,
+    "details": {
+      "brand": "Pacocha, Goodwin and Hirthe",
+      "origin": "Montenegro"
+    }
+  }
+}

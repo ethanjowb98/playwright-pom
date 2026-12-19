@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-6w4amw11 Handcrafted Cotton Pants",
+    "category": "meat-seafood",
+    "price": 3.92,
+    "stock": 13,
+    "details": {
+      "brand": "Paucek, White and Pfeffer",
+      "origin": "Saint Helena"
+    },
+    "weighted": true
+  }
+}

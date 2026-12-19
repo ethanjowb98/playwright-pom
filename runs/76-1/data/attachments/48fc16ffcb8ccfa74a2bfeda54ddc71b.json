@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "158b881f-51d3-4ddc-a01c-8aeeb5502197",
+      "product_id": "aa0c4b8b-9f97-47aa-b2aa-7eefcd6f0f8e",
+      "product_name": "QA-1-kfb9g96v Oriental Steel Fish",
+      "price": 23.91,
+      "category": "pantry",
+      "quantity": 3,
+      "created_at": "2026-12-17T09:05:34.831093+00:00",
+      "updated_at": "2026-12-17T09:05:34.831093+00:00"
+    },
+    {
+      "id": "ad45c271-07ca-4e42-bb42-376c3e4ef095",
+      "product_id": "43853ddb-7c76-475e-b960-8154b7eee162",
+      "product_name": "QA-1-gyo3zelg Rustic Cotton Bike",
+      "price": 46.18,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-17T09:05:35.466826+00:00",
+      "updated_at": "2026-12-17T09:05:35.466826+00:00"
+    }
+  ]
+}

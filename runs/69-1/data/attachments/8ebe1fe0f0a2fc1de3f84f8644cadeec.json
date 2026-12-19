@@ -1,0 +1,15 @@
+{
+  "id": "43c4c6ce-ab25-4ed7-bbe5-463cf7c3eb48",
+  "product_name": "QA-2-jp3qefdh Rustic Granite Pizza",
+  "category": "pantry",
+  "price": 38.16,
+  "stock": 40,
+  "details": {
+    "brand": "Dickinson Group",
+    "origin": "Burundi"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:38:22.013226+00:00"
+}

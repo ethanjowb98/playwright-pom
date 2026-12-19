@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g3ivr1hk Soft Steel Pizza",
+    "category": "frozen",
+    "price": 36.74,
+    "stock": 39,
+    "details": {
+      "brand": "Breitenberg - McLaughlin",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

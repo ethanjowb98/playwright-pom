@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qq450k4l Oriental Metal Hat",
+    "category": "beverages",
+    "price": 41.28,
+    "stock": 49,
+    "details": {
+      "brand": "Lebsack Inc",
+      "origin": "Cameroon"
+    }
+  }
+}

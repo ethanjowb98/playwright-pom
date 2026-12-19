@@ -1,0 +1,15 @@
+{
+  "id": "00336c68-f5c9-4a92-9387-1a2676226dcd",
+  "product_name": "QA-1-pb5phldd Modern Aluminum Fish",
+  "category": "fresh-produce",
+  "price": 31.25,
+  "stock": 40,
+  "details": {
+    "brand": "Pollich LLC",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:21:38.33753+00:00"
+}

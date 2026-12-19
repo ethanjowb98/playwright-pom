@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-o17gt986 Sleek Aluminum Bacon",
+    "category": "other",
+    "price": 3.04,
+    "stock": 45,
+    "details": {
+      "brand": "Treutel - Bayer",
+      "origin": "Virgin Islands, U.S."
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-iaqme811 Electronic Cotton Ball",
+    "category": "frozen",
+    "price": 13.37,
+    "stock": 25,
+    "details": {
+      "brand": "Hirthe LLC",
+      "origin": "Liechtenstein"
+    }
+  }
+}

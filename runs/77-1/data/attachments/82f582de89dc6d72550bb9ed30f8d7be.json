@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "e42d3cc8-45fb-4383-a074-86a1a556fc4b",
+    "order_number": "O17108",
+    "status": "pending",
+    "total_amount": 94.68,
+    "created_at": "2026-12-18T09:02:58.691696+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-cb0a7vn0 Oriental Marble Keyboard",
+        "category": "household",
+        "quantity": 3,
+        "price": 31.56,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a4z37x8i Sleek Wooden Shoes",
+    "category": "pantry",
+    "price": 7.47,
+    "stock": 31,
+    "details": {
+      "brand": "McKenzie - Daugherty",
+      "origin": "Italy"
+    }
+  }
+}

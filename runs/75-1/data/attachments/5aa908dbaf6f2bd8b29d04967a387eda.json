@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l940v3cp Handcrafted Gold Hat",
+    "category": "bakery",
+    "price": 15.1,
+    "stock": 22,
+    "details": {
+      "brand": "Runolfsdottir - Boehm",
+      "origin": "Senegal"
+    }
+  }
+}

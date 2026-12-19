@@ -1,0 +1,15 @@
+{
+  "id": "2a35a3b0-ee5e-49b7-8755-390eb5875e4c",
+  "product_name": "QA-1-cj4phpog Generic Granite Mouse",
+  "category": "dairy-eggs",
+  "price": 46.63,
+  "stock": 31,
+  "details": {
+    "brand": "Hoeger, Mertz and Walker",
+    "origin": "Sudan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:52.361628+00:00"
+}

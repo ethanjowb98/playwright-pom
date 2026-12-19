@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a48x6jhu Generic Marble Sausages",
+    "category": "dairy-eggs",
+    "price": 36.76,
+    "stock": 44,
+    "details": {
+      "brand": "Koch - Heller",
+      "origin": "Uzbekistan"
+    }
+  }
+}

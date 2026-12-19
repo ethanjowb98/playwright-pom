@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "bakery",
+    "price": 38.28,
+    "stock": 28,
+    "details": {
+      "brand": "Barrows - Mraz",
+      "origin": "France"
+    }
+  }
+}

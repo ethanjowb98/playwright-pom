@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-o8vmr6fi sort Bravo",
+    "category": "frozen",
+    "price": 37.99,
+    "stock": 48,
+    "details": {
+      "brand": "Cruickshank Group",
+      "origin": "Chile"
+    }
+  }
+}

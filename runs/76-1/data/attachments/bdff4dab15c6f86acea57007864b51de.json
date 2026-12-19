@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jrr9ehe6 Bespoke Silk Ball",
+    "category": "beverages",
+    "price": 29.14,
+    "stock": 26,
+    "details": {
+      "brand": "Schaefer, Zulauf and Runte",
+      "origin": "Australia"
+    }
+  }
+}

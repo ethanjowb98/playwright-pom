@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bj7ukcr2 Elegant Aluminum Fish",
+    "category": "bakery",
+    "price": 25.84,
+    "stock": 41,
+    "details": {
+      "brand": "Zieme, Kautzer and Walker-Labadie",
+      "origin": "Taiwan"
+    }
+  }
+}

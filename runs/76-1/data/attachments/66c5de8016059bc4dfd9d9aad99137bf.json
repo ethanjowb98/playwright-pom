@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-obtinw79 Intelligent Bronze Shirt",
+    "category": "bakery",
+    "price": 16.95,
+    "stock": 27,
+    "details": {
+      "brand": "Brakus and Sons",
+      "origin": "Kenya"
+    }
+  }
+}

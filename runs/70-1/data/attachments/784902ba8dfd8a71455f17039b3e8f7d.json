@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1vt2pb1h Licensed Metal Car",
+    "category": "household",
+    "price": 31.98,
+    "stock": 40,
+    "details": {
+      "brand": "Labadie Inc",
+      "origin": "Switzerland"
+    }
+  }
+}

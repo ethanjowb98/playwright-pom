@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "001b4390-25fe-414e-9aba-21181ff890d2",
+    "order_number": "O71501",
+    "status": "pending",
+    "total_amount": 45.56,
+    "created_at": "2026-12-14T18:12:47.8041+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-iv0uu013 Elegant Cotton Cheese",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 45.56,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

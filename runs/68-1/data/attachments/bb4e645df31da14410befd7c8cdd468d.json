@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "19d07287-753e-41ea-bf42-8a6145fe600c",
+    "order_number": "O20570",
+    "status": "pending",
+    "total_amount": 21.42,
+    "created_at": "2026-12-09T15:46:27.210704+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-8ed34sq6 Bespoke Gold Bike",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 7.14,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

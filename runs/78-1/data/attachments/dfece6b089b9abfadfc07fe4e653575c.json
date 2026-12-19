@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-zr0zd0zm Soft Granite Towels",
+    "category": "bakery",
+    "price": 2.2,
+    "stock": 15,
+    "details": {
+      "brand": "Brown, Mitchell and Cassin",
+      "origin": "Mauritius"
+    },
+    "weighted": false
+  }
+}

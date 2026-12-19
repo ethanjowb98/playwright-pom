@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4q75qi0e Sleek Granite Computer",
+    "category": "other",
+    "price": 37.5,
+    "stock": 49,
+    "details": {
+      "brand": "Weber - Rowe",
+      "origin": "Nauru"
+    }
+  }
+}

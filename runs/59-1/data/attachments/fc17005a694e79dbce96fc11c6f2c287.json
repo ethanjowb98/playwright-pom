@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jtqsuwed Frozen Metal Gloves",
+    "category": "dairy-eggs",
+    "price": 39.88,
+    "stock": 11,
+    "details": {
+      "brand": "Schneider - Abernathy",
+      "origin": "American Samoa"
+    }
+  }
+}

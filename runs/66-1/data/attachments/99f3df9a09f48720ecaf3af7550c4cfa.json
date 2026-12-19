@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-npajcsrj Rustic Aluminum Bacon",
+    "category": "bakery",
+    "price": 15.83,
+    "stock": 22,
+    "details": {
+      "brand": "Marks, Nader and Jast-Beahan",
+      "origin": "Eritrea"
+    }
+  }
+}

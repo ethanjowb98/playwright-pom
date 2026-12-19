@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-y2jqxyax Handcrafted Cotton Shoes",
+    "category": "bakery",
+    "price": 37.29,
+    "stock": 31,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

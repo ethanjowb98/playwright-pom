@@ -1,0 +1,15 @@
+{
+  "id": "c8989a2a-8243-4db5-a7af-dbe8e7d8bcba",
+  "product_name": "QA-1-0nazj60g Rustic Silk Hat",
+  "category": "fresh-produce",
+  "price": 28.53,
+  "stock": 25,
+  "details": {
+    "brand": "Hagenes-Kulas - Hansen",
+    "origin": "United States Minor Outlying Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:24:35.435004+00:00"
+}

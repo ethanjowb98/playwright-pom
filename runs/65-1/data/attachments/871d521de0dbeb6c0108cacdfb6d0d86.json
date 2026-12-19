@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2u079q8e Small Cotton Table",
+    "category": "frozen",
+    "price": 19.59,
+    "stock": 35,
+    "details": {
+      "brand": "Reichel LLC",
+      "origin": "Mauritania"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

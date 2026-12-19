@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6x5thnp3 Incredible Cotton Salad",
+    "category": "bakery",
+    "price": 27.97,
+    "stock": 11,
+    "details": {
+      "brand": "Predovic Inc",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

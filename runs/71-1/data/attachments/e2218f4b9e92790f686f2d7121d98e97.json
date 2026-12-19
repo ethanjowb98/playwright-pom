@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-80va5esm Tasty Bamboo Shirt",
+    "category": "dairy-eggs",
+    "price": 35.16,
+    "stock": 33,
+    "details": {
+      "brand": "Wehner - Schuster",
+      "origin": "Slovenia"
+    }
+  }
+}

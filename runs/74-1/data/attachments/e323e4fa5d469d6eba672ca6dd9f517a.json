@@ -1,0 +1,15 @@
+{
+  "id": "2bc98b40-0824-43c7-8187-b6d1b4a01e37",
+  "product_name": "QA-5-8bzo7soo Rustic Granite Ball",
+  "category": "beverages",
+  "price": 30.11,
+  "stock": 44,
+  "details": {
+    "brand": "King Group",
+    "origin": "Finland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:31.86931+00:00"
+}

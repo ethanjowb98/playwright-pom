@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-34xdnea7 Licensed Wooden Shirt",
+    "category": "household",
+    "price": 29.45,
+    "stock": 13,
+    "details": {
+      "brand": "Mosciski, Mante and Schmidt",
+      "origin": "Norfolk Island"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

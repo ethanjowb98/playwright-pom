@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "2a21ea49-916a-40b8-90ed-60f06e4cc02c",
+    "order_number": "O24733",
+    "status": "pending",
+    "total_amount": 18,
+    "created_at": "2026-12-11T18:53:29.481684+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ir1sfjs6 Licensed Gold Chicken",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 6,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

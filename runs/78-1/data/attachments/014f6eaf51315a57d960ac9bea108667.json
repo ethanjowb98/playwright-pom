@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gedmnoat Gorgeous Marble Sausages",
+    "category": "other",
+    "price": 29.02,
+    "stock": 33,
+    "details": {
+      "brand": "Kohler and Sons",
+      "origin": "Barbados"
+    }
+  }
+}

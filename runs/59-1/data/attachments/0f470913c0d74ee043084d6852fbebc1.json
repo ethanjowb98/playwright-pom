@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s60uo0qj Small Rubber Chair",
+    "category": "fresh-produce",
+    "price": 3.19,
+    "stock": 30,
+    "details": {
+      "brand": "Dickinson - Donnelly",
+      "origin": "Åland Islands"
+    }
+  }
+}

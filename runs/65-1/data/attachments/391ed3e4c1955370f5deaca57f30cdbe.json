@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-6lwzyjba sort Bravo",
+    "category": "pantry",
+    "price": 17.91,
+    "stock": 30,
+    "details": {
+      "brand": "Davis and Sons",
+      "origin": "Suriname"
+    }
+  }
+}

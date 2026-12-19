@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9le7n9t6 Luxurious Silk Tuna",
+    "category": "frozen",
+    "price": 42.12,
+    "stock": 36,
+    "details": {
+      "brand": "Kunze - Keebler",
+      "origin": "Saint Martin"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

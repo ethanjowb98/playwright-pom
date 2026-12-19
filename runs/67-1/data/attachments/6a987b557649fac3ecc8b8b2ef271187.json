@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-4nenqiq3 Handmade Metal Tuna",
+    "category": "pantry",
+    "price": 39.32,
+    "stock": 10,
+    "details": {
+      "brand": "Fay, Schaefer and Rice",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

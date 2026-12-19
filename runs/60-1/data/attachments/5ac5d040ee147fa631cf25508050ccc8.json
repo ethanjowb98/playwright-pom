@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-qetxei3c Ergonomic Rubber Cheese",
+    "category": "bakery",
+    "price": 21.8,
+    "stock": 13,
+    "details": {
+      "brand": "Tremblay - McDermott",
+      "origin": "Chile"
+    }
+  }
+}

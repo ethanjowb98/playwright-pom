@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zv078jq5 Rustic Steel Table",
+    "category": "dairy-eggs",
+    "price": 47.69,
+    "stock": 18,
+    "details": {
+      "brand": "Kozey-Wisozk, Altenwerth and Haag",
+      "origin": "Suriname"
+    }
+  }
+}

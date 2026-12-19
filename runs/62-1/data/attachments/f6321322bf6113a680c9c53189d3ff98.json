@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-h9mzvct8 Gorgeous Concrete Hat",
+    "category": "household",
+    "price": 18.58,
+    "stock": 49,
+    "details": {
+      "brand": "Pouros and Sons",
+      "origin": "Virgin Islands, British"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

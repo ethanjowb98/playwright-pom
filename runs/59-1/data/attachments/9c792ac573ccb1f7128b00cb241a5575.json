@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-p7qv7nb7 Rustic Wooden Shirt",
+    "category": "snacks",
+    "price": 49,
+    "stock": 41,
+    "details": {
+      "brand": "Boyer, Wolff and Rippin",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

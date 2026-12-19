@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-my7phxvu Soft Steel Shirt",
+    "category": "pantry",
+    "price": 2.43,
+    "stock": 35,
+    "details": {
+      "brand": "Blick Inc",
+      "origin": "Bhutan"
+    }
+  }
+}

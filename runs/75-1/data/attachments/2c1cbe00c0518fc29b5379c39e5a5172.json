@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "be5a65a2-d6cc-4379-8e4f-6d4da23764e6",
+      "order_number": "O88880",
+      "status": "pending",
+      "total_amount": 49.38,
+      "notes": null,
+      "created_at": "2026-12-16T13:55:36.125302+00:00",
+      "updated_at": "2026-12-16T13:55:36.125302+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-ygey7y08 Rustic Wooden Salad",
+          "category": "dairy-eggs",
+          "quantity": 1,
+          "price": 49.38,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

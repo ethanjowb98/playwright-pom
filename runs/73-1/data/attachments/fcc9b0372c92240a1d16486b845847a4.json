@@ -1,0 +1,15 @@
+{
+  "id": "0af0a7d1-eb53-41dc-8b30-a21fa8d12eb5",
+  "product_name": "QA-7-yucb1tqh Handcrafted Wooden Shoes",
+  "category": "snacks",
+  "price": 12.2,
+  "stock": 13,
+  "details": {
+    "brand": "Little LLC",
+    "origin": "Togo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:11:05.850873+00:00"
+}

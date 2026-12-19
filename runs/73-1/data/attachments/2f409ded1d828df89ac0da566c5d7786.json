@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-tr8elp4s sort Charlie",
+    "category": "other",
+    "price": 41.29,
+    "stock": 35,
+    "details": {
+      "brand": "McLaughlin Inc",
+      "origin": "Madagascar"
+    }
+  }
+}

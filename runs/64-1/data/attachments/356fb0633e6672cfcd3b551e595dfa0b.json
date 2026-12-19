@@ -1,0 +1,15 @@
+{
+  "id": "d11e8d17-ad40-4a24-b304-6ef4fb3bb991",
+  "product_name": "QA-1-0qztwur9 Practical Plastic Keyboard",
+  "category": "bakery",
+  "price": 22.01,
+  "stock": 18,
+  "details": {
+    "brand": "Conroy, Nitzsche and Raynor-Zemlak",
+    "origin": "Cayman Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:39.452711+00:00"
+}

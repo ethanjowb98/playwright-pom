@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wy9jgpi0 Frozen Gold Fish",
+    "category": "frozen",
+    "price": 34.32,
+    "stock": 38,
+    "details": {
+      "brand": "Donnelly LLC",
+      "origin": "Egypt"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-576monbv sort Alpha",
+    "category": "dairy-eggs",
+    "price": 36.65,
+    "stock": 30,
+    "details": {
+      "brand": "Lueilwitz - Balistreri",
+      "origin": "Nigeria"
+    }
+  }
+}

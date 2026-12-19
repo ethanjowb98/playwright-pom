@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-17qufi80 Unbranded Bronze Chicken",
+    "category": "meat-seafood",
+    "price": 47.73,
+    "stock": 46,
+    "details": {
+      "brand": "Kreiger, Haley and Adams",
+      "origin": "Israel"
+    }
+  }
+}

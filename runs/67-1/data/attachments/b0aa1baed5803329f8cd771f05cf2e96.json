@@ -1,0 +1,15 @@
+{
+  "id": "9ccb9e0c-95b7-4c48-8ae2-b11f5c9abace",
+  "product_name": "QA-2-e29bo0tx sort Bravo",
+  "category": "snacks",
+  "price": 13.45,
+  "stock": 31,
+  "details": {
+    "brand": "O'Reilly, Rowe and Stehr",
+    "origin": "Réunion"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:43.577566+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "9bd63802-225c-4460-8cdc-173729e80d1d",
+    "order_number": "O41258",
+    "status": "pending",
+    "total_amount": 19.56,
+    "created_at": "2026-12-06T11:10:06.2863+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-snnledmv Handcrafted Gold Bike",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 19.56,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

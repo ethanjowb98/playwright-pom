@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-qntqb0ph Sleek Granite Shirt",
+    "category": "meat-seafood",
+    "price": 13.98,
+    "stock": 15,
+    "details": {
+      "brand": "Kessler Group",
+      "origin": "Pakistan"
+    }
+  }
+}

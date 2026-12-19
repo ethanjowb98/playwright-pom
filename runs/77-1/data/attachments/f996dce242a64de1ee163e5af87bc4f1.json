@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-cavcd5jy Recycled Silk Chair",
+    "category": "frozen",
+    "price": 47.34,
+    "stock": 13,
+    "details": {
+      "brand": "Kuhn - Cole",
+      "origin": "Thailand"
+    },
+    "weighted": true
+  }
+}

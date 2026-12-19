@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "fc6597fb-7f4d-4bdc-8b30-5378c2d3e079",
+    "order_number": "O62433",
+    "status": "pending",
+    "total_amount": 81.56,
+    "created_at": "2026-12-05T11:23:11.076651+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-opn96v6v Small Metal Chips",
+        "category": "fresh-produce",
+        "quantity": 2,
+        "price": 40.78,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

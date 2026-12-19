@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-06a67ok9 Rustic Bronze Fish",
+    "category": "other",
+    "stock": 13,
+    "details": {
+      "brand": "Olson, Nader and Terry",
+      "origin": "India"
+    }
+  }
+}

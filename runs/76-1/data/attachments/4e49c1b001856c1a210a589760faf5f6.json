@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-22ww81yv Modern Plastic Shirt",
+    "price": 16.66,
+    "stock": 15,
+    "details": {
+      "brand": "Witting - Conn",
+      "origin": "Mexico"
+    }
+  }
+}

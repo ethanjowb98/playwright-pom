@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ycezs43y Licensed Gold Cheese",
+    "category": "fresh-produce",
+    "price": 25.4,
+    "stock": 36,
+    "details": {
+      "brand": "Senger, Volkman and Schumm",
+      "origin": "Azerbaijan"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "a74288df-6fb0-4999-a018-4174afa6d73c",
+  "order_number": "O20270",
+  "status": "cancelled",
+  "total_amount": 3.64,
+  "notes": null,
+  "created_at": "2026-12-05T11:22:30.080604+00:00",
+  "updated_at": "2026-12-05T11:22:30.080604+00:00",
+  "items": [
+    {
+      "product_id": "3dd9a485-8d4f-43c0-b1e6-d52d4a06d853",
+      "product_name": "QA-1-d4czx4qe Small Bronze Table",
+      "category": "pantry",
+      "quantity": 1,
+      "price": 3.64,
+      "temperature_zone": null
+    }
+  ]
+}

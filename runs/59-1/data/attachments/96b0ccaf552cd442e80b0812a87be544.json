@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q2sg5m06 Bespoke Wooden Salad",
+    "category": "fresh-produce",
+    "price": 13.43,
+    "stock": 42,
+    "details": {
+      "brand": "Koss - Hettinger",
+      "origin": "Curaçao"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-n5v10djm sort Bravo",
+    "category": "meat-seafood",
+    "price": 34.05,
+    "stock": 49,
+    "details": {
+      "brand": "McClure Group",
+      "origin": "Vanuatu"
+    }
+  }
+}

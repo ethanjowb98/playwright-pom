@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1l0msvsx Tasty Concrete Shirt",
+    "category": "beverages",
+    "price": "abc",
+    "stock": 46,
+    "details": {
+      "brand": "Larkin Group",
+      "origin": "Russian Federation"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-opamsa9e Rustic Rubber Chips",
+    "category": "snacks",
+    "price": 3.5,
+    "stock": 37,
+    "details": {
+      "brand": "Fahey LLC",
+      "origin": "Monaco"
+    }
+  }
+}

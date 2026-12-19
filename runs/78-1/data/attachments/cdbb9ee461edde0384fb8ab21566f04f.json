@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dywyzp65 Electronic Steel Fish",
+    "category": "pantry",
+    "price": 47.63,
+    "stock": 42,
+    "details": {
+      "brand": "Feil-Gusikowski, Ondricka and Miller",
+      "origin": "Hungary"
+    }
+  }
+}

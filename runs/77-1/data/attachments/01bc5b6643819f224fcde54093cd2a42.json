@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-6slrbo9z sort Alpha",
+    "category": "dairy-eggs",
+    "price": 45.1,
+    "stock": 18,
+    "details": {
+      "brand": "Morar - Roberts",
+      "origin": "Suriname"
+    }
+  }
+}

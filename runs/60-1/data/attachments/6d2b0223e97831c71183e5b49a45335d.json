@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-91vt0swy Soft Wooden Towels",
+    "category": "household",
+    "price": 18.55,
+    "stock": 27,
+    "details": {
+      "brand": "Sauer, Kerluke and Goodwin",
+      "origin": "Cape Verde"
+    }
+  }
+}

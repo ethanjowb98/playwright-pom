@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-100jki0n Recycled Bamboo Ball",
+    "category": "pantry",
+    "price": 22.67,
+    "stock": 31,
+    "details": {
+      "brand": "Swift - Swaniawski",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

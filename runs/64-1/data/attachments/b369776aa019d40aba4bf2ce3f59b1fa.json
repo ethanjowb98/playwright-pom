@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l2cj494e Gorgeous Marble Shirt",
+    "category": "household",
+    "price": 7.6,
+    "stock": 16,
+    "details": {
+      "brand": "Welch-DuBuque and Sons",
+      "origin": "Palau"
+    }
+  }
+}

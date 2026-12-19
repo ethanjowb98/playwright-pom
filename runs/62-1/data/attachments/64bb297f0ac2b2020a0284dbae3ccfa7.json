@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k4lre61p Intelligent Bamboo Ball",
+    "category": "pantry",
+    "price": 25.58,
+    "stock": 18,
+    "details": {
+      "brand": "Kozey and Sons",
+      "origin": "Switzerland"
+    }
+  }
+}

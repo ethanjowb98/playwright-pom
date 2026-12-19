@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "0188eca2-7422-4f56-a933-30e6c20c0f4a",
+      "product_id": "08cee0e9-bca8-447f-9b55-d163e4b6a127",
+      "product_name": "QA-1-d59xgzp9 Recycled Bamboo Hat",
+      "price": 25.9,
+      "category": "household",
+      "quantity": 3,
+      "created_at": "2026-12-01T20:08:59.615506+00:00",
+      "updated_at": "2026-12-01T20:08:59.615506+00:00"
+    },
+    {
+      "id": "4c729d8a-d687-4a8a-a2af-2afa103d2e21",
+      "product_id": "bd3385d0-9c74-417f-a8da-eaae42bc1276",
+      "product_name": "QA-1-9ol8luvl Bespoke Cotton Computer",
+      "price": 49.96,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-01T20:08:58.801119+00:00",
+      "updated_at": "2026-12-01T20:08:58.801119+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1702h33w Fantastic Ceramic Car",
+    "category": "bakery",
+    "price": 41.87,
+    "stock": 18,
+    "details": {
+      "brand": "Kulas and Sons",
+      "origin": "Taiwan"
+    }
+  }
+}

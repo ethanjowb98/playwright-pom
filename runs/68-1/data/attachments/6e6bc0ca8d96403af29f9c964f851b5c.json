@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9bfyooww Luxurious Silk Ball",
+    "category": "pantry",
+    "price": 31.3,
+    "stock": 36,
+    "details": {
+      "brand": "Zemlak - Windler",
+      "origin": "Somalia"
+    }
+  }
+}

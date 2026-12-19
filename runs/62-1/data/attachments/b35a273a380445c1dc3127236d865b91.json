@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "59c2559e-ab54-4dd3-b490-5c9db98c6763",
+    "order_number": "O86679",
+    "status": "pending",
+    "total_amount": 41.98,
+    "created_at": "2026-12-03T01:19:45.758755+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-wcquhm3g Handcrafted Aluminum Towels",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 41.98,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

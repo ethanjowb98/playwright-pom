@@ -1,0 +1,15 @@
+{
+  "id": "7a26f98e-03f0-4c09-b7f5-a25edde38476",
+  "product_name": "QA-2-esnqq0fa Luxurious Granite Salad",
+  "category": "beverages",
+  "price": 23.21,
+  "stock": 26,
+  "details": {
+    "brand": "Medhurst LLC",
+    "origin": "Slovakia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:11.756735+00:00"
+}

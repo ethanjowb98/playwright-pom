@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-xt8r1sj0 sort Alpha",
+    "category": "bakery",
+    "price": 29.26,
+    "stock": 44,
+    "details": {
+      "brand": "Boyer, Pouros and Kris",
+      "origin": "Dominica"
+    }
+  }
+}

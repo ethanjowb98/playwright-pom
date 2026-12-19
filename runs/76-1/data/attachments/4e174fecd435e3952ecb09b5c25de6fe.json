@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-xh7vxhlf Rustic Gold Chicken",
+    "category": "dairy-eggs",
+    "price": 3.19,
+    "stock": 27,
+    "details": {
+      "brand": "Shanahan, Labadie and Torphy-Boehm",
+      "origin": "Haiti"
+    },
+    "weighted": true
+  }
+}

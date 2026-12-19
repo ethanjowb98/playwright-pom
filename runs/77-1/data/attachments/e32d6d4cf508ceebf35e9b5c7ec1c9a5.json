@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bu6o3rgp Recycled Gold Hat",
+    "category": "frozen",
+    "price": 44.16,
+    "stock": 49,
+    "details": {
+      "brand": "Cole - Turcotte",
+      "origin": "China"
+    }
+  }
+}

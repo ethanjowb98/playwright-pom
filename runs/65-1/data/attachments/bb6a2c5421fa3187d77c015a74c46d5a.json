@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-a1cqt0sr Elegant Silk Chicken",
+    "category": "snacks",
+    "price": 16.06,
+    "stock": 30,
+    "details": {
+      "brand": "Kassulke - Murazik",
+      "origin": "Sweden"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-qxoiddrg Ergonomic Gold Ball",
+    "category": "beverages",
+    "price": 13.72,
+    "stock": 41,
+    "details": {
+      "brand": "Conroy - Paucek",
+      "origin": "Democratic People's Republic of Korea"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ialecx4n Rustic Marble Chips",
+    "category": "fresh-produce",
+    "price": 4.99,
+    "stock": 2,
+    "details": {
+      "brand": "Nader, Hansen and Treutel",
+      "origin": "Liechtenstein"
+    }
+  }
+}

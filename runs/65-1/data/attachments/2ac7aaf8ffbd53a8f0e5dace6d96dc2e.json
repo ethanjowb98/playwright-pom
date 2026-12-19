@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-npdb0k1t Elegant Cotton Shoes",
+    "category": "bakery",
+    "price": 17.57,
+    "stock": 28,
+    "details": {
+      "brand": "Kreiger, Breitenberg and Jerde-Waters",
+      "origin": "Maldives"
+    }
+  }
+}

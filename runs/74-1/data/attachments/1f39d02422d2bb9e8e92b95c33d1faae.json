@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-30lsxqjp sort Alpha",
+    "category": "beverages",
+    "price": 3.45,
+    "stock": 10,
+    "details": {
+      "brand": "Lemke, Bashirian and Herzog",
+      "origin": "Malawi"
+    }
+  }
+}

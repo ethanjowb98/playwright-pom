@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9znlox85 Small Ceramic Bacon",
+    "category": "frozen",
+    "price": 29.29,
+    "stock": 42,
+    "details": {
+      "brand": "Beatty - Bernier",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

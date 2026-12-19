@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fhwjuudf Frozen Silk Gloves",
+    "category": "snacks",
+    "price": 5.74,
+    "stock": 27,
+    "details": {
+      "brand": "Monahan-Kling, Marvin and Boyle",
+      "origin": "Micronesia"
+    }
+  }
+}

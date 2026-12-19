@@ -1,0 +1,19 @@
+{
+  "id": "ba317afe-5425-4cd6-b232-d1b5e305f093",
+  "order_number": "O67108",
+  "status": "cancelled",
+  "total_amount": 97.35,
+  "notes": null,
+  "created_at": "2026-12-12T17:34:24.81478+00:00",
+  "updated_at": "2026-12-12T17:34:24.81478+00:00",
+  "items": [
+    {
+      "product_id": "14da4481-b302-4977-a720-4cafc907155d",
+      "product_name": "QA-1-p4bcih15 Frozen Plastic Gloves",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 32.45,
+      "temperature_zone": null
+    }
+  ]
+}

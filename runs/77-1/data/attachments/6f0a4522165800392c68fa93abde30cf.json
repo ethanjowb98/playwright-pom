@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "7e8c13e1-17b7-4a9f-bc7a-8264aa923c52",
+    "order_number": "O74795",
+    "status": "pending",
+    "total_amount": 40.11,
+    "created_at": "2026-12-18T09:05:01.219403+00:00",
+    "items": [
+      {
+        "product_name": "QA-2-iaqme811 Electronic Cotton Ball",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 13.37,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

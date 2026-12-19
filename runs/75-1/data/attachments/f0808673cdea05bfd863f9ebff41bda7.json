@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-g0iw21xd Fresh Plastic Bacon",
+    "category": "fresh-produce",
+    "price": 33.15,
+    "stock": 46,
+    "details": {
+      "brand": "Rodriguez and Sons",
+      "origin": "Lao People's Democratic Republic"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-fbhdvoow Ergonomic Marble Shoes",
+    "category": "fresh-produce",
+    "price": 13.25,
+    "stock": 29,
+    "details": {
+      "brand": "Bins Inc",
+      "origin": "Cyprus"
+    },
+    "weighted": true
+  }
+}

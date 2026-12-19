@@ -1,0 +1,19 @@
+{
+  "id": "b1f61ff0-0a4d-4b2b-973b-fec02264b0a2",
+  "order_number": "O56013",
+  "status": "processing",
+  "total_amount": 9.51,
+  "notes": null,
+  "created_at": "2026-11-29T11:18:22.986325+00:00",
+  "updated_at": "2026-11-29T11:18:22.986325+00:00",
+  "items": [
+    {
+      "product_id": "011833d9-0ac5-448e-9556-764d9e5341a1",
+      "product_name": "QA-1-apjutypl Handcrafted Marble Ball",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 9.51,
+      "temperature_zone": null
+    }
+  ]
+}

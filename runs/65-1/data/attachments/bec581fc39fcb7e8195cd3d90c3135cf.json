@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-snnledmv Handcrafted Gold Bike",
+    "category": "bakery",
+    "price": 19.56,
+    "stock": 40,
+    "details": {
+      "brand": "Hermiston, Daugherty and Reinger",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

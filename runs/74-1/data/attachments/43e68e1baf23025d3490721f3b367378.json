@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-c97zu255 Electronic Silk Chips",
+    "category": "other",
+    "price": 8.14,
+    "stock": 26,
+    "details": {
+      "brand": "Rohan, Denesik and Sporer",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

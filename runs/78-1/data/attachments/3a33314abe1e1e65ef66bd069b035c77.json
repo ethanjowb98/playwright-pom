@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "f0ff9006-3e14-46d1-9e4a-bcb02f1c764f",
+      "product_id": "e594ef93-6a44-4063-ad4d-1bd8eb9a1d92",
+      "product_name": "QA-1-2065um66 Frozen Granite Ball",
+      "price": 49.35,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-19T08:49:14.523726+00:00",
+      "updated_at": "2026-12-19T08:49:14.523726+00:00"
+    },
+    {
+      "id": "59ea53dc-304b-4990-abf0-c990f885f4ad",
+      "product_id": "50968688-e8b7-46af-a366-6f3fcc17240a",
+      "product_name": "QA-1-birc2dz1 Handmade Bamboo Bacon",
+      "price": 29.5,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-12-19T08:49:15.094766+00:00",
+      "updated_at": "2026-12-19T08:49:15.094766+00:00"
+    }
+  ]
+}

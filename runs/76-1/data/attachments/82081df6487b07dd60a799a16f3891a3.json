@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-u6f7pxuv sort Charlie",
+    "category": "meat-seafood",
+    "price": 6.49,
+    "stock": 50,
+    "details": {
+      "brand": "Beahan - Stiedemann",
+      "origin": "Palestine"
+    }
+  }
+}

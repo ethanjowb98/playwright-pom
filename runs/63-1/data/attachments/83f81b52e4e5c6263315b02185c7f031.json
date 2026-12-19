@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ax6ukrfg Oriental Cotton Sausages",
+    "category": "snacks",
+    "price": 31.54,
+    "stock": 31,
+    "details": {
+      "brand": "Reichert Inc",
+      "origin": "Sri Lanka"
+    }
+  }
+}

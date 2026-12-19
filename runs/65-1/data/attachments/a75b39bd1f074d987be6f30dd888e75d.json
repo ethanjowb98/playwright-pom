@@ -1,0 +1,15 @@
+{
+  "id": "902dc39f-9380-4e15-9120-1eb5aacf0d1a",
+  "product_name": "QA-1-lcgvr2f0 Rustic Bronze Shoes",
+  "category": "household",
+  "price": 15.3,
+  "stock": 33,
+  "details": {
+    "brand": "Ryan Inc",
+    "origin": "Lesotho"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:19.602319+00:00"
+}

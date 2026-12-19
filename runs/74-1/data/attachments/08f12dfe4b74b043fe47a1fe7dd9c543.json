@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zmnxs9q5 Practical Granite Chips",
+    "category": "other",
+    "price": 24.5,
+    "stock": 21,
+    "details": {
+      "brand": "Gleason, Kovacek and Hessel",
+      "origin": "North Macedonia"
+    }
+  }
+}

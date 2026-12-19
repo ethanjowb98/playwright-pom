@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mbktd1ah Ergonomic Ceramic Hat",
+    "category": "frozen",
+    "price": 11.54,
+    "stock": 50,
+    "details": {
+      "brand": "Carroll - Bergstrom",
+      "origin": "Latvia"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

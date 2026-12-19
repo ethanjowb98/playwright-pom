@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cqwjaqsa Luxurious Aluminum Chair",
+    "category": "pantry",
+    "price": 7.99,
+    "stock": 26,
+    "details": {
+      "brand": "Hettinger - Sauer",
+      "origin": "Bouvet Island"
+    }
+  }
+}

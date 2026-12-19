@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-22ia4u7t Gorgeous Wooden Chair",
+    "category": "bakery",
+    "price": 36.14,
+    "stock": 46,
+    "details": {
+      "brand": "Hagenes and Sons",
+      "origin": "Belize"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c9g7ofpt Recycled Cotton Tuna",
+    "category": "dairy-eggs",
+    "price": 14.92,
+    "stock": 43,
+    "details": {
+      "brand": "Nikolaus - Schmeler",
+      "origin": "Lithuania"
+    }
+  }
+}

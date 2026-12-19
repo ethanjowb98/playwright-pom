@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kz32ofxz Unbranded Concrete Chips",
+    "category": "other",
+    "price": 22.89,
+    "stock": 37,
+    "details": {
+      "brand": "Reichel-Schuppe and Sons",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

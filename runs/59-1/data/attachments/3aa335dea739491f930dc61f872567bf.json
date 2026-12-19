@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-4oldmd8e Small Aluminum Towels",
+    "category": "meat-seafood",
+    "price": 27.55,
+    "stock": 11,
+    "details": {
+      "brand": "Collier, Braun and Kuhic",
+      "origin": "China"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

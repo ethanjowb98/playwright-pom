@@ -1,0 +1,15 @@
+{
+  "id": "094c7975-7256-4740-ba76-dd4a6120b86f",
+  "product_name": "QA-1-badrtwdo Frozen Cotton Shoes",
+  "category": "meat-seafood",
+  "price": 36.12,
+  "stock": 39,
+  "details": {
+    "brand": "Beatty LLC",
+    "origin": "Uruguay"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:33.373689+00:00"
+}

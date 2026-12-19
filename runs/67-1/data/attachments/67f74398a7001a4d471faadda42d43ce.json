@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-3i1292hj Incredible Metal Bike",
+    "category": "snacks",
+    "price": 35.32,
+    "stock": 18,
+    "details": {
+      "brand": "Hansen - Leffler",
+      "origin": "Marshall Islands"
+    }
+  }
+}

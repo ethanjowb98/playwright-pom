@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xhcvhc3y Refined Bronze Sausages",
+    "category": "beverages",
+    "price": 28.01,
+    "stock": 1.5,
+    "details": {
+      "brand": "Durgan, Hickle and Tremblay",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

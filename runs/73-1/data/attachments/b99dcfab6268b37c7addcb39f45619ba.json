@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-g8x8gfxn Rustic Bronze Ball",
+    "category": "household",
+    "price": 22.18,
+    "stock": 42,
+    "details": {
+      "brand": "Conroy Inc",
+      "origin": "China"
+    }
+  }
+}

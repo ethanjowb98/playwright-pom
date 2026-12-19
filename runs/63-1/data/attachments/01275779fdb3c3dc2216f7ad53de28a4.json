@@ -1,0 +1,15 @@
+{
+  "id": "cf42ad7c-a68b-49fb-8d69-1ef00db5e28d",
+  "product_name": "QA-1-1fsb0vxp Frozen Bamboo Towels",
+  "category": "snacks",
+  "price": 16.73,
+  "stock": 48,
+  "details": {
+    "brand": "Shields, Schultz and Runolfsson",
+    "origin": "Zambia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:44:05.627618+00:00"
+}

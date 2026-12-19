@@ -1,0 +1,27 @@
+{
+  "id": "613f172f-8d3c-45bf-ac62-05ba2399bbe6",
+  "order_number": "O46153",
+  "status": "pending",
+  "total_amount": 44.41,
+  "notes": null,
+  "created_at": "2026-12-06T11:09:34.575243+00:00",
+  "updated_at": "2026-12-06T11:09:34.575243+00:00",
+  "items": [
+    {
+      "product_id": "829db125-a00c-46e5-a741-82f6977f009e",
+      "product_name": "QA-1-1nipg69m Small Plastic Chicken",
+      "category": "fresh-produce",
+      "quantity": 1,
+      "price": 3.93,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "a5ba9151-aa3e-4b58-9820-925dd5ca5a9e",
+      "product_name": "QA-1-jsc1j5l5 Elegant Rubber Bike",
+      "category": "other",
+      "quantity": 2,
+      "price": 20.24,
+      "temperature_zone": null
+    }
+  ]
+}

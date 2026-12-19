@@ -1,0 +1,19 @@
+{
+  "id": "a63199ef-3b0f-49b7-96bb-17cb9e2810bf",
+  "order_number": "O50679",
+  "status": "cancelled",
+  "total_amount": 105.33,
+  "notes": null,
+  "created_at": "2026-12-19T08:51:50.388537+00:00",
+  "updated_at": "2026-12-19T08:51:50.388537+00:00",
+  "items": [
+    {
+      "product_id": "99b6517f-b9a8-430b-8f34-7b2861e95a4c",
+      "product_name": "QA-1-5wunv0t9 Tasty Rubber Towels",
+      "category": "pantry",
+      "quantity": 3,
+      "price": 35.11,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xkn8rive Ergonomic Rubber Computer",
+    "category": "snacks",
+    "price": 49.65,
+    "stock": 20,
+    "details": {
+      "brand": "Wiza LLC",
+      "origin": "Afghanistan"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "8f61b757-b1b1-45f5-a2d6-a1374105506a",
+    "order_number": "O60554",
+    "status": "pending",
+    "total_amount": 19.74,
+    "created_at": "2026-12-07T12:26:11.604656+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ubk555b7 Gorgeous Granite Sausages",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 6.58,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

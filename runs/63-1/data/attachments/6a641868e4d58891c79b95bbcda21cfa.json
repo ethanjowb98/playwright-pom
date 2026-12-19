@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "dfe747a2-c11b-4861-88bd-4a0da91e7b09",
+    "order_number": "O51470",
+    "status": "pending",
+    "total_amount": 94.56,
+    "created_at": "2026-12-04T03:46:29.808414+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ai08kb9l Sleek Concrete Keyboard",
+        "category": "other",
+        "quantity": 3,
+        "price": 31.52,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

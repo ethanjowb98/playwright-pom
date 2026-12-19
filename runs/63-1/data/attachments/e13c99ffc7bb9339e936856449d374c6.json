@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mcfs3txy Frozen Wooden Car",
+    "category": "beverages",
+    "price": 45.71,
+    "stock": 33,
+    "details": {
+      "brand": "Farrell LLC",
+      "origin": "Eritrea"
+    }
+  }
+}

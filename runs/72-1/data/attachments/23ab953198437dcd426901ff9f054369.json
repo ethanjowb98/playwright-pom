@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6l4toh9i Handmade Cotton Gloves",
+    "category": "dairy-eggs",
+    "price": 18.84,
+    "stock": 10,
+    "details": {
+      "brand": "Bernhard - Douglas-Morissette",
+      "origin": "Cook Islands"
+    }
+  }
+}

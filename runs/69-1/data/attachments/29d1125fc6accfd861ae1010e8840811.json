@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tiesve5w Oriental Steel Fish",
+    "category": "bakery",
+    "price": 26.57,
+    "stock": 37,
+    "details": {
+      "brand": "Torp - Rodriguez",
+      "origin": "Niger"
+    }
+  }
+}

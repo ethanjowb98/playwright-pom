@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9ccb9e0c-95b7-4c48-8ae2-b11f5c9abace",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-e29bo0tx sort Bravo",
+    "category": "snacks",
+    "price": 13.45,
+    "details": {
+      "brand": "O'Reilly, Rowe and Stehr",
+      "origin": "Réunion"
+    },
+    "created_at": "2026-12-08T13:48:43.577566+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 31
+  },
+  {
+    "id": "9c214f1f-9674-4d6f-b511-fba600150731",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-42z57u50 Modern Silk Tuna",
+    "category": "snacks",
+    "price": 49.67,
+    "details": {
+      "brand": "Schaden - Schumm",
+      "origin": "Cape Verde"
+    },
+    "created_at": "2026-12-08T13:48:43.634654+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 22
+  }
+]

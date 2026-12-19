@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rwf0j5pc Bespoke Rubber Pants",
+    "category": "meat-seafood",
+    "price": 28.06,
+    "stock": 10,
+    "details": {
+      "brand": "Walker-Reinger Inc",
+      "origin": "El Salvador"
+    }
+  }
+}

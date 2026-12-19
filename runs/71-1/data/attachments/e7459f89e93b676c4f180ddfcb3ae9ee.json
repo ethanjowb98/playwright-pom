@@ -1,0 +1,15 @@
+{
+  "id": "1957dc75-43c7-4d06-83ac-c68b2fe5a2a2",
+  "product_name": "QA-3-y2jqxyax Handcrafted Cotton Shoes",
+  "category": "bakery",
+  "price": 37.29,
+  "stock": 31,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:30.442985+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bi1xwa2i Fantastic Concrete Towels",
+    "category": "meat-seafood",
+    "price": 49.16,
+    "stock": 21,
+    "details": {
+      "brand": "Pouros, Kulas and Ruecker",
+      "origin": "Guinea"
+    }
+  }
+}

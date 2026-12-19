@@ -1,0 +1,15 @@
+{
+  "id": "250cc3cb-0965-473a-a0d3-11f4d62be30c",
+  "product_name": "QA-5-ik6uhypr Ergonomic Metal Car",
+  "category": "fresh-produce",
+  "price": 39.92,
+  "stock": 33,
+  "details": {
+    "brand": "Medhurst and Sons",
+    "origin": "Pitcairn Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:26.150461+00:00"
+}

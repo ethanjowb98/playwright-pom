@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-og8ijiqm Oriental Silk Computer",
+    "category": "bakery",
+    "price": 18.21,
+    "stock": 26,
+    "details": {
+      "brand": "Bradtke Group",
+      "origin": "Nauru"
+    }
+  }
+}

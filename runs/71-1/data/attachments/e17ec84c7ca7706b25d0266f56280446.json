@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xxl7osm7 Handmade Rubber Bike",
+    "category": "bakery",
+    "price": 43.5,
+    "stock": 11,
+    "details": {
+      "brand": "Huels - Hackett",
+      "origin": "Kuwait"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cb0a7vn0 Oriental Marble Keyboard",
+    "category": "household",
+    "price": 31.56,
+    "stock": 13,
+    "details": {
+      "brand": "Huels, Gerhold and Cummerata-Mitchell",
+      "origin": "Cyprus"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vli63251 Tasty Plastic Computer",
+    "category": "snacks",
+    "price": 18.79,
+    "stock": 34,
+    "details": {
+      "brand": "Schuster - Kerluke",
+      "origin": "Guam"
+    }
+  }
+}

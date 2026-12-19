@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-n60v4zre Modern Gold Salad",
+    "category": "meat-seafood",
+    "price": 8.47,
+    "stock": 44,
+    "details": {
+      "brand": "Trantow, Jerde and O'Conner",
+      "origin": "Austria"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-1d2gxipx Intelligent Aluminum Bike",
+    "category": "household",
+    "price": 12.56,
+    "stock": 25,
+    "details": {
+      "brand": "Kuvalis Group",
+      "origin": "Malaysia"
+    }
+  }
+}

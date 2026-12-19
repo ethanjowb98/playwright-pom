@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-vknhwxe0 Ergonomic Plastic Pants",
+    "category": "other",
+    "price": 37.92,
+    "stock": 33,
+    "details": {
+      "brand": "Kozey Group",
+      "origin": "Moldova"
+    },
+    "weighted": false
+  }
+}

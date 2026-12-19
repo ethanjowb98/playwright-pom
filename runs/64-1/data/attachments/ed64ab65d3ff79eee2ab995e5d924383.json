@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-4ezpsvj4 sort Charlie",
+    "category": "snacks",
+    "price": 19.14,
+    "stock": 25,
+    "details": {
+      "brand": "Franecki Group",
+      "origin": "Russian Federation"
+    }
+  }
+}

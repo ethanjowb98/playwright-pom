@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6lqo3281 Luxurious Wooden Soap",
+    "category": "fresh-produce",
+    "price": 15.41,
+    "stock": 21,
+    "details": {
+      "brand": "Morissette, Klocko and West",
+      "origin": "Egypt"
+    }
+  }
+}

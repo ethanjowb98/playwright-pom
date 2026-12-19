@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wes6exav Refined Ceramic Sausages",
+    "category": "fresh-produce",
+    "price": 8.69,
+    "stock": 38,
+    "details": {
+      "brand": "Schinner - Kiehn",
+      "origin": "Eswatini"
+    }
+  }
+}

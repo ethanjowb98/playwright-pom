@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-w9vj8sou Small Steel Table",
+    "category": "snacks",
+    "price": 3.95,
+    "stock": 17,
+    "details": {
+      "brand": "Metz - Schinner",
+      "origin": "Latvia"
+    },
+    "weighted": true
+  }
+}

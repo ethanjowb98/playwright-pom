@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "7a3c033c-246d-4e03-a179-bdd72fb53b18",
+      "product_id": "a85e3908-d876-49b1-b891-61334411a3b6",
+      "product_name": "QA-1-30elyp34 Fresh Silk Gloves",
+      "price": 13.33,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-12-12T17:34:53.150257+00:00",
+      "updated_at": "2026-12-12T17:34:53.150257+00:00"
+    }
+  ]
+}

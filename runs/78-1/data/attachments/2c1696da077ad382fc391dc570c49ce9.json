@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-jweft1lk Refined Cotton Computer",
+    "category": "bakery",
+    "price": 9.96,
+    "stock": 45,
+    "details": {
+      "brand": "Greenfelder, Marquardt and Beahan",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

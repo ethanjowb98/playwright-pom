@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pd86auzs Sleek Marble Keyboard",
+    "category": "snacks",
+    "price": 7.68,
+    "stock": 28,
+    "details": {
+      "brand": "Hartmann - Denesik",
+      "origin": "Isle of Man"
+    }
+  }
+}

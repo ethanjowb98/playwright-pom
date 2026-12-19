@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vf92o5jy Sleek Concrete Keyboard",
+    "category": "pantry",
+    "price": 13.17,
+    "stock": 25,
+    "details": {
+      "brand": "Dietrich - Larkin",
+      "origin": "Bouvet Island"
+    }
+  }
+}

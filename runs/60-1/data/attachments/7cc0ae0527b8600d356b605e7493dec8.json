@@ -1,0 +1,15 @@
+{
+  "id": "ed7ee3fe-0d40-4d3b-84d3-2e093129fa18",
+  "product_name": "QA-2-nhr202v7 sort Charlie",
+  "category": "pantry",
+  "price": 6.98,
+  "stock": 22,
+  "details": {
+    "brand": "Steuber-Reichel Group",
+    "origin": "French Guiana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-30T12:37:16.526991+00:00"
+}

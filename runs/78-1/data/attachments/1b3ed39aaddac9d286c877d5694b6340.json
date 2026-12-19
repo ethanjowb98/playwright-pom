@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-olzn839s Handcrafted Rubber Gloves",
+    "category": "frozen",
+    "price": 38.12,
+    "stock": 31,
+    "details": {
+      "brand": "Aufderhar - Haley",
+      "origin": "Guinea"
+    }
+  }
+}

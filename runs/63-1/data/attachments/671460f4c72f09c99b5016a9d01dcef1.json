@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ud8zrid1 Luxurious Cotton Pizza",
+    "category": "household",
+    "price": 13.25,
+    "stock": 30,
+    "details": {
+      "brand": "Kuhn, Balistreri and Zieme",
+      "origin": "Kiribati"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "c90bf4e4-f637-483b-85cc-c75e99418eee",
+  "order_number": "O11900",
+  "status": "processing",
+  "total_amount": 149.19,
+  "notes": null,
+  "created_at": "2026-12-01T20:09:23.810322+00:00",
+  "updated_at": "2026-12-01T20:09:23.810322+00:00",
+  "items": [
+    {
+      "product_id": "143a46e0-3dec-4762-93c4-afd3cfb72ada",
+      "product_name": "QA-1-pqwiic81 Handcrafted Metal Chicken",
+      "category": "beverages",
+      "quantity": 3,
+      "price": 49.73,
+      "temperature_zone": null
+    }
+  ]
+}

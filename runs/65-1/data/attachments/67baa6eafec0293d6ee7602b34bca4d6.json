@@ -1,0 +1,15 @@
+{
+  "id": "878edd02-ba7d-4f39-958e-1c0fef7fddf2",
+  "product_name": "QA-1-h1g5a6s5 Refined Concrete Chair",
+  "category": "bakery",
+  "price": 19.68,
+  "stock": 35,
+  "details": {
+    "brand": "Goldner - Hammes-Little",
+    "origin": "Niue"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:11:15.650238+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zenfqlvu Luxurious Granite Computer",
+    "category": "snacks",
+    "price": 46,
+    "stock": -5,
+    "details": {
+      "brand": "Haley, Schumm and Smitham",
+      "origin": "South Africa"
+    }
+  }
+}

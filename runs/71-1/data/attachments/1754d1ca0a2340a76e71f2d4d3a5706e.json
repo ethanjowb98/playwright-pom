@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-08ls01do Incredible Bronze Table",
+    "category": "bakery",
+    "price": 46.44,
+    "stock": 37,
+    "details": {
+      "brand": "Collins and Sons",
+      "origin": "French Southern Territories"
+    }
+  }
+}

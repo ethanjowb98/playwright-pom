@@ -1,0 +1,15 @@
+{
+  "id": "8d8a0da1-bf4a-4689-9f6b-e4b9cef5f77f",
+  "product_name": "QA-1-2pnho22h Luxurious Marble Chicken",
+  "category": "bakery",
+  "price": 46,
+  "stock": 21,
+  "details": {
+    "brand": "Prohaska and Sons",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:53.506954+00:00"
+}

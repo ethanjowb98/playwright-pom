@@ -1,0 +1,15 @@
+{
+  "id": "b24ec031-4641-4795-a0c0-c161da104f93",
+  "product_name": "QA-1-bd6r0myx Rustic Concrete Computer",
+  "category": "bakery",
+  "price": 7.63,
+  "stock": 29,
+  "details": {
+    "brand": "Beer - Quitzon",
+    "origin": "Saint Barthélemy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:13.16711+00:00"
+}

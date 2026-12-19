@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ijqqi1oo Handmade Rubber Fish",
+    "category": "beverages",
+    "price": 48.36,
+    "stock": 39,
+    "details": {
+      "brand": "Schinner and Sons",
+      "origin": "Liechtenstein"
+    }
+  }
+}

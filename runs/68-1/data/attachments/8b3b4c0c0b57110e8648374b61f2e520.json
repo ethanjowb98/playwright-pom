@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-df1c3sh8 Refined Steel Cheese",
+    "category": "beverages",
+    "price": 39.98,
+    "stock": 14,
+    "details": {
+      "brand": "O'Connell Inc",
+      "origin": "Lithuania"
+    }
+  }
+}

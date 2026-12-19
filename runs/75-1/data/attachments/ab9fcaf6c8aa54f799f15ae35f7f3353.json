@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y2bpvb62 Oriental Aluminum Gloves",
+    "category": "pantry",
+    "price": 8.18,
+    "stock": 2,
+    "details": {
+      "brand": "Kemmer and Sons",
+      "origin": "Canada"
+    }
+  }
+}

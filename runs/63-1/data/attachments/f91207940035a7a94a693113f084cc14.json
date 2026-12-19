@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-10wrbop4 Small Granite Sausages",
+    "category": "frozen",
+    "price": 4.52,
+    "stock": 39,
+    "details": {
+      "brand": "Reichel, Ledner and Barrows",
+      "origin": "Marshall Islands"
+    }
+  }
+}

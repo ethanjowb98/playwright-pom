@@ -1,0 +1,15 @@
+{
+  "id": "87c7c6c5-c197-4bc7-9f0a-67e84dc03fb9",
+  "product_name": "QA-1-shtjcx18 Licensed Metal Car",
+  "category": "beverages",
+  "price": 42.85,
+  "stock": 46,
+  "details": {
+    "brand": "Leannon, Schowalter and Huel-Franecki",
+    "origin": "Egypt"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:53:38.269277+00:00"
+}

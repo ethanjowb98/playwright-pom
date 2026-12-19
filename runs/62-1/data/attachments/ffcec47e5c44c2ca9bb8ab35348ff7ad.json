@@ -1,0 +1,15 @@
+{
+  "id": "e7f73173-c5da-42a3-a0ff-a33f41b73aab",
+  "product_name": "QA-2-opamsa9e Rustic Rubber Chips",
+  "category": "snacks",
+  "price": 3.5,
+  "stock": 37,
+  "details": {
+    "brand": "Fahey LLC",
+    "origin": "Monaco"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:28.10214+00:00"
+}

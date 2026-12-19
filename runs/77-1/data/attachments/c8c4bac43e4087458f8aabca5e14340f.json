@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lmkokov6 Recycled Metal Mouse",
+    "category": "other",
+    "price": 18.09,
+    "stock": 16,
+    "details": {
+      "brand": "Reichel - Strosin",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

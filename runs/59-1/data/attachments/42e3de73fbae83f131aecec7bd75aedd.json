@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-g3ls2936 Oriental Cotton Shoes",
+    "category": "frozen",
+    "price": 4.64,
+    "stock": 10,
+    "details": {
+      "brand": "Mosciski LLC",
+      "origin": "Greece"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

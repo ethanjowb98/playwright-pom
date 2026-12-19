@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-jcuykr9m Gorgeous Cotton Keyboard",
+    "category": "other",
+    "price": 12.45,
+    "stock": 18,
+    "details": {
+      "brand": "Hagenes - Spinka",
+      "origin": "Honduras"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6dxwgkta Tasty Cotton Gloves",
+    "category": "other",
+    "price": 1.92,
+    "stock": 24,
+    "details": {
+      "brand": "Larkin and Sons",
+      "origin": "China"
+    }
+  }
+}

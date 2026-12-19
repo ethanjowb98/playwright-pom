@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "03492739-6fc3-4274-8860-55c55255f34a",
+      "product_id": "42bfee0c-be0d-43d5-84be-53d64f67eee4",
+      "product_name": "QA-1-qjaal05p Tasty Metal Mouse",
+      "price": 1.13,
+      "category": "snacks",
+      "quantity": 3,
+      "created_at": "2026-12-19T08:51:07.524134+00:00",
+      "updated_at": "2026-12-19T08:51:07.524134+00:00"
+    },
+    {
+      "id": "e67df4e5-746f-4699-a666-1b37384e70b7",
+      "product_id": "41e1fdfd-5ac2-4bfb-b49a-e7f032c10c85",
+      "product_name": "QA-1-m68u4sqs Unbranded Marble Shirt",
+      "price": 31.11,
+      "category": "other",
+      "quantity": 1,
+      "created_at": "2026-12-19T08:51:08.130065+00:00",
+      "updated_at": "2026-12-19T08:51:08.130065+00:00"
+    }
+  ]
+}

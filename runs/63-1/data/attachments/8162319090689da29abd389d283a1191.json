@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xrgsqhhd Incredible Aluminum Pizza",
+    "category": "meat-seafood",
+    "price": 26.75,
+    "stock": 37,
+    "details": {
+      "brand": "Mann - Zieme",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

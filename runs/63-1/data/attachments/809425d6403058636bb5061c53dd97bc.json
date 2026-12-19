@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f7w89ybh Electronic Aluminum Soap",
+    "category": "fresh-produce",
+    "price": 22.26,
+    "stock": 14,
+    "details": {
+      "brand": "Nader - Trantow",
+      "origin": "Denmark"
+    }
+  }
+}

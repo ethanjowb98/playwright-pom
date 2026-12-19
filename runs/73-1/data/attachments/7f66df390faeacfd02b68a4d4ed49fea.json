@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "21ea8129-6e35-47d1-b210-6f2e5f5078f7",
+      "product_id": "988d0b79-6997-4b62-99e1-06d745285bc3",
+      "product_name": "QA-1-4gz3oajd Electronic Marble Cheese",
+      "price": 8.39,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-12-14T18:14:29.704529+00:00",
+      "updated_at": "2026-12-14T18:14:29.704529+00:00"
+    },
+    {
+      "id": "662de002-21fb-4730-bb76-0a02e99776da",
+      "product_id": "10c0feca-98a3-47bd-95d0-d4a74829f89d",
+      "product_name": "QA-1-5pbtb2oa Intelligent Metal Table",
+      "price": 44.94,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-12-14T18:14:30.573605+00:00",
+      "updated_at": "2026-12-14T18:14:30.573605+00:00"
+    }
+  ]
+}

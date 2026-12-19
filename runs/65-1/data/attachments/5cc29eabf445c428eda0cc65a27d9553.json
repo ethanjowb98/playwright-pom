@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "snacks",
+    "price": 30.67,
+    "stock": 49,
+    "details": {
+      "brand": "Bogan Inc",
+      "origin": "Congo"
+    }
+  }
+}

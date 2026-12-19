@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-0tgbvy9i sort Alpha",
+    "category": "fresh-produce",
+    "price": 11.4,
+    "stock": 15,
+    "details": {
+      "brand": "Huel-Aufderhar, Reichert and Graham",
+      "origin": "Uruguay"
+    }
+  }
+}

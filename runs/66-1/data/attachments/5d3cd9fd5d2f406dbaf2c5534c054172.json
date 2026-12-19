@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-558al09e Tasty Gold Car",
+    "category": "dairy-eggs",
+    "price": 27.42,
+    "stock": 27,
+    "details": {
+      "brand": "Thiel and Sons",
+      "origin": "Curaçao"
+    }
+  }
+}

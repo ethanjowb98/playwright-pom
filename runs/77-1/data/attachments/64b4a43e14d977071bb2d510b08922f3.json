@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-723im30t Luxurious Gold Pants",
+    "category": "snacks",
+    "price": 40.59,
+    "stock": 32,
+    "details": {
+      "brand": "Balistreri, Crist and Rempel",
+      "origin": "Honduras"
+    }
+  }
+}

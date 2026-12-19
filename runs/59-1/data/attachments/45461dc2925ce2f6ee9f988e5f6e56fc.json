@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w961xc0z Ergonomic Bamboo Sausages",
+    "category": "dairy-eggs",
+    "price": 43.92,
+    "stock": 19,
+    "details": {
+      "brand": "Kirlin Group",
+      "origin": "Congo"
+    }
+  }
+}

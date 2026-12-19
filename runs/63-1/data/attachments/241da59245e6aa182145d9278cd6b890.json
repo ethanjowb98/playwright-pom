@@ -1,0 +1,15 @@
+{
+  "id": "a53376d0-ab51-429c-9a6f-ba807bd1639f",
+  "product_name": "QA-3-s5lt9y5j Frozen Aluminum Hat",
+  "category": "beverages",
+  "price": 39.28,
+  "stock": 15,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:44:04.609826+00:00"
+}

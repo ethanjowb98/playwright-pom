@@ -1,0 +1,15 @@
+{
+  "id": "6b13e38c-29ae-4b20-a359-e3b47fa706e0",
+  "product_name": "QA-1-ficyiiwu Oriental Cotton Bike",
+  "category": "dairy-eggs",
+  "price": 29.54,
+  "stock": 28,
+  "details": {
+    "brand": "Bednar Group",
+    "origin": "Grenada"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:07:56.232689+00:00"
+}

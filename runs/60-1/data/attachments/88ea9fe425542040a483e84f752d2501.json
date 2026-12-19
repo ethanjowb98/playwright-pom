@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-fqm0hm81 Bespoke Granite Shirt",
+    "category": "household",
+    "price": 27.2,
+    "stock": 47,
+    "details": {
+      "brand": "Zieme, Stamm and Hilll",
+      "origin": "Vietnam"
+    }
+  }
+}

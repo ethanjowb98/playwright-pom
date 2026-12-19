@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "other",
+    "price": 31.46,
+    "stock": 25,
+    "details": {
+      "brand": "Zboncak, Wunsch and Schumm",
+      "origin": "Lesotho"
+    }
+  }
+}

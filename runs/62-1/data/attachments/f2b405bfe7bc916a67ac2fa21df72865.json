@@ -1,0 +1,27 @@
+{
+  "id": "8cbb1eb4-2425-435d-9440-777e15d0cb1b",
+  "order_number": "O89815",
+  "status": "pending",
+  "total_amount": 116.86,
+  "notes": null,
+  "created_at": "2026-12-03T01:18:42.920382+00:00",
+  "updated_at": "2026-12-03T01:18:42.920382+00:00",
+  "items": [
+    {
+      "product_id": "15443887-4118-47d2-aedd-bbef8fdc535b",
+      "product_name": "QA-1-454dxnzg Licensed Plastic Chicken",
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "price": 34.66,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "751698ec-115b-4c03-a810-63e225f7fe28",
+      "product_name": "QA-1-zt7qh9r6 Modern Concrete Towels",
+      "category": "other",
+      "quantity": 1,
+      "price": 12.88,
+      "temperature_zone": null
+    }
+  ]
+}

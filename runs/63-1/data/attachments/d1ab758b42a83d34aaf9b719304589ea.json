@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "161c91f8-e9e7-4249-9e11-372d7ca2b6e5",
+      "product_id": "ecac768a-ea97-4077-9113-3c71135515a3",
+      "product_name": "QA-1-4ef1oxre Licensed Silk Tuna",
+      "price": 49.71,
+      "category": "other",
+      "quantity": 3,
+      "created_at": "2026-12-04T03:47:51.478575+00:00",
+      "updated_at": "2026-12-04T03:47:51.478575+00:00"
+    },
+    {
+      "id": "eeaafc52-4fb9-4685-820e-cc7f147c0836",
+      "product_id": "399c1c4c-8691-4566-be0c-317bcca1e578",
+      "product_name": "QA-1-az4ouqsv Soft Bronze Keyboard",
+      "price": 28.42,
+      "category": "other",
+      "quantity": 1,
+      "created_at": "2026-12-04T03:47:50.881516+00:00",
+      "updated_at": "2026-12-04T03:47:50.881516+00:00"
+    }
+  ]
+}

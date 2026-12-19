@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ij8xc1p0 Licensed Rubber Chicken",
+    "category": "fresh-produce",
+    "price": 44.27,
+    "stock": 46,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

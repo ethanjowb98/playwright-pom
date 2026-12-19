@@ -1,0 +1,15 @@
+{
+  "id": "aa5542dc-122c-435a-bdbf-6e4ff3fd3580",
+  "product_name": "QA-2-bh4dnwcj Small Concrete Cheese",
+  "category": "other",
+  "price": 22.53,
+  "stock": 37,
+  "details": {
+    "brand": "Kessler, Grimes and Nikolaus",
+    "origin": "Paraguay"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:13.672563+00:00"
+}

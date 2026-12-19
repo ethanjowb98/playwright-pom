@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pj7tkuq8 Fantastic Marble Chair",
+    "category": "pantry",
+    "price": 40.2,
+    "stock": 36,
+    "details": {
+      "brand": "Berge - Cormier",
+      "origin": "Bermuda"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j2b6zjfo Refined Ceramic Soap",
+    "category": "frozen",
+    "price": 43.34,
+    "stock": 35,
+    "details": {
+      "brand": "Friesen, Feest and White",
+      "origin": "Mongolia"
+    }
+  }
+}

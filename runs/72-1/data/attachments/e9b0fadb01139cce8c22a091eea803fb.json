@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jnbt2z9f Licensed Rubber Towels",
+    "category": "household",
+    "price": 42.53,
+    "stock": "x",
+    "details": {
+      "brand": "Parisian-Nader and Sons",
+      "origin": "Uzbekistan"
+    }
+  }
+}

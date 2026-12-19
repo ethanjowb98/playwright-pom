@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-csklgodc Fresh Granite Salad",
+    "category": "pantry",
+    "price": 7.59,
+    "stock": 44,
+    "details": {
+      "brand": "Runolfsson - Rau",
+      "origin": "Mauritania"
+    }
+  }
+}

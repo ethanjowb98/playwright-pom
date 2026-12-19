@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rxpf6ffn Fantastic Granite Chicken",
+    "category": "fresh-produce",
+    "price": 4.48,
+    "stock": 21,
+    "details": {
+      "brand": "Fritsch - Littel",
+      "origin": "New Caledonia"
+    }
+  }
+}

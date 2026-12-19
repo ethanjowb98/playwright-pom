@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-xk10kbgg Bespoke Marble Mouse",
+    "category": "household",
+    "price": 1.13,
+    "stock": 11,
+    "details": {
+      "brand": "Torphy, Wisozk and Lynch",
+      "origin": "Armenia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c1426102-ee2a-457a-a483-fddf452e5562",
+  "product_name": "QA-1-nhplthl4 Tasty Wooden Salad",
+  "category": "pantry",
+  "price": 8.44,
+  "stock": 10,
+  "details": {
+    "brand": "Weimann - Sauer",
+    "origin": "Portugal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:48:37.323828+00:00"
+}

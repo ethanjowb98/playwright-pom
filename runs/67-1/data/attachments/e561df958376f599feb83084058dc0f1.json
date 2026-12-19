@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-e29bo0tx sort Alpha",
+    "category": "bakery",
+    "price": 48.97,
+    "stock": 28,
+    "details": {
+      "brand": "Bradtke, Runte-Thiel and Hackett",
+      "origin": "American Samoa"
+    }
+  }
+}

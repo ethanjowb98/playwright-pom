@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h1g5a6s5 Refined Concrete Chair",
+    "category": "bakery",
+    "price": 19.68,
+    "stock": 35,
+    "details": {
+      "brand": "Goldner - Hammes-Little",
+      "origin": "Niue"
+    }
+  }
+}

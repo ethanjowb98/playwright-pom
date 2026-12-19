@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-si1l8suo sort Alpha",
+    "category": "fresh-produce",
+    "price": 16.51,
+    "stock": 13,
+    "details": {
+      "brand": "Kreiger, Mayert and Bernhard",
+      "origin": "Palestine"
+    }
+  }
+}

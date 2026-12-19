@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "6f938de0-1a85-4069-8f61-c4ab7328c1d6",
+      "product_id": "a02ffcb8-84ae-43c3-a57c-e574eff0c1b3",
+      "product_name": "QA-1-ak4lvhtl Oriental Silk Tuna",
+      "price": 11.15,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-12-14T18:13:41.566008+00:00",
+      "updated_at": "2026-12-14T18:13:43.43305+00:00"
+    }
+  ]
+}

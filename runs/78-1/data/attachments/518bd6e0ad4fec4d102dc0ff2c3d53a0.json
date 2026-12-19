@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-besd5tk3 Generic Rubber Car",
+    "category": "other",
+    "price": 4.83,
+    "stock": 10,
+    "details": {
+      "brand": "Shields, Schmeler and Lang",
+      "origin": "United Kingdom"
+    }
+  }
+}

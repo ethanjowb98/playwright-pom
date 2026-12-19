@@ -1,0 +1,15 @@
+{
+  "id": "48de9e2f-dfbc-4e28-a59b-f3615c17447c",
+  "product_name": "QA-5-o8vmr6fi sort Bravo",
+  "category": "frozen",
+  "price": 37.99,
+  "stock": 48,
+  "details": {
+    "brand": "Cruickshank Group",
+    "origin": "Chile"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:13.349326+00:00"
+}

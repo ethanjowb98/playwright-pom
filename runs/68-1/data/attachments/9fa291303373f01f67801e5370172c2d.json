@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "806f2f55-9ed2-4763-b407-f22baf6244c5",
+    "order_number": "O64058",
+    "status": "pending",
+    "total_amount": 191.22,
+    "created_at": "2026-12-09T15:44:49.411284+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-3jsz30j6 Elegant Steel Soap",
+        "category": "bakery",
+        "quantity": 2,
+        "price": 15.9,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-fyowz1s0 Bespoke Metal Computer",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 42.93,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-sq3v17l3 Licensed Rubber Hat",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 38.83,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

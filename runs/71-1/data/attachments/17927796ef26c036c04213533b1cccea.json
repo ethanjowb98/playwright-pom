@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7vf5ku0l Luxurious Cotton Fish",
+    "category": "pantry",
+    "price": 5.93,
+    "stock": 46,
+    "details": {
+      "brand": "Kiehn Inc",
+      "origin": "Iraq"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

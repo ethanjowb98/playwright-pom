@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zxotncq7 Oriental Steel Car",
+    "category": "household",
+    "price": 12.77,
+    "stock": 49,
+    "details": {
+      "brand": "Feil - Padberg",
+      "origin": "Saint Helena"
+    }
+  }
+}

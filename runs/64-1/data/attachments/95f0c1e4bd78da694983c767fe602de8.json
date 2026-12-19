@@ -1,0 +1,15 @@
+{
+  "id": "3c413990-ea6a-4bd3-a7bd-4407411ba959",
+  "product_name": "QA-2-de5o6dl1 Awesome Wooden Sausages",
+  "category": "household",
+  "price": 46.09,
+  "stock": 28,
+  "details": {
+    "brand": "Tromp - Koss",
+    "origin": "Greece"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:41.269599+00:00"
+}

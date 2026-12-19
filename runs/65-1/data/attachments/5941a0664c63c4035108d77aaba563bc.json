@@ -1,0 +1,15 @@
+{
+  "id": "06aece6a-8c7a-47a8-936b-15688a88b9cf",
+  "product_name": "QA-1-cacxvat3 Rustic Gold Shoes",
+  "category": "household",
+  "price": 1.01,
+  "stock": 24,
+  "details": {
+    "brand": "Kuhic, Terry-Rau and Kutch",
+    "origin": "Macao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:11:38.993486+00:00"
+}

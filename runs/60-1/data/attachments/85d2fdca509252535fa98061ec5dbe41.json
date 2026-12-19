@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u38h1giz Small Concrete Tuna",
+    "category": "household",
+    "price": 16.98,
+    "stock": 10,
+    "details": {
+      "brand": "Price - Zemlak",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

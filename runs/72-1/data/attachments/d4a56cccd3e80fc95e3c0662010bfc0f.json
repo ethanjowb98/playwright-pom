@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-9ks7o9jd Unbranded Cotton Computer",
+    "category": "household",
+    "price": 15.39,
+    "stock": 29,
+    "details": {
+      "batch": "QA-6-f1u3xlfu batch"
+    }
+  }
+}

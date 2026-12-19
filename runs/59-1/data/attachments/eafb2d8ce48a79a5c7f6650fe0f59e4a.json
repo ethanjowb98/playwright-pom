@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "a2cc1ac6-5bce-4b99-92ef-8187b2201493",
+      "product_id": "18b1d8be-c1ed-4f0d-8ba7-9651f322b92a",
+      "product_name": "QA-1-xjxjnpai Gorgeous Ceramic Fish",
+      "price": 8.5,
+      "category": "snacks",
+      "quantity": 1,
+      "created_at": "2026-11-29T11:15:33.688703+00:00",
+      "updated_at": "2026-11-29T11:15:33.688703+00:00"
+    },
+    {
+      "id": "c470a867-37a7-447c-84d9-47d373b3f420",
+      "product_id": "2a917dba-5535-457e-a539-557c1591f47d",
+      "product_name": "QA-1-27fvzedq Luxurious Aluminum Tuna",
+      "price": 22.59,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-11-29T11:15:33.069264+00:00",
+      "updated_at": "2026-11-29T11:15:33.069264+00:00"
+    }
+  ]
+}

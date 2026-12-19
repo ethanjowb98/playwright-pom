@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-837gawzb sort Alpha",
+    "category": "household",
+    "price": 17.99,
+    "stock": 29,
+    "details": {
+      "brand": "Wisoky - Howell",
+      "origin": "Greenland"
+    }
+  }
+}

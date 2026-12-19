@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qgruhsof Luxurious Bamboo Cheese",
+    "category": "pantry",
+    "price": 31.45,
+    "stock": 2,
+    "details": {
+      "brand": "Schoen, Dietrich-Beier and Carroll",
+      "origin": "Latvia"
+    }
+  }
+}

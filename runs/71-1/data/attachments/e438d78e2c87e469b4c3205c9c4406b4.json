@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4ozxexe7 Fantastic Concrete Car",
+    "category": "fresh-produce",
+    "price": 18.52,
+    "stock": 2,
+    "details": {
+      "brand": "Kirlin - Volkman",
+      "origin": "Uzbekistan"
+    }
+  }
+}

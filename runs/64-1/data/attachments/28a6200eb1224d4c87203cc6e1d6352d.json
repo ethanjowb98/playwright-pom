@@ -1,0 +1,15 @@
+{
+  "id": "4ce0311c-5532-4e00-8a19-c1fb468a391c",
+  "product_name": "QA-1-q30gyd90 Fantastic Metal Cheese",
+  "category": "dairy-eggs",
+  "price": 46.65,
+  "stock": 26,
+  "details": {
+    "brand": "Kemmer, Moen and Bosco",
+    "origin": "Palau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:21:10.317367+00:00"
+}

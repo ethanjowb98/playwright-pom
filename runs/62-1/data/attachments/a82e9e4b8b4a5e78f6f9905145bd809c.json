@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-iva3cu62 Rustic Wooden Chicken",
+    "category": "pantry",
+    "price": 37.32,
+    "stock": 26,
+    "details": {
+      "brand": "Farrell - Quigley",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

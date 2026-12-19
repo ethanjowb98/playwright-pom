@@ -1,0 +1,15 @@
+{
+  "id": "672b14f5-cd38-496c-88b2-10c6b2c0b274",
+  "product_name": "QA-8-305stvoz Bespoke Rubber Hat",
+  "category": "fresh-produce",
+  "price": 9.48,
+  "stock": 15,
+  "details": {
+    "brand": "Casper - Brekke",
+    "origin": "Turkmenistan"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:15.985679+00:00"
+}

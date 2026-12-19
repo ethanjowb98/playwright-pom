@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m3q075kv Small Steel Bacon",
+    "category": "fresh-produce",
+    "price": 29.63,
+    "stock": 23,
+    "details": {
+      "brand": "Heaney, Buckridge and Ward",
+      "origin": "Mozambique"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "719f5f14-b987-4521-92c6-732386f5e3ee",
+  "product_name": "QA-1-9qjxznlc Tasty Gold Pizza",
+  "category": "bakery",
+  "price": 21.27,
+  "stock": 17,
+  "details": {
+    "brand": "Boyer - White",
+    "origin": "Italy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:14:34.667115+00:00"
+}

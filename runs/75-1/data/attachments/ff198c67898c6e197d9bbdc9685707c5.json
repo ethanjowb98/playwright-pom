@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vntvnvy6 Intelligent Silk Bacon",
+    "category": "frozen",
+    "price": 18.5,
+    "stock": 18,
+    "details": {
+      "brand": "Anderson Group",
+      "origin": "Guadeloupe"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "df65a38a-156b-4b86-8790-2c23bacda240",
+  "product_name": "QA-1-bz74p62m Frozen Aluminum Pants",
+  "category": "pantry",
+  "price": 28.53,
+  "stock": 23,
+  "details": {
+    "brand": "Konopelski, Bednar and Dare",
+    "origin": "Japan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:04:23.380044+00:00"
+}

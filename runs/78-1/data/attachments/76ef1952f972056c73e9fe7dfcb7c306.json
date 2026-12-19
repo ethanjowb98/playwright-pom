@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mejc3rd0 Handcrafted Aluminum Keyboard",
+    "category": "meat-seafood",
+    "price": 2.57,
+    "stock": 13,
+    "details": {
+      "brand": "Reilly, Casper and Leuschke",
+      "origin": "Chile"
+    }
+  }
+}

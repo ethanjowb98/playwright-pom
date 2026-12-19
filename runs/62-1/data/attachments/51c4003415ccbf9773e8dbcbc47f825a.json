@@ -1,0 +1,15 @@
+{
+  "id": "cbe4b988-cae0-4a59-aa72-ed480cad951c",
+  "product_name": "QA-1-o3g8fn2m Tasty Silk Hat",
+  "category": "fresh-produce",
+  "price": 19.5,
+  "stock": 38,
+  "details": {
+    "brand": "Shanahan and Sons",
+    "origin": "Zambia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:21:48.260732+00:00"
+}

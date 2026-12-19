@@ -1,0 +1,19 @@
+{
+  "id": "64b6e476-4b6f-452e-a9d5-90e699c1fe55",
+  "order_number": "O40688",
+  "status": "cancelled",
+  "total_amount": 147.18,
+  "notes": null,
+  "created_at": "2026-12-04T03:48:11.482572+00:00",
+  "updated_at": "2026-12-04T03:48:11.482572+00:00",
+  "items": [
+    {
+      "product_id": "0c2b6d54-ae0b-4ca5-979f-2d8c47f25e8b",
+      "product_name": "QA-1-3m9u0l9y Handcrafted Silk Fish",
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "price": 49.06,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gia79xws Licensed Wooden Table",
+    "category": "other",
+    "price": 20.84,
+    "stock": 20,
+    "details": {
+      "brand": "Mayert, VonRueden and Kessler",
+      "origin": "Guernsey"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1c0n3mrf Electronic Gold Car",
+    "category": "pantry",
+    "price": 28.03,
+    "stock": 20,
+    "details": {
+      "brand": "Osinski - Breitenberg",
+      "origin": "China"
+    }
+  }
+}

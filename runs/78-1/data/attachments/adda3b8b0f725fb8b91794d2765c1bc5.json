@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-4x95ee9z sort Charlie",
+    "category": "pantry",
+    "price": 17.88,
+    "stock": 14,
+    "details": {
+      "brand": "Ankunding - Emmerich-King",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

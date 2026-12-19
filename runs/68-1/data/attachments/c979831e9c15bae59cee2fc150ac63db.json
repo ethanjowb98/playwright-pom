@@ -1,0 +1,15 @@
+{
+  "id": "edb06ca6-73d8-4ec7-bbe4-cd9115cdcca1",
+  "product_name": "QA-1-mghhvabk Intelligent Aluminum Table",
+  "category": "beverages",
+  "price": 23.72,
+  "stock": 39,
+  "details": {
+    "brand": "Ankunding Group",
+    "origin": "Poland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:44:09.127997+00:00"
+}

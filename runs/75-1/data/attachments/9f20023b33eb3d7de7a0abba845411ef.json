@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-dc7ewhca Unbranded Bronze Pants",
+    "category": "household",
+    "price": 31.3,
+    "stock": 15,
+    "details": {
+      "batch": "QA-6-1f4kcb8v batch"
+    }
+  }
+}

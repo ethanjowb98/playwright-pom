@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4hok2lfo Gorgeous Bronze Chips",
+    "category": "other",
+    "price": 42.46,
+    "stock": 31,
+    "details": {
+      "brand": "Weissnat - Emmerich",
+      "origin": "Aruba"
+    }
+  }
+}

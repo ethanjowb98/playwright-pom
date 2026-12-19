@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xuelut0u Gorgeous Wooden Tuna",
+    "category": "meat-seafood",
+    "price": 46.25,
+    "stock": 28,
+    "details": {
+      "brand": "Kessler Inc",
+      "origin": "Mexico"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "62c8cd12-470f-41e1-94df-f962ea4c7977",
+    "order_number": "O76119",
+    "status": "pending",
+    "total_amount": 11.78,
+    "created_at": "2026-12-04T03:45:22.585099+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-l95pj3a9 Refined Steel Bacon",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 7.7,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-mnm7pyhk Oriental Wooden Mouse",
+        "category": "other",
+        "quantity": 3,
+        "price": 1.36,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

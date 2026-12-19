@@ -1,0 +1,15 @@
+{
+  "id": "feea48fb-241b-419b-a55e-e58a3323dd1a",
+  "product_name": "QA-1-37m5hyez Tasty Concrete Pizza",
+  "category": "dairy-eggs",
+  "price": 35.41,
+  "stock": 50,
+  "details": {
+    "brand": "Flatley - Roob",
+    "origin": "Thailand"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:27:01.625355+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6dys4ty1 Soft Cotton Table",
+    "category": "frozen",
+    "price": 23.76,
+    "stock": 2,
+    "details": {
+      "brand": "Kilback LLC",
+      "origin": "Albania"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "902707ae-7422-4e42-96ba-1ab9c3beecc9",
+  "product_name": "QA-4-rvyavj61 Rustic Cotton Chips",
+  "category": "bakery",
+  "price": 38.15,
+  "stock": 22,
+  "details": {
+    "brand": "Becker, Schulist and Abbott",
+    "origin": "Isle of Man"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:10.186294+00:00"
+}

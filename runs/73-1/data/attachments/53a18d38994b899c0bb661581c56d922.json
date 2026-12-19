@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z23iw6yo Small Aluminum Bacon",
+    "category": "frozen",
+    "price": 13.12,
+    "stock": 11,
+    "details": {
+      "brand": "Koss - Greenfelder",
+      "origin": "Nepal"
+    }
+  }
+}

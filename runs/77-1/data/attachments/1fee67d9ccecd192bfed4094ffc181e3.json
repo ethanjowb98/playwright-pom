@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-xku6zz6x Recycled Cotton Tuna",
+    "category": "snacks",
+    "price": 12.03,
+    "stock": 49,
+    "details": {
+      "brand": "Shanahan-Baumbach, Mayer and Padberg",
+      "origin": "Djibouti"
+    }
+  }
+}

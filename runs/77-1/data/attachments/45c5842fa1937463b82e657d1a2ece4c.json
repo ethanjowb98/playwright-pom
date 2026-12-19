@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wldi78rs Sleek Cotton Fish",
+    "category": "fresh-produce",
+    "price": 7.38,
+    "stock": 46,
+    "details": {
+      "brand": "Conn LLC",
+      "origin": "Nigeria"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

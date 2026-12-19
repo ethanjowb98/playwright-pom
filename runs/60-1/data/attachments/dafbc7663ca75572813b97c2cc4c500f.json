@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k0agziw3 Handcrafted Granite Bacon",
+    "category": "meat-seafood",
+    "price": 38.22,
+    "stock": 41,
+    "details": {
+      "brand": "Reichel, Koch and Haley",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

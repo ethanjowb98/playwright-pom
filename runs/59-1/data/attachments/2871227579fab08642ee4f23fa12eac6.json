@@ -1,0 +1,19 @@
+{
+  "id": "9c51ebda-220d-4c38-973d-c4a021e857a2",
+  "order_number": "O93184",
+  "status": "cancelled",
+  "total_amount": 37.26,
+  "notes": null,
+  "created_at": "2026-11-29T11:16:19.830903+00:00",
+  "updated_at": "2026-11-29T11:16:19.830903+00:00",
+  "items": [
+    {
+      "product_id": "1b3b3bc3-b7cf-4bc7-a0e1-e01dd7ba3919",
+      "product_name": "QA-1-1yskzcam Electronic Bronze Bacon",
+      "category": "household",
+      "quantity": 1,
+      "price": 37.26,
+      "temperature_zone": null
+    }
+  ]
+}

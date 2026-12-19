@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-pbvgi5vf Handmade Wooden Soap",
+    "category": "dairy-eggs",
+    "price": 2.9,
+    "stock": 23,
+    "details": {
+      "brand": "Jerde and Sons",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

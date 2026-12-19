@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z7g2rhtb Electronic Steel Hat",
+    "category": "bakery",
+    "price": 48.41,
+    "stock": 34,
+    "details": {
+      "brand": "Mraz - Fadel",
+      "origin": "Senegal"
+    }
+  }
+}

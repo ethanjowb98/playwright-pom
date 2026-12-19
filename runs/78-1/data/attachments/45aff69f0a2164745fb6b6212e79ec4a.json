@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0c2umonk Tasty Metal Tuna",
+    "category": "fresh-produce",
+    "price": 33.58,
+    "stock": 33,
+    "details": {
+      "brand": "Schulist Inc",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

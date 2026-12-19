@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-reqm3tp8 Incredible Granite Hat",
+    "category": "meat-seafood",
+    "price": 5.78,
+    "stock": 27,
+    "details": {
+      "brand": "Johnson LLC",
+      "origin": "North Macedonia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5ac93n5a Oriental Aluminum Towels",
+    "category": "snacks",
+    "price": 20.66,
+    "stock": 48,
+    "details": {
+      "brand": "Langosh and Sons",
+      "origin": "Afghanistan"
+    }
+  }
+}

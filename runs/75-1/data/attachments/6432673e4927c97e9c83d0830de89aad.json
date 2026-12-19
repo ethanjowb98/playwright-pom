@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ip5l0327 Incredible Plastic Chips",
+    "category": "household",
+    "price": 17.26,
+    "stock": 18,
+    "details": {
+      "brand": "Homenick and Sons",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ud7mio51 Refined Bamboo Table",
+    "category": "fresh-produce",
+    "price": 27.35,
+    "stock": 22,
+    "details": {
+      "brand": "Breitenberg and Sons",
+      "origin": "Georgia"
+    }
+  }
+}

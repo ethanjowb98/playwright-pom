@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yjstfsox Gorgeous Steel Pizza",
+    "category": "meat-seafood",
+    "price": 14.87,
+    "stock": 30,
+    "details": {
+      "brand": "Cronin - Bailey",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

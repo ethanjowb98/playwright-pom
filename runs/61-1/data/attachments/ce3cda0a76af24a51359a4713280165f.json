@@ -1,0 +1,15 @@
+{
+  "id": "08d64057-82ae-4170-b5b4-ed73d6e2ea76",
+  "product_name": "QA-6-3sh0ggxm Tasty Wooden Bacon",
+  "category": "snacks",
+  "price": 24.11,
+  "stock": 48,
+  "details": {
+    "brand": "Klein, Schimmel and Gorczany",
+    "origin": "Chile"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:17.194751+00:00"
+}

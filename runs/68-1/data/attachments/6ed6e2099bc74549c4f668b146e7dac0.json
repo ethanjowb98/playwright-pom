@@ -1,0 +1,15 @@
+{
+  "id": "4023f250-266b-46aa-845c-a4e18a12a586",
+  "product_name": "QA-8-pymg2evc sort Bravo",
+  "category": "dairy-eggs",
+  "price": 5.57,
+  "stock": 32,
+  "details": {
+    "brand": "Stark, Reichert and Hilll",
+    "origin": "United States of America"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:48.301519+00:00"
+}

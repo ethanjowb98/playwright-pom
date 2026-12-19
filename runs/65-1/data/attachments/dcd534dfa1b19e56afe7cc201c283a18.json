@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cqfdfrep Fantastic Plastic Tuna",
+    "category": "household",
+    "price": 22.73,
+    "stock": 39,
+    "details": {
+      "brand": "Corwin, Graham and Fisher",
+      "origin": "Afghanistan"
+    }
+  }
+}

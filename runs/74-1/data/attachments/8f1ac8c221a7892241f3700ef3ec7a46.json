@@ -1,0 +1,15 @@
+{
+  "id": "0a7b8618-2956-43e7-a126-5cc604c5cc1a",
+  "product_name": "QA-1-z7g2rhtb Electronic Steel Hat",
+  "category": "bakery",
+  "price": 48.41,
+  "stock": 34,
+  "details": {
+    "brand": "Mraz - Fadel",
+    "origin": "Senegal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:26:26.907253+00:00"
+}

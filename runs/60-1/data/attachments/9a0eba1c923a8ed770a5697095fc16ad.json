@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-czyylml6 Unbranded Marble Chair",
+    "category": "household",
+    "price": 45.75,
+    "stock": 32,
+    "details": {
+      "brand": "Schaden LLC",
+      "origin": "Åland Islands"
+    }
+  }
+}

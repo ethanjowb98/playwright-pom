@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1f557e96-30b8-458f-bf6e-636139ac0180",
+    "order_number": "O43429",
+    "status": "pending",
+    "total_amount": 55.65,
+    "created_at": "2026-12-10T17:33:17.915528+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-plohh7i6 Oriental Plastic Hat",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 18.55,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g50jvbp3 Fantastic Wooden Towels",
+    "category": "dairy-eggs",
+    "price": 40.85,
+    "stock": 45,
+    "details": {
+      "brand": "Kutch, Mayert and Beer",
+      "origin": "Romania"
+    }
+  }
+}

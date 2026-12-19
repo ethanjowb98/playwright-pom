@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h503jbhs Awesome Steel Sausages",
+    "category": "other",
+    "price": 14.54,
+    "stock": 17,
+    "details": {
+      "brand": "Boyer, Bayer and Braun",
+      "origin": "Bahrain"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3n0v2xcz sort Alpha",
+    "category": "bakery",
+    "price": 20.43,
+    "stock": 24,
+    "details": {
+      "brand": "Champlin - Huel",
+      "origin": "Norfolk Island"
+    }
+  }
+}

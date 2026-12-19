@@ -1,0 +1,15 @@
+{
+  "id": "b13fabf6-4fca-4d10-abbe-266abf40ce5a",
+  "product_name": "QA-1-946zwg5u sort Charlie",
+  "category": "bakery",
+  "price": 46.11,
+  "stock": 18,
+  "details": {
+    "brand": "Abshire - Hahn",
+    "origin": "Thailand"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:28:43.730984+00:00"
+}

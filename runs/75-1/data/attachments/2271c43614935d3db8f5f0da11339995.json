@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vs8ehpoi Ergonomic Steel Keyboard",
+    "category": "household",
+    "price": 30.39,
+    "stock": 19,
+    "details": {
+      "brand": "Krajcik - Kreiger",
+      "origin": "France"
+    }
+  }
+}

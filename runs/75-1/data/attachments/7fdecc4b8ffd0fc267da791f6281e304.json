@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-178ivjz7 Electronic Aluminum Pants",
+    "category": "other",
+    "price": 25.7,
+    "stock": 21,
+    "details": {
+      "brand": "Reichel and Sons",
+      "origin": "Wallis and Futuna"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

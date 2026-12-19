@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gyo3zelg Rustic Cotton Bike",
+    "category": "snacks",
+    "price": 46.18,
+    "stock": 39,
+    "details": {
+      "brand": "Gulgowski, Mueller and Gusikowski",
+      "origin": "French Guiana"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3fab5a00-ffd4-4c90-83d0-507d2d59f848",
+  "product_name": "QA-1-qsd9rktl Sleek Silk Chicken",
+  "category": "other",
+  "price": 11.22,
+  "stock": 42,
+  "details": {
+    "brand": "Gislason - Jacobs",
+    "origin": "Guinea-Bissau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:22:50.928572+00:00"
+}

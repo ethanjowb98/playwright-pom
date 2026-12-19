@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9mtltpnz Intelligent Concrete Fish",
+    "category": "dairy-eggs",
+    "price": 37.82,
+    "stock": 10,
+    "details": {
+      "brand": "Huels, Dibbert and Ryan",
+      "origin": "Niue"
+    }
+  }
+}

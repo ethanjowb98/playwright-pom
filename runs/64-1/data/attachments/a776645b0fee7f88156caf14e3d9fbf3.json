@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gv5fko9l Tasty Granite Cheese",
+    "category": "snacks",
+    "price": 16.22,
+    "stock": 36,
+    "details": {
+      "brand": "Stroman - Parisian",
+      "origin": "Senegal"
+    }
+  }
+}

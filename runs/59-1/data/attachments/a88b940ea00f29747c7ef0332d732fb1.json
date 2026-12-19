@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2yq4yanc Gorgeous Silk Fish",
+    "category": "household",
+    "price": 24.42,
+    "stock": 44,
+    "details": {
+      "brand": "Howell - Windler",
+      "origin": "Uruguay"
+    }
+  }
+}

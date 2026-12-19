@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-fnai4lm3 Frozen Granite Soap",
+    "category": "snacks",
+    "price": 10.8,
+    "stock": 27,
+    "details": {
+      "brand": "Mayert - Wehner",
+      "origin": "United States of America"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

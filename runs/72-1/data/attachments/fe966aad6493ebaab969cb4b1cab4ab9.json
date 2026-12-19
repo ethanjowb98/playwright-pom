@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ces4qc2b Bespoke Concrete Chicken",
+    "category": "bakery",
+    "price": 10.66,
+    "stock": 27,
+    "details": {
+      "brand": "Tromp-Crist, Dicki and Pouros",
+      "origin": "Greece"
+    }
+  }
+}

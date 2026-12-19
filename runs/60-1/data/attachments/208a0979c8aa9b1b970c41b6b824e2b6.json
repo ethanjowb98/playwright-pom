@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-8dj25s4s Luxurious Rubber Salad",
+    "category": "snacks",
+    "price": 23.32,
+    "stock": 46,
+    "details": {
+      "batch": "QA-6-zhw38eb7 batch"
+    }
+  }
+}

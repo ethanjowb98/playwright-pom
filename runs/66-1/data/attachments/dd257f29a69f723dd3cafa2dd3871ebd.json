@@ -1,0 +1,15 @@
+{
+  "id": "05948cca-eb89-4a52-8a92-998c3aeeabd6",
+  "product_name": "QA-1-oy4igs1b Electronic Gold Fish",
+  "category": "meat-seafood",
+  "price": 38.65,
+  "stock": 33,
+  "details": {
+    "brand": "Stanton, Jerde and Lakin",
+    "origin": "Italy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:24:28.819174+00:00"
+}

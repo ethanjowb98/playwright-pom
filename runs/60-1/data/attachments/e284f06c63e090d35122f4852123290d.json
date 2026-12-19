@@ -1,0 +1,15 @@
+{
+  "id": "56b80a58-fcc1-44bc-aead-814648ddda2a",
+  "product_name": "QA-1-14miryf7 Generic Granite Gloves",
+  "category": "beverages",
+  "price": 24.2,
+  "stock": 21,
+  "details": {
+    "brand": "Wunsch, Lehner and Bosco",
+    "origin": "Benin"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-30T12:38:06.54755+00:00"
+}

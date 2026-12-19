@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7gz2fut7 Intelligent Ceramic Chair",
+    "category": "meat-seafood",
+    "price": 47.96,
+    "stock": 2,
+    "details": {
+      "brand": "Mertz Inc",
+      "origin": "Cape Verde"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ee221fd3-3e92-411f-9b43-b7a5fec34e5d",
+  "product_name": "QA-1-h5squf9i Luxurious Concrete Chicken",
+  "category": "pantry",
+  "price": 28.7,
+  "stock": 14,
+  "details": {
+    "brand": "Harris and Sons",
+    "origin": "Netherlands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:49:02.341042+00:00"
+}

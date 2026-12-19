@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yfvxcjoh Awesome Bronze Ball",
+    "category": "meat-seafood",
+    "price": 23.27,
+    "stock": 40,
+    "details": {
+      "brand": "Fritsch-Schulist Group",
+      "origin": "China"
+    }
+  }
+}

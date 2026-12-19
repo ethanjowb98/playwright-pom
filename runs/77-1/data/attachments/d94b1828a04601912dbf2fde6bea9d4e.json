@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-70guc5hc sort Alpha",
+    "category": "dairy-eggs",
+    "price": 37.93,
+    "stock": 40,
+    "details": {
+      "brand": "Runolfsdottir - Buckridge",
+      "origin": "Guinea"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "dfb28fd1-7f28-42e0-9a2b-46c3ff0193f7",
+      "product_id": "af203d21-5b98-413f-90ce-193985f5fc19",
+      "product_name": "QA-1-e0bo6kz5 Bespoke Cotton Mouse",
+      "price": 33.16,
+      "category": "pantry",
+      "quantity": 3,
+      "created_at": "2026-12-03T01:18:29.116861+00:00",
+      "updated_at": "2026-12-03T01:18:29.116861+00:00"
+    },
+    {
+      "id": "b8eadde7-67e5-4ab0-b20e-7bc5453a4c70",
+      "product_id": "a42d15a0-ba6a-497f-a36b-000594c71325",
+      "product_name": "QA-1-jysac9nl Small Granite Gloves",
+      "price": 3.78,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-03T01:18:28.466424+00:00",
+      "updated_at": "2026-12-03T01:18:28.466424+00:00"
+    }
+  ]
+}

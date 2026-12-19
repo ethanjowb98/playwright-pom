@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9p0gieb9 Fresh Cotton Table",
+    "category": "beverages",
+    "price": 30.29,
+    "stock": 24,
+    "details": {
+      "brand": "Bergnaum - Kiehn",
+      "origin": "Pakistan"
+    }
+  }
+}

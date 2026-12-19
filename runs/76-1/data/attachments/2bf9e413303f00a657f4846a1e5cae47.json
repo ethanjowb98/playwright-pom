@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "37595955-9070-406f-a8d8-3b576ba50689",
+      "product_id": "63f285df-2c5d-4950-a6c5-b0391c6f67ee",
+      "product_name": "QA-1-98u2v0bz Electronic Steel Mouse",
+      "price": 2.15,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-17T09:06:19.33013+00:00",
+      "updated_at": "2026-12-17T09:06:19.33013+00:00"
+    },
+    {
+      "id": "f805e54d-e509-477f-8a76-1c5ec5daf9ed",
+      "product_id": "aae3f760-52d3-4e4a-b006-63edb807cd9f",
+      "product_name": "QA-1-i8oz6x0h Small Silk Keyboard",
+      "price": 17.16,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-17T09:06:19.874467+00:00",
+      "updated_at": "2026-12-17T09:06:19.874467+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-kij1qnhy Fantastic Ceramic Bacon",
+    "category": "fresh-produce",
+    "price": 34.94,
+    "stock": 0,
+    "details": {
+      "brand": "Sporer LLC",
+      "origin": "Lithuania"
+    }
+  }
+}

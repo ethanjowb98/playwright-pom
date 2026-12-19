@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-m0x73pq6 Modern Wooden Table",
+    "category": "snacks",
+    "price": 11.7,
+    "stock": 11,
+    "details": {
+      "brand": "Haley - Farrell",
+      "origin": "Israel"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

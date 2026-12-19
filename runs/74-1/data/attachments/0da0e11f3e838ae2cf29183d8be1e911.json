@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vvm98o6v Modern Bronze Towels",
+    "category": "bakery",
+    "price": 6.23,
+    "stock": 19,
+    "details": {
+      "brand": "Dach LLC",
+      "origin": "Bhutan"
+    }
+  }
+}

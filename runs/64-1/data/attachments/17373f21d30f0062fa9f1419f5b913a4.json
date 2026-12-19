@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "ce48041a-d6df-4027-98d6-42733b46a71f",
+      "product_id": "174f015d-4b1c-459d-ba58-ba595fda8d67",
+      "product_name": "QA-1-64he0h8c Soft Bronze Tuna",
+      "price": 46.06,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-12-05T11:23:16.847929+00:00",
+      "updated_at": "2026-12-05T11:23:16.847929+00:00"
+    },
+    {
+      "id": "e6d0f792-365a-4eee-85fb-e07ebfa519fa",
+      "product_id": "ae53f8a3-a61c-4c2e-b6c6-20c1af35d272",
+      "product_name": "QA-1-k7ch4zpe Licensed Cotton Computer",
+      "price": 24.01,
+      "category": "other",
+      "quantity": 3,
+      "created_at": "2026-12-05T11:23:16.218399+00:00",
+      "updated_at": "2026-12-05T11:23:16.218399+00:00"
+    }
+  ]
+}

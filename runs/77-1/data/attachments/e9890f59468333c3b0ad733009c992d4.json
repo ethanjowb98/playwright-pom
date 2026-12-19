@@ -1,0 +1,15 @@
+{
+  "id": "3b7ca154-48aa-4bd9-8c98-d0cbc99c209b",
+  "product_name": "QA-1-arhxwlgf Tasty Wooden Towels",
+  "category": "snacks",
+  "price": 43.16,
+  "stock": 49,
+  "details": {
+    "brand": "Dickinson - Thompson",
+    "origin": "San Marino"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:15.825424+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "52c448a0-a4ca-4141-9911-e6f714890864",
+  "product_name": "QA-1-nkf1d2gf Fresh Plastic Chair",
+  "category": "frozen",
+  "price": 35.56,
+  "stock": 40,
+  "details": {
+    "brand": "Mohr - Hirthe",
+    "origin": "Bulgaria"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:22.828365+00:00"
+}

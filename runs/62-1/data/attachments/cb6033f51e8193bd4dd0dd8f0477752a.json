@@ -1,0 +1,7 @@
+{
+  "method": "PUT",
+  "path": "/api/orders/869b38a2-c8d2-4931-be11-d566b079cf6b",
+  "body": {
+    "status": "pending"
+  }
+}

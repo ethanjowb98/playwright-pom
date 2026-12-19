@@ -1,0 +1,15 @@
+{
+  "id": "afb46a78-91f4-4279-bfee-46149f3929f4",
+  "product_name": "QA-8-bz86ozjp Sleek Silk Pizza",
+  "category": "frozen",
+  "price": 19.92,
+  "stock": 22,
+  "details": {
+    "brand": "Nienow, Kassulke-Feeney and Blanda",
+    "origin": "Azerbaijan"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:11:04.870891+00:00"
+}

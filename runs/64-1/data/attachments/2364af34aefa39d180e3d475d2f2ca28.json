@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8phzwoa2 Frozen Plastic Tuna",
+    "category": "pantry",
+    "price": 2.3,
+    "stock": 27,
+    "details": {
+      "brand": "Wisozk - Fahey",
+      "origin": "Barbados"
+    }
+  }
+}

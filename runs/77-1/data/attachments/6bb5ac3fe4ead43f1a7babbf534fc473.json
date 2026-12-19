@@ -1,0 +1,15 @@
+{
+  "id": "a3b90506-5e0a-4110-8a24-f3aaf555390c",
+  "product_name": "QA-1-szecwsbl Modern Plastic Pants",
+  "category": "fresh-produce",
+  "price": 29.7,
+  "stock": 27,
+  "details": {
+    "brand": "Padberg - Walker",
+    "origin": "Grenada"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:48.941959+00:00"
+}

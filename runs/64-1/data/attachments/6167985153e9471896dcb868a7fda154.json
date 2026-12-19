@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-lh3qy6gx Licensed Marble Shirt",
+    "category": "beverages",
+    "price": 39.69,
+    "stock": 12,
+    "details": {
+      "brand": "Hauck, Runolfsdottir and Medhurst",
+      "origin": "Hungary"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-3cg35vva Electronic Aluminum Chicken",
+    "category": "dairy-eggs",
+    "price": 34.18,
+    "stock": 14,
+    "details": {
+      "brand": "Veum, Ward and Ferry",
+      "origin": "Cayman Islands"
+    }
+  }
+}

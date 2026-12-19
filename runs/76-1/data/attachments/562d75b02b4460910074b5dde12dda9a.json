@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8oanj37e Frozen Aluminum Towels",
+    "category": "bakery",
+    "price": 36.75,
+    "stock": 23,
+    "details": {
+      "brand": "Hegmann LLC",
+      "origin": "Denmark"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-vedkqyo6 Fresh Granite Car",
+    "category": "household",
+    "price": 2.21,
+    "stock": 45,
+    "details": {
+      "brand": "Jones, Ritchie and Heaney",
+      "origin": "Brunei Darussalam"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

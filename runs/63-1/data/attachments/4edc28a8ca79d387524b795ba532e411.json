@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h0mtp16s Unbranded Granite Shoes",
+    "category": "other",
+    "price": 16.81,
+    "stock": 20,
+    "details": {
+      "brand": "Stehr - Hartmann",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

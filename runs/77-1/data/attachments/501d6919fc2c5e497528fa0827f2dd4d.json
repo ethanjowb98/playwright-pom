@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "12d22365-4ca4-4348-ab3b-be9a66f8c0ce",
+      "product_id": "7a6d2612-9e68-4979-aa12-1a908724502e",
+      "product_name": "QA-1-s414x9c6 Frozen Steel Fish",
+      "price": 49.76,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-18T09:03:03.848725+00:00",
+      "updated_at": "2026-12-18T09:03:03.848725+00:00"
+    },
+    {
+      "id": "148b1da6-9eae-487c-bf25-4dd2521898e9",
+      "product_id": "374c6480-30c3-4305-9317-2e38cb22ef2e",
+      "product_name": "QA-1-d7yyztqp Handmade Plastic Sausages",
+      "price": 48.83,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-12-18T09:03:04.446741+00:00",
+      "updated_at": "2026-12-18T09:03:04.446741+00:00"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-kkrxlzeq Incredible Ceramic Chair",
+    "category": "bakery",
+    "price": 48.07,
+    "stock": 37,
+    "details": {
+      "brand": "Schultz and Sons",
+      "origin": "Northern Mariana Islands"
+    },
+    "temperature_zone": "Dry"
+  }
+}

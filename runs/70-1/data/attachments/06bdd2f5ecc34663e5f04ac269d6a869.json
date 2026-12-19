@@ -1,0 +1,15 @@
+{
+  "id": "23303857-7429-4bfa-bd83-1562f7e8a086",
+  "product_name": "QA-2-m29r8olu Fresh Marble Fish",
+  "category": "bakery",
+  "price": 17.27,
+  "stock": 36,
+  "details": {
+    "brand": "Ward, Heaney and Lind",
+    "origin": "Benin"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:52:37.910457+00:00"
+}

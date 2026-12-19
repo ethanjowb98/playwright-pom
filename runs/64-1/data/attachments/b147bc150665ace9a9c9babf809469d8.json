@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-3vt7ba04 Fresh Metal Cheese",
+    "category": "meat-seafood",
+    "price": 9.34,
+    "stock": 15,
+    "details": {
+      "brand": "Ortiz, Rice and Friesen",
+      "origin": "Niue"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

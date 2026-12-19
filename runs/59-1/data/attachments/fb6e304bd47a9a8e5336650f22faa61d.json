@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-be45i62z Fantastic Silk Ball",
+    "category": "frozen",
+    "price": 26.5,
+    "stock": 12,
+    "details": {
+      "brand": "Parker, Aufderhar and Senger",
+      "origin": "Bahamas"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

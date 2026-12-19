@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2fatd0a1 sort Bravo",
+    "category": "snacks",
+    "price": 44.82,
+    "stock": 24,
+    "details": {
+      "brand": "Padberg Group",
+      "origin": "Anguilla"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "fd1b61ed-4f3e-4e11-aaf2-5c8f532a74fd",
+  "product_name": "QA-7-6fqnyi1y sort Bravo",
+  "category": "pantry",
+  "price": 45.8,
+  "stock": 28,
+  "details": {
+    "brand": "O'Hara - Koss",
+    "origin": "United States Minor Outlying Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:48.557114+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ae4cff09-c8ab-4b2e-965c-01a77f936af3",
+  "product_name": "QA-3-kr4qgrbb Unbranded Rubber Chicken",
+  "category": "bakery",
+  "price": 34.84,
+  "stock": 28,
+  "details": {
+    "brand": "Sporer LLC",
+    "origin": "Curaçao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:25.31034+00:00"
+}

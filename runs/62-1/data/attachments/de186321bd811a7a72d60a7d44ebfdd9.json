@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "869b38a2-c8d2-4931-be11-d566b079cf6b",
+    "order_number": "O41404",
+    "status": "pending",
+    "total_amount": 15.9,
+    "created_at": "2026-12-03T01:19:29.958728+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-kwa8s1dy Luxurious Aluminum Tuna",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 15.9,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

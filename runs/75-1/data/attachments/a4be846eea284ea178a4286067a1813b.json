@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "1c25bd6c-da7b-41a7-a226-9c22e83ac80d",
+      "product_id": "2153598d-2444-498e-8df2-1591c5591f48",
+      "product_name": "QA-1-em1vtaae Recycled Wooden Shoes",
+      "price": 1.26,
+      "category": "household",
+      "quantity": 2,
+      "created_at": "2026-12-16T13:55:40.80585+00:00",
+      "updated_at": "2026-12-16T13:55:40.80585+00:00"
+    },
+    {
+      "id": "f78bacd1-011f-4d17-b814-e7ca160b3f2e",
+      "product_id": "0bf8bafe-08cb-40e3-aad5-1a8926dd9e5d",
+      "product_name": "QA-1-ej01t2v5 Generic Bamboo Pizza",
+      "price": 16.35,
+      "category": "pantry",
+      "quantity": 3,
+      "created_at": "2026-12-16T13:55:41.460769+00:00",
+      "updated_at": "2026-12-16T13:55:41.460769+00:00"
+    }
+  ]
+}

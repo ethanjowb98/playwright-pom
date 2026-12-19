@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "household",
+    "price": 37.37,
+    "stock": 24,
+    "details": {
+      "brand": "Mitchell - Reichert",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

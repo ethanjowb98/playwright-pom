@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-vgi3hdki Awesome Concrete Shirt",
+    "category": "frozen",
+    "price": 19.86,
+    "stock": 29,
+    "details": {
+      "brand": "Crona, VonRueden and Reilly",
+      "origin": "Heard Island and McDonald Islands"
+    },
+    "weighted": false
+  }
+}

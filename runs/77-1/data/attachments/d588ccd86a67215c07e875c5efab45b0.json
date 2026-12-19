@@ -1,0 +1,15 @@
+{
+  "id": "e556eeed-5a3a-4c34-81a4-273eb52b124c",
+  "product_name": "QA-4-kkq77o0i Practical Granite Shirt",
+  "category": "bakery",
+  "price": 12.28,
+  "stock": 13,
+  "details": {
+    "brand": "Senger and Sons",
+    "origin": "Iceland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:03.418102+00:00"
+}

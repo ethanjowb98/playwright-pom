@@ -1,0 +1,15 @@
+{
+  "id": "9d55a0c9-3c89-4da6-81e6-81f7a00e85fa",
+  "product_name": "QA-2-zfr5yxbl Licensed Bronze Mouse",
+  "category": "fresh-produce",
+  "price": 44.2,
+  "stock": 16,
+  "details": {
+    "brand": "Ratke Inc",
+    "origin": "Uruguay"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:07.527415+00:00"
+}

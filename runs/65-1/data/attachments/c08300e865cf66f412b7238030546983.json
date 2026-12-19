@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-akh8m39u Handmade Bamboo Shoes",
+    "category": "fresh-produce",
+    "price": 43.28,
+    "stock": 48,
+    "details": {
+      "brand": "Kertzmann, Little and Schuppe",
+      "origin": "Kiribati"
+    }
+  }
+}

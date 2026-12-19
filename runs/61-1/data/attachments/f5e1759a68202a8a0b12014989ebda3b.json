@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qucofd5c Luxurious Granite Table",
+    "category": "meat-seafood",
+    "price": 48.16,
+    "stock": 12,
+    "details": {
+      "brand": "Anderson - Orn",
+      "origin": "Cayman Islands"
+    }
+  }
+}

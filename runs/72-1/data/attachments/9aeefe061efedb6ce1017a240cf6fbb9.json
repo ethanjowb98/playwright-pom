@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zyx6yj84 Frozen Ceramic Car",
+    "category": "pantry",
+    "price": 49.72,
+    "stock": 22,
+    "details": {
+      "brand": "Crona - Pfeffer",
+      "origin": "Martinique"
+    }
+  }
+}

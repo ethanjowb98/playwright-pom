@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-1bmi2eei Oriental Gold Towels",
+    "category": "fresh-produce",
+    "price": 34.81,
+    "stock": 22,
+    "details": {
+      "batch": "QA-6-ruktnb73 batch"
+    }
+  }
+}

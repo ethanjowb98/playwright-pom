@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-946zwg5u sort Charlie",
+    "category": "bakery",
+    "price": 46.11,
+    "stock": 18,
+    "details": {
+      "brand": "Abshire - Hahn",
+      "origin": "Thailand"
+    }
+  }
+}

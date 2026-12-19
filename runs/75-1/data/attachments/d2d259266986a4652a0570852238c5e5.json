@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-50j3z7ss sort Charlie",
+    "category": "frozen",
+    "price": 11.23,
+    "stock": 36,
+    "details": {
+      "brand": "Huels - McClure",
+      "origin": "Tuvalu"
+    }
+  }
+}

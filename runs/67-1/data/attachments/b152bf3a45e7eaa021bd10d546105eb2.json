@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-la6b0egs Tasty Plastic Chair",
+    "category": "household",
+    "price": 44.23,
+    "stock": 43,
+    "details": {
+      "brand": "Powlowski, Ortiz and Cremin",
+      "origin": "Kazakhstan"
+    },
+    "weighted": true
+  }
+}

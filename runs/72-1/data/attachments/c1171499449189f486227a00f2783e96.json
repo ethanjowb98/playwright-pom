@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-alecze32 Awesome Bronze Chair",
+    "category": "household",
+    "price": 46.49,
+    "stock": 33,
+    "details": {
+      "brand": "Gleason - Spinka",
+      "origin": "Cyprus"
+    }
+  }
+}

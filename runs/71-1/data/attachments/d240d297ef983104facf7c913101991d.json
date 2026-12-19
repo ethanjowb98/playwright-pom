@@ -1,0 +1,15 @@
+{
+  "id": "b6f41de2-e410-4799-98a9-47c328c5ee53",
+  "product_name": "QA-2-efwrmrhp Small Plastic Chair",
+  "category": "frozen",
+  "price": 5.04,
+  "stock": 25,
+  "details": {
+    "brand": "Yundt - Sipes",
+    "origin": "Togo"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:27.239711+00:00"
+}

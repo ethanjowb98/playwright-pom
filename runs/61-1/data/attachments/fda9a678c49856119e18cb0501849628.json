@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "0e09acba-0a45-4a83-a0ee-aac8638be866",
+      "product_id": "f0d22b3b-5d61-4765-87fc-1bae51e57ea1",
+      "product_name": "QA-1-rd3r0cu5 Incredible Bronze Hat",
+      "price": 10.58,
+      "category": "household",
+      "quantity": 3,
+      "created_at": "2026-12-01T20:11:36.329724+00:00",
+      "updated_at": "2026-12-01T20:11:36.329724+00:00"
+    },
+    {
+      "id": "f81b27cc-6bd3-414e-803f-c641c08cdf6c",
+      "product_id": "f28b7dbd-4d74-4fb5-89eb-f77b39b1b892",
+      "product_name": "QA-1-g0v300l0 Oriental Gold Chicken",
+      "price": 27.71,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-01T20:11:37.059829+00:00",
+      "updated_at": "2026-12-01T20:11:37.059829+00:00"
+    }
+  ]
+}

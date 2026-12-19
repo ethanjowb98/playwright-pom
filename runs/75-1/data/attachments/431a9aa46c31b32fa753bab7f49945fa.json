@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yvfdddfi Gorgeous Metal Pants",
+    "category": "bakery",
+    "price": 46.34,
+    "stock": 37,
+    "details": {
+      "brand": "Ziemann, Cole and Toy",
+      "origin": "Singapore"
+    }
+  }
+}

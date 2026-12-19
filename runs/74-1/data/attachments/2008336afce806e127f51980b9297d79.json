@@ -1,0 +1,15 @@
+{
+  "id": "fcbb5c01-d56a-4472-bba8-be4b0bd9c187",
+  "product_name": "QA-2-w8ozsfch Intelligent Wooden Shirt",
+  "category": "pantry",
+  "price": 45.01,
+  "stock": 34,
+  "details": {
+    "brand": "Gulgowski, Cummerata and Feil",
+    "origin": "Saint Lucia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:42.087231+00:00"
+}

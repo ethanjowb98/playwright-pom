@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-jhuf4soh Refined Bamboo Ball",
+    "category": "other",
+    "price": 19.55,
+    "stock": 38,
+    "details": {
+      "brand": "Konopelski - Corkery",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

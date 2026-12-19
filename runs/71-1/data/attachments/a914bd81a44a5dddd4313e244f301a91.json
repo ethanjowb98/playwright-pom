@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nm33kc4h Refined Plastic Soap",
+    "category": "dairy-eggs",
+    "price": 15.61,
+    "stock": 12,
+    "details": {
+      "brand": "Nitzsche, Crona and Roob",
+      "origin": "Puerto Rico"
+    }
+  }
+}

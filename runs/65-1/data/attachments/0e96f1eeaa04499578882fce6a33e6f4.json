@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bixjawb6 Electronic Marble Computer",
+    "category": "meat-seafood",
+    "price": 3.42,
+    "stock": 15,
+    "details": {
+      "brand": "Kulas - Ullrich",
+      "origin": "Benin"
+    }
+  }
+}

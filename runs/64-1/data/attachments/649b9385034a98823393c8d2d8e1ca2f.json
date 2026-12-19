@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jipljidh Ergonomic Gold Pants",
+    "category": "other",
+    "price": 42.86,
+    "stock": 42,
+    "details": {
+      "brand": "Cummerata - Christiansen",
+      "origin": "Georgia"
+    }
+  }
+}

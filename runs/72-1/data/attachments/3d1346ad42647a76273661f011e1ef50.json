@@ -1,0 +1,15 @@
+{
+  "id": "0b468754-9783-4c85-9e13-e15187b0a232",
+  "product_name": "QA-3-w9vj8sou Small Steel Table",
+  "category": "snacks",
+  "price": 3.95,
+  "stock": 17,
+  "details": {
+    "brand": "Metz - Schinner",
+    "origin": "Latvia"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:51:37.00282+00:00"
+}

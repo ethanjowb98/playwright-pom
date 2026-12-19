@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-1wexklfi Soft Gold Chicken",
+    "category": "fresh-produce",
+    "price": 8.02,
+    "stock": 1.5,
+    "details": {
+      "brand": "Rosenbaum Inc",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

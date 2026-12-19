@@ -1,0 +1,15 @@
+{
+  "id": "29aafee1-070c-4dba-b795-0d5b45c20d95",
+  "product_name": "QA-1-ahwrcd1k Refined Steel Fish",
+  "category": "beverages",
+  "price": 42.94,
+  "stock": 39,
+  "details": {
+    "brand": "Kiehn - Wilderman",
+    "origin": "Mauritius"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:50:44.009118+00:00"
+}

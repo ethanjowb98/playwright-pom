@@ -1,0 +1,15 @@
+{
+  "id": "ad6ff095-67dd-444f-a40e-8b8ed7565ba4",
+  "product_name": "QA-1-fri7nsab sort Charlie",
+  "category": "meat-seafood",
+  "price": 36.99,
+  "stock": 10,
+  "details": {
+    "brand": "Jast, Bosco and Bartell",
+    "origin": "Bonaire, Sint Eustatius and Saba"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:43.681575+00:00"
+}

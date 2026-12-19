@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-gln7kozy Intelligent Metal Salad",
+    "category": "bakery",
+    "price": 7.48,
+    "stock": 1.5,
+    "details": {
+      "brand": "Kutch - Kunde",
+      "origin": "Cape Verde"
+    }
+  }
+}

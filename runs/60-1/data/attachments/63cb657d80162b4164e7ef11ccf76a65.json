@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t7esl2ub Refined Concrete Shoes",
+    "category": "meat-seafood",
+    "price": 16.01,
+    "stock": 48,
+    "details": {
+      "brand": "Daugherty - Bogisich",
+      "origin": "Myanmar"
+    }
+  }
+}

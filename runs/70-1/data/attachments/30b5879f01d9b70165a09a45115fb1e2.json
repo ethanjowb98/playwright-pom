@@ -1,0 +1,15 @@
+{
+  "id": "0cb9cef2-cb84-4c21-a586-7aac012973d2",
+  "product_name": "QA-1-j3fpwci8 Awesome Steel Salad",
+  "category": "frozen",
+  "price": 9.52,
+  "stock": 14,
+  "details": {
+    "brand": "Wolf and Sons",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:55:55.604984+00:00"
+}

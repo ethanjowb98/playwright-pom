@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-g29jt453 sort Bravo",
+    "category": "other",
+    "price": 22.5,
+    "stock": 19,
+    "details": {
+      "brand": "Cole - Kiehn",
+      "origin": "Malawi"
+    }
+  }
+}

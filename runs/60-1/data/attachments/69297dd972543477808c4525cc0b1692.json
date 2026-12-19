@@ -1,0 +1,15 @@
+{
+  "id": "e8f05eaa-d5bd-49e1-9364-8a8e47b229a7",
+  "product_name": "QA-1-pivx3a4f Oriental Metal Car",
+  "category": "dairy-eggs",
+  "price": 17.83,
+  "stock": 21,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-30T12:37:24.60486+00:00"
+}

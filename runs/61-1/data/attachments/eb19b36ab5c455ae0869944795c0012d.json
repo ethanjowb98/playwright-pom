@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ifv1pf54 Tasty Plastic Fish",
+    "category": "fresh-produce",
+    "price": 5.67,
+    "stock": 2,
+    "details": {
+      "brand": "Jakubowski, Heidenreich and Hudson",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

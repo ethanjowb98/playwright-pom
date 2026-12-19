@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kh2bzvli Handmade Steel Gloves",
+    "category": "fresh-produce",
+    "price": 28.28,
+    "stock": 10,
+    "details": {
+      "brand": "Lakin - Feeney",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

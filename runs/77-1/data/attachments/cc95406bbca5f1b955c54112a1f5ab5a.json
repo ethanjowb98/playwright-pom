@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-jxb6biyx Sleek Granite Ball",
+    "category": "frozen",
+    "price": 17.1,
+    "stock": 29,
+    "details": {
+      "brand": "Goldner Inc",
+      "origin": "Slovenia"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

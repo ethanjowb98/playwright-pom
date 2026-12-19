@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3uczwm9v Soft Bronze Cheese",
+    "category": "fresh-produce",
+    "price": 21.65,
+    "stock": 36,
+    "details": {
+      "brand": "Graham - Aufderhar",
+      "origin": "Georgia"
+    }
+  }
+}

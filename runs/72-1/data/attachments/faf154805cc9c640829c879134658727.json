@@ -1,0 +1,15 @@
+{
+  "id": "88f6f90e-e906-46ef-8791-bffa2f0feb21",
+  "product_name": "QA-1-z1bp3r5p Refined Gold Soap",
+  "category": "bakery",
+  "price": 13.31,
+  "stock": 49,
+  "details": {
+    "brand": "Borer Group",
+    "origin": "Kuwait"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:53:06.096056+00:00"
+}

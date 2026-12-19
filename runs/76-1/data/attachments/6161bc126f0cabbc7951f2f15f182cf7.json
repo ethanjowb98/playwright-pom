@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dikkywd8 Refined Ceramic Soap",
+    "category": "snacks",
+    "price": 47.47,
+    "stock": 40,
+    "details": {
+      "brand": "Volkman, Stracke and Jerde",
+      "origin": "Thailand"
+    }
+  }
+}

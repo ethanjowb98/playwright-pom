@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1rhvpolj Oriental Rubber Shirt",
+    "category": "frozen",
+    "price": 39.86,
+    "stock": 31,
+    "details": {
+      "brand": "Lesch - McKenzie",
+      "origin": "Myanmar"
+    }
+  }
+}

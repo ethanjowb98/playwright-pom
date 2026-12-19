@@ -1,0 +1,15 @@
+{
+  "id": "8160a8dd-6f86-4838-be5a-ba360c0e146a",
+  "product_name": "QA-5-u3y1koas sort Charlie",
+  "category": "frozen",
+  "price": 7.23,
+  "stock": 25,
+  "details": {
+    "brand": "Hirthe Inc",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:29.179149+00:00"
+}

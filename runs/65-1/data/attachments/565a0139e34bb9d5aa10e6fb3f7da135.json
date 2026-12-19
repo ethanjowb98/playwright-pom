@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-deozfumq Unbranded Aluminum Pants",
+    "category": "beverages",
+    "price": 10.08,
+    "stock": 47,
+    "details": {
+      "brand": "Johnson Group",
+      "origin": "Uzbekistan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-pql1b25c Fantastic Granite Hat",
+    "category": "other",
+    "price": 25.75,
+    "stock": 41,
+    "details": {
+      "brand": "Stokes LLC",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

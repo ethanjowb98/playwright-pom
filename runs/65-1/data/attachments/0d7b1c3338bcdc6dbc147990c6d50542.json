@@ -1,0 +1,17 @@
+[
+  {
+    "id": "b3df2631-1bad-4614-9a7d-9922d9f23a12",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-knaa873f Frozen Rubber Car",
+    "category": "frozen",
+    "price": 13.13,
+    "details": {
+      "brand": "Deckow and Sons",
+      "origin": "Ukraine"
+    },
+    "created_at": "2026-12-06T11:08:10.40298+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": true,
+    "stock": 46
+  }
+]

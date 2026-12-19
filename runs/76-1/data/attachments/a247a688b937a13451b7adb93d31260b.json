@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-5tbc3soi Rustic Gold Car",
+    "category": "frozen",
+    "price": 43.02,
+    "stock": 37,
+    "details": {
+      "brand": "Langosh - Hoppe",
+      "origin": "Republic of Korea"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-43sawr5v Fresh Ceramic Tuna",
+    "category": "bakery",
+    "price": 41.07,
+    "stock": 20,
+    "details": {
+      "brand": "Hettinger, Jacobson and Nienow",
+      "origin": "Mauritania"
+    }
+  }
+}

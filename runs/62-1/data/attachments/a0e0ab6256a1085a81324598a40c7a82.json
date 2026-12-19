@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "c459b7e7-f3da-4140-8b60-a22bf6025a98",
+      "order_number": "O46939",
+      "status": "pending",
+      "total_amount": 67.74,
+      "notes": null,
+      "created_at": "2026-12-03T01:18:47.01412+00:00",
+      "updated_at": "2026-12-03T01:18:47.01412+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-sas9j1c1 Refined Aluminum Pizza",
+          "category": "fresh-produce",
+          "quantity": 3,
+          "price": 22.58,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

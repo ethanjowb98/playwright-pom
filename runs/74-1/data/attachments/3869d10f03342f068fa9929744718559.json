@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zuz7sy31 Awesome Steel Car",
+    "category": "snacks",
+    "price": 42.73,
+    "stock": 34,
+    "details": {
+      "brand": "Ritchie and Sons",
+      "origin": "Bhutan"
+    }
+  }
+}

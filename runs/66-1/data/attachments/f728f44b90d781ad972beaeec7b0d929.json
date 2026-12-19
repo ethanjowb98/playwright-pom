@@ -1,0 +1,19 @@
+{
+  "id": "43de1f97-a5b2-428d-bb7d-db61b899b42a",
+  "order_number": "O32544",
+  "status": "shipped",
+  "total_amount": 121.5,
+  "notes": null,
+  "created_at": "2026-12-07T12:24:00.18583+00:00",
+  "updated_at": "2026-12-07T12:24:00.18583+00:00",
+  "items": [
+    {
+      "product_id": "730840b2-d053-4adc-a0a5-8d8a7c657eed",
+      "product_name": "QA-1-whkxxukv Practical Cotton Soap",
+      "category": "frozen",
+      "quantity": 3,
+      "price": 40.5,
+      "temperature_zone": null
+    }
+  ]
+}

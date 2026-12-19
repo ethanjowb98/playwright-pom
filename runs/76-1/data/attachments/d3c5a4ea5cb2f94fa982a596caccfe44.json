@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q5avact5 Handmade Granite Cheese",
+    "category": "meat-seafood",
+    "price": 12.11,
+    "stock": 44,
+    "details": {
+      "brand": "Nolan - Welch",
+      "origin": "Réunion"
+    }
+  }
+}

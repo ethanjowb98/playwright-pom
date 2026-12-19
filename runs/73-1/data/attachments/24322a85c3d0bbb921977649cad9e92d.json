@@ -1,0 +1,19 @@
+{
+  "id": "8a050221-b045-468c-82f4-bdef238e859b",
+  "order_number": "O12745",
+  "status": "shipped",
+  "total_amount": 69.94,
+  "notes": null,
+  "created_at": "2026-12-14T18:12:31.730423+00:00",
+  "updated_at": "2026-12-14T18:12:31.730423+00:00",
+  "items": [
+    {
+      "product_id": "da4a65d9-fe30-45e8-af7d-fb9868a3069e",
+      "product_name": "QA-1-b55j7h3m Fresh Steel Salad",
+      "category": "fresh-produce",
+      "quantity": 2,
+      "price": 34.97,
+      "temperature_zone": null
+    }
+  ]
+}

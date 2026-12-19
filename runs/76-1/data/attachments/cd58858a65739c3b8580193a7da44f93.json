@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "f701661b-45af-4c24-9aa9-8e8bad2fcfc8",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "processing",
+    "total_amount": 53.74,
+    "notes": null,
+    "created_at": "2026-12-17T09:04:53.049841+00:00",
+    "updated_at": "2026-12-17T09:04:53.049841+00:00",
+    "order_number": "O35086"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "af94aca1-183c-465b-bb01-9e565527e48e",
+  "product_name": "QA-1-pc1sh8pl Handcrafted Bronze Hat",
+  "category": "pantry",
+  "price": 44.94,
+  "stock": 18,
+  "details": {
+    "brand": "Wyman, Dickinson and Boehm",
+    "origin": "Tonga"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:40.568431+00:00"
+}

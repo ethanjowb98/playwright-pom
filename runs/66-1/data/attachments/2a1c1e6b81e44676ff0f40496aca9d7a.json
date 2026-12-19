@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "frozen",
+    "price": 15.97,
+    "stock": 17,
+    "details": {
+      "brand": "Goyette, Jones and Maggio",
+      "origin": "United Kingdom"
+    }
+  }
+}

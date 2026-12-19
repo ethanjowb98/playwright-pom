@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ptlmiosp Modern Gold Gloves",
+    "category": "pantry",
+    "price": 1.53,
+    "stock": -5,
+    "details": {
+      "brand": "D'Amore LLC",
+      "origin": "Maldives"
+    }
+  }
+}

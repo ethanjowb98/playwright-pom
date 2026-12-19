@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r9wh4sxb Oriental Aluminum Computer",
+    "category": "other",
+    "price": 25.92,
+    "stock": 30,
+    "details": {
+      "brand": "Leuschke, Nolan and Orn",
+      "origin": "Costa Rica"
+    }
+  }
+}

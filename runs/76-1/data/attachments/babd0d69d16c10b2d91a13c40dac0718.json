@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3k2f4mvh Elegant Concrete Soap",
+    "category": "snacks",
+    "price": 13.96,
+    "stock": 48,
+    "details": {
+      "brand": "Kunde and Sons",
+      "origin": "Sudan"
+    }
+  }
+}

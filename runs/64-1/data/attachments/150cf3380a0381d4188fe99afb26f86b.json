@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dx6xaxo4 Licensed Marble Chair",
+    "category": "frozen",
+    "price": 45.21,
+    "stock": 26,
+    "details": {
+      "brand": "Swaniawski - Herzog",
+      "origin": "Maldives"
+    }
+  }
+}

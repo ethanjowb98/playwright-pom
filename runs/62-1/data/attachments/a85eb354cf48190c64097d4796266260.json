@@ -1,0 +1,15 @@
+{
+  "id": "8642b4fe-e8cf-4767-96ad-8fd0d3de1f1b",
+  "product_name": "QA-1-bu4ix4cb Ergonomic Wooden Chicken",
+  "category": "snacks",
+  "price": 19.03,
+  "stock": 30,
+  "details": {
+    "brand": "Bins and Sons",
+    "origin": "Kazakhstan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:30.931689+00:00"
+}

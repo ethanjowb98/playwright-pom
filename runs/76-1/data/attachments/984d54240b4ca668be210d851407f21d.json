@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-dtf6epnw Intelligent Gold Sausages",
+    "category": "frozen",
+    "price": 40.25,
+    "stock": 34,
+    "details": {
+      "brand": "Rowe - Abbott",
+      "origin": "Cyprus"
+    }
+  }
+}

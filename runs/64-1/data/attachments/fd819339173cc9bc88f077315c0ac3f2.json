@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-wtgq7c05 Elegant Aluminum Chair",
+    "category": "meat-seafood",
+    "price": 10.87,
+    "stock": 29,
+    "details": {
+      "brand": "Christiansen, Huels and Hermiston",
+      "origin": "Costa Rica"
+    },
+    "weighted": true
+  }
+}

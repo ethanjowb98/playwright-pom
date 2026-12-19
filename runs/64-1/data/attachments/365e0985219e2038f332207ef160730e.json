@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-3xrsjcje Small Plastic Fish",
+    "category": "other",
+    "price": 16.38,
+    "stock": 1.5,
+    "details": {
+      "brand": "O'Hara - Stroman",
+      "origin": "Mauritania"
+    }
+  }
+}

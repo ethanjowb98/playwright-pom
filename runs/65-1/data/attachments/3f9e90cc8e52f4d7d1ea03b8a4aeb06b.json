@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-8kvucgib sort Alpha",
+    "category": "snacks",
+    "price": 31.47,
+    "stock": 35,
+    "details": {
+      "brand": "Farrell - Stokes",
+      "origin": "Madagascar"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ai6rjaqx Intelligent Bronze Hat",
+    "category": "meat-seafood",
+    "price": 32.88,
+    "stock": 41,
+    "details": {
+      "brand": "Upton-Bartell, Zemlak and Mayert",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

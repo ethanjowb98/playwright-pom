@@ -1,0 +1,15 @@
+{
+  "id": "a7a1020a-c25e-4a1f-827f-6f8bcee2d2af",
+  "product_name": "QA-1-3tsc0zrr Licensed Plastic Hat",
+  "category": "household",
+  "price": 13.2,
+  "stock": 27,
+  "details": {
+    "brand": "Batz, Murphy and Douglas",
+    "origin": "Tanzania"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:46.172082+00:00"
+}

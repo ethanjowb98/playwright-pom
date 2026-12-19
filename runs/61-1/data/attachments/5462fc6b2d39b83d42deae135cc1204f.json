@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-81b3bobg Licensed Granite Towels",
+    "category": "dairy-eggs",
+    "price": 13.07,
+    "stock": 30,
+    "details": {
+      "brand": "Hoppe - Koch",
+      "origin": "Madagascar"
+    }
+  }
+}

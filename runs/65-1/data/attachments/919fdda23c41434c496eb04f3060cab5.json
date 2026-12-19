@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-wg4b9o3c Rustic Concrete Keyboard",
+    "category": "pantry",
+    "price": 24.89,
+    "stock": 33,
+    "details": {
+      "brand": "Beahan - Mayert",
+      "origin": "Singapore"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

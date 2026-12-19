@@ -1,0 +1,15 @@
+{
+  "id": "2932f9cc-e635-4aa9-88b2-37c85273d117",
+  "product_name": "QA-2-sa3a00im Fresh Steel Towels",
+  "category": "bakery",
+  "price": 5.28,
+  "stock": 12,
+  "details": {
+    "brand": "King, Macejkovic and Kunze",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:14:58.111335+00:00"
+}

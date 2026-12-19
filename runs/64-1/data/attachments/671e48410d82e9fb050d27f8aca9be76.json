@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f178pftq Oriental Plastic Bacon",
+    "category": "frozen",
+    "price": 15.35,
+    "stock": 43,
+    "details": {
+      "brand": "Walter, Sipes and Jerde",
+      "origin": "Cameroon"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-osiahiv1 Rustic Granite Gloves",
+    "category": "dairy-eggs",
+    "price": 35.06,
+    "stock": 30,
+    "details": {
+      "brand": "Herzog, Purdy and Oberbrunner",
+      "origin": "Aruba"
+    }
+  }
+}

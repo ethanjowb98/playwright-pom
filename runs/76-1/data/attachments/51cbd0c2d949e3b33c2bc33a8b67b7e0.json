@@ -1,0 +1,15 @@
+{
+  "id": "06876582-d20b-4668-ba71-545c0b65401f",
+  "product_name": "QA-7-1h57zxkh sort Bravo",
+  "category": "snacks",
+  "price": 9.74,
+  "stock": 26,
+  "details": {
+    "brand": "Schneider-Carroll Inc",
+    "origin": "Saint Helena"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:23.041659+00:00"
+}

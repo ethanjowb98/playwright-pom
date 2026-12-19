@@ -1,0 +1,15 @@
+{
+  "id": "e866100c-5161-4d3e-b742-2b896065c005",
+  "product_name": "QA-2-6iwtistp Handmade Concrete Car",
+  "category": "other",
+  "price": 20.52,
+  "stock": 48,
+  "details": {
+    "brand": "Carter, Torp and Crooks",
+    "origin": "Liechtenstein"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:43.258229+00:00"
+}

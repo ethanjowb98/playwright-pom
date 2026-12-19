@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "9c69ba38-c7bf-47de-8c79-be5ebd697318",
+    "order_number": "O83088",
+    "status": "pending",
+    "total_amount": 41.87,
+    "created_at": "2026-12-03T01:18:24.796025+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-1702h33w Fantastic Ceramic Car",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 41.87,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

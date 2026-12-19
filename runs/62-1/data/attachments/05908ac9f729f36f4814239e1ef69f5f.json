@@ -1,0 +1,19 @@
+{
+  "id": "23a6649f-bebf-414c-a036-14795522e9bf",
+  "order_number": "O36430",
+  "status": "shipped",
+  "total_amount": 65.9,
+  "notes": null,
+  "created_at": "2026-12-03T01:19:00.89261+00:00",
+  "updated_at": "2026-12-03T01:19:00.89261+00:00",
+  "items": [
+    {
+      "product_id": "df917140-2168-444f-9dee-19fd8da85498",
+      "product_name": "QA-1-k5fa5blu Fresh Concrete Bacon",
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "price": 32.95,
+      "temperature_zone": null
+    }
+  ]
+}

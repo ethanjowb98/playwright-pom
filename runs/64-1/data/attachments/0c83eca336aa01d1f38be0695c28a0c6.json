@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-p5x660gh Oriental Granite Pants",
+    "category": "fresh-produce",
+    "price": 32.14,
+    "stock": -5,
+    "details": {
+      "brand": "Gleason Group",
+      "origin": "Denmark"
+    }
+  }
+}

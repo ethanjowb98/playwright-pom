@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2x4w5d91 Unbranded Ceramic Mouse",
+    "category": "beverages",
+    "price": 19.29,
+    "stock": -5,
+    "details": {
+      "brand": "Dare, Towne and O'Conner",
+      "origin": "Belarus"
+    }
+  }
+}

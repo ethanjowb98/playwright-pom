@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5yfgnr77 Refined Bamboo Sausages",
+    "category": "snacks",
+    "price": 11.08,
+    "stock": 19,
+    "details": {
+      "brand": "Kreiger, Torphy and VonRueden",
+      "origin": "Slovenia"
+    }
+  }
+}

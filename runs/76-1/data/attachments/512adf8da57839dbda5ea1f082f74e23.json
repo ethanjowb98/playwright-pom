@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lgom0erk Intelligent Aluminum Table",
+    "category": "bakery",
+    "price": 32.36,
+    "stock": 35,
+    "details": {
+      "brand": "Nikolaus Inc",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-eho2nu6b Fresh Granite Soap",
+    "category": "bakery",
+    "price": 44.84,
+    "stock": 37,
+    "details": {
+      "brand": "Abshire - Heaney-Marvin",
+      "origin": "Tuvalu"
+    }
+  }
+}

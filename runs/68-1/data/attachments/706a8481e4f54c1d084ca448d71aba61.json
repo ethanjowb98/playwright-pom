@@ -1,0 +1,15 @@
+{
+  "id": "06ee8b74-c0cc-4e53-ace1-d310120fbf8c",
+  "product_name": "QA-7-4k353ljx Tasty Gold Chair",
+  "category": "bakery",
+  "price": 16.83,
+  "stock": 11,
+  "details": {
+    "brand": "Padberg-Huel, Jacobs-Cummerata and Yost",
+    "origin": "Portugal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:48.719799+00:00"
+}

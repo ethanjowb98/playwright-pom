@@ -1,0 +1,15 @@
+{
+  "id": "1fa9205b-0c02-4101-a883-54cbe12ffc3e",
+  "product_name": "QA-1-fif19ego Fresh Rubber Computer",
+  "category": "fresh-produce",
+  "price": 37.34,
+  "stock": 38,
+  "details": {
+    "brand": "Nicolas LLC",
+    "origin": "Czechia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:04:01.142367+00:00"
+}

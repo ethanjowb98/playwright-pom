@@ -1,0 +1,15 @@
+{
+  "id": "4ba118e3-fa42-493c-b8de-b89383d80b10",
+  "product_name": "QA-1-i6q09blv Elegant Silk Salad",
+  "category": "frozen",
+  "price": 48.5,
+  "stock": 45,
+  "details": {
+    "brand": "Bosco, Gusikowski-King and Murray",
+    "origin": "Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:55:52.084702+00:00"
+}

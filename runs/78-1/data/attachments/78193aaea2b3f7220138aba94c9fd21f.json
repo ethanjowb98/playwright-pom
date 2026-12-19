@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-nwj2samd Fresh Marble Chips",
+    "category": "other",
+    "price": 34.92,
+    "stock": 33,
+    "details": {
+      "brand": "Berge - Harvey",
+      "origin": "Vanuatu"
+    }
+  }
+}

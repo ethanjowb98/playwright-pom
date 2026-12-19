@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vz8p918q Intelligent Gold Towels",
+    "category": "snacks",
+    "price": 15.16,
+    "stock": 12,
+    "details": {
+      "brand": "Bogan - Bergstrom",
+      "origin": "Canada"
+    }
+  }
+}

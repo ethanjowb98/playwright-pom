@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pv26w7zk Bespoke Silk Keyboard",
+    "category": "dairy-eggs",
+    "price": 6.98,
+    "stock": 25,
+    "details": {
+      "brand": "Stracke, Armstrong and Windler-Heaney",
+      "origin": "Aruba"
+    }
+  }
+}

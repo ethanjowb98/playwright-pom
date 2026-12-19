@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-2ki0zqvv Intelligent Concrete Chips",
+    "category": "household",
+    "price": 1.31,
+    "stock": 36,
+    "details": {
+      "brand": "Cremin - Strosin",
+      "origin": "Moldova"
+    }
+  }
+}

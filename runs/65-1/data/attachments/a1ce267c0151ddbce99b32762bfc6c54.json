@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "8444130e-367d-43a1-b721-1f2e08f5e867",
+    "order_number": "O21307",
+    "status": "pending",
+    "total_amount": 143.55,
+    "created_at": "2026-12-06T11:09:56.368585+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-s66ppq91 Recycled Gold Bacon",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 47.85,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

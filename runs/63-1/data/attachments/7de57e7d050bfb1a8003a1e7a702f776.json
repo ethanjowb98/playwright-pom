@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-12vab33s Incredible Concrete Sausages",
+    "category": "pantry",
+    "price": 18.34,
+    "stock": 46,
+    "details": {
+      "brand": "Davis, Metz and Lind",
+      "origin": "Aruba"
+    }
+  }
+}

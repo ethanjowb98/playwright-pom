@@ -1,0 +1,19 @@
+{
+  "id": "538dd30f-0137-4207-875a-dd42515bace2",
+  "order_number": "O62296",
+  "status": "delivered",
+  "total_amount": 86.56,
+  "notes": null,
+  "created_at": "2026-12-06T11:12:14.302615+00:00",
+  "updated_at": "2026-12-06T11:12:14.302615+00:00",
+  "items": [
+    {
+      "product_id": "cdd2ad13-c256-46e0-bef8-e5a857296625",
+      "product_name": "QA-1-akh8m39u Handmade Bamboo Shoes",
+      "category": "fresh-produce",
+      "quantity": 2,
+      "price": 43.28,
+      "temperature_zone": null
+    }
+  ]
+}

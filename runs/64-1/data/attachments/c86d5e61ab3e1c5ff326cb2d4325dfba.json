@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xbz2ek28 Handcrafted Granite Sausages",
+    "category": "beverages",
+    "price": 8.24,
+    "stock": 36,
+    "details": {
+      "brand": "Hoeger - Wolff",
+      "origin": "Congo"
+    }
+  }
+}

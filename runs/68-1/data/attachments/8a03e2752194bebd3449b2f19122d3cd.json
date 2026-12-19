@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "78d390e1-1587-4e8e-aa08-bdd135ce208d",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "delivered",
+    "total_amount": 24.26,
+    "notes": null,
+    "created_at": "2026-12-09T15:45:37.671497+00:00",
+    "updated_at": "2026-12-09T15:45:37.671497+00:00",
+    "order_number": "O27665"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gvdezqzc Fresh Rubber Tuna",
+    "category": "snacks",
+    "price": 16.41,
+    "stock": 28,
+    "details": {
+      "brand": "Leffler - Block-Aufderhar",
+      "origin": "Liechtenstein"
+    }
+  }
+}

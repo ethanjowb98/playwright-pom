@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-96f9ir2i Intelligent Concrete Computer",
+    "category": "other",
+    "price": 34.06,
+    "stock": 13,
+    "details": {
+      "brand": "Schamberger - Spencer",
+      "origin": "Malaysia"
+    }
+  }
+}

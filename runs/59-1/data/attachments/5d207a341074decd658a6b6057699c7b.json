@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hnf58rd8 Gorgeous Granite Soap",
+    "category": "snacks",
+    "price": 5.72,
+    "stock": 40,
+    "details": {
+      "brand": "Lueilwitz, Hudson-Raynor and Legros",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

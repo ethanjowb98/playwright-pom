@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sarypqdv Practical Ceramic Gloves",
+    "category": "bakery",
+    "price": 33.59,
+    "stock": 25,
+    "details": {
+      "brand": "Haag and Sons",
+      "origin": "South Sudan"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sy2smyfy Awesome Bamboo Keyboard",
+    "category": "snacks",
+    "price": 38.91,
+    "stock": 29,
+    "details": {
+      "brand": "Gerlach and Sons",
+      "origin": "American Samoa"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

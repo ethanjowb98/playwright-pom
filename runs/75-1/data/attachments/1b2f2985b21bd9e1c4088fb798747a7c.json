@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bgykc8r6 Practical Bronze Ball",
+    "category": "other",
+    "price": 26.38,
+    "stock": 11,
+    "details": {
+      "brand": "Nicolas - Botsford",
+      "origin": "Mongolia"
+    }
+  }
+}

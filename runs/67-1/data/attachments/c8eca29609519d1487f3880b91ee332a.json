@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9gqearzl Frozen Silk Salad",
+    "category": "other",
+    "price": 49.49,
+    "stock": 49,
+    "details": {
+      "brand": "Hand, Botsford and Terry",
+      "origin": "Suriname"
+    }
+  }
+}

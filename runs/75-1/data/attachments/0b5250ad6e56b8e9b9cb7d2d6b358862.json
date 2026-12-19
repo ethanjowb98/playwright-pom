@@ -1,0 +1,15 @@
+{
+  "id": "773d39f3-e63e-44d7-a8d6-3ac711aa4509",
+  "product_name": "QA-1-5q1gn9sd Intelligent Bronze Table",
+  "category": "bakery",
+  "price": 34.78,
+  "stock": 24,
+  "details": {
+    "brand": "Macejkovic-Tromp - Ebert",
+    "origin": "Hungary"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:52:28.360853+00:00"
+}

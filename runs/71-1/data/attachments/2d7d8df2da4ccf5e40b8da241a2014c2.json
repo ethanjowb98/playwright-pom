@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lqucxra9 Fresh Wooden Gloves",
+    "category": "bakery",
+    "price": 1.75,
+    "stock": 47,
+    "details": {
+      "brand": "Hodkiewicz LLC",
+      "origin": "Antarctica"
+    }
+  }
+}

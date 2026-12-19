@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mwt6e7mg Intelligent Bamboo Soap",
+    "category": "dairy-eggs",
+    "price": 46.67,
+    "stock": 47,
+    "details": {
+      "brand": "Legros Inc",
+      "origin": "India"
+    }
+  }
+}

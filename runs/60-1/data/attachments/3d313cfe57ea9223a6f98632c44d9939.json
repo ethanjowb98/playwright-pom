@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wp8fcxhm Handmade Cotton Gloves",
+    "category": "bakery",
+    "price": 37.2,
+    "stock": 50,
+    "details": {
+      "brand": "Blick Inc",
+      "origin": "Tokelau"
+    }
+  }
+}

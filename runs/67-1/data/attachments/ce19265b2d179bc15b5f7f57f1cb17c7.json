@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-nojbard7 Luxurious Wooden Pizza",
+    "category": "household",
+    "price": 19.55,
+    "stock": 23,
+    "details": {
+      "brand": "Bode and Sons",
+      "origin": "Panama"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

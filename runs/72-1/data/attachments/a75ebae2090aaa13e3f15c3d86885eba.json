@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-29nii9e7 Electronic Aluminum Pizza",
+    "category": "dairy-eggs",
+    "price": 36.09,
+    "stock": 32,
+    "details": {
+      "brand": "Mayert, Fahey-Wuckert and Mills",
+      "origin": "Curaçao"
+    }
+  }
+}

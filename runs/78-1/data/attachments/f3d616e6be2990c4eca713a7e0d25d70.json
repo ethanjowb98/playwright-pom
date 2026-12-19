@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "ed249c65-3e3e-4d4c-95fc-28a05ba119b3",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "processing",
+    "total_amount": 45.4,
+    "notes": null,
+    "created_at": "2026-12-19T08:49:27.339793+00:00",
+    "updated_at": "2026-12-19T08:49:27.339793+00:00",
+    "order_number": "O40542"
+  }
+}

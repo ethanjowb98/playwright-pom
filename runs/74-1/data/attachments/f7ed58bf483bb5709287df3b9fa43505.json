@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-rubpntam Handcrafted Silk Chair",
+    "category": "frozen",
+    "price": 1.92,
+    "stock": 42,
+    "details": {
+      "brand": "Frami LLC",
+      "origin": "Solomon Islands"
+    }
+  }
+}

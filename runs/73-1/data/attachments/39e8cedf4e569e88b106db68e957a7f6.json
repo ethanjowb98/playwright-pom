@@ -1,0 +1,15 @@
+{
+  "id": "7c38d070-41ef-40fc-b4d0-543730705823",
+  "product_name": "QA-2-uc6lhd84 Elegant Bamboo Ball",
+  "category": "beverages",
+  "price": 45.9,
+  "stock": 50,
+  "details": {
+    "brand": "Kertzmann - Prosacco",
+    "origin": "Chile"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:15:07.020619+00:00"
+}

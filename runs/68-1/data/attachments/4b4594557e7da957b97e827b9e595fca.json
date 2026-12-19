@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8qc1hi9u Fresh Marble Sausages",
+    "category": "dairy-eggs",
+    "price": 4.41,
+    "stock": 23,
+    "details": {
+      "brand": "Botsford, Cremin and Konopelski",
+      "origin": "Luxembourg"
+    }
+  }
+}

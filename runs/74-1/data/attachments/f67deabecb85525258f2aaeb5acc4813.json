@@ -1,0 +1,15 @@
+{
+  "id": "63bce6a7-23d5-4853-8977-28dd1dafb8ed",
+  "product_name": "QA-4-2g7lbl1t Rustic Metal Mouse",
+  "category": "meat-seafood",
+  "price": 42.03,
+  "stock": 36,
+  "details": {
+    "brand": "Haley - Hoeger",
+    "origin": "Lesotho"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:04.434642+00:00"
+}

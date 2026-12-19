@@ -1,0 +1,15 @@
+{
+  "id": "e3e55878-904e-4ec9-b2a4-1d52052714c6",
+  "product_name": "QA-1-vhr5asd8 Bespoke Concrete Bacon",
+  "category": "dairy-eggs",
+  "price": 27.98,
+  "stock": 12,
+  "details": {
+    "brand": "Russel - Labadie",
+    "origin": "Zambia"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:27.308727+00:00"
+}

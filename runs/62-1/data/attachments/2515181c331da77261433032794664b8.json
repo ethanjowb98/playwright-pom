@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-mg2mt0ls Licensed Granite Pants",
+    "category": "snacks",
+    "price": 48.7,
+    "stock": 26,
+    "details": {
+      "brand": "Herman - Kuhn",
+      "origin": "Cook Islands"
+    }
+  }
+}

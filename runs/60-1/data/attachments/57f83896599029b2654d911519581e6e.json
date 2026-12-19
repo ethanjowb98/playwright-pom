@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nuo1ctcd Handcrafted Wooden Pants",
+    "category": "frozen",
+    "price": 48.76,
+    "stock": 24,
+    "details": {
+      "brand": "Maggio LLC",
+      "origin": "Mozambique"
+    }
+  }
+}

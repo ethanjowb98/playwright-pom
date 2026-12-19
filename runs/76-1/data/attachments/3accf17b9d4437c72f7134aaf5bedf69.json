@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hx4yuv4l Oriental Granite Bike",
+    "category": "fresh-produce",
+    "price": 33.48,
+    "stock": 37,
+    "details": {
+      "brand": "Lockman and Sons",
+      "origin": "Republic of Korea"
+    }
+  }
+}

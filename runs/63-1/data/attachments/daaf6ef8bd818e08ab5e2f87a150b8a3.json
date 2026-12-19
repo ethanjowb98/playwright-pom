@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ickhd456 Practical Rubber Pizza",
+    "category": "bakery",
+    "price": 14.22,
+    "stock": 10,
+    "details": {
+      "brand": "Emard Group",
+      "origin": "Mali"
+    }
+  }
+}

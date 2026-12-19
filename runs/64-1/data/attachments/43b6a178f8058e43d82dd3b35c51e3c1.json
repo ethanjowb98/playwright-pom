@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-7cpv6mps Ergonomic Silk Car",
+    "category": "snacks",
+    "price": 37.69,
+    "stock": 32,
+    "details": {
+      "brand": "Becker-Beer LLC",
+      "origin": "Turks and Caicos Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kclu8hoi Incredible Marble Car",
+    "category": "beverages",
+    "price": 9.25,
+    "stock": 48,
+    "details": {
+      "brand": "Kerluke - Hartmann",
+      "origin": "Equatorial Guinea"
+    }
+  }
+}

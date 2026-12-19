@@ -1,0 +1,15 @@
+{
+  "id": "64a7b005-dd9f-40a5-85fd-ced3c8b3e930",
+  "product_name": "QA-1-c604059h Recycled Marble Sausages",
+  "category": "fresh-produce",
+  "price": 18.28,
+  "stock": 32,
+  "details": {
+    "brand": "Prosacco, Dicki and Wehner",
+    "origin": "Nicaragua"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:21:23.60122+00:00"
+}

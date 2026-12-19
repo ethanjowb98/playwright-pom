@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-bxd97oqc Incredible Silk Tuna",
+    "category": "pantry",
+    "price": 45.81,
+    "stock": 27,
+    "details": {
+      "brand": "Monahan - Donnelly",
+      "origin": "Nauru"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

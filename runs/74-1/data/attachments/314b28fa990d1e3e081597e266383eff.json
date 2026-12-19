@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "07cc3cef-9f57-4a26-a31d-5aed0d964cee",
+    "order_number": "O45933",
+    "status": "pending",
+    "total_amount": 120.72,
+    "created_at": "2026-12-15T22:24:32.598218+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-xv4f0rca Licensed Bronze Car",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 40.24,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

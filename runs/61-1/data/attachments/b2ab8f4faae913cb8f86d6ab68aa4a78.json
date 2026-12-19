@@ -1,0 +1,15 @@
+{
+  "id": "5a41d123-9256-4a8f-8320-722c596e6430",
+  "product_name": "QA-1-xu3ibv70 Oriental Concrete Gloves",
+  "category": "pantry",
+  "price": 42.12,
+  "stock": 13,
+  "details": {
+    "brand": "Mann, Greenholt and Stokes",
+    "origin": "Chile"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:11:15.052676+00:00"
+}

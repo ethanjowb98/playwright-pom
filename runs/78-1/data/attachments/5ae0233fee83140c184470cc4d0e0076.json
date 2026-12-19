@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ezt4dunm Generic Concrete Chair",
+    "category": "household",
+    "price": 21.84,
+    "stock": 40,
+    "details": {
+      "brand": "Schumm, Pacocha and Sipes",
+      "origin": "Uganda"
+    }
+  }
+}

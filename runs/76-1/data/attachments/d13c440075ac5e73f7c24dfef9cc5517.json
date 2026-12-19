@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-pf7o2uxg sort Bravo",
+    "category": "household",
+    "price": 42.09,
+    "stock": 15,
+    "details": {
+      "brand": "Effertz, Wehner and Lockman",
+      "origin": "Saint Helena"
+    }
+  }
+}

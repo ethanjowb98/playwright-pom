@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-27fvzedq Luxurious Aluminum Tuna",
+    "category": "bakery",
+    "price": 22.59,
+    "stock": 44,
+    "details": {
+      "brand": "Lowe, Graham and Prosacco",
+      "origin": "Australia"
+    }
+  }
+}

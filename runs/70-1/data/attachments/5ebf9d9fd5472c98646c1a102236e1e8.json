@@ -1,0 +1,15 @@
+{
+  "id": "a6a435d9-8c0a-495d-a05d-79c15eba96cb",
+  "product_name": "QA-1-e1fa76ck Bespoke Metal Pants",
+  "category": "dairy-eggs",
+  "price": 36.39,
+  "stock": 35,
+  "details": {
+    "brand": "Mayer - Ortiz",
+    "origin": "Norfolk Island"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:52:31.095318+00:00"
+}

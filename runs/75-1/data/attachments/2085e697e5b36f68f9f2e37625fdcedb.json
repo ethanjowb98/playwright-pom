@@ -1,0 +1,15 @@
+{
+  "id": "d8384ef1-0d38-44a1-96da-a0797a96720f",
+  "product_name": "QA-1-yfvxcjoh Awesome Bronze Ball",
+  "category": "meat-seafood",
+  "price": 23.27,
+  "stock": 40,
+  "details": {
+    "brand": "Fritsch-Schulist Group",
+    "origin": "China"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:42.237649+00:00"
+}

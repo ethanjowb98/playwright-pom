@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-kl9yak7x Intelligent Ceramic Salad",
+    "category": "snacks",
+    "price": 26.27,
+    "stock": "x",
+    "details": {
+      "brand": "Hahn LLC",
+      "origin": "Tanzania"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-qwqpzlzz Soft Rubber Shoes",
+    "category": "household",
+    "price": 34.26,
+    "stock": 43,
+    "details": {
+      "brand": "Mertz Group",
+      "origin": "Morocco"
+    }
+  }
+}

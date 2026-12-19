@@ -1,0 +1,15 @@
+{
+  "id": "b6539eb7-2d3d-451b-bd33-d9a2fb86e9e8",
+  "product_name": "QA-1-trxezre2 Soft Marble Pizza",
+  "category": "frozen",
+  "price": 15.66,
+  "stock": 26,
+  "details": {
+    "brand": "Emard, Carroll and Vandervort",
+    "origin": "Comoros"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:31.061532+00:00"
+}

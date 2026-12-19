@@ -1,0 +1,15 @@
+{
+  "id": "d2491a52-87fb-4850-b2ca-9c3fdf4039d9",
+  "product_name": "QA-1-rhscdrua Oriental Bamboo Cheese",
+  "category": "snacks",
+  "price": 29.94,
+  "stock": 14,
+  "details": {
+    "brand": "Kuphal, Leffler and Wiza",
+    "origin": "South Africa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-30T12:38:40.309362+00:00"
+}

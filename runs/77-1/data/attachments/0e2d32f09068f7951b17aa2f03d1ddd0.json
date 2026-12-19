@@ -1,0 +1,17 @@
+[
+  {
+    "id": "c8fd45d6-7f4c-4e30-8859-34565857eb5d",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-z46401ss Elegant Wooden Salad",
+    "category": "frozen",
+    "price": 22.26,
+    "details": {
+      "brand": "Kerluke, Ebert and Robel",
+      "origin": "Kenya"
+    },
+    "created_at": "2026-12-18T09:00:07.477625+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": true,
+    "stock": 32
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "id": "9cb40a7c-006f-4ba6-a6ec-c523c5a0b605",
+  "product_name": "QA-5-vj75gc7q Bespoke Bamboo Bacon",
+  "category": "bakery",
+  "price": 12.92,
+  "stock": 48,
+  "details": {
+    "brand": "Franecki Inc",
+    "origin": "Serbia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:11:05.989981+00:00"
+}

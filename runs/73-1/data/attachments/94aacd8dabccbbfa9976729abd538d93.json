@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bfcflmyz Modern Aluminum Gloves",
+    "category": "bakery",
+    "price": 15.41,
+    "stock": 48,
+    "details": {
+      "brand": "Quigley - Abbott",
+      "origin": "Belarus"
+    }
+  }
+}

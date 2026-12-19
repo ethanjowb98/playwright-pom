@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wjlz5ljl Licensed Ceramic Chicken",
+    "category": "other",
+    "price": 38.9,
+    "stock": 18,
+    "details": {
+      "brand": "Harvey, Smitham and Beer",
+      "origin": "San Marino"
+    }
+  }
+}

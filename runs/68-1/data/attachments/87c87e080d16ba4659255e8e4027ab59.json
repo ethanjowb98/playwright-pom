@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-5eqos75t Small Silk Mouse",
+    "category": "pantry",
+    "price": 3.62,
+    "stock": 18,
+    "details": {
+      "brand": "Wintheiser Inc",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "0c67ce67-7ca4-40bf-82a7-6a5f6e47a822",
+  "product_name": "QA-1-wsg3hvfv Incredible Granite Chicken",
+  "category": "bakery",
+  "price": 38.05,
+  "stock": 26,
+  "details": {
+    "brand": "Turcotte, Fadel and Hauck",
+    "origin": "Bolivia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:32.832257+00:00"
+}

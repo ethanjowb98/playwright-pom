@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "1bda0651-affc-4037-a794-d063f11cfa7b",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "cancelled",
+    "total_amount": 87.84,
+    "notes": null,
+    "created_at": "2026-11-29T11:16:31.920481+00:00",
+    "updated_at": "2026-11-29T11:16:31.920481+00:00",
+    "order_number": "O95323"
+  }
+}

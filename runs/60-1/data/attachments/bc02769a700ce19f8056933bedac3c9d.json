@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-soalgl3v Incredible Ceramic Shoes",
+    "category": "bakery",
+    "price": 21.67,
+    "stock": 10,
+    "details": {
+      "brand": "Greenfelder - D'Amore",
+      "origin": "Indonesia"
+    }
+  }
+}

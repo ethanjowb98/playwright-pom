@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "e4cfe954-f21e-42e9-a79a-7667cd4f9ea0",
+    "order_number": "O46983",
+    "status": "pending",
+    "total_amount": 146.37,
+    "created_at": "2026-12-12T17:34:03.500152+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-sfn724is Recycled Rubber Computer",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 48.79,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

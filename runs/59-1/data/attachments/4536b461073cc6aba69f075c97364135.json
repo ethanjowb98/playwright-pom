@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6gh7i2ge Gorgeous Silk Mouse",
+    "category": "household",
+    "price": 28.74,
+    "stock": 38,
+    "details": {
+      "brand": "Ryan and Sons",
+      "origin": "Mozambique"
+    }
+  }
+}

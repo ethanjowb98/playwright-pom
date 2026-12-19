@@ -1,0 +1,15 @@
+{
+  "id": "712baef9-a751-46c7-8074-20af7cd3639c",
+  "product_name": "QA-1-dbgt0txu Electronic Granite Computer",
+  "category": "snacks",
+  "price": 1.49,
+  "stock": 2,
+  "details": {
+    "brand": "Conroy - Pacocha",
+    "origin": "United States Minor Outlying Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:55.552683+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-86jcrkg6 sort Alpha",
+    "category": "bakery",
+    "price": 47.38,
+    "stock": 39,
+    "details": {
+      "brand": "Moen - Jones",
+      "origin": "Tajikistan"
+    }
+  }
+}

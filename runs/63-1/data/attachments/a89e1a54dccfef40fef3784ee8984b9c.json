@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-86jcrkg6 sort Charlie",
+    "category": "other",
+    "price": 27.75,
+    "stock": 37,
+    "details": {
+      "brand": "Stehr, Walker and Abbott",
+      "origin": "South Sudan"
+    }
+  }
+}

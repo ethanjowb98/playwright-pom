@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qcodaokj Ergonomic Aluminum Salad",
+    "category": "pantry",
+    "price": 25.16,
+    "stock": 21,
+    "details": {
+      "brand": "Goodwin - Ankunding",
+      "origin": "Botswana"
+    }
+  }
+}

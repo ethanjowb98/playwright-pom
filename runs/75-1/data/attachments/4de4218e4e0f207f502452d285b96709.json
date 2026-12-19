@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-inhonch5 Oriental Rubber Bike",
+    "category": "other",
+    "price": 45.28,
+    "stock": 49,
+    "details": {
+      "brand": "Greenholt, Raynor and Zemlak-Purdy",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

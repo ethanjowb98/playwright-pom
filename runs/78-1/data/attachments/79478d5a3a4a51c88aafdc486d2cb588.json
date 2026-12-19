@@ -1,0 +1,15 @@
+{
+  "id": "1a4d76b9-562a-49e9-8e7a-b7e9a068227f",
+  "product_name": "QA-1-qidta4ng Unbranded Marble Pants",
+  "category": "snacks",
+  "price": 31.46,
+  "stock": 50,
+  "details": {
+    "brand": "Rosenbaum - Collier",
+    "origin": "Botswana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:50:06.205871+00:00"
+}

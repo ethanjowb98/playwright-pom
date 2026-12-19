@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o5hk6zjl Tasty Bronze Chicken",
+    "category": "frozen",
+    "price": 2.34,
+    "stock": 2,
+    "details": {
+      "brand": "Kiehn, Rodriguez and Nitzsche",
+      "origin": "Mauritius"
+    }
+  }
+}

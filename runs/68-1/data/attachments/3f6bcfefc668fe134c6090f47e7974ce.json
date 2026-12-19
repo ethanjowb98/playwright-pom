@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k8zs3pam Rustic Silk Chips",
+    "category": "pantry",
+    "price": 26.17,
+    "stock": 24,
+    "details": {
+      "brand": "Goodwin - Kessler",
+      "origin": "Christmas Island"
+    }
+  }
+}

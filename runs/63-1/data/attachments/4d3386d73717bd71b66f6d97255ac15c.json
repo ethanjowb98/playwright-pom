@@ -1,0 +1,15 @@
+{
+  "id": "841ed75a-a3eb-48db-826b-3082c035df9d",
+  "product_name": "QA-8-si1l8suo sort Charlie",
+  "category": "beverages",
+  "price": 6.73,
+  "stock": 24,
+  "details": {
+    "brand": "Mraz - Smitham",
+    "origin": "Canada"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:47.873786+00:00"
+}

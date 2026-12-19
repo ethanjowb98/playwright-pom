@@ -1,0 +1,15 @@
+{
+  "id": "3c8fefc2-176a-4244-868b-acf8e21c4e5d",
+  "product_name": "QA-1-otj22vgm Awesome Bamboo Bacon",
+  "category": "bakery",
+  "price": 32.51,
+  "stock": 26,
+  "details": {
+    "brand": "Spinka, Ward and Wolf",
+    "origin": "Côte d'Ivoire"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:33:11.971109+00:00"
+}

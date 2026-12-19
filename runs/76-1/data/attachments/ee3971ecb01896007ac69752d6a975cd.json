@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z0zi7548 Gorgeous Granite Bike",
+    "category": "pantry",
+    "price": 43.14,
+    "stock": 11,
+    "details": {
+      "brand": "Rath, Mante and Welch",
+      "origin": "Oman"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

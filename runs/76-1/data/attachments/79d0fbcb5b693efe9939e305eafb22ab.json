@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "8e92baaa-e1da-4c7d-85b6-e67cc7ab5231",
+    "order_number": "O88271",
+    "status": "pending",
+    "total_amount": 12.11,
+    "created_at": "2026-12-17T09:05:26.857386+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-q5avact5 Handmade Granite Cheese",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 12.11,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k7ch4zpe Licensed Cotton Computer",
+    "category": "other",
+    "price": 24.01,
+    "stock": 46,
+    "details": {
+      "brand": "Koss - Murphy",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

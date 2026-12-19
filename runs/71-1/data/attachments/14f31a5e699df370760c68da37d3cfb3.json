@@ -1,0 +1,15 @@
+{
+  "id": "0c702cdf-c5a2-41a3-b287-3c51ae9be02d",
+  "product_name": "QA-1-lszhcz9h Oriental Bronze Hat",
+  "category": "meat-seafood",
+  "price": 11.24,
+  "stock": 18,
+  "details": {
+    "brand": "Mayer LLC",
+    "origin": "Brazil"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:34.984709+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-beejoqzg Soft Plastic Sausages",
+    "category": "frozen",
+    "price": 9.13,
+    "stock": 48,
+    "details": {
+      "brand": "Kuphal Inc",
+      "origin": "French Guiana"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gpr9n35j Unbranded Bronze Chair",
+    "category": "bakery",
+    "price": 17.15,
+    "stock": 40,
+    "details": {
+      "brand": "Casper - King",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

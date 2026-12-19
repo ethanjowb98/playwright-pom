@@ -1,0 +1,15 @@
+{
+  "id": "1d7e03c5-818f-496f-8562-828c9db2932a",
+  "product_name": "QA-1-tg02buxa Fresh Silk Chair",
+  "category": "pantry",
+  "price": 33.44,
+  "stock": 11,
+  "details": {
+    "brand": "Davis LLC",
+    "origin": "Svalbard & Jan Mayen Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:51:12.781796+00:00"
+}

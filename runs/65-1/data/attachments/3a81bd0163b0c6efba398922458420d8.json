@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5d216bd6-154c-4858-a2e8-cf708dd8069a",
+    "order_number": "O45475",
+    "status": "pending",
+    "total_amount": 15.36,
+    "created_at": "2026-12-06T11:09:38.322162+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-pd86auzs Sleek Marble Keyboard",
+        "category": "snacks",
+        "quantity": 2,
+        "price": 7.68,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

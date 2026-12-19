@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-m5zzqinq Incredible Silk Salad",
+    "category": "snacks",
+    "price": 40.81,
+    "stock": 42,
+    "details": {
+      "brand": "Padberg, Bahringer and Keebler",
+      "origin": "Montenegro"
+    }
+  }
+}

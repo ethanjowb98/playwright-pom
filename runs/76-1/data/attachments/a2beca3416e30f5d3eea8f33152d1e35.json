@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vut3gujl Practical Rubber Chair",
+    "category": "meat-seafood",
+    "price": 16.59,
+    "stock": 0,
+    "details": {
+      "brand": "Kunde, Lowe and Lemke",
+      "origin": "Mozambique"
+    }
+  }
+}

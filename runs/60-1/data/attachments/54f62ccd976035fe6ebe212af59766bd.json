@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-zvsz9ikz sort Bravo",
+    "category": "dairy-eggs",
+    "price": 35.52,
+    "stock": 45,
+    "details": {
+      "brand": "Dach Inc",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

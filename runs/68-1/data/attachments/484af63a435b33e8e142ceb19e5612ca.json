@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9v8tfgki Intelligent Steel Chips",
+    "price": 25.28,
+    "stock": 35,
+    "details": {
+      "brand": "Waters - Hintz",
+      "origin": "Aruba"
+    }
+  }
+}

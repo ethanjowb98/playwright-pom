@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w4lmaqr9 Luxurious Rubber Mouse",
+    "category": "bakery",
+    "price": 41.32,
+    "stock": 43,
+    "details": {
+      "brand": "Abbott, Prosacco and Wehner",
+      "origin": "Myanmar"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4cgpd65y Fresh Wooden Car",
+    "category": "fresh-produce",
+    "price": 6.84,
+    "stock": 22,
+    "details": {
+      "brand": "Carter - Bednar",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "0dba48fe-aa39-4665-bca1-67870eaea1a1",
+    "order_number": "O82441",
+    "status": "pending",
+    "total_amount": 14.99,
+    "created_at": "2026-12-14T18:12:00.466036+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-moepc0yx Luxurious Cotton Towels",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 14.99,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

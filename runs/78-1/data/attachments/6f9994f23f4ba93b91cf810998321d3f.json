@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m68u4sqs Unbranded Marble Shirt",
+    "category": "other",
+    "price": 31.11,
+    "stock": 41,
+    "details": {
+      "brand": "Batz and Sons",
+      "origin": "Gibraltar"
+    }
+  }
+}

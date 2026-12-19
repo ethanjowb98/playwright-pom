@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x6rmh02l Incredible Ceramic Mouse",
+    "category": "dairy-eggs",
+    "price": 16.65,
+    "stock": 2,
+    "details": {
+      "brand": "Walter - VonRueden",
+      "origin": "Monaco"
+    }
+  }
+}

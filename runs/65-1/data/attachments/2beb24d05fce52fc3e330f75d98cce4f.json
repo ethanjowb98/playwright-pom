@@ -1,0 +1,15 @@
+{
+  "id": "d81de103-d953-4991-b400-53d7d8ccdb03",
+  "product_name": "QA-1-2fatd0a1 sort Charlie",
+  "category": "bakery",
+  "price": 13.52,
+  "stock": 50,
+  "details": {
+    "brand": "Champlin Inc",
+    "origin": "Saudi Arabia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:04.969496+00:00"
+}

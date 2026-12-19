@@ -1,0 +1,27 @@
+{
+  "id": "c7bee10f-ff29-49a3-8e6f-d1cbc3bbc1ec",
+  "order_number": "O99617",
+  "status": "pending",
+  "total_amount": 53.68,
+  "notes": null,
+  "created_at": "2026-11-29T11:15:34.645517+00:00",
+  "updated_at": "2026-11-29T11:15:34.645517+00:00",
+  "items": [
+    {
+      "product_id": "18b1d8be-c1ed-4f0d-8ba7-9651f322b92a",
+      "product_name": "QA-1-xjxjnpai Gorgeous Ceramic Fish",
+      "category": "snacks",
+      "quantity": 1,
+      "price": 8.5,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "2a917dba-5535-457e-a539-557c1591f47d",
+      "product_name": "QA-1-27fvzedq Luxurious Aluminum Tuna",
+      "category": "bakery",
+      "quantity": 2,
+      "price": 22.59,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d4c6qti7 Unbranded Wooden Pizza",
+    "category": "snacks",
+    "price": 9.13,
+    "stock": 15,
+    "details": {
+      "brand": "Heller, Kunze and Bergnaum",
+      "origin": "Curaçao"
+    }
+  }
+}

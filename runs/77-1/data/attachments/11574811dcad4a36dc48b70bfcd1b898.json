@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-n143ymrk Incredible Cotton Computer",
+    "category": "household",
+    "price": 10.5,
+    "stock": 32,
+    "details": {
+      "brand": "Donnelly, Krajcik and Kerluke",
+      "origin": "Haiti"
+    }
+  }
+}

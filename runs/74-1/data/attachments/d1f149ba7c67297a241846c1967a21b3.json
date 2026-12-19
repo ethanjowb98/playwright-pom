@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "314ae408-21c7-4531-bf33-b532887d0394",
+    "order_number": "O41925",
+    "status": "pending",
+    "total_amount": 106.62,
+    "created_at": "2026-12-15T22:27:17.4745+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-gad9oc37 Incredible Granite Salad",
+        "category": "other",
+        "quantity": 3,
+        "price": 35.54,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

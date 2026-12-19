@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "pantry",
+    "price": 26.45,
+    "stock": 44,
+    "details": {
+      "brand": "Bruen - Waelchi",
+      "origin": "Christmas Island"
+    }
+  }
+}

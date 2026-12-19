@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vgzi0olg Ergonomic Marble Cheese",
+    "category": "other",
+    "price": 22.5,
+    "stock": 35,
+    "details": {
+      "brand": "Schaefer Inc",
+      "origin": "Barbados"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

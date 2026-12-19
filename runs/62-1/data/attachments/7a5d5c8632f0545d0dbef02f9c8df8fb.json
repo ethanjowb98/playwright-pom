@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "4143a1ab-cc22-4b10-a03c-2b8e2a2ce17d",
+    "order_number": "O81110",
+    "status": "pending",
+    "total_amount": 100.77,
+    "created_at": "2026-12-03T01:22:11.796369+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-sarypqdv Practical Ceramic Gloves",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 33.59,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

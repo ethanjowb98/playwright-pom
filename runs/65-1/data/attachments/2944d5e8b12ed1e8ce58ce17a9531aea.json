@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7vkyy1ue Frozen Marble Chips",
+    "category": "fresh-produce",
+    "price": 45.14,
+    "stock": 47,
+    "details": {
+      "brand": "Prohaska - Hegmann",
+      "origin": "Haiti"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0d7fsegm Fresh Metal Pants",
+    "category": "snacks",
+    "price": 23.22,
+    "stock": 11,
+    "details": {
+      "brand": "Beahan - Donnelly",
+      "origin": "North Macedonia"
+    }
+  }
+}

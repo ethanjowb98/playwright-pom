@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-hkotyp56 Tasty Plastic Bike",
+    "category": "snacks",
+    "price": 24.31,
+    "stock": 13,
+    "details": {
+      "brand": "Connelly, Schiller and Zemlak",
+      "origin": "Libyan Arab Jamahiriya"
+    },
+    "weighted": false
+  }
+}

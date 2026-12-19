@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-azww4vjn Electronic Bronze Gloves",
+    "category": "snacks",
+    "price": 3.45,
+    "stock": 49,
+    "details": {
+      "brand": "Pfannerstill Inc",
+      "origin": "Cyprus"
+    },
+    "weighted": true
+  }
+}

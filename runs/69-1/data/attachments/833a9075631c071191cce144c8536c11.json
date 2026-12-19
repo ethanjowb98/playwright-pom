@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-48dphanl Intelligent Bronze Shoes",
+    "category": "other",
+    "price": 37.65,
+    "stock": 36,
+    "details": {
+      "brand": "Christiansen Inc",
+      "origin": "Gibraltar"
+    }
+  }
+}

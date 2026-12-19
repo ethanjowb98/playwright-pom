@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "980638f6-9977-4995-a2c4-f7f1fdd4d6d6",
+    "order_number": "O31164",
+    "status": "pending",
+    "total_amount": 66.03,
+    "created_at": "2026-12-04T03:45:00.306548+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-obzj8uwz Fantastic Granite Cheese",
+        "category": "other",
+        "quantity": 3,
+        "price": 22.01,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

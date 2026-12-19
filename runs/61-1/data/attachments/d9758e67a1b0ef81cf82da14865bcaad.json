@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "cb87595d-406e-47fc-92dd-e22cbadae826",
+    "order_number": "O81415",
+    "status": "pending",
+    "total_amount": 25.41,
+    "created_at": "2026-12-01T20:09:28.365386+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-e5336o04 Handcrafted Bronze Tuna",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 25.41,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

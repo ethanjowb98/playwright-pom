@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zsgaun96 Tasty Rubber Shoes",
+    "category": "household",
+    "price": 36.28,
+    "stock": 27,
+    "details": {
+      "brand": "Bergnaum LLC",
+      "origin": "Tanzania"
+    },
+    "temperature_zone": "Dry"
+  }
+}

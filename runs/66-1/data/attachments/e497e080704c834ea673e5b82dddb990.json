@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-sfmljxaw Fantastic Metal Ball",
+    "category": "beverages",
+    "price": 48.32,
+    "stock": 27,
+    "details": {
+      "brand": "Frami - Marquardt",
+      "origin": "Armenia"
+    },
+    "weighted": true
+  }
+}

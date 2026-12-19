@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-967rzw5x Ergonomic Bamboo Pants",
+    "category": "dairy-eggs",
+    "price": 41.03,
+    "stock": 2,
+    "details": {
+      "brand": "Cronin - Yost",
+      "origin": "Albania"
+    }
+  }
+}

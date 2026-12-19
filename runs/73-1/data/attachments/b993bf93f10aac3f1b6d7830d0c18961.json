@@ -1,0 +1,15 @@
+{
+  "id": "bb05e091-3f08-4d25-81e2-fc473589be2e",
+  "product_name": "QA-1-u21s6ho0 Rustic Steel Mouse",
+  "category": "household",
+  "price": 1.42,
+  "stock": 29,
+  "details": {
+    "brand": "Schumm Group",
+    "origin": "Sweden"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:12:10.242628+00:00"
+}

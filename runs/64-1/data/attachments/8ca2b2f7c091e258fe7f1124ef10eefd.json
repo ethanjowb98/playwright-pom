@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-sd0kbaa5 Unbranded Metal Gloves",
+    "category": "dairy-eggs",
+    "price": 8.43,
+    "stock": "x",
+    "details": {
+      "brand": "Boyer - Konopelski",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

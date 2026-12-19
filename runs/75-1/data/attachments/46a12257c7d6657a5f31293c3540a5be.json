@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-fuo3qs1w sort Alpha",
+    "category": "household",
+    "price": 45.15,
+    "stock": 28,
+    "details": {
+      "brand": "Bartoletti, Stoltenberg and Johns",
+      "origin": "Panama"
+    }
+  }
+}

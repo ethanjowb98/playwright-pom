@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fri7nsab sort Bravo",
+    "category": "pantry",
+    "price": 32.04,
+    "stock": 46,
+    "details": {
+      "brand": "Konopelski - Smitham",
+      "origin": "Sri Lanka"
+    }
+  }
+}

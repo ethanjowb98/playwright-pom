@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o0gb7lqs Oriental Gold Hat",
+    "category": "bakery",
+    "price": 31.31,
+    "stock": 14,
+    "details": {
+      "brand": "Corwin LLC",
+      "origin": "Nigeria"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2fbp4fhd sort Charlie",
+    "category": "frozen",
+    "price": 2.05,
+    "stock": 39,
+    "details": {
+      "brand": "Kemmer - Runolfsson",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

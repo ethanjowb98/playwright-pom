@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "fe490461-4c70-4310-9d71-3b605517f6f1",
+    "order_number": "O22706",
+    "status": "pending",
+    "total_amount": 54.4,
+    "created_at": "2026-12-04T03:46:10.275363+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-2u4h7keb Generic Metal Salad",
+        "category": "bakery",
+        "quantity": 2,
+        "price": 27.2,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

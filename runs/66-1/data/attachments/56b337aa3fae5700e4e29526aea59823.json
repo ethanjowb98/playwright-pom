@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "67d05dcb-7ca0-438d-88a6-a918a300c121",
+      "product_id": "92eb2304-eb36-4654-abb0-9f5fea87966a",
+      "product_name": "QA-1-4ve4xmhb Sleek Wooden Pants",
+      "price": 17.66,
+      "category": "beverages",
+      "quantity": 1,
+      "created_at": "2026-12-07T12:25:36.106524+00:00",
+      "updated_at": "2026-12-07T12:25:36.106524+00:00"
+    },
+    {
+      "id": "53a2132d-42ad-4baa-b6c4-0855c9243307",
+      "product_id": "c7668ea7-a437-4f75-a8cb-ea4fc3b9886e",
+      "product_name": "QA-1-2jowesde Incredible Ceramic Computer",
+      "price": 30.78,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-07T12:25:36.654758+00:00",
+      "updated_at": "2026-12-07T12:25:36.654758+00:00"
+    }
+  ]
+}

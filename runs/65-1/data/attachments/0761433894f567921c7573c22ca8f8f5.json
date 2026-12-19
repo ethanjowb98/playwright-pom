@@ -1,0 +1,15 @@
+{
+  "id": "28a0c88e-aaad-49e3-8e12-5d2bbb6ee005",
+  "product_name": "QA-7-s7s1y3z5 Handmade Bronze Bike",
+  "category": "bakery",
+  "price": 10.64,
+  "stock": 21,
+  "details": {
+    "brand": "Runolfsdottir LLC",
+    "origin": "Myanmar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:35.238012+00:00"
+}

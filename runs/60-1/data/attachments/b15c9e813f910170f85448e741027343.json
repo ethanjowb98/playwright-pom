@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-jzpikh3z Refined Metal Ball",
+    "category": "meat-seafood",
+    "price": 7.54,
+    "stock": -5,
+    "details": {
+      "brand": "Keebler and Sons",
+      "origin": "Senegal"
+    }
+  }
+}

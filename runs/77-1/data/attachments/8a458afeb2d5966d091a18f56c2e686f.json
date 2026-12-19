@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6kh6n5mu Rustic Plastic Soap",
+    "category": "other",
+    "price": 46.05,
+    "stock": 28,
+    "details": {
+      "brand": "Terry, Howe and Buckridge",
+      "origin": "Malawi"
+    }
+  }
+}

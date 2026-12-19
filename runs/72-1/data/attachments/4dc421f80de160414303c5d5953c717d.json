@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-22kqf5ab Rustic Gold Pizza",
+    "category": "meat-seafood",
+    "price": 5.3,
+    "stock": 40,
+    "details": {
+      "brand": "Walker - Schultz",
+      "origin": "Mexico"
+    }
+  }
+}

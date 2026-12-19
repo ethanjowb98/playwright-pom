@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mg5smyx3 Electronic Bronze Chips",
+    "category": "pantry",
+    "price": 11.39,
+    "stock": 21,
+    "details": {
+      "brand": "Flatley - Orn",
+      "origin": "Lesotho"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-hyrz26k0 Electronic Plastic Mouse",
+    "category": "other",
+    "price": 17.16,
+    "stock": 10,
+    "details": {
+      "brand": "Morar and Sons",
+      "origin": "Afghanistan"
+    }
+  }
+}

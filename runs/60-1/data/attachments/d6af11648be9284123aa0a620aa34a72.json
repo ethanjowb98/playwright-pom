@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-evo7tvqo Luxurious Concrete Sausages",
+    "price": 7.06,
+    "stock": 42,
+    "details": {
+      "brand": "Collier, Lueilwitz and Pfeffer",
+      "origin": "Bulgaria"
+    }
+  }
+}

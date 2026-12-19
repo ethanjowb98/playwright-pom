@@ -1,0 +1,15 @@
+{
+  "id": "f1d338d3-0afb-48ff-85ef-42bcc6794047",
+  "product_name": "QA-2-yxkra82z Fresh Rubber Keyboard",
+  "category": "snacks",
+  "price": 42.75,
+  "stock": 27,
+  "details": {
+    "brand": "Beer - Prosacco",
+    "origin": "Malta"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:07.271087+00:00"
+}

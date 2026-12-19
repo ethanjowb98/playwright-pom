@@ -1,0 +1,15 @@
+{
+  "id": "203aeb0d-1704-421d-9dfb-dd7c4d6bf1ee",
+  "product_name": "QA-1-u14frcwy Fantastic Silk Computer",
+  "category": "meat-seafood",
+  "price": 8.68,
+  "stock": 33,
+  "details": {
+    "brand": "Bruen Group",
+    "origin": "Bulgaria"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:09.274715+00:00"
+}

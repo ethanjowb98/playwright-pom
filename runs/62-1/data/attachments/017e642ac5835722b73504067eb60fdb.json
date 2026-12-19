@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wcquhm3g Handcrafted Aluminum Towels",
+    "category": "beverages",
+    "price": 41.98,
+    "stock": 44,
+    "details": {
+      "brand": "Beatty, Reichel and Reynolds",
+      "origin": "Argentina"
+    }
+  }
+}

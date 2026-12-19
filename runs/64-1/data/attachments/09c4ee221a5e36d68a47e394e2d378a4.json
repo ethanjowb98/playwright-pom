@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-rrlttuxz Practical Steel Hat",
+    "category": "household",
+    "price": 2.03,
+    "stock": 38,
+    "details": {
+      "brand": "Hackett, Kassulke and Simonis",
+      "origin": "Christmas Island"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

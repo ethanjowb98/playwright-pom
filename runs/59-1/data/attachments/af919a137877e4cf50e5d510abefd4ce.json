@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-msg2uqx3 Bespoke Metal Tuna",
+    "category": "pantry",
+    "price": 44.41,
+    "stock": 12,
+    "details": {
+      "brand": "Haley, Stracke-Predovic and Volkman",
+      "origin": "Venezuela"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

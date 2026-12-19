@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gtm7mdh2 Oriental Concrete Soap",
+    "category": "household",
+    "price": 23.52,
+    "stock": 2,
+    "details": {
+      "brand": "Ullrich, Von-Stracke and Wilderman",
+      "origin": "Kiribati"
+    }
+  }
+}

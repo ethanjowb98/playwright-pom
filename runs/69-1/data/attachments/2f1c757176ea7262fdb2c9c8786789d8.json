@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-30gt6wee Intelligent Cotton Shirt",
+    "category": "pantry",
+    "price": 45.72,
+    "stock": 23,
+    "details": {
+      "brand": "Upton, Von and Lakin",
+      "origin": "Japan"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

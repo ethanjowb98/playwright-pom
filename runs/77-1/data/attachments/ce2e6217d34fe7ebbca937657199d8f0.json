@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-uean0k2q Recycled Wooden Towels",
+    "category": "meat-seafood",
+    "price": 41.55,
+    "stock": 39,
+    "details": {
+      "batch": "QA-6-neejq8qu batch"
+    }
+  }
+}

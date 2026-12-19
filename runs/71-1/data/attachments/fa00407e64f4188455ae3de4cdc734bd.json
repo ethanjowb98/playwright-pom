@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dbgt0txu Electronic Granite Computer",
+    "category": "snacks",
+    "price": 1.49,
+    "stock": 2,
+    "details": {
+      "brand": "Conroy - Pacocha",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

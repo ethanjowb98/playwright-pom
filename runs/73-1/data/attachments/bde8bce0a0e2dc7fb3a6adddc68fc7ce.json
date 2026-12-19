@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9r1nfbv9 Fresh Granite Shoes",
+    "category": "fresh-produce",
+    "price": 45.8,
+    "stock": 21,
+    "details": {
+      "brand": "Block-Strosin Group",
+      "origin": "Norway"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

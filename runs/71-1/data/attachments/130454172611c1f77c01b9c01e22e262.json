@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "2db8277d-13e0-4c92-a0ba-f29f75168133",
+      "product_id": "056974c5-e013-482b-a9e8-0ce650c057cd",
+      "product_name": "QA-1-cyb9ma0i Generic Wooden Computer",
+      "price": 2.2,
+      "category": "frozen",
+      "quantity": 3,
+      "created_at": "2026-12-12T17:36:51.326601+00:00",
+      "updated_at": "2026-12-12T17:36:51.326601+00:00"
+    }
+  ]
+}

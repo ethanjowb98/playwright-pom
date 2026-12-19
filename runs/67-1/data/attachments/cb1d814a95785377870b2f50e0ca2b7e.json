@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-3e6o5yic Modern Bronze Pizza",
+    "category": "fresh-produce",
+    "price": 42.7,
+    "stock": 20,
+    "details": {
+      "brand": "Brakus LLC",
+      "origin": "Martinique"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

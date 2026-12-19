@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-h54ao2cb Unbranded Ceramic Salad",
+    "category": "household",
+    "price": 27.31,
+    "stock": 42,
+    "details": {
+      "brand": "Towne - Stokes",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

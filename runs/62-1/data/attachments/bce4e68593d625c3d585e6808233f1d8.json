@@ -1,0 +1,15 @@
+{
+  "id": "3d61bc88-8891-4a6d-aaee-32d14e10822e",
+  "product_name": "QA-1-x2xgupyb Fresh Concrete Ball",
+  "category": "bakery",
+  "price": 11.81,
+  "stock": 42,
+  "details": {
+    "brand": "Hartmann Group",
+    "origin": "South Africa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:19:39.909721+00:00"
+}

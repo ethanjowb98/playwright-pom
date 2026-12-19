@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gkd3d49h Bespoke Gold Cheese",
+    "category": "pantry",
+    "price": 15.62,
+    "stock": 43,
+    "details": {
+      "brand": "Koch, Yundt and Friesen",
+      "origin": "Malawi"
+    }
+  }
+}

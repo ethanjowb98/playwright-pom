@@ -1,0 +1,15 @@
+{
+  "id": "03c60513-9d18-461a-8760-28227960137e",
+  "product_name": "QA-2-ivvm4t2k Licensed Silk Bike",
+  "category": "bakery",
+  "price": 35.77,
+  "stock": 23,
+  "details": {
+    "brand": "Halvorson - Wolf",
+    "origin": "Morocco"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:07.271073+00:00"
+}

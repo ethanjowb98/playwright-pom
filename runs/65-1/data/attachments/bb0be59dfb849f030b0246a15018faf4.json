@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-of75rqv3 Licensed Marble Chair",
+    "category": "pantry",
+    "price": 20.72,
+    "stock": 19,
+    "details": {
+      "brand": "MacGyver, Morissette and Effertz",
+      "origin": "Kiribati"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

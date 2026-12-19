@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-szecwsbl Modern Plastic Pants",
+    "category": "fresh-produce",
+    "price": 29.7,
+    "stock": 27,
+    "details": {
+      "brand": "Padberg - Walker",
+      "origin": "Grenada"
+    }
+  }
+}

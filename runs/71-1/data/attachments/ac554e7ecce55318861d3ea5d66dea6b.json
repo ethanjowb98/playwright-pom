@@ -1,0 +1,15 @@
+{
+  "id": "e83a32eb-e04c-44e5-8669-2dfe9702e0e1",
+  "product_name": "QA-8-b7bwb84k sort Charlie",
+  "category": "snacks",
+  "price": 35.5,
+  "stock": 41,
+  "details": {
+    "brand": "Moen, Herman and Haley",
+    "origin": "Åland Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:29.186916+00:00"
+}

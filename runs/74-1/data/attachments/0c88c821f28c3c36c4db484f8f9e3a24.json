@@ -1,0 +1,15 @@
+{
+  "id": "d10a74f4-802c-4da4-82c3-03c8a2dbaffd",
+  "product_name": "QA-1-0oo4cj2q Unbranded Wooden Hat",
+  "category": "dairy-eggs",
+  "price": 38.23,
+  "stock": 10,
+  "details": {
+    "brand": "Bradtke-Harris - Kertzmann",
+    "origin": "Saint Pierre and Miquelon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:39.798961+00:00"
+}

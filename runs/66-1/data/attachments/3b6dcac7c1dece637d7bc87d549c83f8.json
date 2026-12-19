@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-i9fk24w0 Handcrafted Marble Chicken",
+    "category": "bakery",
+    "price": 10.6,
+    "stock": 16,
+    "details": {
+      "brand": "Goodwin - Fahey",
+      "origin": "Saint Lucia"
+    }
+  }
+}

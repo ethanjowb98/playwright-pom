@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zp5qt7lk Ergonomic Cotton Table",
+    "category": "pantry",
+    "price": 9.21,
+    "stock": 2,
+    "details": {
+      "brand": "Yundt - Graham",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

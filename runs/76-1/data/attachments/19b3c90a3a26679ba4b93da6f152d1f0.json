@@ -1,0 +1,15 @@
+{
+  "id": "0bb67260-c4e8-4aa7-9663-d2fd16b1b550",
+  "product_name": "QA-3-d3sff30e Frozen Bronze Tuna",
+  "category": "beverages",
+  "price": 41.51,
+  "stock": 28,
+  "details": {
+    "brand": "Strosin - Conroy",
+    "origin": "Dominica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:12.067053+00:00"
+}

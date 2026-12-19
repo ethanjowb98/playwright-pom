@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zodpxna7 Tasty Aluminum Computer",
+    "category": "meat-seafood",
+    "price": 13.01,
+    "stock": 48,
+    "details": {
+      "brand": "Olson Inc",
+      "origin": "Iran"
+    }
+  }
+}

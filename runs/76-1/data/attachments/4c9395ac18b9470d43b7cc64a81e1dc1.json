@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kfb9g96v Oriental Steel Fish",
+    "category": "pantry",
+    "price": 23.91,
+    "stock": 31,
+    "details": {
+      "brand": "Feest and Sons",
+      "origin": "India"
+    }
+  }
+}

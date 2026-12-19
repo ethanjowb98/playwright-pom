@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hwdm4tfd Soft Granite Computer",
+    "category": "frozen",
+    "price": 5.23,
+    "stock": 40,
+    "details": {
+      "brand": "Marvin - Hamill",
+      "origin": "Taiwan"
+    }
+  }
+}

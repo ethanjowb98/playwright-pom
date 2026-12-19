@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "ce9f703e-b656-4ce6-a497-9b175434f768",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "processing",
+    "total_amount": 25.77,
+    "notes": null,
+    "created_at": "2026-12-10T17:30:29.76113+00:00",
+    "updated_at": "2026-12-10T17:30:29.76113+00:00",
+    "order_number": "O60503"
+  }
+}

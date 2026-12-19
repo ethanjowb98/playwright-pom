@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-re02fs8d Small Granite Hat",
+    "category": "beverages",
+    "price": 48.55,
+    "stock": 47,
+    "details": {
+      "brand": "Ledner-Heidenreich Inc",
+      "origin": "Åland Islands"
+    }
+  }
+}

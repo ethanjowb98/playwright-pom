@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-boync7ug Soft Concrete Salad",
+    "category": "other",
+    "price": 29.21,
+    "stock": 32,
+    "details": {
+      "brand": "Wilderman - Powlowski",
+      "origin": "Mauritius"
+    }
+  }
+}

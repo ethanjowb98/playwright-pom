@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-u3y1koas sort Alpha",
+    "category": "snacks",
+    "price": 18.23,
+    "stock": 31,
+    "details": {
+      "brand": "Collier - Abernathy",
+      "origin": "Ecuador"
+    }
+  }
+}

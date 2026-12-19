@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jv8tar5x Generic Silk Bacon",
+    "category": "frozen",
+    "price": 19.06,
+    "stock": 46,
+    "details": {
+      "brand": "Glover, Stehr and Feeney",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

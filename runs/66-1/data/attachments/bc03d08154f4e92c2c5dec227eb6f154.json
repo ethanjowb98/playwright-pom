@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "0274e160-3a2b-4a09-ad8b-effd07e68506",
+    "order_number": "O59871",
+    "status": "pending",
+    "total_amount": 39.6,
+    "created_at": "2026-12-07T12:23:38.95975+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-1f61do4l Practical Cotton Cheese",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 13.09,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-3l2wwuak Handmade Bamboo Salad",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 26.51,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "12060600-3a76-4d20-b6c3-1d57798047ab",
+  "order_number": "O90936",
+  "status": "pending",
+  "total_amount": 20.14,
+  "notes": "Leave at the door",
+  "created_at": "2026-12-15T22:24:16.768346+00:00",
+  "updated_at": "2026-12-15T22:24:16.768346+00:00",
+  "items": [
+    {
+      "product_id": "1eeb90fb-e095-45cf-a99c-ab2ee268642f",
+      "product_name": "QA-1-1a4azqjf Handcrafted Steel Bacon",
+      "category": "household",
+      "quantity": 1,
+      "price": 1.97,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "059f459e-430c-4879-bd92-2416df1a375f",
+      "product_name": "QA-1-bagid01l Practical Metal Chips",
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "price": 18.17,
+      "temperature_zone": null
+    }
+  ]
+}

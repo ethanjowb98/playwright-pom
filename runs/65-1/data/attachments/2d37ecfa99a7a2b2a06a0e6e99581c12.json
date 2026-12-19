@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "f667a548-9e23-432c-9c2a-ce004e5d0413",
+    "order_number": "O11296",
+    "status": "pending",
+    "total_amount": 122.85,
+    "created_at": "2026-12-06T11:10:20.6413+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-6m8xd1kn Practical Steel Bike",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 40.95,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

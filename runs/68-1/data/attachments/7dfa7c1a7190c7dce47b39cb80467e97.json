@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u3e66na6 Bespoke Silk Towels",
+    "category": "beverages",
+    "price": 38.83,
+    "stock": 23,
+    "details": {
+      "brand": "Douglas - Mueller",
+      "origin": "Belize"
+    }
+  }
+}

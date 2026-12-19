@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e8e5pqcf Unbranded Wooden Pants",
+    "category": "dairy-eggs",
+    "price": 10.94,
+    "stock": 29,
+    "details": {
+      "brand": "Hudson and Sons",
+      "origin": "Luxembourg"
+    }
+  }
+}

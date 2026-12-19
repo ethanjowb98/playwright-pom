@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9xq1efci Unbranded Wooden Table",
+    "category": "beverages",
+    "price": 24.19,
+    "stock": 34,
+    "details": {
+      "brand": "Welch - Hickle",
+      "origin": "Kenya"
+    }
+  }
+}

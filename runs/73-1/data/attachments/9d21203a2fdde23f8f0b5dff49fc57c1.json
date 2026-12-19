@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b55j7h3m Fresh Steel Salad",
+    "category": "fresh-produce",
+    "price": 34.97,
+    "stock": 16,
+    "details": {
+      "brand": "Jenkins - Abernathy",
+      "origin": "Kenya"
+    }
+  }
+}

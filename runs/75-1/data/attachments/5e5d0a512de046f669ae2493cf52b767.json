@@ -1,0 +1,15 @@
+{
+  "id": "4944442d-ab63-40a0-b517-163693dd4f2b",
+  "product_name": "QA-1-i80suhyx Tasty Aluminum Chicken",
+  "category": "household",
+  "price": 5.77,
+  "stock": 41,
+  "details": {
+    "brand": "Kunde - Howe",
+    "origin": "Suriname"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:53:12.672973+00:00"
+}

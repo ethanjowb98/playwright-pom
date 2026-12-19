@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "f3b295d5-458d-4785-ac3d-24981533a82c",
+    "order_number": "O39908",
+    "status": "pending",
+    "total_amount": 30.33,
+    "created_at": "2026-12-03T01:19:55.947295+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-o6jrm9iu Oriental Cotton Pizza",
+        "category": "household",
+        "quantity": 3,
+        "price": 4.21,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-3yjdxyib Luxurious Aluminum Salad",
+        "category": "beverages",
+        "quantity": 2,
+        "price": 8.85,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

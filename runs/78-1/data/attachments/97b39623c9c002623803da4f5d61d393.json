@@ -1,0 +1,19 @@
+{
+  "id": "500b1045-1a8d-4c17-bf66-496c3ddc34c9",
+  "order_number": "O51396",
+  "status": "cancelled",
+  "total_amount": 31.13,
+  "notes": null,
+  "created_at": "2026-12-19T08:49:57.405971+00:00",
+  "updated_at": "2026-12-19T08:49:57.405971+00:00",
+  "items": [
+    {
+      "product_id": "dd9145d6-6ff6-46c6-98a2-fe45f175a344",
+      "product_name": "QA-1-qbuz83lj Handcrafted Concrete Mouse",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 31.13,
+      "temperature_zone": null
+    }
+  ]
+}

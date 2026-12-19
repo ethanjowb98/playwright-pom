@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-fk4c4uov Bespoke Marble Pants",
+    "category": "bakery",
+    "price": 35.99,
+    "stock": 32,
+    "details": {
+      "brand": "Feeney, Johns-Lang and Beer",
+      "origin": "Pitcairn Islands"
+    }
+  }
+}

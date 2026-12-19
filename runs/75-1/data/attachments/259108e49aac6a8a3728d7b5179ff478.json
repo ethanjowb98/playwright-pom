@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "ad578b8f-13f1-4e85-84e7-fb67df76c828",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "cancelled",
+    "total_amount": 2.04,
+    "notes": null,
+    "created_at": "2026-12-16T13:54:00.275772+00:00",
+    "updated_at": "2026-12-16T13:54:00.275772+00:00",
+    "order_number": "O44427"
+  }
+}

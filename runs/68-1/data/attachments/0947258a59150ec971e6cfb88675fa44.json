@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-u1pehrwe Practical Concrete Computer",
+    "category": "bakery",
+    "price": 27.75,
+    "stock": 49,
+    "details": {
+      "brand": "Ward, Prosacco and Farrell",
+      "origin": "India"
+    },
+    "weighted": false
+  }
+}

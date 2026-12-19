@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-itomtmd7 Handmade Steel Chicken",
+    "category": "other",
+    "price": 9.27,
+    "stock": 13,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

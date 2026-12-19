@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-80fhw4m9 Fresh Bamboo Car",
+    "category": "bakery",
+    "price": 6.34,
+    "stock": 44,
+    "details": {
+      "brand": "Moore LLC",
+      "origin": "Slovenia"
+    }
+  }
+}

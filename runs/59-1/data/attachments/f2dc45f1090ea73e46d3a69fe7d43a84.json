@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "7ae1639b-2ade-49d3-aeae-2280be9dc175",
+      "product_id": "554eb143-ff2b-4d6d-8da3-ff4ca6d0f5eb",
+      "product_name": "QA-1-1svdjq8o Unbranded Steel Salad",
+      "price": 22.41,
+      "category": "frozen",
+      "quantity": 1,
+      "created_at": "2026-11-29T11:16:55.875676+00:00",
+      "updated_at": "2026-11-29T11:16:55.875676+00:00"
+    },
+    {
+      "id": "48cf0a40-c3e5-40bc-8ccd-b1b196c42ae4",
+      "product_id": "4c6ed2ab-6874-4905-b5ae-ae6f0a678bee",
+      "product_name": "QA-1-adw8jc60 Tasty Bronze Gloves",
+      "price": 6.55,
+      "category": "pantry",
+      "quantity": 2,
+      "created_at": "2026-11-29T11:16:56.515762+00:00",
+      "updated_at": "2026-11-29T11:16:56.515762+00:00"
+    }
+  ]
+}

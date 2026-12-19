@@ -1,0 +1,15 @@
+{
+  "id": "d1be1e13-2081-4068-8725-a1b644d303da",
+  "product_name": "QA-1-29hammku Modern Bronze Fish",
+  "category": "dairy-eggs",
+  "price": 31.23,
+  "stock": 10,
+  "details": {
+    "brand": "Runolfsson Group",
+    "origin": "Macao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:53:36.320552+00:00"
+}

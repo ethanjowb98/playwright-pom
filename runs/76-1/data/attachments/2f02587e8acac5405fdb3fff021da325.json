@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-87ax4v0o Tasty Concrete Keyboard",
+    "category": "dairy-eggs",
+    "price": 11.32,
+    "stock": 31,
+    "details": {
+      "brand": "Treutel-Beer, Pfannerstill and Rice",
+      "origin": "Greece"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

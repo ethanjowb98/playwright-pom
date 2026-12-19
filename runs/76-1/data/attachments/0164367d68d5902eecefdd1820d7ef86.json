@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "ebf16871-4d07-4693-af31-53c340161a35",
+    "order_number": "O14729",
+    "status": "pending",
+    "total_amount": 64.44,
+    "created_at": "2026-12-17T09:04:30.393517+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-hwr916ne Oriental Ceramic Chips",
+        "category": "beverages",
+        "quantity": 2,
+        "price": 32.22,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

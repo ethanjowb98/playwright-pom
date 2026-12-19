@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3m2ef6g1 Handcrafted Granite Towels",
+    "category": "beverages",
+    "price": 38.87,
+    "stock": 0,
+    "details": {
+      "brand": "Wunsch and Sons",
+      "origin": "Tokelau"
+    }
+  }
+}

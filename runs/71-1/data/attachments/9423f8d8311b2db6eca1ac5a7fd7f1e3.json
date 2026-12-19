@@ -1,0 +1,27 @@
+{
+  "id": "8c7acb6e-30a1-4346-9df9-e0ed37363235",
+  "order_number": "O48767",
+  "status": "pending",
+  "total_amount": 53.22,
+  "notes": null,
+  "created_at": "2026-12-12T17:33:55.187768+00:00",
+  "updated_at": "2026-12-12T17:33:55.187768+00:00",
+  "items": [
+    {
+      "product_id": "befe0db1-629c-4c1e-aede-b93fe2f4096e",
+      "product_name": "QA-1-t4gt8jwz Sleek Rubber Pants",
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "price": 20.45,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "9179c137-f2c1-459b-927f-4adda84250a0",
+      "product_name": "QA-1-rvoyfc0o Awesome Aluminum Keyboard",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 32.77,
+      "temperature_zone": null
+    }
+  ]
+}

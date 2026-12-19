@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-rzpvbl6m Fresh Gold Table",
+    "category": "other",
+    "price": 8.29,
+    "stock": 23,
+    "details": {
+      "brand": "Ritchie, Lakin and Fisher",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

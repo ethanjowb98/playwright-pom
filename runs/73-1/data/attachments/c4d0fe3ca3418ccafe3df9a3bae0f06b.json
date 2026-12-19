@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "51cd5df8-db3a-4e4c-9abb-c71eba607b53",
+      "product_id": "ced1cebc-dea8-430c-81e9-8f48ea84f6b6",
+      "product_name": "QA-1-mgeeusnx Sleek Cotton Fish",
+      "price": 2.64,
+      "category": "other",
+      "quantity": 3,
+      "created_at": "2026-12-14T18:14:23.472905+00:00",
+      "updated_at": "2026-12-14T18:14:23.472905+00:00"
+    },
+    {
+      "id": "408bb998-4e7f-45f1-ac78-2fdc853f125f",
+      "product_id": "a67c3f54-058c-4643-84bf-a8237ca1cea8",
+      "product_name": "QA-1-o0mcxx6f Awesome Gold Towels",
+      "price": 41.1,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-14T18:14:22.860155+00:00",
+      "updated_at": "2026-12-14T18:14:22.860155+00:00"
+    }
+  ]
+}

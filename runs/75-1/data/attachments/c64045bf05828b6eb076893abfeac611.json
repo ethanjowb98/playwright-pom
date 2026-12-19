@@ -1,0 +1,15 @@
+{
+  "id": "03588ca8-dfc1-4cdb-9665-3ba7fbae6c7e",
+  "product_name": "QA-1-3mwp0p6b Fresh Steel Salad",
+  "category": "pantry",
+  "price": 35.7,
+  "stock": 28,
+  "details": {
+    "brand": "Gibson, Stehr and Heaney",
+    "origin": "United States of America"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:55:18.061535+00:00"
+}

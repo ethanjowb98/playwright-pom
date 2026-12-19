@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-30elyp34 Fresh Silk Gloves",
+    "category": "fresh-produce",
+    "price": 13.33,
+    "stock": 12,
+    "details": {
+      "brand": "Koepp - McLaughlin",
+      "origin": "Algeria"
+    }
+  }
+}

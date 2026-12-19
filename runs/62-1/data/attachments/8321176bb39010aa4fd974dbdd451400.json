@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "d34e2e4c-389a-40d1-b637-f25c33595663",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "shipped",
+    "total_amount": 34.17,
+    "notes": null,
+    "created_at": "2026-12-03T01:19:16.913146+00:00",
+    "updated_at": "2026-12-03T01:19:16.913146+00:00",
+    "order_number": "O23460"
+  }
+}

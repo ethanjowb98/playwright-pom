@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-insxwl0l Generic Granite Cheese",
+    "category": "snacks",
+    "price": 6.47,
+    "stock": 36,
+    "details": {
+      "brand": "Senger - Schultz",
+      "origin": "Timor-Leste"
+    }
+  }
+}

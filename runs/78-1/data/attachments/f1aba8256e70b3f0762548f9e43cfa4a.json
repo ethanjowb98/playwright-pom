@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-kz93q48v Practical Gold Bike",
+    "category": "meat-seafood",
+    "price": 30.31,
+    "stock": 36,
+    "details": {
+      "brand": "Botsford, Schimmel and Pagac",
+      "origin": "Qatar"
+    }
+  }
+}

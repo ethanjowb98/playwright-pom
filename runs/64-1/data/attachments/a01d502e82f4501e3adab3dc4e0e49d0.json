@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "8c73879f-a33a-4702-a0aa-2429fb2017cc",
+      "product_id": "1026b829-90b1-472b-91df-d69e85473677",
+      "product_name": "QA-1-9zgccaf1 Electronic Plastic Car",
+      "price": 4.35,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-05T11:24:35.328338+00:00",
+      "updated_at": "2026-12-05T11:24:35.328338+00:00"
+    },
+    {
+      "id": "092bf34a-38ef-4ef5-8bd6-432df4920b97",
+      "product_id": "70ca18a8-b45c-47da-a981-c141cf82fc4e",
+      "product_name": "QA-1-c9g7ofpt Recycled Cotton Tuna",
+      "price": 14.92,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-12-05T11:24:34.709884+00:00",
+      "updated_at": "2026-12-05T11:24:34.709884+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yw07yh6p Handcrafted Granite Chicken",
+    "category": "pantry",
+    "price": 34.17,
+    "stock": 22,
+    "details": {
+      "brand": "Franey LLC",
+      "origin": "Uzbekistan"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "6778fbe6-34d1-40d2-914c-87793be0adc9",
+    "order_number": "O27463",
+    "status": "pending",
+    "total_amount": 28.5,
+    "created_at": "2026-12-01T20:08:54.95475+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-z66czorj Unbranded Marble Ball",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 28.5,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

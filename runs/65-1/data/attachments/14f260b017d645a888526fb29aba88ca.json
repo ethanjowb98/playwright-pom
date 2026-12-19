@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-s6sawr68 sort Bravo",
+    "category": "bakery",
+    "price": 1.76,
+    "stock": 20,
+    "details": {
+      "brand": "Reilly, Lind and Hills",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

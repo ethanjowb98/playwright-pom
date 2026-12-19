@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-lwtx3k15 Elegant Aluminum Mouse",
+    "category": "snacks",
+    "price": 6.43,
+    "stock": 35,
+    "details": {
+      "brand": "Homenick Inc",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g044j1dt Electronic Silk Ball",
+    "category": "fresh-produce",
+    "price": 28.82,
+    "stock": 22,
+    "details": {
+      "brand": "Jaskolski Group",
+      "origin": "Guernsey"
+    }
+  }
+}

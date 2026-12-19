@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-2elt25hi Intelligent Bronze Sausages",
+    "category": "frozen",
+    "price": 39.42,
+    "stock": 36,
+    "details": {
+      "brand": "Larson, Willms and Collier",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

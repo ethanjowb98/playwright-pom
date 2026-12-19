@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ddj473vm Practical Bamboo Chicken",
+    "category": "other",
+    "price": 13.47,
+    "stock": 49,
+    "details": {
+      "brand": "Schinner Group",
+      "origin": "Falkland Islands (Malvinas)"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

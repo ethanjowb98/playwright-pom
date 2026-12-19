@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tnexq2zp Electronic Marble Chips",
+    "category": "other",
+    "price": 21.8,
+    "stock": 50,
+    "details": {
+      "brand": "Hagenes Group",
+      "origin": "Nigeria"
+    }
+  }
+}

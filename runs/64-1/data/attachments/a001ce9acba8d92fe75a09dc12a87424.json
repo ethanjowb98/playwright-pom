@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-h7xyqy4c Generic Metal Fish",
+    "category": "fresh-produce",
+    "price": 30.89,
+    "stock": 12,
+    "details": {
+      "brand": "Goldner-Prosacco and Sons",
+      "origin": "Romania"
+    }
+  }
+}

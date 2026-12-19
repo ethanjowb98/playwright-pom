@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-y7hxltju Intelligent Concrete Chair",
+    "category": "dairy-eggs",
+    "price": 40.7,
+    "stock": 27,
+    "details": {
+      "brand": "Heaney - Braun",
+      "origin": "Bangladesh"
+    },
+    "weighted": false
+  }
+}

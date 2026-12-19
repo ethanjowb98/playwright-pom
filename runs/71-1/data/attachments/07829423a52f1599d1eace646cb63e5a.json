@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "4bdc0c6d-a774-457f-ab0e-6b1eb0c3ee48",
+    "order_number": "O34017",
+    "status": "pending",
+    "total_amount": 210.78,
+    "created_at": "2026-12-12T17:33:42.91548+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ncy7vbaq Rustic Granite Ball",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 22.82,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-ed9t5hy6 Electronic Aluminum Bacon",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 47.44,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qj966bpw Generic Aluminum Table",
+    "category": "snacks",
+    "price": 3.62,
+    "stock": 13,
+    "details": {
+      "brand": "Carroll - Johnston",
+      "origin": "Germany"
+    }
+  }
+}

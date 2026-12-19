@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-u3y1koas sort Bravo",
+    "category": "other",
+    "price": 16.8,
+    "stock": 23,
+    "details": {
+      "brand": "Schroeder, Crooks and Nikolaus",
+      "origin": "Singapore"
+    }
+  }
+}

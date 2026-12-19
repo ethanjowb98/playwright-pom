@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-s5lt9y5j Frozen Aluminum Hat",
+    "category": "beverages",
+    "price": 39.28,
+    "stock": 15,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

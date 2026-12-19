@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-9dt45w1o Soft Concrete Towels",
+    "category": "frozen",
+    "price": 25.89,
+    "stock": 36,
+    "details": {
+      "brand": "Franey, O'Hara and Sanford",
+      "origin": "Monaco"
+    },
+    "temperature_zone": "Dry"
+  }
+}

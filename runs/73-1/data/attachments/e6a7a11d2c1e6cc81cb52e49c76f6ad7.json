@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-qqjg22e4 Frozen Plastic Towels",
+    "category": "other",
+    "price": 25.05,
+    "stock": 39,
+    "details": {
+      "brand": "Lebsack-Cronin Group",
+      "origin": "Namibia"
+    }
+  }
+}

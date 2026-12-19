@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "2ac53afd-0d6a-4513-8fa8-de73e53934e8",
+      "product_id": "a5c9c8b4-1411-46ee-a843-40f69ece8b1f",
+      "product_name": "QA-1-szof1enb Electronic Rubber Towels",
+      "price": 17.5,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-03T01:20:35.139907+00:00",
+      "updated_at": "2026-12-03T01:20:37.379653+00:00"
+    }
+  ]
+}

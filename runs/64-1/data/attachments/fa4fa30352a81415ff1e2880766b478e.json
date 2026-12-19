@@ -1,0 +1,15 @@
+{
+  "id": "024757ef-0e0a-47c4-8468-0c6590494589",
+  "product_name": "QA-1-vi1g1vk8 Awesome Bronze Soap",
+  "category": "bakery",
+  "price": 36.75,
+  "stock": 28,
+  "details": {
+    "brand": "Sipes and Sons",
+    "origin": "Micronesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:21:11.705277+00:00"
+}

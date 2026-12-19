@@ -1,0 +1,15 @@
+{
+  "id": "1e06864f-835b-4d67-b815-2860d21e15ca",
+  "product_name": "QA-3-4ujxweos Refined Bronze Shirt",
+  "category": "bakery",
+  "price": 5.5,
+  "stock": 28,
+  "details": {
+    "brand": "Dickinson, Olson and Keeling",
+    "origin": "Latvia"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:04.904283+00:00"
+}

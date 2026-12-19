@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-k7ojwomo Licensed Concrete Chair",
+    "category": "household",
+    "price": 13.35,
+    "stock": 50,
+    "details": {
+      "brand": "Runolfsson, Swaniawski and Fahey",
+      "origin": "Thailand"
+    }
+  }
+}

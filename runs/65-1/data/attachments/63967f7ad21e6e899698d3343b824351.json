@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ho7vp9sy Modern Cotton Chips",
+    "category": "bakery",
+    "price": 45.99,
+    "stock": 24,
+    "details": {
+      "brand": "Carroll and Sons",
+      "origin": "Vietnam"
+    }
+  }
+}

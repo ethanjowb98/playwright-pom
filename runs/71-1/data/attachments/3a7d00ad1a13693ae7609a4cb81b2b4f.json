@@ -1,0 +1,19 @@
+{
+  "id": "f7e11392-b64a-46d7-81ff-7593c10b5669",
+  "order_number": "O46782",
+  "status": "pending",
+  "total_amount": 29.48,
+  "notes": "updated",
+  "created_at": "2026-12-12T17:34:49.643196+00:00",
+  "updated_at": "2026-12-12T17:34:49.643196+00:00",
+  "items": [
+    {
+      "product_id": "15efa144-aa21-4fe2-b130-37d274d0a157",
+      "product_name": "QA-1-43121z39 Sleek Ceramic Sausages",
+      "category": "fresh-produce",
+      "quantity": 1,
+      "price": 29.48,
+      "temperature_zone": null
+    }
+  ]
+}

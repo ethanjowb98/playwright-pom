@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-nlh3lnur Licensed Granite Hat",
+    "category": "snacks",
+    "price": 46.79,
+    "stock": 22,
+    "details": {
+      "brand": "Stark - White",
+      "origin": "Trinidad and Tobago"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

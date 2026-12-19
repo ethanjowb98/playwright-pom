@@ -1,0 +1,15 @@
+{
+  "id": "c909b404-1870-4087-95a7-9eb8b32ca9a5",
+  "product_name": "QA-2-wurb2pni Tasty Aluminum Hat",
+  "category": "dairy-eggs",
+  "price": 2.66,
+  "stock": 32,
+  "details": {
+    "brand": "Hansen, Koelpin and Bartoletti",
+    "origin": "Croatia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:33.470077+00:00"
+}

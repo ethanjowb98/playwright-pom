@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pig7bkjw Fantastic Bamboo Table",
+    "category": "frozen",
+    "price": 34.29,
+    "stock": 31,
+    "details": {
+      "brand": "Hessel, Okuneva and Ferry",
+      "origin": "Gambia"
+    }
+  }
+}

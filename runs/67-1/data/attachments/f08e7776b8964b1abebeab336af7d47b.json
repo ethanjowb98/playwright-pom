@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-fs8s8jti Fantastic Aluminum Salad",
+    "category": "fresh-produce",
+    "price": 29,
+    "stock": 39,
+    "details": {
+      "batch": "QA-6-4miixoxo batch"
+    }
+  }
+}

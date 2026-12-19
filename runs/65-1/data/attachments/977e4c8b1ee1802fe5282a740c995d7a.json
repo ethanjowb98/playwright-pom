@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-hmvmqoer Practical Wooden Bike",
+    "category": "beverages",
+    "price": 4.01,
+    "stock": 44,
+    "details": {
+      "brand": "Murphy-Grimes and Sons",
+      "origin": "Guinea"
+    },
+    "weighted": true
+  }
+}

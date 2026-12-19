@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p2991fjx Ergonomic Wooden Sausages",
+    "category": "dairy-eggs",
+    "price": 47.81,
+    "stock": 28,
+    "details": {
+      "brand": "Welch Group",
+      "origin": "Bermuda"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

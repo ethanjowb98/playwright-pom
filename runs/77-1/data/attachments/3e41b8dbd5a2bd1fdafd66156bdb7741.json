@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-0948c4bh Awesome Rubber Ball",
+    "category": "beverages",
+    "price": 12.84,
+    "stock": 40,
+    "details": {
+      "brand": "Miller and Sons",
+      "origin": "Argentina"
+    }
+  }
+}

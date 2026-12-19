@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-29k50aa6 Unbranded Plastic Mouse",
+    "category": "meat-seafood",
+    "price": 14.02,
+    "stock": 38,
+    "details": {
+      "brand": "Abshire, Renner and Schultz",
+      "origin": "New Caledonia"
+    }
+  }
+}

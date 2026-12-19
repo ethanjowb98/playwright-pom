@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "0fd94f1f-97e7-409d-927f-04ad461ab897",
+      "product_id": "4535d3fd-f144-4805-a755-41607b6922e0",
+      "product_name": "QA-1-wcjw4qvr Awesome Silk Salad",
+      "price": 37.09,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-12-06T11:12:00.692374+00:00",
+      "updated_at": "2026-12-06T11:12:00.692374+00:00"
+    },
+    {
+      "id": "040f885b-a840-4b86-8aaf-1f7eca78278b",
+      "product_id": "5fa4d0a5-5f63-4af2-b730-71ec8d8653dc",
+      "product_name": "QA-1-7w6gf1wl Soft Rubber Computer",
+      "price": 22.48,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-06T11:12:01.345993+00:00",
+      "updated_at": "2026-12-06T11:12:01.345993+00:00"
+    }
+  ]
+}

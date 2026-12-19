@@ -1,0 +1,15 @@
+{
+  "id": "096b0ca1-40c2-4ddf-83b6-62e69fb5c137",
+  "product_name": "QA-1-ezqi52v4 Gorgeous Steel Pizza",
+  "category": "bakery",
+  "price": 11.96,
+  "stock": 35,
+  "details": {
+    "brand": "Pouros - Steuber-Connelly",
+    "origin": "Niue"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:10:35.43167+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "a6e972af-95de-4a0c-9ab6-b426e5704e92",
+    "order_number": "O24901",
+    "status": "pending",
+    "total_amount": 22.89,
+    "created_at": "2026-12-16T13:56:27.840381+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-kz32ofxz Unbranded Concrete Chips",
+        "category": "other",
+        "quantity": 1,
+        "price": 22.89,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

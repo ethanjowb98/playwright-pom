@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-5bijcrsk Handcrafted Steel Bacon",
+    "category": "dairy-eggs",
+    "price": 34.53,
+    "stock": 34,
+    "details": {
+      "brand": "Jacobson Group",
+      "origin": "Switzerland"
+    },
+    "weighted": true
+  }
+}

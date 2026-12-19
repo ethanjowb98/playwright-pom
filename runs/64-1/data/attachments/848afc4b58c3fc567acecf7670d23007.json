@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-seqzw972 Bespoke Silk Mouse",
+    "category": "frozen",
+    "price": 8.28,
+    "stock": 29,
+    "details": {
+      "brand": "Langosh LLC",
+      "origin": "Central African Republic"
+    }
+  }
+}

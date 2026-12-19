@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "fda6916f-77d7-4369-b370-cbeab1c63fed",
+      "product_id": "c0f86431-36f4-43c5-83ab-73514aee7d83",
+      "product_name": "QA-1-7pmjcw8n Fresh Ceramic Pizza",
+      "price": 22.8,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-16T13:55:12.501212+00:00",
+      "updated_at": "2026-12-16T13:55:12.501212+00:00"
+    },
+    {
+      "id": "0eda6d98-a65b-427b-b2d0-1cc055e438a1",
+      "product_id": "16ee7516-941e-40eb-9ce3-013ea8c0c883",
+      "product_name": "QA-1-tw025eyz Unbranded Wooden Pizza",
+      "price": 22.67,
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "created_at": "2026-12-16T13:55:13.149757+00:00",
+      "updated_at": "2026-12-16T13:55:13.149757+00:00"
+    }
+  ]
+}

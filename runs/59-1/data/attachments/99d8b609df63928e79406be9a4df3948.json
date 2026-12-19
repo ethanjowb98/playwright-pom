@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0qi49yak Incredible Plastic Mouse",
+    "category": "pantry",
+    "price": 26.32,
+    "stock": 43,
+    "details": {
+      "brand": "Kovacek - Homenick",
+      "origin": "Tonga"
+    },
+    "weighted": true
+  }
+}

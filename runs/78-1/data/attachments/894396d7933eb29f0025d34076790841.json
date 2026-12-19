@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hyp82ipc Sleek Granite Towels",
+    "category": "pantry",
+    "price": 21.7,
+    "stock": 2,
+    "details": {
+      "brand": "Schaefer, Strosin and Grimes",
+      "origin": "Indonesia"
+    }
+  }
+}

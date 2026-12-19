@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-1h57zxkh sort Alpha",
+    "category": "snacks",
+    "price": 34.54,
+    "stock": 21,
+    "details": {
+      "brand": "Funk - Aufderhar",
+      "origin": "Estonia"
+    }
+  }
+}

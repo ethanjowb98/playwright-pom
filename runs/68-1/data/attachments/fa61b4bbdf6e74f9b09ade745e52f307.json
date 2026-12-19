@@ -1,0 +1,19 @@
+{
+  "id": "ffda4093-d8a1-4d56-b096-037b7fc612c4",
+  "order_number": "O86982",
+  "status": "processing",
+  "total_amount": 59.91,
+  "notes": null,
+  "created_at": "2026-12-09T15:45:26.156343+00:00",
+  "updated_at": "2026-12-09T15:45:26.156343+00:00",
+  "items": [
+    {
+      "product_id": "a5223123-5a8c-4e2d-9c46-f1d8f2030b17",
+      "product_name": "QA-1-h3fuw9p6 Rustic Granite Tuna",
+      "category": "pantry",
+      "quantity": 3,
+      "price": 19.97,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u8laufgd Soft Steel Computer",
+    "category": "fresh-produce",
+    "price": 23.91,
+    "stock": 31,
+    "details": {
+      "brand": "Hayes LLC",
+      "origin": "Argentina"
+    }
+  }
+}

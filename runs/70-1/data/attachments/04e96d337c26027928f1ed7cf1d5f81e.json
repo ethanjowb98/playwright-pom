@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "b26efb0f-78f2-4127-b890-924a0955b571",
+      "product_id": "57ba7559-432e-4c81-a204-5deea53fb58f",
+      "product_name": "QA-1-eqn2uqe2 Tasty Metal Bike",
+      "price": 4.08,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-11T18:53:42.786023+00:00",
+      "updated_at": "2026-12-11T18:53:42.786023+00:00"
+    },
+    {
+      "id": "7c9befbc-4880-4454-8936-be21156f3b68",
+      "product_id": "116ed6e2-d53f-4d54-acaa-720c8f358bd3",
+      "product_name": "QA-1-a0upc9x6 Practical Concrete Shoes",
+      "price": 29.33,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-12-11T18:53:43.33059+00:00",
+      "updated_at": "2026-12-11T18:53:43.33059+00:00"
+    }
+  ]
+}

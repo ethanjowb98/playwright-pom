@@ -1,0 +1,15 @@
+{
+  "id": "9b1feded-ac2a-4c5d-abab-94613c205382",
+  "product_name": "QA-1-yroh5kst Generic Concrete Chicken",
+  "category": "snacks",
+  "price": 44.7,
+  "stock": 17,
+  "details": {
+    "brand": "Hickle Inc",
+    "origin": "Rwanda"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:52:28.572985+00:00"
+}

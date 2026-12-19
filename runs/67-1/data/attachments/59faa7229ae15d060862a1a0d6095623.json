@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-sqb638fd Refined Bronze Chicken",
+    "category": "beverages",
+    "price": 16.91,
+    "stock": 47,
+    "details": {
+      "brand": "Marvin, Zulauf and Hauck",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

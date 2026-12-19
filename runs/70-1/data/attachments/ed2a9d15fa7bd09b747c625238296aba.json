@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e84m7kuv Bespoke Steel Tuna",
+    "category": "household",
+    "price": 14.77,
+    "stock": 23,
+    "details": {
+      "brand": "Effertz, Champlin and Hyatt",
+      "origin": "Costa Rica"
+    }
+  }
+}

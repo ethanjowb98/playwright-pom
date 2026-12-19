@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c2in8z3r Frozen Steel Table",
+    "category": "household",
+    "price": 29.38,
+    "stock": 31,
+    "details": {
+      "brand": "Emmerich, O'Conner and Lindgren",
+      "origin": "New Caledonia"
+    }
+  }
+}

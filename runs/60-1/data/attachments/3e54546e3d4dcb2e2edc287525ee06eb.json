@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tsh5xu4c Awesome Marble Table",
+    "category": "pantry",
+    "price": 37.36,
+    "stock": 12,
+    "details": {
+      "brand": "Bailey, Hayes and Hartmann",
+      "origin": "Republic of Korea"
+    }
+  }
+}

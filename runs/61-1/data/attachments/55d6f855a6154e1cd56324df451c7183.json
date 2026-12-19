@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9eccxeu9 Modern Silk Ball",
+    "category": "meat-seafood",
+    "price": 21.75,
+    "stock": 26,
+    "details": {
+      "brand": "Boyle, Larkin and Marvin",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    },
+    "temperature_zone": "Dry"
+  }
+}

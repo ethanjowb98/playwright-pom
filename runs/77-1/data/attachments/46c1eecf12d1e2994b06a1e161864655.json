@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "2687dccf-3631-43bd-8656-2921812a2be7",
+    "order_number": "O59899",
+    "status": "pending",
+    "total_amount": 70.7,
+    "created_at": "2026-12-18T09:04:41.069935+00:00",
+    "items": [
+      {
+        "product_name": "QA-2-odwr4pdd Intelligent Concrete Tuna",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 23.13,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-2-2ki0zqvv Intelligent Concrete Chips",
+        "category": "household",
+        "quantity": 1,
+        "price": 1.31,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

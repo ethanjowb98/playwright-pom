@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-bztdzzb6 sort Alpha",
+    "category": "other",
+    "price": 36.07,
+    "stock": 20,
+    "details": {
+      "brand": "Abernathy-Prohaska - Stanton",
+      "origin": "Belgium"
+    }
+  }
+}

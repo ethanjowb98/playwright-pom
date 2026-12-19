@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9h99c7gk sort Charlie",
+    "category": "beverages",
+    "price": 10.83,
+    "stock": 33,
+    "details": {
+      "brand": "Nienow - Toy",
+      "origin": "Saint Helena"
+    }
+  }
+}

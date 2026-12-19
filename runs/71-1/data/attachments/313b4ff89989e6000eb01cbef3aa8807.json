@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nnojlrt6 Bespoke Concrete Shoes",
+    "category": "other",
+    "price": 5.6,
+    "stock": 19,
+    "details": {
+      "brand": "Mosciski, Hand and Gleichner",
+      "origin": "Jamaica"
+    }
+  }
+}

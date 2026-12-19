@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-etk0yd6i Handcrafted Silk Shirt",
+    "price": 42.95,
+    "stock": 20,
+    "details": {
+      "brand": "Willms-Braun LLC",
+      "origin": "South Sudan"
+    }
+  }
+}

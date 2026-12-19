@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i4lu9c2s Unbranded Ceramic Table",
+    "category": "meat-seafood",
+    "price": 48.33,
+    "stock": 12,
+    "details": {
+      "brand": "Marvin, Jacobson and Wolf",
+      "origin": "Bouvet Island"
+    }
+  }
+}

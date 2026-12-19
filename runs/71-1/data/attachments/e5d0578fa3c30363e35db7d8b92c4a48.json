@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "19c4632d-08bb-44ad-ba12-4266fffd01db",
+    "order_number": "O57924",
+    "status": "pending",
+    "total_amount": 17.12,
+    "created_at": "2026-12-12T17:33:37.519262+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-wvma9x7n Incredible Ceramic Pants",
+        "category": "other",
+        "quantity": 2,
+        "price": 8.56,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

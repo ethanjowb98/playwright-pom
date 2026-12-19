@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-h8ebzo7o Modern Bamboo Computer",
+    "category": "frozen",
+    "price": 26.48,
+    "stock": 24,
+    "details": {
+      "brand": "Kling - McKenzie",
+      "origin": "Jersey"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "f4d9fc6d-8b95-498e-9035-2f9da4dd9919",
+  "order_number": "O71299",
+  "status": "pending",
+  "total_amount": 42.64,
+  "notes": null,
+  "created_at": "2026-12-17T09:07:26.886842+00:00",
+  "updated_at": "2026-12-17T09:07:26.886842+00:00",
+  "items": [
+    {
+      "product_id": "4e91c7a5-96fa-4ef0-94b0-5474bceb18e6",
+      "product_name": "QA-1-ugqc9xk0 Handmade Ceramic Car",
+      "category": "household",
+      "quantity": 1,
+      "price": 42.64,
+      "temperature_zone": null
+    }
+  ]
+}

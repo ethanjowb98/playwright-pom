@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5b623d85-7c6e-4be7-bca9-48dd17271ffa",
+    "order_number": "O86454",
+    "status": "pending",
+    "total_amount": 29.08,
+    "created_at": "2026-12-14T18:13:22.123774+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-h503jbhs Awesome Steel Sausages",
+        "category": "other",
+        "quantity": 2,
+        "price": 14.54,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

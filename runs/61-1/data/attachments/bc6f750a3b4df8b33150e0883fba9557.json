@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q7ovqwq1 Tasty Gold Soap",
+    "category": "household",
+    "price": 49.64,
+    "stock": 11,
+    "details": {
+      "brand": "Parker - Beer",
+      "origin": "Malta"
+    }
+  }
+}

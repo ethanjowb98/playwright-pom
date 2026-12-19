@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-grmox41d Incredible Ceramic Gloves",
+    "category": "dairy-eggs",
+    "price": 32.21,
+    "stock": 31,
+    "details": {
+      "brand": "Marks and Sons",
+      "origin": "Liechtenstein"
+    }
+  }
+}

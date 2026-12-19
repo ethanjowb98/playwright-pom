@@ -1,0 +1,27 @@
+{
+  "id": "a7769530-ca1f-48c9-a213-19407834ccf0",
+  "order_number": "O17809",
+  "status": "pending",
+  "total_amount": 103.92,
+  "notes": null,
+  "created_at": "2026-12-11T18:53:34.052013+00:00",
+  "updated_at": "2026-12-11T18:53:34.052013+00:00",
+  "items": [
+    {
+      "product_id": "a7b95f11-c64f-41ce-825d-9607d6290977",
+      "product_name": "QA-1-0pco1w0y Luxurious Steel Bacon",
+      "category": "fresh-produce",
+      "quantity": 2,
+      "price": 17.67,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "ab450760-ef1e-41e2-a4a0-f644f27177b0",
+      "product_name": "QA-1-9wtz9imk Licensed Steel Fish",
+      "category": "snacks",
+      "quantity": 2,
+      "price": 34.29,
+      "temperature_zone": null
+    }
+  ]
+}

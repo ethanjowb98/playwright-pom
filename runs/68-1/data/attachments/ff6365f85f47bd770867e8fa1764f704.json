@@ -1,0 +1,15 @@
+{
+  "id": "8e92b171-66ac-45c4-94c2-a1d251f98f6a",
+  "product_name": "QA-1-2d6q7pi9 Electronic Metal Pizza",
+  "category": "household",
+  "price": 46.72,
+  "stock": 0,
+  "details": {
+    "brand": "Schultz - Cummings-Leuschke",
+    "origin": "Poland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:59.495156+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "8fbc4223-c81c-44e9-b659-1dac2f9e6ce0",
+  "order_number": "O51339",
+  "status": "cancelled",
+  "total_amount": 110.28,
+  "notes": null,
+  "created_at": "2026-12-03T01:21:42.180877+00:00",
+  "updated_at": "2026-12-03T01:21:42.180877+00:00",
+  "items": [
+    {
+      "product_id": "0510ba0b-357f-45ff-9fdb-6e9654d0e3ce",
+      "product_name": "QA-1-a48x6jhu Generic Marble Sausages",
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "price": 36.76,
+      "temperature_zone": null
+    }
+  ]
+}

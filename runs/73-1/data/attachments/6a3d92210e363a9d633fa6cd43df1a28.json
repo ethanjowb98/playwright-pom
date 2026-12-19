@@ -1,0 +1,15 @@
+{
+  "id": "9f06ee32-c89d-4d39-a5b5-664860644cb0",
+  "product_name": "QA-1-i69njdvu Sleek Ceramic Chair",
+  "category": "snacks",
+  "price": 11.52,
+  "stock": 33,
+  "details": {
+    "brand": "Hodkiewicz Inc",
+    "origin": "Namibia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:32.619585+00:00"
+}

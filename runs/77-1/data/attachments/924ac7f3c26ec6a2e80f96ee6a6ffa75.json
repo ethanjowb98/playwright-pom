@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-po64gq73 Fantastic Silk Soap",
+    "category": "other",
+    "price": 17.87,
+    "stock": 41,
+    "details": {
+      "brand": "Dickens, Senger and Mann",
+      "origin": "Liechtenstein"
+    }
+  }
+}

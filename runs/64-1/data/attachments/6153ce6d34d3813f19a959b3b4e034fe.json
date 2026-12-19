@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9evqtu2p Ergonomic Plastic Towels",
+    "category": "snacks",
+    "price": 37.84,
+    "stock": 49,
+    "details": {
+      "brand": "Quitzon - Schumm",
+      "origin": "Nicaragua"
+    }
+  }
+}

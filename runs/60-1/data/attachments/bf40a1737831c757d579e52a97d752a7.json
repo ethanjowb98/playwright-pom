@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7t29734s Frozen Wooden Pants",
+    "category": "dairy-eggs",
+    "price": 18.41,
+    "stock": 2,
+    "details": {
+      "brand": "Wilkinson - Gislason",
+      "origin": "Lithuania"
+    }
+  }
+}

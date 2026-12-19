@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2065um66 Frozen Granite Ball",
+    "category": "other",
+    "price": 49.35,
+    "stock": 40,
+    "details": {
+      "brand": "Schulist Inc",
+      "origin": "Solomon Islands"
+    }
+  }
+}

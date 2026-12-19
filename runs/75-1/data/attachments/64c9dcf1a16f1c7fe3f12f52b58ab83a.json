@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4xxx8tg6 Frozen Ceramic Towels",
+    "category": "bakery",
+    "price": 21.26,
+    "stock": 30,
+    "details": {
+      "brand": "Ryan - Powlowski",
+      "origin": "Malawi"
+    }
+  }
+}

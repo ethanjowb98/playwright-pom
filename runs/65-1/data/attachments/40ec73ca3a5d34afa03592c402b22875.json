@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d84h7lp4 Soft Bamboo Car",
+    "category": "other",
+    "price": 27.29,
+    "stock": 34,
+    "details": {
+      "brand": "Cormier, Kihn and Marquardt",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

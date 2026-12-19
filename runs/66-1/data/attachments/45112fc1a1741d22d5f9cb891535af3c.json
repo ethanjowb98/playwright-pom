@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rxpktxnu Incredible Cotton Computer",
+    "category": "beverages",
+    "price": 35.57,
+    "stock": 47,
+    "details": {
+      "brand": "Goyette, Metz and Casper",
+      "origin": "Burkina Faso"
+    }
+  }
+}

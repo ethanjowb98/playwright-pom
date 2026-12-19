@@ -1,0 +1,15 @@
+{
+  "id": "70f9834c-836c-4d92-ac48-98d7c07f2f0e",
+  "product_name": "QA-1-v2h3vpw8 Generic Marble Chips",
+  "category": "dairy-eggs",
+  "price": 43.99,
+  "stock": 15,
+  "details": {
+    "brand": "Zboncak and Sons",
+    "origin": "Rwanda"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:18:15.301824+00:00"
+}

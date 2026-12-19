@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-x89jsjd8 Rustic Aluminum Shirt",
+    "category": "snacks",
+    "price": 26.21,
+    "stock": 30,
+    "details": {
+      "brand": "Moen LLC",
+      "origin": "Somalia"
+    }
+  }
+}

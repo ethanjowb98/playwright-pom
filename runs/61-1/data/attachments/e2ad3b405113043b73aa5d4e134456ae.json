@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8czagb10 Fresh Wooden Soap",
+    "price": 4.63,
+    "stock": 13,
+    "details": {
+      "brand": "Breitenberg LLC",
+      "origin": "Czechia"
+    }
+  }
+}

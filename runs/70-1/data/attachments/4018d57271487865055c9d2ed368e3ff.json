@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-rwo9gry4 Gorgeous Marble Pizza",
+    "category": "household",
+    "price": 37.19,
+    "stock": 34,
+    "details": {
+      "brand": "Marvin LLC",
+      "origin": "Georgia"
+    }
+  }
+}

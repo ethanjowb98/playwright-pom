@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-qyfa928g Practical Steel Chicken",
+    "category": "household",
+    "price": 32.84,
+    "stock": 15,
+    "details": {
+      "brand": "Von Inc",
+      "origin": "Cyprus"
+    }
+  }
+}

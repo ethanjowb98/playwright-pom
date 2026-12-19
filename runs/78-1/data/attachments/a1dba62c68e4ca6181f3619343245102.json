@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "a442024a-cc5e-4d91-a14d-3155c1619a21",
+    "order_number": "O56299",
+    "status": "pending",
+    "total_amount": 4.47,
+    "created_at": "2026-12-19T08:52:09.970689+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-9nrbz9xt Bespoke Metal Chips",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 4.47,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

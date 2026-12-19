@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-6u5hkuv6 sort Bravo",
+    "category": "beverages",
+    "price": 30.51,
+    "stock": 19,
+    "details": {
+      "brand": "Bartoletti - Lehner",
+      "origin": "Bahrain"
+    }
+  }
+}

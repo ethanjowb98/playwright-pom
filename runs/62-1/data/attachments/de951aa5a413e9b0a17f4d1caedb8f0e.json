@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x2xgupyb Fresh Concrete Ball",
+    "category": "bakery",
+    "price": 11.81,
+    "stock": 42,
+    "details": {
+      "brand": "Hartmann Group",
+      "origin": "South Africa"
+    }
+  }
+}

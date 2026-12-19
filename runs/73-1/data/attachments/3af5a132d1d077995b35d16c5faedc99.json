@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-tr8elp4s sort Bravo",
+    "category": "other",
+    "price": 38.48,
+    "stock": 29,
+    "details": {
+      "brand": "Goyette - Kessler",
+      "origin": "Uruguay"
+    }
+  }
+}

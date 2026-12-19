@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "38ea06d7-3336-4b68-b204-0fe86d74d2de",
+    "order_number": "O74925",
+    "status": "pending",
+    "total_amount": 75.48,
+    "created_at": "2026-12-01T20:10:19.496163+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-qcodaokj Ergonomic Aluminum Salad",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 25.16,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

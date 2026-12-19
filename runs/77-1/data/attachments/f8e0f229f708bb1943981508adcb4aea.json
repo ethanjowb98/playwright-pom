@@ -1,0 +1,15 @@
+{
+  "id": "daa1e384-7769-4fa9-8796-ea8786045893",
+  "product_name": "QA-1-r4es7zag Awesome Steel Table",
+  "category": "bakery",
+  "price": 8.15,
+  "stock": 19,
+  "details": {
+    "brand": "Douglas-Waters, Howell and Feeney",
+    "origin": "Australia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T08:59:59.556522+00:00"
+}

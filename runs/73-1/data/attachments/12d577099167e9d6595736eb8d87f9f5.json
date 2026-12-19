@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uy88xvnz Generic Rubber Cheese",
+    "category": "frozen",
+    "price": 16.48,
+    "stock": 11,
+    "details": {
+      "brand": "Torphy, Kovacek and Kihn",
+      "origin": "Tunisia"
+    }
+  }
+}

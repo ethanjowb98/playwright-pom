@@ -1,0 +1,15 @@
+{
+  "id": "16a180ae-24e3-4349-baea-aa63f1c0a94e",
+  "product_name": "QA-1-8dg2y233 Electronic Bronze Table",
+  "category": "household",
+  "price": 33.3,
+  "stock": 18,
+  "details": {
+    "brand": "Little - Langosh",
+    "origin": "Central African Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:39.467971+00:00"
+}

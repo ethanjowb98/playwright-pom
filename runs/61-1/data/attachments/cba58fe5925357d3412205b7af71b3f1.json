@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-kan323pw Licensed Silk Salad",
+    "category": "fresh-produce",
+    "price": 7.27,
+    "stock": 20,
+    "details": {
+      "brand": "Leannon-Gerlach - Von",
+      "origin": "Suriname"
+    }
+  }
+}

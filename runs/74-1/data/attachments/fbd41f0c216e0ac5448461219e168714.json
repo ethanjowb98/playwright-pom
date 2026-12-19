@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-0eyp10ik Small Plastic Soap",
+    "category": "household",
+    "price": 23.17,
+    "stock": 20,
+    "details": {
+      "brand": "Mann - Schuppe",
+      "origin": "Angola"
+    },
+    "weighted": false
+  }
+}

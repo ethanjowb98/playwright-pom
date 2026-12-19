@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-jpnfeyof Handmade Steel Cheese",
+    "category": "beverages",
+    "price": 37.55,
+    "stock": 29,
+    "details": {
+      "brand": "Denesik LLC",
+      "origin": "Jordan"
+    }
+  }
+}

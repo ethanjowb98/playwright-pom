@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-1woxryd8 Intelligent Plastic Hat",
+    "category": "beverages",
+    "price": 42.99,
+    "stock": 24,
+    "details": {
+      "brand": "Boyle Group",
+      "origin": "Trinidad and Tobago"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

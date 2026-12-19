@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "dairy-eggs",
+    "price": 28.32,
+    "stock": 34,
+    "details": {
+      "brand": "Parker LLC",
+      "origin": "Thailand"
+    }
+  }
+}

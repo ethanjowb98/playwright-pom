@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-aeuhjjk5 Elegant Granite Gloves",
+    "category": "snacks",
+    "price": 45.05,
+    "stock": 37,
+    "details": {
+      "brand": "Kiehn Inc",
+      "origin": "Eswatini"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "fd6b83f7-dcdc-40cf-9605-270073fe8a3b",
+  "product_name": "QA-1-rkoxd3jg Tasty Rubber Mouse",
+  "category": "snacks",
+  "price": 38.18,
+  "stock": 19,
+  "details": {
+    "brand": "Klocko - Cole",
+    "origin": "Bermuda"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:47:12.271096+00:00"
+}

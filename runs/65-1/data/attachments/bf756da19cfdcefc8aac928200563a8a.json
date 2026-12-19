@@ -1,0 +1,15 @@
+{
+  "id": "220a5097-a397-446b-be50-1ba95bc95eef",
+  "product_name": "QA-3-8kvucgib sort Alpha",
+  "category": "snacks",
+  "price": 31.47,
+  "stock": 35,
+  "details": {
+    "brand": "Farrell - Stokes",
+    "origin": "Madagascar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:04.724125+00:00"
+}

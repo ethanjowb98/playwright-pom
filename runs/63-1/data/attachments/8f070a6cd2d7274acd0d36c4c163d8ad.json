@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yg1l8qe5 Bespoke Aluminum Hat",
+    "category": "dairy-eggs",
+    "price": 31.16,
+    "stock": 17,
+    "details": {
+      "brand": "Hahn, Mosciski-Hegmann and Bashirian",
+      "origin": "Senegal"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gi45lzq2 sort Bravo",
+    "category": "beverages",
+    "price": 12.62,
+    "stock": 46,
+    "details": {
+      "brand": "Bradtke, Schumm and Rippin",
+      "origin": "Latvia"
+    }
+  }
+}

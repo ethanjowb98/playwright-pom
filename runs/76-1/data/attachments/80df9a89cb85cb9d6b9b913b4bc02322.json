@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-47i843ty Rustic Marble Gloves",
+    "category": "fresh-produce",
+    "price": 3.81,
+    "stock": 44,
+    "details": {
+      "brand": "Ward, Dicki and Hoppe",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

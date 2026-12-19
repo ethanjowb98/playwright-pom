@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wpatba7x Bespoke Bamboo Fish",
+    "category": "bakery",
+    "price": 42.74,
+    "stock": 39,
+    "details": {
+      "brand": "Hansen - Mitchell",
+      "origin": "Gabon"
+    }
+  }
+}

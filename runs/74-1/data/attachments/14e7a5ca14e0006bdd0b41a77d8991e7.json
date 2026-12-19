@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-0tgbvy9i sort Charlie",
+    "category": "meat-seafood",
+    "price": 4.73,
+    "stock": 12,
+    "details": {
+      "brand": "Hackett, Schamberger and Hessel",
+      "origin": "Brazil"
+    }
+  }
+}

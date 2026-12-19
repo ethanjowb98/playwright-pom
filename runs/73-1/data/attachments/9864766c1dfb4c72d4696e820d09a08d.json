@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zx5jdytk Fresh Wooden Pants",
+    "category": "beverages",
+    "price": 42.39,
+    "stock": 33,
+    "details": {
+      "brand": "Nikolaus Group",
+      "origin": "Heard Island and McDonald Islands"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

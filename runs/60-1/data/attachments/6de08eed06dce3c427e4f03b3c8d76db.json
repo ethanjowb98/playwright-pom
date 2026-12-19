@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-2w2x2fmf Tasty Aluminum Salad",
+    "category": "household",
+    "price": 26.77,
+    "stock": 47,
+    "details": {
+      "brand": "Strosin Inc",
+      "origin": "Philippines"
+    }
+  }
+}

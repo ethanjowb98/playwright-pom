@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-pr7orx9l Elegant Plastic Tuna",
+    "category": "other",
+    "price": 36.62,
+    "stock": 29,
+    "details": {
+      "brand": "Schoen - Turcotte",
+      "origin": "Chad"
+    },
+    "temperature_zone": "Hot"
+  }
+}

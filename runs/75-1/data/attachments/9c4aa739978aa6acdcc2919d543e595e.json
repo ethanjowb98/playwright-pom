@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-agftcgg8 Handmade Granite Pizza",
+    "category": "bakery",
+    "price": 2.28,
+    "stock": 45,
+    "details": {
+      "brand": "Keeling and Sons",
+      "origin": "Burundi"
+    }
+  }
+}

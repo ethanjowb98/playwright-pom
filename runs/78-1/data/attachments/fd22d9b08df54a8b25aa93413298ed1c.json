@@ -1,0 +1,19 @@
+{
+  "id": "0ffa8fc0-4224-4f3b-b0cf-2f616cd83ba9",
+  "order_number": "O20421",
+  "status": "cancelled",
+  "total_amount": 18.04,
+  "notes": null,
+  "created_at": "2026-12-19T08:49:46.21064+00:00",
+  "updated_at": "2026-12-19T08:49:46.21064+00:00",
+  "items": [
+    {
+      "product_id": "4c3f1a5c-5b9b-4704-a8aa-15b540a6ba3a",
+      "product_name": "QA-1-b17fm4nc Handcrafted Aluminum Shoes",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 18.04,
+      "temperature_zone": null
+    }
+  ]
+}

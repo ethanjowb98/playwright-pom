@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-snoorta1 Luxurious Bamboo Keyboard",
+    "category": "household",
+    "price": 20.65,
+    "stock": 0,
+    "details": {
+      "brand": "Conn, Romaguera and Lind",
+      "origin": "United States of America"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j2aq1q7y Oriental Aluminum Soap",
+    "category": "beverages",
+    "price": 28.44,
+    "stock": 31,
+    "details": {
+      "brand": "Schuppe - Gleason",
+      "origin": "Cambodia"
+    }
+  }
+}

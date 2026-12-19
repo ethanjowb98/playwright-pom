@@ -1,0 +1,15 @@
+{
+  "id": "1d3d7fb8-e683-4eee-9638-510b2810641b",
+  "product_name": "QA-2-jhxd9gyg Frozen Metal Pants",
+  "category": "beverages",
+  "price": 14.91,
+  "stock": 21,
+  "details": {
+    "brand": "Bartoletti-Koch LLC",
+    "origin": "Madagascar"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:28:46.217172+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "4f2efbf7-9539-4715-b2f4-245fec0a4ae5",
+    "order_number": "O32579",
+    "status": "pending",
+    "total_amount": 18.69,
+    "created_at": "2026-12-15T22:24:42.56531+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-vvm98o6v Modern Bronze Towels",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 6.23,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

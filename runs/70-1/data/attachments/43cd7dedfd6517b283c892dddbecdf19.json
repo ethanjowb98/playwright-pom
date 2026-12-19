@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-f0es1o58 Generic Metal Gloves",
+    "category": "pantry",
+    "price": 16.62,
+    "stock": 0,
+    "details": {
+      "brand": "Barton-O'Keefe Inc",
+      "origin": "Hungary"
+    }
+  }
+}

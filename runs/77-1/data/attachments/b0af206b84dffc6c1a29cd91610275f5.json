@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ge6euea1 sort Charlie",
+    "category": "household",
+    "price": 8.71,
+    "stock": 42,
+    "details": {
+      "brand": "Little - Boyle",
+      "origin": "Luxembourg"
+    }
+  }
+}

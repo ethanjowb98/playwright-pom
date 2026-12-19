@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9nrbz9xt Bespoke Metal Chips",
+    "category": "beverages",
+    "price": 4.47,
+    "stock": 29,
+    "details": {
+      "brand": "Rogahn - Kris",
+      "origin": "Portugal"
+    }
+  }
+}

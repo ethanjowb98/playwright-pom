@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r3edtsjv Incredible Wooden Hat",
+    "category": "pantry",
+    "price": 26.06,
+    "stock": 49,
+    "details": {
+      "brand": "Haley Inc",
+      "origin": "South Sudan"
+    }
+  }
+}

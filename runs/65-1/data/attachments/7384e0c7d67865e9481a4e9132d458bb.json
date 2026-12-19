@@ -1,0 +1,15 @@
+{
+  "id": "1dd864f5-25da-4296-8dcc-9165602aace5",
+  "product_name": "QA-1-ozznbpoh Fresh Granite Sausages",
+  "category": "fresh-produce",
+  "price": 13.65,
+  "stock": 22,
+  "details": {
+    "brand": "Runolfsdottir LLC",
+    "origin": "South Africa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:57.878881+00:00"
+}

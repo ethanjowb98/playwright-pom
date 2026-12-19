@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gi45lzq2 sort Alpha",
+    "category": "meat-seafood",
+    "price": 33.99,
+    "stock": 35,
+    "details": {
+      "brand": "Turcotte Inc",
+      "origin": "Maldives"
+    }
+  }
+}

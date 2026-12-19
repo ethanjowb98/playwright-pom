@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pso0t425 Unbranded Gold Salad",
+    "category": "frozen",
+    "price": 5.74,
+    "stock": 29,
+    "details": {
+      "brand": "Johns - Raynor",
+      "origin": "Andorra"
+    }
+  }
+}

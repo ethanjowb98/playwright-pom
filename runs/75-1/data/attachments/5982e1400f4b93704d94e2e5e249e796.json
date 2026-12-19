@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "304018b5-769c-40c7-abae-f595c57e7f3f",
+      "product_id": "1d260be9-fc34-4390-ba3d-b20e5a3fa1fc",
+      "product_name": "QA-1-00ksy5pd Electronic Plastic Pizza",
+      "price": 3.34,
+      "category": "bakery",
+      "quantity": 3,
+      "created_at": "2026-12-16T13:52:04.594083+00:00",
+      "updated_at": "2026-12-16T13:52:05.092399+00:00"
+    }
+  ]
+}

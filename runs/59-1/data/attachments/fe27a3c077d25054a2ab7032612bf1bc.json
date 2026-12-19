@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xjxjnpai Gorgeous Ceramic Fish",
+    "category": "snacks",
+    "price": 8.5,
+    "stock": 33,
+    "details": {
+      "brand": "Monahan Inc",
+      "origin": "Tajikistan"
+    }
+  }
+}

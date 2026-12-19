@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-hbwx6pnp Rustic Wooden Gloves",
+    "category": "snacks",
+    "price": 10.49,
+    "stock": 33,
+    "details": {
+      "brand": "Kohler Group",
+      "origin": "Netherlands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-xt9az75v Handcrafted Rubber Towels",
+    "category": "beverages",
+    "price": 11.71,
+    "stock": 18,
+    "details": {
+      "brand": "Wunsch, Auer and Stoltenberg",
+      "origin": "Martinique"
+    }
+  }
+}

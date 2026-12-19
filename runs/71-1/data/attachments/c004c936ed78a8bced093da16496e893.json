@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "ce357347-67da-41eb-aeda-5a2d45c223da",
+      "order_number": "O95703",
+      "status": "pending",
+      "total_amount": 15.41,
+      "notes": null,
+      "created_at": "2026-12-12T17:36:26.610614+00:00",
+      "updated_at": "2026-12-12T17:36:26.610614+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-6lqo3281 Luxurious Wooden Soap",
+          "category": "fresh-produce",
+          "quantity": 1,
+          "price": 15.41,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

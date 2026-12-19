@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-129xhnxi Unbranded Steel Hat",
+    "category": "beverages",
+    "price": 1.77,
+    "stock": 41,
+    "details": {
+      "brand": "Weissnat, Wyman and Krajcik",
+      "origin": "Benin"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "be400c89-935e-4af9-a93b-31dda4c9e6d7",
+  "product_name": "QA-1-3kwyqvd1 Awesome Silk Computer",
+  "category": "beverages",
+  "price": 3.49,
+  "stock": 49,
+  "details": {
+    "brand": "Gleason - Beahan",
+    "origin": "Lesotho"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:11.045971+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-tkn5dzvp Electronic Concrete Computer",
+    "category": "snacks",
+    "price": 3.79,
+    "stock": 37,
+    "details": {
+      "brand": "Cole - Kutch",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

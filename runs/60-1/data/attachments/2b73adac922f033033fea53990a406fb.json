@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-wryfghoq Gorgeous Aluminum Table",
+    "category": "dairy-eggs",
+    "price": 40.08,
+    "stock": 43,
+    "details": {
+      "brand": "Larson - Herman",
+      "origin": "Nigeria"
+    }
+  }
+}

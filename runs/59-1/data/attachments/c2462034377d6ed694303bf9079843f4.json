@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-ltw7hs0s sort Bravo",
+    "category": "beverages",
+    "price": 28.63,
+    "stock": 21,
+    "details": {
+      "brand": "Gottlieb Inc",
+      "origin": "Tonga"
+    }
+  }
+}

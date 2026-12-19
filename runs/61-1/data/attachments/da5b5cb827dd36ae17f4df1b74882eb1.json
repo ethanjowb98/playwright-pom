@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-dxock7b0 Awesome Metal Bike",
+    "category": "fresh-produce",
+    "price": 22.01,
+    "stock": 42,
+    "details": {
+      "brand": "Rodriguez, Zboncak and Jacobi",
+      "origin": "Luxembourg"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "607d1acb-8ba9-4fdf-be4b-8d54ba427dab",
+  "order_number": "O99311",
+  "status": "pending",
+  "total_amount": 7.5,
+  "notes": null,
+  "created_at": "2026-12-01T20:13:14.444038+00:00",
+  "updated_at": "2026-12-01T20:13:14.444038+00:00",
+  "items": [
+    {
+      "product_id": "fdf69418-2798-475f-8843-9cc68aa2c286",
+      "product_name": "QA-2-q9gdjt43 Oriental Gold Bacon",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 7.5,
+      "temperature_zone": null
+    }
+  ]
+}

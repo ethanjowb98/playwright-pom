@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-a3yj5drw Intelligent Ceramic Mouse",
+    "category": "frozen",
+    "price": 16.13,
+    "stock": 25,
+    "details": {
+      "brand": "Beer, Johnston and Daugherty",
+      "origin": "Burkina Faso"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

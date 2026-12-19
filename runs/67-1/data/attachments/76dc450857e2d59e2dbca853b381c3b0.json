@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ijh5nfwr Gorgeous Metal Chicken",
+    "category": "meat-seafood",
+    "price": 1.83,
+    "stock": 13,
+    "details": {
+      "brand": "Daugherty, Luettgen and VonRueden",
+      "origin": "Montserrat"
+    }
+  }
+}

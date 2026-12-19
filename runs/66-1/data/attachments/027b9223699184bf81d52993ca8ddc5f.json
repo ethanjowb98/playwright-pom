@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mnpkgltw Soft Granite Keyboard",
+    "category": "bakery",
+    "price": 5.66,
+    "stock": 41,
+    "details": {
+      "brand": "Jacobson - Pfannerstill",
+      "origin": "Honduras"
+    }
+  }
+}

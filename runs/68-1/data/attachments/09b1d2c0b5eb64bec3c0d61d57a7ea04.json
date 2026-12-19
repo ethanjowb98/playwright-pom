@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vivw8jvr Generic Bronze Fish",
+    "category": "pantry",
+    "price": 21.84,
+    "stock": 28,
+    "details": {
+      "brand": "Kunde, Sawayn and Adams",
+      "origin": "Cayman Islands"
+    }
+  }
+}

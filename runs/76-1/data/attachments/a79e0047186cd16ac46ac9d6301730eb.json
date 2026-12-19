@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-l27za8p3 Bespoke Rubber Cheese",
+    "category": "beverages",
+    "price": 35.33,
+    "stock": 36,
+    "details": {
+      "brand": "Zieme - Skiles-Stroman",
+      "origin": "Azerbaijan"
+    }
+  }
+}

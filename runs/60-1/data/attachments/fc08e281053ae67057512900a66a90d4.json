@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-by7dd66o Soft Plastic Table",
+    "category": "fresh-produce",
+    "price": 46.77,
+    "stock": 10,
+    "details": {
+      "brand": "Brown Inc",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

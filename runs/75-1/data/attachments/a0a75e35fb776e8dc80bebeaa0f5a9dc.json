@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i6lqqnng Handcrafted Bamboo Pizza",
+    "category": "meat-seafood",
+    "price": 22.25,
+    "stock": 42,
+    "details": {
+      "brand": "Franecki, Dietrich and D'Amore",
+      "origin": "Cameroon"
+    }
+  }
+}

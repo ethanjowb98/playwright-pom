@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "1c68ddc9-9954-4e2e-9673-1a204f6abd90",
+      "product_id": "c8ceaaaf-4844-41b8-8c51-466ba08b0de8",
+      "product_name": "QA-1-t5fagiut Fresh Bamboo Pants",
+      "price": 29.17,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-12-19T08:48:13.880539+00:00",
+      "updated_at": "2026-12-19T08:48:14.33307+00:00"
+    }
+  ]
+}

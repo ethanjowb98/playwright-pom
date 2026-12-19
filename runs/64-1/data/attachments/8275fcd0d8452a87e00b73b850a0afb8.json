@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-47yp0yls sort Alpha",
+    "category": "other",
+    "price": 36.75,
+    "stock": 46,
+    "details": {
+      "brand": "Kautzer - Metz",
+      "origin": "Gambia"
+    }
+  }
+}

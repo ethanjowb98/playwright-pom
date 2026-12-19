@@ -1,0 +1,27 @@
+{
+  "id": "0e051faf-0c24-4808-9703-b8e43303943b",
+  "order_number": "O68177",
+  "status": "pending",
+  "total_amount": 92.22,
+  "notes": null,
+  "created_at": "2026-12-09T15:46:34.327089+00:00",
+  "updated_at": "2026-12-09T15:46:34.327089+00:00",
+  "items": [
+    {
+      "product_id": "bdfd25d7-48ae-4f8b-9fbe-e69914a74886",
+      "product_name": "QA-1-n2nci8f7 Frozen Cotton Shirt",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 3.93,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "8755c0dd-cbf2-443e-99f3-50ec7bcd8e4d",
+      "product_name": "QA-1-d3uqiqns Tasty Marble Pants",
+      "category": "beverages",
+      "quantity": 3,
+      "price": 29.43,
+      "temperature_zone": null
+    }
+  ]
+}

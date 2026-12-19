@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-nhr202v7 sort Bravo",
+    "category": "frozen",
+    "price": 1.9,
+    "stock": 35,
+    "details": {
+      "brand": "Larson, Gorczany and Blick",
+      "origin": "Saint Helena"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0gafu0mn Generic Steel Hat",
+    "category": "pantry",
+    "price": 22.95,
+    "stock": 41,
+    "details": {
+      "brand": "Schmeler, Rowe and Corwin",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

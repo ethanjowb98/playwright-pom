@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-5q8u2jcm Rustic Granite Fish",
+    "category": "snacks",
+    "price": 5.39,
+    "stock": 34,
+    "details": {
+      "brand": "Nienow Group",
+      "origin": "Mauritius"
+    }
+  }
+}

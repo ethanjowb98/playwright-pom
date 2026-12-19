@@ -1,0 +1,15 @@
+{
+  "id": "c41f352a-7532-45e6-9acc-e886b72c83f8",
+  "product_name": "QA-5-3kqpxl9v sort Alpha",
+  "category": "snacks",
+  "price": 17.3,
+  "stock": 36,
+  "details": {
+    "brand": "Mills Group",
+    "origin": "Dominica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:52:52.940022+00:00"
+}

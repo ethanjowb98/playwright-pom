@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6o0hipuu Soft Marble Soap",
+    "category": "snacks",
+    "price": 38.6,
+    "stock": 48,
+    "details": {
+      "brand": "Bode, Gislason and Reilly",
+      "origin": "Christmas Island"
+    }
+  }
+}

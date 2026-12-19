@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "e5d6c2ad-6ac3-4ffa-bc51-9adba0acd106",
+    "order_number": "O46347",
+    "status": "pending",
+    "total_amount": 39.99,
+    "created_at": "2026-12-12T17:34:54.139111+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-30elyp34 Fresh Silk Gloves",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 13.33,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

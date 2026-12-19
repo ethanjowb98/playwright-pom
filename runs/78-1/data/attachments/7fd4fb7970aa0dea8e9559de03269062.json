@@ -1,0 +1,15 @@
+{
+  "id": "98ca3e1a-8671-48b3-8a9d-723a08c22561",
+  "product_name": "QA-8-n5v10djm sort Alpha",
+  "category": "household",
+  "price": 16.27,
+  "stock": 42,
+  "details": {
+    "brand": "Vandervort - Tremblay",
+    "origin": "Poland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:24.983816+00:00"
+}

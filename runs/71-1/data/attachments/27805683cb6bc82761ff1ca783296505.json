@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cyb9ma0i Generic Wooden Computer",
+    "category": "frozen",
+    "price": 2.2,
+    "stock": 44,
+    "details": {
+      "brand": "Lesch, Bergstrom and Baumbach-Tillman",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

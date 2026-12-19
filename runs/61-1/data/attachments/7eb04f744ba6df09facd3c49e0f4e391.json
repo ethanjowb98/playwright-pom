@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9ol8luvl Bespoke Cotton Computer",
+    "category": "bakery",
+    "price": 49.96,
+    "stock": 50,
+    "details": {
+      "brand": "Hirthe - Okuneva",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

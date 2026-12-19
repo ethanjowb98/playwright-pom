@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cbks5jb4 sort Bravo",
+    "category": "other",
+    "price": 40.86,
+    "stock": 50,
+    "details": {
+      "brand": "Bode, Trantow and Jerde",
+      "origin": "Benin"
+    }
+  }
+}

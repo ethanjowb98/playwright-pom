@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mnm7pyhk Oriental Wooden Mouse",
+    "category": "other",
+    "price": 1.36,
+    "stock": 18,
+    "details": {
+      "brand": "Schultz - Greenfelder",
+      "origin": "Myanmar"
+    }
+  }
+}

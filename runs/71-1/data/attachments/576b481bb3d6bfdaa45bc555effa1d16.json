@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-r5vrikzs Electronic Ceramic Sausages",
+    "category": "bakery",
+    "price": 23.92,
+    "stock": 50,
+    "details": {
+      "brand": "Johnson - Reichel",
+      "origin": "Djibouti"
+    }
+  }
+}

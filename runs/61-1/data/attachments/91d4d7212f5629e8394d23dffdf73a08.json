@@ -1,0 +1,15 @@
+{
+  "id": "ab9ccef3-dca0-433d-89ee-dc75d9cdb102",
+  "product_name": "QA-1-qy85vmgd Frozen Steel Salad",
+  "category": "meat-seafood",
+  "price": 25.82,
+  "stock": 27,
+  "details": {
+    "brand": "Haag Inc",
+    "origin": "Costa Rica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:40.657349+00:00"
+}

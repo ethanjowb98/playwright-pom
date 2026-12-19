@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qbuz83lj Handcrafted Concrete Mouse",
+    "category": "bakery",
+    "price": 31.13,
+    "stock": 22,
+    "details": {
+      "brand": "Ziemann, Kuhic and Buckridge",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9mwzf9m6 Fresh Silk Salad",
+    "category": "beverages",
+    "price": 4.38,
+    "stock": 26,
+    "details": {
+      "brand": "Hansen Inc",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

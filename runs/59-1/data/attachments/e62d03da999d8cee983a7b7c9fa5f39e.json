@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mv1nvxxj Modern Concrete Shirt",
+    "category": "fresh-produce",
+    "price": 36.81,
+    "stock": 26,
+    "details": {
+      "brand": "Vandervort, Weimann and Thiel",
+      "origin": "Estonia"
+    }
+  }
+}

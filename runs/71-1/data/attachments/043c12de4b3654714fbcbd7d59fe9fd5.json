@@ -1,0 +1,17 @@
+[
+  {
+    "id": "55240d2a-5c22-4395-b558-43c3fbb7c7ef",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-wrquau6j Elegant Silk Pizza",
+    "category": "snacks",
+    "price": 28.83,
+    "details": {
+      "brand": "Zulauf, Lebsack and Cummerata",
+      "origin": "Lebanon"
+    },
+    "created_at": "2026-12-12T17:32:25.209077+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 48
+  }
+]

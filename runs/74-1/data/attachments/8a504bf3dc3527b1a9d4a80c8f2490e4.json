@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pxnl95gk Refined Cotton Soap",
+    "category": "other",
+    "price": 11.83,
+    "stock": 44,
+    "details": {
+      "brand": "Ledner - Kerluke",
+      "origin": "Comoros"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r7f5mz0c Tasty Granite Computer",
+    "category": "other",
+    "price": 15.82,
+    "stock": 39,
+    "details": {
+      "brand": "Hand and Sons",
+      "origin": "Benin"
+    }
+  }
+}

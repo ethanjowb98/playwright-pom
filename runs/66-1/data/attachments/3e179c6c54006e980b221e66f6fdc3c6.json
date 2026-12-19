@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-clkggjnl Bespoke Granite Shirt",
+    "category": "household",
+    "price": 11.86,
+    "stock": 35,
+    "details": {
+      "brand": "Aufderhar, Goodwin-Brakus and Thompson",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

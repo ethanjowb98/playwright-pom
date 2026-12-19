@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-85dw0m7a Fresh Steel Chair",
+    "category": "dairy-eggs",
+    "price": 15,
+    "stock": 42,
+    "details": {
+      "brand": "Conroy LLC",
+      "origin": "Lithuania"
+    }
+  }
+}

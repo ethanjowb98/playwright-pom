@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-za3y1rqj Incredible Aluminum Mouse",
+    "category": "fresh-produce",
+    "price": 39.7,
+    "stock": 37,
+    "details": {
+      "brand": "Murazik, Weber and Tromp",
+      "origin": "Malta"
+    }
+  }
+}

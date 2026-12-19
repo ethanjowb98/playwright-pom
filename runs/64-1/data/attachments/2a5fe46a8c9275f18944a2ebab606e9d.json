@@ -1,0 +1,15 @@
+{
+  "id": "31c3bf86-404c-4aaa-82e2-6e9a23a5a5c5",
+  "product_name": "QA-2-47yp0yls sort Charlie",
+  "category": "snacks",
+  "price": 39.98,
+  "stock": 22,
+  "details": {
+    "brand": "Macejkovic, Carter and Lemke",
+    "origin": "New Zealand"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:34.550711+00:00"
+}

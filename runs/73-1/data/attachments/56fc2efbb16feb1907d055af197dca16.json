@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-n8t4rt2l Frozen Bamboo Computer",
+    "category": "fresh-produce",
+    "price": 13.56,
+    "stock": 50,
+    "details": {
+      "brand": "Leannon - Herzog",
+      "origin": "Guinea-Bissau"
+    },
+    "weighted": false
+  }
+}

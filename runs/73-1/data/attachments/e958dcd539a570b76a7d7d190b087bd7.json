@@ -1,0 +1,19 @@
+{
+  "id": "d84e6edd-c709-4a77-8f0c-19402a1fd6d8",
+  "order_number": "O98056",
+  "status": "pending",
+  "total_amount": 116.7,
+  "notes": "updated",
+  "created_at": "2026-12-14T18:13:13.55504+00:00",
+  "updated_at": "2026-12-14T18:13:13.55504+00:00",
+  "items": [
+    {
+      "product_id": "89a3cae0-9d43-4cb5-ab55-64d06399529f",
+      "product_name": "QA-1-wjlz5ljl Licensed Ceramic Chicken",
+      "category": "other",
+      "quantity": 3,
+      "price": 38.9,
+      "temperature_zone": null
+    }
+  ]
+}

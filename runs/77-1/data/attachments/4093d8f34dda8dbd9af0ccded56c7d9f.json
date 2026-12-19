@@ -1,0 +1,15 @@
+{
+  "id": "f84fddcd-75e8-4e72-980f-e400986e91fe",
+  "product_name": "QA-1-hppj7oh8 Elegant Steel Sausages",
+  "category": "bakery",
+  "price": 7.89,
+  "stock": 36,
+  "details": {
+    "brand": "Collins - Jacobson",
+    "origin": "New Caledonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:02:23.94023+00:00"
+}

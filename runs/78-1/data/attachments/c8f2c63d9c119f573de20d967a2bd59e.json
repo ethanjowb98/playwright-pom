@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-av5lhedh Tasty Silk Keyboard",
+    "category": "pantry",
+    "price": 21.49,
+    "stock": 2,
+    "details": {
+      "brand": "Dooley, Nitzsche and Johnston",
+      "origin": "United States of America"
+    }
+  }
+}

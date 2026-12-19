@@ -1,0 +1,15 @@
+{
+  "id": "fc76ff2d-a934-4f55-af5b-17c8038daf18",
+  "product_name": "QA-1-reblc8bu Handmade Granite Chicken",
+  "category": "fresh-produce",
+  "price": 29.21,
+  "stock": 25,
+  "details": {
+    "brand": "Bogisich - McKenzie",
+    "origin": "Costa Rica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:46.473235+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m17mkxb4 Tasty Plastic Shirt",
+    "category": "bakery",
+    "price": 29.89,
+    "stock": 49,
+    "details": {
+      "brand": "Hammes, Hettinger and Luettgen",
+      "origin": "Republic of Korea"
+    },
+    "weighted": true
+  }
+}

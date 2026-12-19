@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-4ezpsvj4 sort Alpha",
+    "category": "other",
+    "price": 46.6,
+    "stock": 16,
+    "details": {
+      "brand": "Prohaska - Kozey",
+      "origin": "Haiti"
+    }
+  }
+}

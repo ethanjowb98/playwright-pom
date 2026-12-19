@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u0dsgc19 Small Aluminum Pants",
+    "category": "other",
+    "price": 34.26,
+    "stock": 49,
+    "details": {
+      "brand": "O'Keefe-Walter, Schmeler and Hayes",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

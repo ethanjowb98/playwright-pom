@@ -1,0 +1,15 @@
+{
+  "id": "3a61f7a4-01ad-4ad8-988f-a40209efd624",
+  "product_name": "QA-1-gkhqljqm Elegant Ceramic Chicken",
+  "category": "frozen",
+  "price": 38.52,
+  "stock": 40,
+  "details": {
+    "brand": "Macejkovic, Goyette and Rippin",
+    "origin": "French Guiana"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:28:46.004714+00:00"
+}

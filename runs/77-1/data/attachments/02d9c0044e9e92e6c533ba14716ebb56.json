@@ -1,0 +1,15 @@
+{
+  "id": "ad4a0606-e0f7-45be-87ac-070542f76b01",
+  "product_name": "QA-2-odwr4pdd Intelligent Concrete Tuna",
+  "category": "snacks",
+  "price": 23.13,
+  "stock": 13,
+  "details": {
+    "brand": "Hintz and Sons",
+    "origin": "Marshall Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:04:38.745156+00:00"
+}

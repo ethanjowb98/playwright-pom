@@ -1,0 +1,15 @@
+{
+  "id": "ffaea967-80f6-474b-bcc3-c0257066d151",
+  "product_name": "QA-1-57fyhwz8 sort Charlie",
+  "category": "dairy-eggs",
+  "price": 11.64,
+  "stock": 33,
+  "details": {
+    "brand": "Heidenreich, Schamberger and Strosin",
+    "origin": "Cambodia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:43.312035+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "8dc63157-f663-4913-887a-6231ebb92d10",
+    "order_number": "O89304",
+    "status": "pending",
+    "total_amount": 177.55,
+    "created_at": "2026-12-04T03:47:52.387477+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-4ef1oxre Licensed Silk Tuna",
+        "category": "other",
+        "quantity": 3,
+        "price": 49.71,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-az4ouqsv Soft Bronze Keyboard",
+        "category": "other",
+        "quantity": 1,
+        "price": 28.42,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

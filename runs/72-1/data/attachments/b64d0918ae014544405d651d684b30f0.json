@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hf9n169q Handcrafted Silk Sausages",
+    "category": "bakery",
+    "price": 30.95,
+    "stock": 2,
+    "details": {
+      "brand": "Cremin-Ziemann - Bartoletti",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

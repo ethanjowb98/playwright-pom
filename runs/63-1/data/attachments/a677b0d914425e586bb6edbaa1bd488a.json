@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-219pbynv Sleek Metal Sausages",
+    "category": "meat-seafood",
+    "price": 2.94,
+    "stock": 42,
+    "details": {
+      "brand": "Legros - Gottlieb",
+      "origin": "Zimbabwe"
+    }
+  }
+}

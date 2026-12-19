@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-kzs180xy Small Bamboo Chair",
+    "category": "frozen",
+    "price": 24.92,
+    "stock": 26,
+    "details": {
+      "brand": "Swaniawski, Becker and Walter",
+      "origin": "New Zealand"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

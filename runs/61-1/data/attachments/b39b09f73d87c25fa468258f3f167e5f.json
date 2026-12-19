@@ -1,0 +1,15 @@
+{
+  "id": "44245a99-3673-4ad5-81e3-eba0391cd021",
+  "product_name": "QA-1-ltofalda Recycled Aluminum Bike",
+  "category": "frozen",
+  "price": 21.16,
+  "stock": 35,
+  "details": {
+    "brand": "Simonis Inc",
+    "origin": "Azerbaijan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:09:12.445276+00:00"
+}

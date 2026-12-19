@@ -1,0 +1,15 @@
+{
+  "id": "7719f90b-c0d9-434f-8743-78f96539765f",
+  "product_name": "QA-3-a9q2qlfl Handcrafted Cotton Hat",
+  "category": "beverages",
+  "price": 1.04,
+  "stock": 28,
+  "details": {
+    "brand": "Nitzsche, Bednar and Torphy",
+    "origin": "Chile"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:04.498793+00:00"
+}

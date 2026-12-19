@@ -1,0 +1,27 @@
+{
+  "id": "c6918787-c54e-4e4c-bf12-d263e4063621",
+  "order_number": "O83070",
+  "status": "pending",
+  "total_amount": 83.41,
+  "notes": null,
+  "created_at": "2026-12-06T11:11:46.529736+00:00",
+  "updated_at": "2026-12-06T11:11:46.529736+00:00",
+  "items": [
+    {
+      "product_id": "98e08eea-6b00-44a7-9393-efdb4e9adf90",
+      "product_name": "QA-1-1ek0kc5l Recycled Ceramic Ball",
+      "category": "meat-seafood",
+      "quantity": 1,
+      "price": 44.23,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "7759347b-e24e-4333-9693-65ede0d1717c",
+      "product_name": "QA-1-998ctk3g Fresh Concrete Pizza",
+      "category": "frozen",
+      "quantity": 2,
+      "price": 19.59,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "fbb127b4-2026-4b0a-bdff-85ade016e059",
+    "order_number": "O49961",
+    "status": "pending",
+    "total_amount": 26.4,
+    "created_at": "2026-12-16T13:54:19.918796+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ehgx45s3 Sleek Cotton Towels",
+        "category": "frozen",
+        "quantity": 1,
+        "price": 26.4,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-454dxnzg Licensed Plastic Chicken",
+    "category": "dairy-eggs",
+    "price": 34.66,
+    "stock": 26,
+    "details": {
+      "brand": "Bernier - Parker",
+      "origin": "Thailand"
+    }
+  }
+}

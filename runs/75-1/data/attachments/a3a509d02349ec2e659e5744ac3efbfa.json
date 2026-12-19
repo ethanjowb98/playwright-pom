@@ -1,0 +1,15 @@
+{
+  "id": "35f2eb76-ae59-45de-94ad-dfba81baa268",
+  "product_name": "QA-8-bztdzzb6 sort Charlie",
+  "category": "meat-seafood",
+  "price": 1.67,
+  "stock": 42,
+  "details": {
+    "brand": "Koepp - Kuhic",
+    "origin": "Mali"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:49.70239+00:00"
+}

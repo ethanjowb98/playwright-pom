@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-0kv6ifrs sort Charlie",
+    "category": "other",
+    "price": 5.55,
+    "stock": 41,
+    "details": {
+      "brand": "McGlynn - Pacocha",
+      "origin": "Poland"
+    }
+  }
+}

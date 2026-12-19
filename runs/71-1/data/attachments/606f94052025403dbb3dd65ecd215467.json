@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8slmc0l9 Rustic Silk Gloves",
+    "category": "household",
+    "price": 35.78,
+    "stock": 24,
+    "details": {
+      "brand": "Balistreri and Sons",
+      "origin": "Guam"
+    }
+  }
+}

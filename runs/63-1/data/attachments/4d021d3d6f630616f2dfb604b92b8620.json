@@ -1,0 +1,17 @@
+[
+  {
+    "id": "70af43a3-7964-4ed5-88a4-535488f6e42c",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-wcxf3l3g Small Marble Soap",
+    "category": "snacks",
+    "price": 11.46,
+    "details": {
+      "brand": "Walker, Bechtelar and Greenfelder",
+      "origin": "Israel"
+    },
+    "created_at": "2026-12-04T03:43:43.118029+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 47
+  }
+]

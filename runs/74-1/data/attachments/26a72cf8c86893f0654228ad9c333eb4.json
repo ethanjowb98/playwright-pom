@@ -1,0 +1,15 @@
+{
+  "id": "d1e69678-e427-49e3-9e93-051d54a8fe0c",
+  "product_name": "QA-7-0tgbvy9i sort Charlie",
+  "category": "meat-seafood",
+  "price": 4.73,
+  "stock": 12,
+  "details": {
+    "brand": "Hackett, Schamberger and Hessel",
+    "origin": "Brazil"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:34.172118+00:00"
+}

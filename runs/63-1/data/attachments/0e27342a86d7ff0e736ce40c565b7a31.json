@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qxl346gg Sleek Concrete Chips",
+    "category": "frozen",
+    "price": 10.28,
+    "stock": 37,
+    "details": {
+      "brand": "Wolff - Crona",
+      "origin": "Panama"
+    }
+  }
+}

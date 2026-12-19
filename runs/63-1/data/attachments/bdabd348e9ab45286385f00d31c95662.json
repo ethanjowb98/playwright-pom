@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j2pixfmq Handmade Marble Gloves",
+    "category": "frozen",
+    "price": 35.21,
+    "stock": 2,
+    "details": {
+      "brand": "McClure - Wiegand",
+      "origin": "Mauritius"
+    }
+  }
+}

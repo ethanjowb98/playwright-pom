@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "a6f2aacc-4b52-4f1b-acc2-d61ead79b335",
+      "product_id": "7da3b706-de5e-4d9e-8389-78f82c6a720b",
+      "product_name": "QA-1-8bsk7yhu Fresh Steel Chair",
+      "price": 8.93,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-03T01:21:21.268871+00:00",
+      "updated_at": "2026-12-03T01:21:21.268871+00:00"
+    },
+    {
+      "id": "ce3eebdb-ee24-4533-b618-52764488b4e2",
+      "product_id": "2e85efb7-40cd-43a5-bc89-e36c347bf352",
+      "product_name": "QA-1-9yxpfnzl Handcrafted Silk Gloves",
+      "price": 49.09,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-12-03T01:21:21.889911+00:00",
+      "updated_at": "2026-12-03T01:21:21.889911+00:00"
+    }
+  ]
+}

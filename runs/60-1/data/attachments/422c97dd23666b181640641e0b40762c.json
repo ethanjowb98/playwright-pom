@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-r2cehsdq Rustic Metal Keyboard",
+    "category": "frozen",
+    "price": 48.97,
+    "stock": 29,
+    "details": {
+      "brand": "Williamson LLC",
+      "origin": "Burkina Faso"
+    }
+  }
+}

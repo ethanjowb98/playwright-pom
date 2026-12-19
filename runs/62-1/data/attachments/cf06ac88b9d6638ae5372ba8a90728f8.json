@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f5sp8m73 Intelligent Gold Car",
+    "category": "pantry",
+    "price": 27.61,
+    "stock": 46,
+    "details": {
+      "brand": "Cormier - Gulgowski",
+      "origin": "Barbados"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-wy9gfcvw Sleek Concrete Salad",
+    "category": "bakery",
+    "price": 43.05,
+    "stock": 29,
+    "details": {
+      "brand": "Dare, Dibbert and Hudson",
+      "origin": "Kiribati"
+    },
+    "temperature_zone": "Dry"
+  }
+}

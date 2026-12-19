@@ -1,0 +1,15 @@
+{
+  "id": "76da8cb6-1b4b-47f7-89b9-c10271f40d66",
+  "product_name": "QA-1-dthhw4je Bespoke Bamboo Soap",
+  "category": "bakery",
+  "price": 48.98,
+  "stock": 24,
+  "details": {
+    "brand": "Hane and Sons",
+    "origin": "Peru"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:56.596094+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-88evcovg Oriental Plastic Shoes",
+    "category": "snacks",
+    "price": 40.44,
+    "stock": 11,
+    "details": {
+      "brand": "Macejkovic - Beatty",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

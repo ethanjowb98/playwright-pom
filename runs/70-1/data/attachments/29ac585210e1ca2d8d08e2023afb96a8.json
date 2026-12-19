@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2dnecq71 Small Aluminum Computer",
+    "category": "frozen",
+    "price": 17.05,
+    "stock": 16,
+    "details": {
+      "brand": "Weimann Group",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

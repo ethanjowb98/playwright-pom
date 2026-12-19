@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-97hgnas7 sort Charlie",
+    "category": "meat-seafood",
+    "price": 27.67,
+    "stock": 41,
+    "details": {
+      "brand": "Walter and Sons",
+      "origin": "Indonesia"
+    }
+  }
+}

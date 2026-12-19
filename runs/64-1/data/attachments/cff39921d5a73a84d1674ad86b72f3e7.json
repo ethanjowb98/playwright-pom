@@ -1,0 +1,15 @@
+{
+  "id": "f0bef894-0085-4be4-9e26-a1c6e7b786ec",
+  "product_name": "QA-1-m6abj6ml Modern Plastic Table",
+  "category": "meat-seafood",
+  "price": 7.91,
+  "stock": 48,
+  "details": {
+    "brand": "Koelpin - McGlynn",
+    "origin": "Sint Maarten"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:21:52.893442+00:00"
+}

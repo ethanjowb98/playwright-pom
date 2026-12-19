@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hqfti8kj Recycled Gold Gloves",
+    "category": "pantry",
+    "price": 42.02,
+    "stock": 2,
+    "details": {
+      "brand": "Smitham, Cartwright and O'Conner",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

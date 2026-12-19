@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-46p64iml Sleek Metal Pants",
+    "category": "snacks",
+    "price": 13.1,
+    "stock": 39,
+    "details": {
+      "brand": "Hudson - Hayes",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

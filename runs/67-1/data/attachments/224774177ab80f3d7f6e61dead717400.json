@@ -1,0 +1,15 @@
+{
+  "id": "66a18adb-d293-4be8-ad58-3e16aa40a297",
+  "product_name": "QA-2-e29bo0tx sort Charlie",
+  "category": "fresh-produce",
+  "price": 7.04,
+  "stock": 40,
+  "details": {
+    "brand": "Jacobi - Hackett",
+    "origin": "Australia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:43.661677+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d57d9efd-c5b5-4e5d-8e96-bedaba7b2b26",
+  "product_name": "QA-8-92huzky3 sort Charlie",
+  "category": "dairy-eggs",
+  "price": 3.3,
+  "stock": 43,
+  "details": {
+    "brand": "Witting - Price",
+    "origin": "Egypt"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:16.392167+00:00"
+}

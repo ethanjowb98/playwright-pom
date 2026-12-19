@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wpw58mts Ergonomic Ceramic Tuna",
+    "category": "dairy-eggs",
+    "price": 10.93,
+    "stock": 30,
+    "details": {
+      "brand": "Gutmann Inc",
+      "origin": "Greenland"
+    }
+  }
+}

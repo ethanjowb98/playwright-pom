@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-k4hloo2t Awesome Steel Chips",
+    "category": "snacks",
+    "price": 20.51,
+    "stock": 1.5,
+    "details": {
+      "brand": "Nienow, Ruecker and Emard-Marquardt",
+      "origin": "Austria"
+    }
+  }
+}

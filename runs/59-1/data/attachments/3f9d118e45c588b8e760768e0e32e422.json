@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-ltw7hs0s sort Alpha",
+    "category": "household",
+    "price": 47.25,
+    "stock": 17,
+    "details": {
+      "brand": "Abernathy - Schaden",
+      "origin": "Martinique"
+    }
+  }
+}

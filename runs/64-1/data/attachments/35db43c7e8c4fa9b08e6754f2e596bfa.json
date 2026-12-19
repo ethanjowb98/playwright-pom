@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-47yp0yls sort Bravo",
+    "category": "household",
+    "price": 14.82,
+    "stock": 32,
+    "details": {
+      "brand": "Runte Group",
+      "origin": "Niger"
+    }
+  }
+}

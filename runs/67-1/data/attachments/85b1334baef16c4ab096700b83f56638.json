@@ -1,0 +1,15 @@
+{
+  "id": "e7013127-81c6-4531-9f22-8d70bad55037",
+  "product_name": "QA-1-3pfn0u7o Refined Concrete Table",
+  "category": "beverages",
+  "price": 42.25,
+  "stock": 24,
+  "details": {
+    "brand": "Kihn, Beier and Kuhlman",
+    "origin": "France"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:52:23.482362+00:00"
+}

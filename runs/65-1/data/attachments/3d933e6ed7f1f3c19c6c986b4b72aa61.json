@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-owtwv2rg Modern Steel Keyboard",
+    "category": "other",
+    "price": 45.58,
+    "stock": 18,
+    "details": {
+      "brand": "Pfannerstill Group",
+      "origin": "Tuvalu"
+    }
+  }
+}

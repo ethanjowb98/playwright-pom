@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oa9jog0b Bespoke Ceramic Shoes",
+    "category": "dairy-eggs",
+    "price": 4.99,
+    "stock": 25,
+    "details": {
+      "brand": "Kshlerin, Gutmann and Bayer-Brown",
+      "origin": "Macao"
+    }
+  }
+}

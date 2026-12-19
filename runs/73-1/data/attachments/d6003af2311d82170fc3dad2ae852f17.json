@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-x99watvy Refined Bamboo Bacon",
+    "category": "fresh-produce",
+    "price": 42.46,
+    "stock": "x",
+    "details": {
+      "brand": "Boyer - Ortiz",
+      "origin": "New Caledonia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6tw67jey Soft Aluminum Bacon",
+    "category": "pantry",
+    "price": 14.99,
+    "stock": 47,
+    "details": {
+      "brand": "Sanford - Erdman",
+      "origin": "Senegal"
+    }
+  }
+}

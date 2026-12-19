@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i6q09blv Elegant Silk Salad",
+    "category": "frozen",
+    "price": 48.5,
+    "stock": 45,
+    "details": {
+      "brand": "Bosco, Gusikowski-King and Murray",
+      "origin": "Samoa"
+    }
+  }
+}

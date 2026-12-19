@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "07d0b24a-94a1-4710-85ec-fcc9a9e944e4",
+    "order_number": "O61710",
+    "status": "pending",
+    "total_amount": 17.94,
+    "created_at": "2026-12-16T13:53:26.652695+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-xp5ao27w Licensed Bamboo Tuna",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 5.98,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

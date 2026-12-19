@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "id": "62a385c2-7f67-430b-ae42-25ca41d6b5ed",
+      "order_number": "O26787",
+      "status": "pending",
+      "total_amount": 223.77,
+      "notes": null,
+      "created_at": "2026-12-05T11:24:20.511108+00:00",
+      "updated_at": "2026-12-05T11:24:20.511108+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-t2fcachr Unbranded Marble Chair",
+          "category": "fresh-produce",
+          "quantity": 3,
+          "price": 43.47,
+          "temperature_zone": null
+        },
+        {
+          "product_name": "QA-1-bxdzw6q4 Incredible Bamboo Chips",
+          "category": "other",
+          "quantity": 3,
+          "price": 31.12,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

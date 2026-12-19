@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ly7nmkq7 Intelligent Gold Shoes",
+    "category": "household",
+    "price": 9.79,
+    "stock": 39,
+    "details": {
+      "brand": "Kuhn - McCullough",
+      "origin": "Niue"
+    }
+  }
+}

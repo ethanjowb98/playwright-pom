@@ -1,0 +1,15 @@
+{
+  "id": "e9534b21-e911-4d94-b8d7-0c0dbb5ec69d",
+  "product_name": "QA-1-j0jo4t5p Awesome Cotton Ball",
+  "category": "dairy-eggs",
+  "price": 32.14,
+  "stock": 12,
+  "details": {
+    "brand": "Schumm - Braun",
+    "origin": "Eswatini"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:25:40.736072+00:00"
+}

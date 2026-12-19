@@ -1,0 +1,17 @@
+[
+  {
+    "id": "0c9840ca-0fb6-40ac-b80f-1b3a62d3684f",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-350qdljl Fantastic Wooden Chair",
+    "category": "frozen",
+    "price": 47.81,
+    "details": {
+      "brand": "Ryan, Murphy and Nitzsche",
+      "origin": "Venezuela"
+    },
+    "created_at": "2026-12-04T03:43:47.560209+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": true,
+    "stock": 12
+  }
+]

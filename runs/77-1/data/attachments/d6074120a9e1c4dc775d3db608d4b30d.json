@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-fcf32xvf Rustic Gold Cheese",
+    "category": "pantry",
+    "price": 31.17,
+    "stock": 40,
+    "details": {
+      "brand": "O'Reilly, Beier and Considine",
+      "origin": "Tuvalu"
+    },
+    "temperature_zone": "Dry"
+  }
+}

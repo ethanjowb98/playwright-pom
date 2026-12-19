@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-3nh03aug Small Concrete Ball",
+    "category": "dairy-eggs",
+    "price": 19.5,
+    "stock": 0,
+    "details": {
+      "brand": "Prohaska - DuBuque",
+      "origin": "Jamaica"
+    }
+  }
+}

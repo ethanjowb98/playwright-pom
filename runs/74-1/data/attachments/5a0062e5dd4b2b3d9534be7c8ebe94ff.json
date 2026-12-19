@@ -1,0 +1,15 @@
+{
+  "id": "1b4d9058-7a6e-47a1-bd2a-1d76f5886532",
+  "product_name": "QA-6-rir4fg29 Soft Wooden Pizza",
+  "category": "bakery",
+  "price": 8.16,
+  "stock": 24,
+  "details": {
+    "brand": "Willms and Sons",
+    "origin": "Turks and Caicos Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:37.420236+00:00"
+}

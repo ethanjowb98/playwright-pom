@@ -1,0 +1,15 @@
+{
+  "id": "35ee5c2e-c773-4d2d-817a-232e9f4dae1e",
+  "product_name": "QA-1-re02fs8d Small Granite Hat",
+  "category": "beverages",
+  "price": 48.55,
+  "stock": 47,
+  "details": {
+    "brand": "Ledner-Heidenreich Inc",
+    "origin": "Åland Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:49:21.695754+00:00"
+}

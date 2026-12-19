@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "dairy-eggs",
+    "price": 28.6,
+    "stock": 20,
+    "details": {
+      "brand": "Simonis, Ziemann and Moore",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

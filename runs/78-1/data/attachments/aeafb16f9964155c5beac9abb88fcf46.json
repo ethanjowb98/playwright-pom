@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e5cbkhyg Refined Wooden Table",
+    "category": "frozen",
+    "price": 45.4,
+    "stock": 17,
+    "details": {
+      "brand": "Kassulke - Ebert",
+      "origin": "Antarctica"
+    }
+  }
+}

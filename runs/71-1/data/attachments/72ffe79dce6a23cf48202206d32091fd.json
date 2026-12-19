@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-xiofroyy Luxurious Marble Shoes",
+    "category": "fresh-produce",
+    "price": 27.99,
+    "stock": 33,
+    "details": {
+      "brand": "Gorczany LLC",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

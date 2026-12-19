@@ -1,0 +1,19 @@
+{
+  "id": "cbe6f968-2db6-4b8b-a49d-91aa084bc191",
+  "order_number": "O62333",
+  "status": "pending",
+  "total_amount": 13.82,
+  "notes": null,
+  "created_at": "2026-12-05T11:25:11.074205+00:00",
+  "updated_at": "2026-12-05T11:25:11.074205+00:00",
+  "items": [
+    {
+      "product_id": "af859616-cb22-42cb-9b73-87e47171635c",
+      "product_name": "QA-1-8piuorlw Unbranded Wooden Sausages",
+      "category": "household",
+      "quantity": 2,
+      "price": 6.91,
+      "temperature_zone": null
+    }
+  ]
+}

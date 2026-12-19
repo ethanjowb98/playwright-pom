@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "frozen",
+    "price": 27.73,
+    "stock": 25,
+    "details": {
+      "brand": "Ondricka-Carroll, Walsh and Nader",
+      "origin": "Eswatini"
+    }
+  }
+}

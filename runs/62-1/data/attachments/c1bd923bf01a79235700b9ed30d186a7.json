@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "d34e2e4c-389a-40d1-b637-f25c33595663",
+    "order_number": "O23460",
+    "status": "pending",
+    "total_amount": 34.17,
+    "created_at": "2026-12-03T01:19:16.913146+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-mg5smyx3 Electronic Bronze Chips",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 11.39,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

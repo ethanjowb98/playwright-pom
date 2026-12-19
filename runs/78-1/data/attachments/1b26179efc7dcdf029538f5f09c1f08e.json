@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-n5v10djm sort Alpha",
+    "category": "household",
+    "price": 16.27,
+    "stock": 42,
+    "details": {
+      "brand": "Vandervort - Tremblay",
+      "origin": "Poland"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ozwnxk6s Bespoke Gold Pizza",
+    "category": "snacks",
+    "price": 13.32,
+    "stock": 19,
+    "details": {
+      "brand": "Mayer-Cronin, Renner and Ferry",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

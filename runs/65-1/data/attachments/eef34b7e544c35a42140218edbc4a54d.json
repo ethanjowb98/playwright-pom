@@ -1,0 +1,15 @@
+{
+  "id": "07a1113a-d08b-468c-a20c-aef76e73bc4b",
+  "product_name": "QA-2-pg5d4kbk Small Ceramic Shoes",
+  "category": "bakery",
+  "price": 42.76,
+  "stock": 38,
+  "details": {
+    "brand": "Erdman LLC",
+    "origin": "Saint Vincent and the Grenadines"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:05.371704+00:00"
+}

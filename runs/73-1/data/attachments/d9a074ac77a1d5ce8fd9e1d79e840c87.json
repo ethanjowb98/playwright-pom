@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-6ua5vcko sort Charlie",
+    "category": "dairy-eggs",
+    "price": 16.75,
+    "stock": 49,
+    "details": {
+      "brand": "Trantow, Crist and Flatley",
+      "origin": "Zimbabwe"
+    }
+  }
+}

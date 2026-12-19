@@ -1,0 +1,15 @@
+{
+  "id": "2488e1a5-e90f-4b6b-92cb-5ccff713d77b",
+  "product_name": "QA-1-r3edtsjv Incredible Wooden Hat",
+  "category": "pantry",
+  "price": 26.06,
+  "stock": 49,
+  "details": {
+    "brand": "Haley Inc",
+    "origin": "South Sudan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:56:24.207104+00:00"
+}

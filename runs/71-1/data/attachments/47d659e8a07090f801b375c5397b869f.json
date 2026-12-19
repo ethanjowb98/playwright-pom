@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-kr4qgrbb Unbranded Rubber Chicken",
+    "category": "bakery",
+    "price": 34.84,
+    "stock": 28,
+    "details": {
+      "brand": "Sporer LLC",
+      "origin": "Curaçao"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4zx8stih Fantastic Concrete Pizza",
+    "category": "frozen",
+    "price": 21.57,
+    "stock": 25,
+    "details": {
+      "brand": "Pfeffer Group",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

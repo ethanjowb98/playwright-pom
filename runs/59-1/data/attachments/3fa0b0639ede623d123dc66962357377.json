@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "fd429706-8408-478d-945c-73728774e0a5",
+    "order_number": "O52802",
+    "status": "pending",
+    "total_amount": 43.51,
+    "created_at": "2026-11-29T11:16:47.174763+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ymprc13b Rustic Plastic Towels",
+        "category": "household",
+        "quantity": 1,
+        "price": 43.51,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

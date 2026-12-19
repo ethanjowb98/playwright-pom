@@ -1,0 +1,15 @@
+{
+  "id": "d8073283-cbe1-47e2-af53-4cea4e6072c8",
+  "product_name": "QA-1-8o3t65e4 Handcrafted Marble Bike",
+  "category": "pantry",
+  "price": 30.64,
+  "stock": 10,
+  "details": {
+    "brand": "Weissnat, Hammes and Moen",
+    "origin": "Djibouti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:11:42.891547+00:00"
+}

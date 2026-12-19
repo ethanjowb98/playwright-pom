@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-liyezw7p Handmade Gold Cheese",
+    "category": "bakery",
+    "price": 39.94,
+    "stock": 34,
+    "details": {
+      "brand": "Weimann - Larkin-Bosco",
+      "origin": "Tonga"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d29f7120-4fa9-466f-a784-45069da217f8",
+  "product_name": "QA-7-50j3z7ss sort Alpha",
+  "category": "snacks",
+  "price": 8.07,
+  "stock": 28,
+  "details": {
+    "brand": "Mills and Sons",
+    "origin": "Ukraine"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:50.343287+00:00"
+}

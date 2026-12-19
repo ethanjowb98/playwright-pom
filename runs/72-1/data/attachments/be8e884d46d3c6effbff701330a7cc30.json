@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-slkonmzs Tasty Metal Pants",
+    "category": "pantry",
+    "price": 38.4,
+    "stock": 14,
+    "details": {
+      "brand": "Stehr-Rath - Dare",
+      "origin": "Ghana"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

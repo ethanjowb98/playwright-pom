@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "fe490461-4c70-4310-9d71-3b605517f6f1",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "cancelled",
+    "total_amount": 54.4,
+    "notes": null,
+    "created_at": "2026-12-04T03:46:10.275363+00:00",
+    "updated_at": "2026-12-04T03:46:10.275363+00:00",
+    "order_number": "O22706"
+  }
+}

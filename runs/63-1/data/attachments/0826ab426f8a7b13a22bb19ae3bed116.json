@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "9e24327f-0a8e-4a5d-8058-0e1398e8a464",
+      "product_id": "2e33216d-7003-420d-afba-c65f6069ca44",
+      "product_name": "QA-1-2u4h7keb Generic Metal Salad",
+      "price": 27.2,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-04T03:46:09.114072+00:00",
+      "updated_at": "2026-12-04T03:46:09.114072+00:00"
+    }
+  ]
+}

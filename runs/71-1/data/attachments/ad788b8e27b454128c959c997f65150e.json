@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-n1bk7wqy Generic Granite Tuna",
+    "category": "pantry",
+    "price": 1.62,
+    "stock": 38,
+    "details": {
+      "brand": "Cremin - Bogisich",
+      "origin": "Saint Martin"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

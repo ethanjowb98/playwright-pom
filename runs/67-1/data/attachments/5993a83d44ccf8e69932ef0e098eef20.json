@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p8d604nn Electronic Silk Hat",
+    "category": "meat-seafood",
+    "price": 16.97,
+    "stock": 36,
+    "details": {
+      "brand": "Armstrong, Tillman and Hahn",
+      "origin": "Macao"
+    }
+  }
+}

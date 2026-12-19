@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mp89johq Handmade Granite Gloves",
+    "category": "fresh-produce",
+    "price": 35.46,
+    "stock": 47,
+    "details": {
+      "brand": "Heaney Group",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zzk8nwq9 Small Wooden Chips",
+    "category": "pantry",
+    "price": 7.96,
+    "stock": 15,
+    "details": {
+      "brand": "Stiedemann-Medhurst Inc",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ogqps2k0 Handcrafted Silk Shoes",
+    "category": "dairy-eggs",
+    "price": 8.87,
+    "stock": 33,
+    "details": {
+      "brand": "Little - Ryan",
+      "origin": "Antarctica"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p3aye592 Frozen Aluminum Shoes",
+    "category": "household",
+    "price": 45.31,
+    "stock": 14,
+    "details": {
+      "brand": "Berge LLC",
+      "origin": "Jamaica"
+    }
+  }
+}

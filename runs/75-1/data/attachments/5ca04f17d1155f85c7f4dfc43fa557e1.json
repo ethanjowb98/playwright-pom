@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-aoxx3hwg Luxurious Rubber Soap",
+    "category": "dairy-eggs",
+    "price": 14.82,
+    "stock": 24,
+    "details": {
+      "brand": "Hettinger Inc",
+      "origin": "Latvia"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-02bsl7ga Luxurious Metal Cheese",
+    "category": "fresh-produce",
+    "price": 30.69,
+    "stock": 26,
+    "details": {
+      "brand": "Oberbrunner Group",
+      "origin": "Norway"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "25e5bf43-016d-4995-8b53-bbfdc97c9bdc",
+  "order_number": "O25765",
+  "status": "cancelled",
+  "total_amount": 50,
+  "notes": null,
+  "created_at": "2026-12-18T09:02:19.802825+00:00",
+  "updated_at": "2026-12-18T09:02:19.802825+00:00",
+  "items": [
+    {
+      "product_id": "e14029d2-9046-4564-b3d5-3ebfb0c47b74",
+      "product_name": "QA-1-6v55km1r Bespoke Metal Chips",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 50,
+      "temperature_zone": null
+    }
+  ]
+}

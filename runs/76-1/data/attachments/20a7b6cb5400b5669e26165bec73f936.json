@@ -1,0 +1,15 @@
+{
+  "id": "603f66bd-f008-432f-bd83-d6609a49f09c",
+  "product_name": "QA-1-bw9wxvof sort Bravo",
+  "category": "frozen",
+  "price": 33.41,
+  "stock": 10,
+  "details": {
+    "brand": "West, Oberbrunner and Beer",
+    "origin": "China"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:07.183364+00:00"
+}

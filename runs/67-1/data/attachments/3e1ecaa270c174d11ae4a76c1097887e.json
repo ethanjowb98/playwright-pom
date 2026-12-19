@@ -1,0 +1,19 @@
+{
+  "id": "be47690b-3bec-4c80-b27e-3361cc505a3d",
+  "order_number": "O82708",
+  "status": "cancelled",
+  "total_amount": 10.78,
+  "notes": null,
+  "created_at": "2026-12-08T13:50:42.081512+00:00",
+  "updated_at": "2026-12-08T13:50:42.081512+00:00",
+  "items": [
+    {
+      "product_id": "54b27fa5-5dc0-448e-9ea0-fb497cd6dcf0",
+      "product_name": "QA-1-8v9pond3 Unbranded Metal Bike",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 10.78,
+      "temperature_zone": null
+    }
+  ]
+}

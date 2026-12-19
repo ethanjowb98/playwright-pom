@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-n855nvc6 Oriental Granite Shoes",
+    "category": "frozen",
+    "price": 27.66,
+    "stock": 50,
+    "details": {
+      "brand": "Bailey Group",
+      "origin": "Indonesia"
+    }
+  }
+}

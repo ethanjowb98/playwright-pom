@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "frozen",
+    "price": 27.98,
+    "stock": 47,
+    "details": {
+      "brand": "Hermiston, Heidenreich and Tromp",
+      "origin": "Denmark"
+    }
+  }
+}

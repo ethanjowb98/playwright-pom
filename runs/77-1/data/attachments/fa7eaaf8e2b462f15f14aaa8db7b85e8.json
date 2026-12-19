@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "6e258d3d-5c62-4848-9407-a1363c781f5d",
+      "product_id": "b38f85ee-ace5-4a51-9149-1b19928c0324",
+      "product_name": "QA-1-zmkadsg2 Rustic Concrete Chicken",
+      "price": 18.89,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-18T09:00:41.632033+00:00",
+      "updated_at": "2026-12-18T09:00:41.632033+00:00"
+    }
+  ]
+}

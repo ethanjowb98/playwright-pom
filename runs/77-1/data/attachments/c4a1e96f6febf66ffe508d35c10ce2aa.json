@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-dq4ugvlo Gorgeous Plastic Salad",
+    "category": "beverages",
+    "price": 46.41,
+    "stock": 18,
+    "details": {
+      "brand": "O'Reilly and Sons",
+      "origin": "Cameroon"
+    }
+  }
+}

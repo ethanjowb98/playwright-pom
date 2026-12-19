@@ -1,0 +1,15 @@
+{
+  "id": "5d8c28ff-0a33-41dc-a657-c22ae4baae45",
+  "product_name": "QA-1-77wau5mm Refined Steel Bacon",
+  "category": "meat-seafood",
+  "price": 23.03,
+  "stock": 15,
+  "details": {
+    "brand": "Stiedemann-Hansen, Leffler-MacGyver and Bradtke",
+    "origin": "Croatia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:09:49.874708+00:00"
+}

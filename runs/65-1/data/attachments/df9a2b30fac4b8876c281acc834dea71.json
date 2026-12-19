@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "1d3b99f6-50c0-43f9-b385-e3bda5eb50bd",
+      "product_id": "9a88538a-f509-41a7-837f-e64948cf7ab4",
+      "product_name": "QA-1-obr9sviq Fresh Silk Hat",
+      "price": 40.82,
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "created_at": "2026-12-06T11:11:11.532631+00:00",
+      "updated_at": "2026-12-06T11:11:13.705837+00:00"
+    }
+  ]
+}

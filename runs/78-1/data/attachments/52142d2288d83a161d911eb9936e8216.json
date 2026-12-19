@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-14cr92wh Awesome Marble Shoes",
+    "category": "bakery",
+    "price": 7.99,
+    "stock": 20,
+    "details": {
+      "brand": "Cormier - Donnelly",
+      "origin": "Kuwait"
+    }
+  }
+}

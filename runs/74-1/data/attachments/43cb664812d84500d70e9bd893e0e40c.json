@@ -1,0 +1,15 @@
+{
+  "id": "f0ae8c8b-f1c2-4372-a9e9-adaacd1b7c49",
+  "product_name": "QA-2-1u4m296p Modern Bronze Chicken",
+  "category": "snacks",
+  "price": 39.34,
+  "stock": 24,
+  "details": {
+    "brand": "Keebler LLC",
+    "origin": "Guyana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:39.072974+00:00"
+}

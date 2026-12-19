@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-g0dgcsqk Small Bamboo Chips",
+    "category": "meat-seafood",
+    "price": 34.93,
+    "stock": 13,
+    "details": {
+      "brand": "Zboncak - Hills",
+      "origin": "Ukraine"
+    }
+  }
+}

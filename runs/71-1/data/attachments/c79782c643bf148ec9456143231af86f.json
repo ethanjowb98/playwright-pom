@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tt5k0khv Gorgeous Steel Pants",
+    "category": "household",
+    "price": 22.5,
+    "stock": 38,
+    "details": {
+      "brand": "Brown - Schulist",
+      "origin": "Guadeloupe"
+    }
+  }
+}

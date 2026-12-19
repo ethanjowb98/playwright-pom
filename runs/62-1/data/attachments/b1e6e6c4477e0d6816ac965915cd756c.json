@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7uu1wi69 Refined Wooden Computer",
+    "category": "frozen",
+    "price": 2.76,
+    "stock": 45,
+    "details": {
+      "brand": "Torp LLC",
+      "origin": "Saint Martin"
+    }
+  }
+}

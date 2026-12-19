@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p2qc7e91 Unbranded Aluminum Mouse",
+    "category": "other",
+    "price": 47.92,
+    "stock": 2,
+    "details": {
+      "brand": "McCullough - Konopelski",
+      "origin": "Bhutan"
+    }
+  }
+}

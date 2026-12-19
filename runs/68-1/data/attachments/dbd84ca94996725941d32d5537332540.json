@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m3ozv1sm Incredible Bronze Sausages",
+    "category": "household",
+    "stock": 22,
+    "details": {
+      "brand": "Greenholt-Moen, Quigley and Gislason",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

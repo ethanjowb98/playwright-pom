@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-sbyswafa Rustic Marble Shoes",
+    "category": "snacks",
+    "price": 7.94,
+    "stock": 30,
+    "details": {
+      "brand": "Smitham, Cole and Wehner",
+      "origin": "Timor-Leste"
+    }
+  }
+}

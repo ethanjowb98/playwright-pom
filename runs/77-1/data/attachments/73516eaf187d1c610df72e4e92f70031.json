@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tbrhfeh4 Practical Bamboo Soap",
+    "category": "beverages",
+    "price": 40.81,
+    "stock": 16,
+    "details": {
+      "brand": "Thompson - Nicolas",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

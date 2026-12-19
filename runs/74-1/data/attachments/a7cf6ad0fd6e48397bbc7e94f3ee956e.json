@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-0tgbvy9i sort Bravo",
+    "category": "frozen",
+    "price": 31.58,
+    "stock": 43,
+    "details": {
+      "brand": "Oberbrunner - Carroll",
+      "origin": "Kazakhstan"
+    }
+  }
+}

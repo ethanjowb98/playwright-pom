@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-r91nrdi6 sort Charlie",
+    "category": "meat-seafood",
+    "price": 6.55,
+    "stock": 32,
+    "details": {
+      "brand": "Stoltenberg - Mann",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

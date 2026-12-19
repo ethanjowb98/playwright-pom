@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-2kk9d0nw Ergonomic Concrete Salad",
+    "category": "snacks",
+    "price": 39.59,
+    "stock": 11,
+    "details": {
+      "brand": "Lehner Group",
+      "origin": "Georgia"
+    }
+  }
+}

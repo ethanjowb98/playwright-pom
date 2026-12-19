@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "frozen",
+    "price": 15.23,
+    "stock": 37,
+    "details": {
+      "brand": "Mraz, Von and Collins",
+      "origin": "Belize"
+    }
+  }
+}

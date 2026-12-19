@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-4x95ee9z sort Bravo",
+    "category": "household",
+    "price": 11.15,
+    "stock": 42,
+    "details": {
+      "brand": "Dietrich - Gerlach",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

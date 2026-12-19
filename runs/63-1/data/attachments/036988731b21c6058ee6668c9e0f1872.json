@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d7seo36k Incredible Plastic Tuna",
+    "category": "frozen",
+    "price": 46.18,
+    "stock": 29,
+    "details": {
+      "brand": "Heaney, Stark and McKenzie",
+      "origin": "Iran"
+    }
+  }
+}

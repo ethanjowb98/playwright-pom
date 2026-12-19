@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-tr8elp4s sort Alpha",
+    "category": "pantry",
+    "price": 9.18,
+    "stock": 32,
+    "details": {
+      "brand": "Buckridge, Hoppe and Olson",
+      "origin": "Guernsey"
+    }
+  }
+}

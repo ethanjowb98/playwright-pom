@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-3tmzw6u8 Sleek Silk Bacon",
+    "category": "household",
+    "price": 10.93,
+    "stock": 46,
+    "details": {
+      "brand": "Gerhold Inc",
+      "origin": "New Caledonia"
+    }
+  }
+}

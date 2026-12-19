@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xw6v3tqx Ergonomic Bronze Table",
+    "category": "pantry",
+    "price": 7.76,
+    "stock": 40,
+    "details": {
+      "brand": "Huels - Davis",
+      "origin": "Mongolia"
+    }
+  }
+}

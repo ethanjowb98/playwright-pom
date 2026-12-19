@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "05f390c2-e970-41aa-9678-feb6a7ddec40",
+      "order_number": "O87556",
+      "status": "pending",
+      "total_amount": 31.32,
+      "notes": null,
+      "created_at": "2026-12-14T18:14:47.832368+00:00",
+      "updated_at": "2026-12-14T18:14:47.832368+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-tyb45a4c Practical Wooden Keyboard",
+          "category": "fresh-produce",
+          "quantity": 3,
+          "price": 10.44,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-85ho5nl6 Intelligent Wooden Cheese",
+    "category": "frozen",
+    "price": 45.33,
+    "stock": 46,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

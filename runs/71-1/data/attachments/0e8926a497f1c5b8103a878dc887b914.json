@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-isvjdqk6 Recycled Wooden Computer",
+    "category": "dairy-eggs",
+    "price": 5.47,
+    "stock": 46,
+    "details": {
+      "brand": "Kub, Terry and Jones",
+      "origin": "Cayman Islands"
+    }
+  }
+}

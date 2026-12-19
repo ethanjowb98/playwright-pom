@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-brf86ten Handmade Concrete Cheese",
+    "category": "dairy-eggs",
+    "price": 33.57,
+    "stock": 29,
+    "details": {
+      "brand": "Ledner, Johnston and Huels",
+      "origin": "Svalbard & Jan Mayen Islands"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

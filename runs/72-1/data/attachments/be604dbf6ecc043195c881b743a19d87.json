@@ -1,0 +1,15 @@
+{
+  "id": "99d33bd9-c5b2-4a1e-97a7-d32be5f091e2",
+  "product_name": "QA-7-tupp1bq9 Elegant Bronze Cheese",
+  "category": "household",
+  "price": 41.87,
+  "stock": 12,
+  "details": {
+    "brand": "Auer - O'Keefe",
+    "origin": "Marshall Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:52:12.001199+00:00"
+}

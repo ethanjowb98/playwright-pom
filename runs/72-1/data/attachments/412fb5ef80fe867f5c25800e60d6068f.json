@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kvtbbsmv Handcrafted Steel Computer",
+    "category": "meat-seafood",
+    "price": 17.18,
+    "stock": 36,
+    "details": {
+      "brand": "Boyer - Hills",
+      "origin": "Ukraine"
+    }
+  }
+}

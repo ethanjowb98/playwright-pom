@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-bs9o833u Unbranded Gold Sausages",
+    "category": "snacks",
+    "price": 26.39,
+    "stock": 0,
+    "details": {
+      "brand": "Osinski - Kutch",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

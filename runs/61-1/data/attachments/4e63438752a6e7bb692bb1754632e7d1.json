@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-aujaeolf Frozen Bamboo Car",
+    "category": "beverages",
+    "price": 21.4,
+    "stock": 26,
+    "details": {
+      "brand": "Schowalter - Ziemann",
+      "origin": "Maldives"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

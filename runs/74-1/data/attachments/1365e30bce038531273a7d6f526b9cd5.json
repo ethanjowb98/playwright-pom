@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nvc6ok8r Refined Metal Mouse",
+    "category": "other",
+    "price": 6.75,
+    "stock": 23,
+    "details": {
+      "brand": "Prosacco - Langosh",
+      "origin": "Maldives"
+    }
+  }
+}

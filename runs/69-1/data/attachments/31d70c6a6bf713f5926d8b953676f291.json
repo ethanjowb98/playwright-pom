@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-muiu9ymc Unbranded Rubber Keyboard",
+    "category": "household",
+    "price": 46.39,
+    "stock": 29,
+    "details": {
+      "brand": "Kutch - Christiansen",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qs8dtjbx Incredible Plastic Cheese",
+    "category": "snacks",
+    "price": 31.04,
+    "stock": 25,
+    "details": {
+      "brand": "Reichert - Armstrong",
+      "origin": "Afghanistan"
+    }
+  }
+}

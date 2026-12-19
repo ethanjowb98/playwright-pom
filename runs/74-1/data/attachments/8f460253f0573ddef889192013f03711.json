@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ozo4r4va Refined Metal Cheese",
+    "category": "fresh-produce",
+    "price": 29.19,
+    "stock": 2,
+    "details": {
+      "brand": "Koepp, Rogahn and Hyatt",
+      "origin": "Estonia"
+    }
+  }
+}

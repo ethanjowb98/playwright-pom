@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sfkz80am Elegant Aluminum Soap",
+    "category": "pantry",
+    "price": 1.85,
+    "stock": 1.5,
+    "details": {
+      "brand": "Stoltenberg and Sons",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

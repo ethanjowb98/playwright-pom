@@ -1,0 +1,15 @@
+{
+  "id": "169427fd-8ab4-4560-82b5-b0e65ac99672",
+  "product_name": "QA-3-53zffk50 Frozen Cotton Cheese",
+  "category": "bakery",
+  "price": 1.97,
+  "stock": 34,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:08.897407+00:00"
+}

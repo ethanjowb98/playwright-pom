@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p6cuj0rd Ergonomic Bronze Car",
+    "category": "other",
+    "price": 33.8,
+    "stock": 47,
+    "details": {
+      "brand": "Rath - Schaefer",
+      "origin": "Isle of Man"
+    }
+  }
+}

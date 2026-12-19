@@ -1,0 +1,15 @@
+{
+  "id": "89b23a72-f586-4f25-bb4d-f61615676fd0",
+  "product_name": "QA-1-ynf4c8ut Luxurious Concrete Cheese",
+  "category": "meat-seafood",
+  "price": 5.01,
+  "stock": 24,
+  "details": {
+    "brand": "Ullrich LLC",
+    "origin": "Niue"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:44.301114+00:00"
+}

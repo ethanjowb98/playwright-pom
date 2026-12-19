@@ -1,0 +1,15 @@
+{
+  "id": "ef770c00-31f0-4b13-838d-e13728340f7e",
+  "product_name": "QA-2-7djzusm3 Bespoke Steel Car",
+  "category": "dairy-eggs",
+  "price": 45.16,
+  "stock": 28,
+  "details": {
+    "brand": "Hegmann Inc",
+    "origin": "Serbia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:15.343754+00:00"
+}

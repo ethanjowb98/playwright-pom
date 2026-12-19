@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-b0228vbc Gorgeous Bronze Gloves",
+    "category": "bakery",
+    "price": 8.2,
+    "stock": 14,
+    "details": {
+      "brand": "McClure, Crooks and Towne",
+      "origin": "Bangladesh"
+    }
+  }
+}

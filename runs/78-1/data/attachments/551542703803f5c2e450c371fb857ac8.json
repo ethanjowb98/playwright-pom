@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0obwma19 Fantastic Silk Chair",
+    "category": "dairy-eggs",
+    "price": 48.68,
+    "stock": 15,
+    "details": {
+      "brand": "Heathcote - Goyette",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

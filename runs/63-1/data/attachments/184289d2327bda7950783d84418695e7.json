@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d9nm2niy Recycled Cotton Hat",
+    "category": "beverages",
+    "price": 41.75,
+    "stock": 32,
+    "details": {
+      "brand": "Gerlach Group",
+      "origin": "Vanuatu"
+    }
+  }
+}

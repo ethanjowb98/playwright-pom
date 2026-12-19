@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ahyu6fnc Sleek Cotton Hat",
+    "category": "household",
+    "price": 30.93,
+    "stock": 24,
+    "details": {
+      "brand": "Stokes and Sons",
+      "origin": "Malawi"
+    }
+  }
+}

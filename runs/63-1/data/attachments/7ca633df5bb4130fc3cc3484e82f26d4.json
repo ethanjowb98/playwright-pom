@@ -1,0 +1,15 @@
+{
+  "id": "ae205682-b327-4949-860c-1f06d8e20719",
+  "product_name": "QA-3-46ctyrt3 Bespoke Bamboo Pizza",
+  "category": "meat-seafood",
+  "price": 25.45,
+  "stock": 26,
+  "details": {
+    "brand": "Batz LLC",
+    "origin": "Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:56.235708+00:00"
+}

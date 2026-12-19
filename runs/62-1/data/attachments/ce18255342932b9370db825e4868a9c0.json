@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-o8vmr6fi sort Charlie",
+    "category": "pantry",
+    "price": 32.51,
+    "stock": 16,
+    "details": {
+      "brand": "MacGyver - Thompson",
+      "origin": "Mauritania"
+    }
+  }
+}

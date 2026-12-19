@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "338367d6-2906-498c-afdb-c25f6fe270a8",
+    "order_number": "O22730",
+    "status": "pending",
+    "total_amount": 264,
+    "created_at": "2026-12-07T12:23:28.488176+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-lqe4m8v7 Recycled Marble Car",
+        "category": "household",
+        "quantity": 3,
+        "price": 45.91,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-4mj2mefc Frozen Silk Soap",
+        "category": "other",
+        "quantity": 3,
+        "price": 32.4,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-6nv10zoa Unbranded Rubber Car",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 9.69,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

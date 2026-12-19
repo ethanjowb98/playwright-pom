@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pe7lq3ke Elegant Silk Pizza",
+    "category": "frozen",
+    "price": 10.84,
+    "stock": 16,
+    "details": {
+      "brand": "Roberts-Funk Inc",
+      "origin": "Fiji"
+    }
+  }
+}

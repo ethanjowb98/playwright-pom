@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-uoxt31fg Generic Bamboo Chips",
+    "category": "household",
+    "price": 3.12,
+    "stock": 23,
+    "details": {
+      "brand": "Prosacco, Heller and Vandervort",
+      "origin": "Turkmenistan"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

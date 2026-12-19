@@ -1,0 +1,15 @@
+{
+  "id": "f9b84706-727b-4bfc-86d9-aedc97b35859",
+  "product_name": "QA-1-tt4xw19f Rustic Metal Chips",
+  "category": "bakery",
+  "price": 4.27,
+  "stock": 22,
+  "details": {
+    "brand": "O'Hara - Heller",
+    "origin": "Saint Kitts and Nevis"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:32.812779+00:00"
+}

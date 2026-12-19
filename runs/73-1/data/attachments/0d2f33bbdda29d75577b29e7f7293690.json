@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8xss9oh6 Licensed Concrete Car",
+    "category": "snacks",
+    "price": 11.36,
+    "stock": 44,
+    "details": {
+      "brand": "McDermott - Kessler-Mertz",
+      "origin": "Greenland"
+    }
+  }
+}

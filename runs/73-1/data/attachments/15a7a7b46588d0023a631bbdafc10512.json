@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ocw4h8ix Practical Plastic Pants",
+    "category": "dairy-eggs",
+    "price": 47.79,
+    "stock": 46,
+    "details": {
+      "brand": "Ullrich, O'Connell and Kessler",
+      "origin": "Jersey"
+    }
+  }
+}

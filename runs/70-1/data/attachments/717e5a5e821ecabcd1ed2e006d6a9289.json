@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cpp4b60i Gorgeous Gold Cheese",
+    "category": "bakery",
+    "price": 34.95,
+    "stock": 42,
+    "details": {
+      "brand": "Schultz, Zemlak and Schmitt",
+      "origin": "Aruba"
+    }
+  }
+}

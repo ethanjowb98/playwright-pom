@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1yskzcam Electronic Bronze Bacon",
+    "category": "household",
+    "price": 37.26,
+    "stock": 36,
+    "details": {
+      "brand": "Borer Group",
+      "origin": "Costa Rica"
+    }
+  }
+}

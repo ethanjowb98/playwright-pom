@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qy7a8mri Modern Plastic Towels",
+    "category": "beverages",
+    "price": 6,
+    "stock": 18,
+    "details": {
+      "brand": "Smitham, Quigley and Huel",
+      "origin": "Morocco"
+    }
+  }
+}

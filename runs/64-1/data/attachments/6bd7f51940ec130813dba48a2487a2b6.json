@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-anqmst1m Frozen Rubber Chips",
+    "category": "dairy-eggs",
+    "price": 30.78,
+    "stock": 20,
+    "details": {
+      "brand": "Legros, Mertz and Jenkins",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

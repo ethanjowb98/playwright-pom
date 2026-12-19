@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-trblp3qa Fantastic Gold Ball",
+    "category": "household",
+    "price": 30.68,
+    "stock": 32,
+    "details": {
+      "brand": "Ledner - Stark",
+      "origin": "Niger"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

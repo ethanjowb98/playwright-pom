@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q0n7nrl3 Incredible Ceramic Pizza",
+    "category": "fresh-produce",
+    "price": 16.39,
+    "stock": 34,
+    "details": {
+      "brand": "Berge, Nienow and Morar",
+      "origin": "Finland"
+    }
+  }
+}

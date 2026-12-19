@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-fuo3qs1w sort Charlie",
+    "category": "fresh-produce",
+    "price": 42.62,
+    "stock": 25,
+    "details": {
+      "brand": "Prosacco, Schiller and Gislason",
+      "origin": "Mauritania"
+    }
+  }
+}

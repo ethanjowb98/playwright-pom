@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jysac9nl Small Granite Gloves",
+    "category": "bakery",
+    "price": 3.78,
+    "stock": 35,
+    "details": {
+      "brand": "Smith - Schmitt",
+      "origin": "Croatia"
+    }
+  }
+}

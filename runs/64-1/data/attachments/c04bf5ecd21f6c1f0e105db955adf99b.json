@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jxhs4yeo Refined Aluminum Salad",
+    "category": "beverages",
+    "price": 14.76,
+    "stock": 17,
+    "details": {
+      "brand": "Fahey LLC",
+      "origin": "Bermuda"
+    }
+  }
+}

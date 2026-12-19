@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-97h5p988 Modern Cotton Salad",
+    "category": "meat-seafood",
+    "price": 21.75,
+    "stock": 25,
+    "details": {
+      "brand": "O'Hara, Breitenberg and Carter",
+      "origin": "Cook Islands"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ow0k0a9m Handmade Bronze Salad",
+    "category": "frozen",
+    "price": 20.55,
+    "stock": 16,
+    "details": {
+      "brand": "Rice, Walter and Morissette",
+      "origin": "Niger"
+    },
+    "temperature_zone": "Dry"
+  }
+}

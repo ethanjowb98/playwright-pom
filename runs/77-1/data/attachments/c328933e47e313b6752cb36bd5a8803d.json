@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-4duev11p Intelligent Bamboo Bike",
+    "category": "household",
+    "price": 26.99,
+    "stock": 10,
+    "details": {
+      "brand": "Buckridge, Kozey and Klocko",
+      "origin": "Tanzania"
+    }
+  }
+}

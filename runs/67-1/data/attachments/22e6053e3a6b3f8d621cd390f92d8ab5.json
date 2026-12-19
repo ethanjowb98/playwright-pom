@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0ift6qxe Unbranded Metal Bike",
+    "category": "beverages",
+    "price": 41.73,
+    "stock": 16,
+    "details": {
+      "brand": "Kessler - Nader",
+      "origin": "Palau"
+    }
+  }
+}

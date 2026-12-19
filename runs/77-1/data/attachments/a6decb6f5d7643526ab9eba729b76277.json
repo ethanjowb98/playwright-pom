@@ -1,0 +1,15 @@
+{
+  "id": "e7db02cf-b5d9-4a9e-b707-187a4d78750e",
+  "product_name": "QA-2-arsno5v7 Frozen Rubber Bacon",
+  "category": "household",
+  "price": 40.29,
+  "stock": 18,
+  "details": {
+    "brand": "Carroll, Conn and Torphy",
+    "origin": "Argentina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:09.214342+00:00"
+}

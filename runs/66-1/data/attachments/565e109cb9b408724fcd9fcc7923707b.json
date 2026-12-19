@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-azirj4hd Handcrafted Bamboo Chicken",
+    "category": "frozen",
+    "price": 1.37,
+    "stock": 44,
+    "details": {
+      "brand": "Davis - McKenzie",
+      "origin": "Tonga"
+    }
+  }
+}

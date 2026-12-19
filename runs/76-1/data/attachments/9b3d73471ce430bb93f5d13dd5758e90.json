@@ -1,0 +1,15 @@
+{
+  "id": "500f05ba-df65-46c7-8c09-a8614a17f777",
+  "product_name": "QA-1-pk2tgi5f Ergonomic Bamboo Cheese",
+  "category": "dairy-eggs",
+  "price": 48.99,
+  "stock": 11,
+  "details": {
+    "brand": "Bradtke - Stokes",
+    "origin": "Sweden"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:17.729389+00:00"
+}

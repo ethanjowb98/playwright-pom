@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-smmu7xty Oriental Rubber Pants",
+    "category": "other",
+    "price": 12.45,
+    "stock": 45,
+    "details": {
+      "brand": "Turner LLC",
+      "origin": "Portugal"
+    }
+  }
+}

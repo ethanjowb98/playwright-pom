@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "61020d74-522e-43da-ad29-628075dedd5b",
+      "product_id": "8acbdf55-422b-498d-8c5c-1925fab5660b",
+      "product_name": "QA-1-558onpav Frozen Ceramic Bacon",
+      "price": 48.17,
+      "category": "other",
+      "quantity": 1,
+      "created_at": "2026-12-04T03:48:18.022318+00:00",
+      "updated_at": "2026-12-04T03:48:18.022318+00:00"
+    },
+    {
+      "id": "143003f3-c8d7-4461-bc11-2e9f3cc95941",
+      "product_id": "4ffddadb-c32d-4563-8233-c1481f6e524e",
+      "product_name": "QA-1-bej5r50v Unbranded Bamboo Fish",
+      "price": 26.36,
+      "category": "beverages",
+      "quantity": 2,
+      "created_at": "2026-12-04T03:48:18.626647+00:00",
+      "updated_at": "2026-12-04T03:48:18.626647+00:00"
+    }
+  ]
+}

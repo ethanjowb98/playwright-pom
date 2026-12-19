@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-3elnq160 Handcrafted Rubber Keyboard",
+    "category": "household",
+    "stock": 13,
+    "details": {
+      "brand": "Fay, Stiedemann and Keeling",
+      "origin": "Burundi"
+    }
+  }
+}

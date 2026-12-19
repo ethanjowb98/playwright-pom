@@ -1,0 +1,15 @@
+{
+  "id": "d14f892f-80dd-4906-8364-ef0d79cd9142",
+  "product_name": "QA-2-ohg65cac Handmade Bronze Tuna",
+  "category": "bakery",
+  "price": 25.93,
+  "stock": 25,
+  "details": {
+    "brand": "Gerhold, Cartwright and Christiansen",
+    "origin": "Israel"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:13.16979+00:00"
+}

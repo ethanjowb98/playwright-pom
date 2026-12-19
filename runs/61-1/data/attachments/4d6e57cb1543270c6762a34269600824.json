@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "snacks",
+    "price": 12.42,
+    "stock": 45,
+    "details": {
+      "brand": "Nitzsche - Rodriguez",
+      "origin": "Philippines"
+    }
+  }
+}

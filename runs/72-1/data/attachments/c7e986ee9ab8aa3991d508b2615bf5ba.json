@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zu3h1caj Unbranded Marble Soap",
+    "category": "bakery",
+    "price": 38.99,
+    "stock": 33,
+    "details": {
+      "brand": "Nitzsche and Sons",
+      "origin": "Burundi"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

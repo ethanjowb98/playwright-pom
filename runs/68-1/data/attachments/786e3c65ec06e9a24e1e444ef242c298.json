@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "eddcae33-4839-43b0-b9d8-ed7bb79fe8da",
+    "order_number": "O89274",
+    "status": "pending",
+    "total_amount": 33.61,
+    "created_at": "2026-12-09T15:46:06.988458+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-kfujol17 Practical Ceramic Pizza",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 33.61,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

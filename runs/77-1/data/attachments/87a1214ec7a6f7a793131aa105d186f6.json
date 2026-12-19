@@ -1,0 +1,15 @@
+{
+  "id": "5f58c680-0098-4d32-a279-cc913d87e497",
+  "product_name": "QA-3-0948c4bh Awesome Rubber Ball",
+  "category": "beverages",
+  "price": 13.84,
+  "stock": 41,
+  "details": {
+    "brand": "Miller and Sons",
+    "origin": "Argentina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:03.974097+00:00"
+}

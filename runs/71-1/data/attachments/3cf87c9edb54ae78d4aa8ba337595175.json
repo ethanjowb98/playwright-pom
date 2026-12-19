@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4h6naae2 Oriental Rubber Gloves",
+    "category": "household",
+    "price": 24.46,
+    "stock": 11,
+    "details": {
+      "brand": "Emmerich - Swift",
+      "origin": "Guatemala"
+    }
+  }
+}

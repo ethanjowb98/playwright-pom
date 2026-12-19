@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bezzm870 Elegant Concrete Soap",
+    "category": "frozen",
+    "price": 25.74,
+    "stock": 11,
+    "details": {
+      "brand": "Luettgen-Sporer, Ondricka and Stark",
+      "origin": "Equatorial Guinea"
+    }
+  }
+}

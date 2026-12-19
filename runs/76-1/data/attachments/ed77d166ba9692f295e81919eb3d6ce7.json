@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-reblc8bu Handmade Granite Chicken",
+    "category": "fresh-produce",
+    "price": 29.21,
+    "stock": 25,
+    "details": {
+      "brand": "Bogisich - McKenzie",
+      "origin": "Costa Rica"
+    }
+  }
+}

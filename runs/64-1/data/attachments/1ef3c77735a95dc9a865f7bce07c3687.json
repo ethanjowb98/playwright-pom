@@ -1,0 +1,19 @@
+{
+  "id": "6c2de741-150d-4854-9914-e4daa38ec120",
+  "order_number": "O95365",
+  "status": "pending",
+  "total_amount": 88.83,
+  "notes": null,
+  "created_at": "2026-12-05T11:23:02.489684+00:00",
+  "updated_at": "2026-12-05T11:23:02.489684+00:00",
+  "items": [
+    {
+      "product_id": "7b9db6b2-f348-4fad-ac74-06bb0cc5227f",
+      "product_name": "QA-1-4nadk9gl Ergonomic Gold Tuna",
+      "category": "frozen",
+      "quantity": 3,
+      "price": 29.61,
+      "temperature_zone": null
+    }
+  ]
+}

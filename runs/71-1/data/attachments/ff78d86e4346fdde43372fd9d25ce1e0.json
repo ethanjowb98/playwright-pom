@@ -1,0 +1,274 @@
+[
+  {
+    "id": "9ea97415-6f47-4c9a-8cf7-ae23c336dffb",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Artisan Sourdough Boule",
+    "category": "bakery",
+    "price": 6.5,
+    "details": {
+      "sliced": false,
+      "starter": "Wild Yeast",
+      "fermentation_time": "48 hours"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": true,
+    "stock": 10
+  },
+  {
+    "id": "0e5aff95-9ba8-4da8-8cf6-906deae765d0",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Classic Cheesecake (Whole)",
+    "category": "bakery",
+    "price": 18.99,
+    "details": {
+      "size": "8 inch",
+      "crust": "Graham Cracker",
+      "flavor": "Vanilla Bean",
+      "servings": 8
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "9a8cae7c-4edc-42b0-bcf2-34eb7ddef8ee",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Cozonac (Walnut Sweet Bread)",
+    "category": "bakery",
+    "price": 8.99,
+    "details": {
+      "origin": "Romania",
+      "filling": "Walnut and Cocoa",
+      "traditional": true,
+      "contains_nuts": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "11bb4d32-0830-4ef5-bb05-3bb562e0a2a9",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Deep Dish Pie Crusts (2-Pack)",
+    "category": "bakery",
+    "price": 4.5,
+    "details": {
+      "count": 2,
+      "diameter": "9 inch",
+      "butter_based": true,
+      "ready_to_bake": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "037d8b80-8843-4ee8-8817-d8c94ed12ea9",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Double Chocolate Fudge Brownies",
+    "category": "bakery",
+    "price": 7.99,
+    "details": {
+      "texture": "Fudgy",
+      "contains_nuts": false,
+      "chocolate_type": "Dark"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": true,
+    "stock": 10
+  },
+  {
+    "id": "39fc5321-932c-414f-8eb0-0e1f79e706b5",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Everything Bagels (6-Pack)",
+    "category": "bakery",
+    "price": 5.49,
+    "details": {
+      "count": 6,
+      "toppings": [
+        "Sesame",
+        "Poppy",
+        "Onion",
+        "Garlic",
+        "Salt"
+      ],
+      "pre_sliced": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "109ba8e4-fc63-4a5d-8692-01f6c7d9d941",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Fresh French Baguette",
+    "category": "bakery",
+    "price": 2.99,
+    "details": {
+      "vegan": true,
+      "length": "22 inches",
+      "flour_type": "White",
+      "baked_fresh_daily": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "ee717c2c-f878-4710-884c-e103c9618b09",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-kvqyztcq Sleek Steel Gloves",
+    "category": "snacks",
+    "price": 16.71,
+    "details": {
+      "brand": "Harber, Hackett and Cremin",
+      "origin": "Nepal"
+    },
+    "created_at": "2026-12-12T17:32:29.186509+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "a802d8e7-bb7b-4eb5-908e-369057a22d79",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-3u04yzm2 Soft Wooden Chips",
+    "category": "bakery",
+    "price": 30.49,
+    "details": {
+      "brand": "Walter and Sons",
+      "origin": "Nauru"
+    },
+    "created_at": "2026-12-12T17:32:29.266662+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 46
+  },
+  {
+    "id": "513fd56f-554a-4de3-af8b-360cabfbc73f",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-weu0qrh4 Electronic Ceramic Computer",
+    "category": "snacks",
+    "price": 17.58,
+    "details": {
+      "brand": "Thompson, Murphy and Keeling",
+      "origin": "Ethiopia"
+    },
+    "created_at": "2026-12-12T17:32:29.266369+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 12
+  },
+  {
+    "id": "3642c30c-ce2e-47c5-83bd-338d82e315db",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-y9b93xtq Bespoke Ceramic Ball",
+    "category": "snacks",
+    "price": 26.73,
+    "details": {
+      "brand": "Grady LLC",
+      "origin": "Mauritius"
+    },
+    "created_at": "2026-12-12T17:32:28.551739+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 21
+  },
+  {
+    "id": "f4bbcd00-a540-4e29-a9a1-c07f2abc7c29",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-5-u3y1koas sort Alpha",
+    "category": "snacks",
+    "price": 18.23,
+    "details": {
+      "brand": "Collier - Abernathy",
+      "origin": "Ecuador"
+    },
+    "created_at": "2026-12-12T17:32:29.381325+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 31
+  },
+  {
+    "id": "efbe5a56-2972-4b16-998b-3b3095825fd4",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-6-m0x73pq6 Modern Wooden Table",
+    "category": "snacks",
+    "price": 11.7,
+    "details": {
+      "brand": "Haley - Farrell",
+      "origin": "Israel"
+    },
+    "created_at": "2026-12-12T17:32:29.712309+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": false,
+    "stock": 11
+  },
+  {
+    "id": "e8893d97-ca16-43a2-854c-7d555dee04fe",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-6-uy85z17r Sleek Bamboo Chips",
+    "category": "snacks",
+    "price": 49.73,
+    "details": {
+      "brand": "Bode - Rutherford",
+      "origin": "Japan"
+    },
+    "created_at": "2026-12-12T17:32:29.788362+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 38
+  },
+  {
+    "id": "d457949d-3b94-4f2a-92ab-ad11f661ae97",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-7-24n0hrle Recycled Silk Pizza",
+    "category": "bakery",
+    "price": 28.13,
+    "details": {
+      "brand": "Veum and Sons",
+      "origin": "Greenland"
+    },
+    "created_at": "2026-12-12T17:32:29.71119+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 46
+  },
+  {
+    "id": "f29741be-5b1d-45d3-a1af-cd19a9731957",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-7-sbyswafa Rustic Marble Shoes",
+    "category": "snacks",
+    "price": 7.94,
+    "details": {
+      "brand": "Smitham, Cole and Wehner",
+      "origin": "Timor-Leste"
+    },
+    "created_at": "2026-12-12T17:32:29.547913+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 30
+  },
+  {
+    "id": "e83a32eb-e04c-44e5-8669-2dfe9702e0e1",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-8-b7bwb84k sort Charlie",
+    "category": "snacks",
+    "price": 35.5,
+    "details": {
+      "brand": "Moen, Herman and Haley",
+      "origin": "Åland Islands"
+    },
+    "created_at": "2026-12-12T17:32:29.186916+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 41
+  }
+]

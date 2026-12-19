@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-32rl6bmi Fantastic Gold Tuna",
+    "category": "frozen",
+    "price": 15.38,
+    "stock": 33,
+    "details": {
+      "brand": "Roob - Goodwin",
+      "origin": "Turkmenistan"
+    }
+  }
+}

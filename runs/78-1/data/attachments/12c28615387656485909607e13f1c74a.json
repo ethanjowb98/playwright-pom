@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "0ffa8fc0-4224-4f3b-b0cf-2f616cd83ba9",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "shipped",
+    "total_amount": 18.04,
+    "notes": null,
+    "created_at": "2026-12-19T08:49:46.21064+00:00",
+    "updated_at": "2026-12-19T08:49:46.21064+00:00",
+    "order_number": "O20421"
+  }
+}

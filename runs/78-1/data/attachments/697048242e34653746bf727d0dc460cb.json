@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7zp2s6u4 Small Ceramic Table",
+    "category": "beverages",
+    "price": 32.88,
+    "stock": 21,
+    "details": {
+      "brand": "Lakin, Lang and Barrows",
+      "origin": "Algeria"
+    }
+  }
+}

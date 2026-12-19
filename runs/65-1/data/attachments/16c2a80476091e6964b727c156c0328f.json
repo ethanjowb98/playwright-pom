@@ -1,0 +1,15 @@
+{
+  "id": "c3d1ec99-101d-44b7-b369-65557d8b51ab",
+  "product_name": "QA-1-cms937ye Modern Rubber Hat",
+  "category": "other",
+  "price": 40.8,
+  "stock": 12,
+  "details": {
+    "brand": "Aufderhar, Ratke and Quigley",
+    "origin": "Ethiopia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:11:20.640011+00:00"
+}

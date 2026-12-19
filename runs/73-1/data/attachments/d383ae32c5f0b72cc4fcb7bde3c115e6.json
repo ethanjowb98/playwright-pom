@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-x1807va4 Intelligent Metal Pants",
+    "category": "beverages",
+    "price": 25.47,
+    "stock": 24,
+    "details": {
+      "brand": "Stokes - Satterfield",
+      "origin": "Cayman Islands"
+    }
+  }
+}

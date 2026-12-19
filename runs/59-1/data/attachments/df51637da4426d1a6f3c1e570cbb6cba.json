@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7otfossk Ergonomic Wooden Hat",
+    "category": "pantry",
+    "price": 29.1,
+    "stock": 28,
+    "details": {
+      "brand": "Bergnaum and Sons",
+      "origin": "Malta"
+    }
+  }
+}

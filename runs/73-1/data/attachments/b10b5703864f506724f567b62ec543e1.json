@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9w0h3c9u Tasty Concrete Chair",
+    "category": "pantry",
+    "price": 45.27,
+    "stock": 17,
+    "details": {
+      "brand": "Wisozk Inc",
+      "origin": "Italy"
+    }
+  }
+}

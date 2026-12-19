@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ahc8ogu3 Unbranded Rubber Salad",
+    "category": "fresh-produce",
+    "price": 12.84,
+    "stock": 41,
+    "details": {
+      "brand": "Lind - Emard",
+      "origin": "Ghana"
+    }
+  }
+}

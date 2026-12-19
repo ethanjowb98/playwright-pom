@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-kpnjg53q Intelligent Metal Table",
+    "category": "household",
+    "price": 39.69,
+    "stock": 15,
+    "details": {
+      "brand": "Bins, Sanford and Morissette-Block",
+      "origin": "Sri Lanka"
+    }
+  }
+}

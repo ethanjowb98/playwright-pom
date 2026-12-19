@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yz8ksqtg Fresh Silk Keyboard",
+    "category": "snacks",
+    "price": 8.66,
+    "stock": 2,
+    "details": {
+      "brand": "Schmidt LLC",
+      "origin": "Lebanon"
+    }
+  }
+}

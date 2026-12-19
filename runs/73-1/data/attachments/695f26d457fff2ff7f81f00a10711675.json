@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-5wdi1st8 Soft Cotton Chips",
+    "category": "meat-seafood",
+    "price": 36.67,
+    "stock": 26,
+    "details": {
+      "brand": "Jacobson LLC",
+      "origin": "Oman"
+    }
+  }
+}

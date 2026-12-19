@@ -1,0 +1,15 @@
+{
+  "id": "921f2fbb-9b56-452b-8640-6cea01151c03",
+  "product_name": "QA-2-q6ojrevx Tasty Concrete Sausages",
+  "category": "pantry",
+  "price": 18.81,
+  "stock": 17,
+  "details": {
+    "brand": "Wolff Inc",
+    "origin": "Palestine"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:15:17.303664+00:00"
+}

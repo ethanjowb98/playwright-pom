@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-obr9sviq Fresh Silk Hat",
+    "category": "dairy-eggs",
+    "price": 40.82,
+    "stock": 41,
+    "details": {
+      "brand": "Christiansen - Murphy",
+      "origin": "Sri Lanka"
+    }
+  }
+}

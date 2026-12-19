@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gt7xmi3g Recycled Aluminum Chair",
+    "category": "meat-seafood",
+    "price": 5.33,
+    "stock": 50,
+    "details": {
+      "brand": "Watsica-Smith and Sons",
+      "origin": "Peru"
+    }
+  }
+}

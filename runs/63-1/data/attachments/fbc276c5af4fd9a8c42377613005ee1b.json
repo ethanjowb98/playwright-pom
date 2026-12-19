@@ -1,0 +1,19 @@
+{
+  "id": "f66453ef-c43d-4070-8871-d584b78ba53a",
+  "order_number": "O58111",
+  "status": "cancelled",
+  "total_amount": 2.87,
+  "notes": null,
+  "created_at": "2026-12-04T03:45:46.301056+00:00",
+  "updated_at": "2026-12-04T03:45:46.301056+00:00",
+  "items": [
+    {
+      "product_id": "e6656267-e9fe-4ac2-882e-fc9dd0e8984f",
+      "product_name": "QA-1-vxixhmev Recycled Steel Tuna",
+      "category": "household",
+      "quantity": 1,
+      "price": 2.87,
+      "temperature_zone": null
+    }
+  ]
+}

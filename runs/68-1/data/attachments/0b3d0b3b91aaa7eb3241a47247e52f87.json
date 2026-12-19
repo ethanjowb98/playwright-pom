@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dnjw8soz Oriental Granite Keyboard",
+    "category": "bakery",
+    "price": 45.77,
+    "stock": 39,
+    "details": {
+      "brand": "Trantow-Hane - Kilback",
+      "origin": "Western Sahara"
+    }
+  }
+}

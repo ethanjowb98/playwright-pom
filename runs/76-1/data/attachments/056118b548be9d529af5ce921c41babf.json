@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-lt9mfqjx Licensed Aluminum Towels",
+    "category": "other",
+    "price": 36.91,
+    "stock": 43,
+    "details": {
+      "brand": "Lehner LLC",
+      "origin": "Niger"
+    },
+    "temperature_zone": "Hot"
+  }
+}

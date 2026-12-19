@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ezqi52v4 Gorgeous Steel Pizza",
+    "category": "bakery",
+    "price": 11.96,
+    "stock": 35,
+    "details": {
+      "brand": "Pouros - Steuber-Connelly",
+      "origin": "Niue"
+    }
+  }
+}

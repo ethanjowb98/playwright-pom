@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ejq481sl Small Gold Shoes",
+    "category": "beverages",
+    "price": 2.23,
+    "stock": 18,
+    "details": {
+      "brand": "Leannon, Walter and Nicolas",
+      "origin": "Latvia"
+    }
+  }
+}

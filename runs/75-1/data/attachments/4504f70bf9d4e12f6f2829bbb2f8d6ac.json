@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qmuogix4 Sleek Bamboo Ball",
+    "category": "dairy-eggs",
+    "price": 40.14,
+    "stock": 21,
+    "details": {
+      "brand": "Simonis - Ledner",
+      "origin": "Mayotte"
+    }
+  }
+}

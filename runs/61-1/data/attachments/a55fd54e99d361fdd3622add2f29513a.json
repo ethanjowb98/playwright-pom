@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-hovkkkx2 Sleek Metal Keyboard",
+    "category": "frozen",
+    "price": 4.86,
+    "stock": 17,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

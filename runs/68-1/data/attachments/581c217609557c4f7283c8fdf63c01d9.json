@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "db19e3aa-4827-4f7f-80be-42142ed6ec17",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "pending",
+    "total_amount": 1.77,
+    "notes": "updated",
+    "created_at": "2026-12-09T15:46:14.258476+00:00",
+    "updated_at": "2026-12-09T15:46:14.258476+00:00",
+    "order_number": "O61724"
+  }
+}

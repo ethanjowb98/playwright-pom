@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-q0tjbya8 Recycled Silk Towels",
+    "category": "meat-seafood",
+    "price": 35.54,
+    "stock": 47,
+    "details": {
+      "brand": "Turner, Parisian and Hermann",
+      "origin": "Virgin Islands, U.S."
+    },
+    "temperature_zone": "Frozen"
+  }
+}

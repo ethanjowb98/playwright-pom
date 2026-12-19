@@ -1,0 +1,15 @@
+{
+  "id": "5b76ed4a-3214-4dc4-80a6-13317cf0ac92",
+  "product_name": "QA-1-tknqq5i1 Practical Rubber Hat",
+  "category": "bakery",
+  "price": 7.1,
+  "stock": 14,
+  "details": {
+    "brand": "Graham - Kuhlman",
+    "origin": "Italy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:08:26.205588+00:00"
+}

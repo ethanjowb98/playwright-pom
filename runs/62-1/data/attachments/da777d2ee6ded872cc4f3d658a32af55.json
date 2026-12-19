@@ -1,0 +1,15 @@
+{
+  "id": "61367dd4-3ffd-47d6-a66c-1044964f488e",
+  "product_name": "QA-1-bydrc0mb Recycled Bamboo Bacon",
+  "category": "beverages",
+  "price": 29.21,
+  "stock": 21,
+  "details": {
+    "brand": "Hickle, Borer-Kuhlman and Daniel",
+    "origin": "Panama"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:18:16.030608+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "bb7f7bd7-2a09-4e74-8af0-11c043976039",
+  "order_number": "O13914",
+  "status": "pending",
+  "total_amount": 92.62,
+  "notes": "Leave at the door",
+  "created_at": "2026-12-04T03:45:12.885886+00:00",
+  "updated_at": "2026-12-04T03:45:12.885886+00:00",
+  "items": [
+    {
+      "product_id": "9066f910-4240-4060-b2f4-be9474fa8a13",
+      "product_name": "QA-1-wes6exav Refined Ceramic Sausages",
+      "category": "fresh-produce",
+      "quantity": 2,
+      "price": 8.69,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "28a6fecb-1e9d-4e9d-898a-6559dc9c3343",
+      "product_name": "QA-1-svljcb0p Electronic Cotton Shirt",
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "price": 37.62,
+      "temperature_zone": null
+    }
+  ]
+}

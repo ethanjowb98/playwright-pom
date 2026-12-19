@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7mqtbm17 Practical Gold Chicken",
+    "category": "beverages",
+    "price": 10.67,
+    "stock": 37,
+    "details": {
+      "brand": "Feeney and Sons",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

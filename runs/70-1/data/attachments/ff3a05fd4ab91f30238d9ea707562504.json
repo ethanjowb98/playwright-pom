@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-mrh82hph sort Charlie",
+    "category": "dairy-eggs",
+    "price": 5.75,
+    "stock": 18,
+    "details": {
+      "brand": "Harber Inc",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

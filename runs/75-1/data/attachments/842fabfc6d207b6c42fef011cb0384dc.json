@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1430y9ah Awesome Steel Gloves",
+    "category": "snacks",
+    "price": 21.15,
+    "stock": 46,
+    "details": {
+      "brand": "Romaguera-Beatty Group",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

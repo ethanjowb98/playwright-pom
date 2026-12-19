@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-m5d8rwcr Electronic Silk Cheese",
+    "price": 18.62,
+    "stock": 45,
+    "details": {
+      "brand": "Kuhn Inc",
+      "origin": "India"
+    }
+  }
+}

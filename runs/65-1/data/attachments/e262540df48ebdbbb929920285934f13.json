@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-8kvucgib sort Charlie",
+    "category": "snacks",
+    "price": 27.7,
+    "stock": 13,
+    "details": {
+      "brand": "Watsica - Mitchell",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

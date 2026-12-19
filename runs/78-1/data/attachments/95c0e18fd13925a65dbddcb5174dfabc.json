@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "db23749d-9584-4c2f-a5e4-6fecc42c1294",
+      "product_id": "10ed6744-eb52-40d2-9f39-fde77654d8b5",
+      "product_name": "QA-1-gvw8nar3 Intelligent Bronze Mouse",
+      "price": 41.54,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-19T08:51:13.425345+00:00",
+      "updated_at": "2026-12-19T08:51:13.425345+00:00"
+    },
+    {
+      "id": "7fe4c1d3-9324-4398-a504-34a3c7f6fec4",
+      "product_id": "1d7e03c5-818f-496f-8562-828c9db2932a",
+      "product_name": "QA-1-tg02buxa Fresh Silk Chair",
+      "price": 33.44,
+      "category": "pantry",
+      "quantity": 2,
+      "created_at": "2026-12-19T08:51:14.069103+00:00",
+      "updated_at": "2026-12-19T08:51:14.069103+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-scrbzl81 Handcrafted Plastic Hat",
+    "category": "household",
+    "price": 37.92,
+    "stock": 33,
+    "details": {
+      "brand": "Robel, Fisher and Jacobs",
+      "origin": "Venezuela"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "a2eaca75-3c99-4ece-ac57-7e47b0e2f34b",
+  "product_name": "QA-1-9znlox85 Small Ceramic Bacon",
+  "category": "frozen",
+  "price": 29.29,
+  "stock": 42,
+  "details": {
+    "brand": "Beatty - Bernier",
+    "origin": "Svalbard & Jan Mayen Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:55:05.918649+00:00"
+}

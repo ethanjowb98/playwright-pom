@@ -1,0 +1,15 @@
+{
+  "id": "150dbff6-ddac-424e-8dde-4429073f743a",
+  "product_name": "QA-1-cvenxl49 Recycled Marble Computer",
+  "category": "dairy-eggs",
+  "price": 28.68,
+  "stock": 35,
+  "details": {
+    "brand": "Lynch, Schroeder and Koch",
+    "origin": "Kuwait"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:45.441589+00:00"
+}

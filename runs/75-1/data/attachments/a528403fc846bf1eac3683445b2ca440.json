@@ -1,0 +1,27 @@
+{
+  "id": "77926d8f-90d7-4e99-bca6-e848a715f53a",
+  "order_number": "O66758",
+  "status": "pending",
+  "total_amount": 152.84,
+  "notes": null,
+  "created_at": "2026-12-16T13:55:26.020998+00:00",
+  "updated_at": "2026-12-16T13:55:26.020998+00:00",
+  "items": [
+    {
+      "product_id": "4db21d4e-e0bb-4066-ba83-2a9281d027bc",
+      "product_name": "QA-1-ij1xg4wg Ergonomic Cotton Fish",
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "price": 37.88,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "4b548a31-bfcf-4c9f-af01-51f5f63d1b9b",
+      "product_name": "QA-1-i1nrpobc Electronic Gold Sausages",
+      "category": "household",
+      "quantity": 2,
+      "price": 38.54,
+      "temperature_zone": null
+    }
+  ]
+}

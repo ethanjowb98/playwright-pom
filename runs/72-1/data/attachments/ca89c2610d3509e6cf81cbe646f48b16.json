@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y8a4hp03 Unbranded Rubber Chicken",
+    "category": "beverages",
+    "price": 17.46,
+    "stock": 23,
+    "details": {
+      "brand": "Murazik, Hessel and Runte",
+      "origin": "Guadeloupe"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b8zlw2r0 Modern Granite Chair",
+    "category": "fresh-produce",
+    "price": 26.77,
+    "stock": 10,
+    "details": {
+      "brand": "Grant, Graham-McDermott and Leuschke",
+      "origin": "Ukraine"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "138fa722-cace-4ba4-8d83-2d6045b3f72c",
+  "product_name": "QA-1-pc2rc8da Licensed Metal Shoes",
+  "category": "dairy-eggs",
+  "price": 32.95,
+  "stock": 48,
+  "details": {
+    "brand": "Kovacek, Torphy and Heller-Murray",
+    "origin": "Romania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:47:22.419214+00:00"
+}

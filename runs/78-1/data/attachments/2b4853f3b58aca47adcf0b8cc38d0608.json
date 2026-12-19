@@ -1,0 +1,15 @@
+{
+  "id": "1b22e0a5-1ef3-4ea2-981f-24660c1c8982",
+  "product_name": "QA-1-whvgqwwa Fresh Aluminum Bike",
+  "category": "pantry",
+  "price": 14.58,
+  "stock": 2,
+  "details": {
+    "brand": "Lueilwitz, Kub and Flatley",
+    "origin": "Vietnam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:25.518778+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d33d32a1-6214-476d-b434-daa40ba1540b",
+  "product_name": "QA-1-e5cbkhyg Refined Wooden Table",
+  "category": "frozen",
+  "price": 45.4,
+  "stock": 17,
+  "details": {
+    "brand": "Kassulke - Ebert",
+    "origin": "Antarctica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:49:25.925618+00:00"
+}

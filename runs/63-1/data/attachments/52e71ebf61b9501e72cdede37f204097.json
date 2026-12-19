@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-77qfts4m Awesome Cotton Chicken",
+    "category": "meat-seafood",
+    "price": 18.27,
+    "stock": 46,
+    "details": {
+      "brand": "Bernhard, Morar and Adams",
+      "origin": "Benin"
+    }
+  }
+}

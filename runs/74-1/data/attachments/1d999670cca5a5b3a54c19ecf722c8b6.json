@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-z851lmld Sleek Gold Soap",
+    "category": "bakery",
+    "price": 17.29,
+    "stock": 25,
+    "details": {
+      "brand": "Jacobs - Yundt",
+      "origin": "Marshall Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6fnao2ih Soft Bronze Mouse",
+    "category": "frozen",
+    "price": 46.66,
+    "stock": 46,
+    "details": {
+      "brand": "Nienow, Torp and Macejkovic",
+      "origin": "Uruguay"
+    }
+  }
+}

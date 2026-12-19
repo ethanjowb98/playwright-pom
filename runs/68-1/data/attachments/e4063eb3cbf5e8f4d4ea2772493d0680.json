@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ajm0d5hr Elegant Metal Gloves",
+    "category": "pantry",
+    "price": 21.34,
+    "stock": 12,
+    "details": {
+      "brand": "Cremin - Gusikowski",
+      "origin": "Grenada"
+    }
+  }
+}

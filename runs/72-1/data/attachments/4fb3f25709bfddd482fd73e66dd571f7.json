@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5ugbg9zy Licensed Steel Pizza",
+    "category": "frozen",
+    "price": 35.07,
+    "stock": 2,
+    "details": {
+      "brand": "Jakubowski Group",
+      "origin": "Christmas Island"
+    }
+  }
+}

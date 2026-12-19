@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-wqsrl6nq Fresh Wooden Computer",
+    "category": "household",
+    "price": 33.88,
+    "stock": 46,
+    "details": {
+      "brand": "Bednar Inc",
+      "origin": "Guadeloupe"
+    },
+    "weighted": false
+  }
+}

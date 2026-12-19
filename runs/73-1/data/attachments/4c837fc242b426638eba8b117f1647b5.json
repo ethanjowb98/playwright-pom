@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-4eqofg9t Licensed Bronze Cheese",
+    "category": "other",
+    "price": 24.52,
+    "stock": 24,
+    "details": {
+      "brand": "Breitenberg - Moen",
+      "origin": "Guadeloupe"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "29942952-7d38-441c-86a9-ac3f0b77c8c6",
+      "order_number": "O47218",
+      "status": "pending",
+      "total_amount": 19.24,
+      "notes": null,
+      "created_at": "2026-12-07T12:25:55.509194+00:00",
+      "updated_at": "2026-12-07T12:25:55.509194+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-g7ynw02n Unbranded Bronze Computer",
+          "category": "dairy-eggs",
+          "quantity": 1,
+          "price": 19.24,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qjaal05p Tasty Metal Mouse",
+    "category": "snacks",
+    "price": 1.13,
+    "stock": 31,
+    "details": {
+      "brand": "Mante, Luettgen and Kovacek",
+      "origin": "Anguilla"
+    }
+  }
+}

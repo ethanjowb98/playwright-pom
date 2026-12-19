@@ -1,0 +1,15 @@
+{
+  "id": "da5ab6ea-5d05-42eb-8cff-892ef176876e",
+  "product_name": "QA-1-yy1d5ipp Awesome Metal Shoes",
+  "category": "beverages",
+  "price": 20.23,
+  "stock": 48,
+  "details": {
+    "brand": "Walsh - Ziemann",
+    "origin": "Bolivia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:44:41.078038+00:00"
+}

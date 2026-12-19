@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9rmuuukr Licensed Gold Chicken",
+    "category": "other",
+    "price": 3.39,
+    "stock": 28,
+    "details": {
+      "brand": "Kunze - Mueller",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

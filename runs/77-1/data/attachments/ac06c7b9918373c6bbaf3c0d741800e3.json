@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-riodzwa4 Unbranded Concrete Gloves",
+    "category": "snacks",
+    "price": 47.21,
+    "stock": 50,
+    "details": {
+      "brand": "Toy LLC",
+      "origin": "Taiwan"
+    },
+    "weighted": false
+  }
+}

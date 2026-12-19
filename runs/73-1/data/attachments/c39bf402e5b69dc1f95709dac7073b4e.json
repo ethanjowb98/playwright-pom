@@ -1,0 +1,15 @@
+{
+  "id": "5257d32a-30dd-4f09-8405-8c5c1249a3fc",
+  "product_name": "QA-1-1x6to88x Awesome Bronze Shirt",
+  "category": "bakery",
+  "price": 20.87,
+  "stock": 12,
+  "details": {
+    "brand": "Schamberger - Heidenreich",
+    "origin": "Malawi"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:48.147733+00:00"
+}

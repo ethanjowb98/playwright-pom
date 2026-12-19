@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l2q97ccz Modern Rubber Fish",
+    "category": "other",
+    "price": 28.4,
+    "stock": 45,
+    "details": {
+      "brand": "Reichel - Reilly",
+      "origin": "Andorra"
+    }
+  }
+}

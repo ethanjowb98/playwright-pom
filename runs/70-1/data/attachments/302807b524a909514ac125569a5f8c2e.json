@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5sxxnv2t Oriental Marble Table",
+    "category": "household",
+    "price": 43.87,
+    "stock": 27,
+    "details": {
+      "brand": "Block Inc",
+      "origin": "Albania"
+    }
+  }
+}

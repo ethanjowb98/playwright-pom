@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pbgq1wa6 Oriental Rubber Fish",
+    "category": "bakery",
+    "price": 19.42,
+    "stock": 28,
+    "details": {
+      "brand": "Upton, Klocko and Mante",
+      "origin": "Argentina"
+    }
+  }
+}

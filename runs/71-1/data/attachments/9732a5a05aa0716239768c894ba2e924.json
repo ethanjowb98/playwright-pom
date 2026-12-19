@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vr5wbcs4 Small Steel Gloves",
+    "category": "bakery",
+    "price": 19.58,
+    "stock": 25,
+    "details": {
+      "brand": "Streich - Thompson",
+      "origin": "Jamaica"
+    }
+  }
+}

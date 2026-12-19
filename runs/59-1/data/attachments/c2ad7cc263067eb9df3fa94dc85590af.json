@@ -1,0 +1,15 @@
+{
+  "id": "f932fe1e-6dd6-4e1b-ba5b-c1b2e9414120",
+  "product_name": "QA-3-l6lghjew Rustic Ceramic Tuna",
+  "category": "frozen",
+  "price": 12.03,
+  "stock": 11,
+  "details": {
+    "brand": "Hammes - Lindgren",
+    "origin": "Seychelles"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-29T11:14:25.592304+00:00"
+}

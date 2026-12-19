@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-5p540qbi Fresh Bronze Keyboard",
+    "category": "snacks",
+    "price": 33.18,
+    "stock": 26,
+    "details": {
+      "brand": "Bayer, McKenzie and Wisozk",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

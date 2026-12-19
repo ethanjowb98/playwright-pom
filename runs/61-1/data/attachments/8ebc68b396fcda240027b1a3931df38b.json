@@ -1,0 +1,15 @@
+{
+  "id": "2c0f0162-0834-4bae-b356-37b443cff72b",
+  "product_name": "QA-3-148dfcon Oriental Ceramic Mouse",
+  "category": "pantry",
+  "price": 17.38,
+  "stock": 24,
+  "details": {
+    "brand": "Ward, Nolan and Keeling",
+    "origin": "Ethiopia"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:07:43.464538+00:00"
+}

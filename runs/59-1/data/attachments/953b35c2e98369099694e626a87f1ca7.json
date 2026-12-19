@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ib5gcrqx Oriental Rubber Fish",
+    "category": "frozen",
+    "price": 3.41,
+    "stock": 17,
+    "details": {
+      "brand": "Beer - Oberbrunner",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

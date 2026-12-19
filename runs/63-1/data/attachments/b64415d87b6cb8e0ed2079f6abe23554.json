@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-57fyhwz8 sort Charlie",
+    "category": "dairy-eggs",
+    "price": 11.64,
+    "stock": 33,
+    "details": {
+      "brand": "Heidenreich, Schamberger and Strosin",
+      "origin": "Cambodia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-h382kc25 Sleek Aluminum Shoes",
+    "category": "fresh-produce",
+    "price": 35.52,
+    "stock": 31,
+    "details": {
+      "brand": "Smitham-Gerhold, Dare and Rodriguez",
+      "origin": "Marshall Islands"
+    },
+    "weighted": true
+  }
+}

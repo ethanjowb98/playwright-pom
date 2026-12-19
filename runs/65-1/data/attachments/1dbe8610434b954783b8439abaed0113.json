@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nbd80uac Handcrafted Concrete Keyboard",
+    "category": "beverages",
+    "price": 13.42,
+    "stock": 39,
+    "details": {
+      "brand": "Gutkowski LLC",
+      "origin": "Armenia"
+    }
+  }
+}

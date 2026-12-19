@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vuj89qbz Sleek Steel Chicken",
+    "category": "household",
+    "price": 45.99,
+    "stock": 19,
+    "details": {
+      "brand": "Hettinger Group",
+      "origin": "Mongolia"
+    }
+  }
+}

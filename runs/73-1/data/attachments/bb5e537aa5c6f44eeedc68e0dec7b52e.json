@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-65pva9az sort Alpha",
+    "category": "fresh-produce",
+    "price": 4.82,
+    "stock": 16,
+    "details": {
+      "brand": "Keeling Group",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

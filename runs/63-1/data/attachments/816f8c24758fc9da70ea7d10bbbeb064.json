@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-hvlnhorz Elegant Concrete Salad",
+    "category": "bakery",
+    "price": 18.88,
+    "stock": -5,
+    "details": {
+      "brand": "O'Reilly Group",
+      "origin": "Tonga"
+    }
+  }
+}

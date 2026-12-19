@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v49jfucm Sleek Gold Tuna",
+    "category": "household",
+    "price": 45.29,
+    "stock": 50,
+    "details": {
+      "brand": "Gibson, Ankunding and Reinger",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-80z54ufe Modern Rubber Cheese",
+    "category": "household",
+    "price": 9.16,
+    "stock": 48,
+    "details": {
+      "brand": "Wuckert - Tillman",
+      "origin": "Bhutan"
+    }
+  }
+}

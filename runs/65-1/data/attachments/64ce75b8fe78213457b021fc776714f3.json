@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9cigjdg4 Electronic Cotton Computer",
+    "category": "frozen",
+    "price": 41.29,
+    "stock": 42,
+    "details": {
+      "brand": "Effertz, Littel and McDermott",
+      "origin": "Pakistan"
+    }
+  }
+}

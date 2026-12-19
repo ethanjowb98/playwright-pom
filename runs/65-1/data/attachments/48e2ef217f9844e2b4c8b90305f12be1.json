@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i35wfr0l Fantastic Marble Sausages",
+    "category": "snacks",
+    "price": 49.02,
+    "stock": 30,
+    "details": {
+      "brand": "Feil - Hyatt",
+      "origin": "Afghanistan"
+    }
+  }
+}

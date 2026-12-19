@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-487mkfed Electronic Cotton Chips",
+    "category": "meat-seafood",
+    "price": 19.94,
+    "stock": 32,
+    "details": {
+      "brand": "Quitzon - Anderson",
+      "origin": "Armenia"
+    }
+  }
+}

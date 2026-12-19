@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-91cb3h8k Handcrafted Metal Hat",
+    "category": "dairy-eggs",
+    "price": 38.48,
+    "stock": 50,
+    "details": {
+      "brand": "Lebsack Inc",
+      "origin": "Turkey"
+    }
+  }
+}

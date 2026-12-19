@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zx00k7rp Incredible Plastic Shoes",
+    "category": "beverages",
+    "price": 47.48,
+    "stock": 0,
+    "details": {
+      "brand": "Spinka, Weimann and Conn",
+      "origin": "Macao"
+    }
+  }
+}

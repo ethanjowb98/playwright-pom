@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s565wayo Recycled Plastic Ball",
+    "category": "pantry",
+    "price": 28.16,
+    "stock": 48,
+    "details": {
+      "brand": "Volkman - Mitchell",
+      "origin": "Switzerland"
+    }
+  }
+}

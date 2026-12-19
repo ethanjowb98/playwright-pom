@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "e4bdc57c-285f-4fcf-8be6-ee734e905255",
+      "order_number": "O11459",
+      "status": "pending",
+      "total_amount": 8.42,
+      "notes": null,
+      "created_at": "2026-12-19T08:51:28.651757+00:00",
+      "updated_at": "2026-12-19T08:51:28.651757+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-7z8bwx6v Ergonomic Aluminum Hat",
+          "category": "bakery",
+          "quantity": 1,
+          "price": 8.42,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "e14029d2-9046-4564-b3d5-3ebfb0c47b74",
+  "product_name": "QA-1-6v55km1r Bespoke Metal Chips",
+  "category": "beverages",
+  "price": 50,
+  "stock": 31,
+  "details": {
+    "brand": "Corkery Group",
+    "origin": "Bangladesh"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:02:18.002244+00:00"
+}

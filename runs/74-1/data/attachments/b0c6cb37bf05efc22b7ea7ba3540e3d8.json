@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-cyegzb3t Intelligent Cotton Computer",
+    "category": "household",
+    "price": "abc",
+    "stock": 15,
+    "details": {
+      "brand": "Goldner - Pfeffer",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

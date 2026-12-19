@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-1y3ovxf1 Fresh Cotton Mouse",
+    "category": "household",
+    "price": 31.85,
+    "stock": 15,
+    "details": {
+      "brand": "Kunze - Bode",
+      "origin": "Liberia"
+    }
+  }
+}

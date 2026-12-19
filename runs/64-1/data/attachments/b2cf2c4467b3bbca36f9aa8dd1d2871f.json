@@ -1,0 +1,15 @@
+{
+  "id": "d63d11bf-2cc1-4c71-a0be-13efa6e40ea0",
+  "product_name": "QA-1-xxsp2r9q Frozen Wooden Pants",
+  "category": "meat-seafood",
+  "price": 19.95,
+  "stock": 2,
+  "details": {
+    "brand": "Jacobson, Gislason and Stokes",
+    "origin": "American Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:21:13.415386+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mtxpgmjj Intelligent Concrete Keyboard",
+    "category": "meat-seafood",
+    "price": 35.67,
+    "stock": 40,
+    "details": {
+      "brand": "Nitzsche Inc",
+      "origin": "Albania"
+    }
+  }
+}

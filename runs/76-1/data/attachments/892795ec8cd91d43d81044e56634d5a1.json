@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i8oz6x0h Small Silk Keyboard",
+    "category": "bakery",
+    "price": 17.16,
+    "stock": 21,
+    "details": {
+      "brand": "Murphy-Schuppe, Fay and Huel-Braun",
+      "origin": "Lesotho"
+    }
+  }
+}

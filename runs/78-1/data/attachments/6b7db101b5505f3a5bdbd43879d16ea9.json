@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-awsgx87h Modern Marble Pizza",
+    "category": "dairy-eggs",
+    "price": 13.22,
+    "stock": 39,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

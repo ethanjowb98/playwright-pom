@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-efuq68ho Ergonomic Bamboo Hat",
+    "category": "household",
+    "price": 28.42,
+    "stock": 36,
+    "details": {
+      "brand": "Gulgowski - Treutel",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

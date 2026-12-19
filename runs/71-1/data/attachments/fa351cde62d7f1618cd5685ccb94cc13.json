@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ed9t5hy6 Electronic Aluminum Bacon",
+    "category": "pantry",
+    "price": 47.44,
+    "stock": 27,
+    "details": {
+      "brand": "Fritsch - Roob",
+      "origin": "Comoros"
+    }
+  }
+}

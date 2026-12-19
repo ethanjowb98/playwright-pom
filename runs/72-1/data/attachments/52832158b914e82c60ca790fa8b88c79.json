@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-saymk3m3 Electronic Rubber Computer",
+    "category": "household",
+    "price": "abc",
+    "stock": 36,
+    "details": {
+      "brand": "Weber, Block and Batz",
+      "origin": "Yemen"
+    }
+  }
+}

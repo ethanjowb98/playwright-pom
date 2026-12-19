@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ied6ahxg Intelligent Aluminum Chicken",
+    "category": "meat-seafood",
+    "price": 37.56,
+    "stock": 14,
+    "details": {
+      "brand": "Berge, Bernier and Murray",
+      "origin": "Qatar"
+    }
+  }
+}

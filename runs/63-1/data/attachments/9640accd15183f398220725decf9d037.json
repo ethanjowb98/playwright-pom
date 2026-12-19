@@ -1,0 +1,15 @@
+{
+  "id": "2d87839d-5802-4212-845a-aa93e0ff8729",
+  "product_name": "QA-1-moc61fsw Ergonomic Rubber Shoes",
+  "category": "beverages",
+  "price": 37.5,
+  "stock": 32,
+  "details": {
+    "brand": "Treutel LLC",
+    "origin": "Venezuela"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:47:32.458555+00:00"
+}

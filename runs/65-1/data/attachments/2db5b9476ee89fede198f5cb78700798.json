@@ -1,0 +1,15 @@
+{
+  "id": "c23cdb3f-f227-4c00-9e28-9a7f4a7add1b",
+  "product_name": "QA-1-lpkxl11e Awesome Granite Hat",
+  "category": "fresh-produce",
+  "price": 32.02,
+  "stock": 2,
+  "details": {
+    "brand": "Kub, Swift and Miller",
+    "origin": "Philippines"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:08:43.747836+00:00"
+}

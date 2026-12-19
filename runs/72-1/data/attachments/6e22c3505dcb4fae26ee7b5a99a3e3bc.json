@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kes5qd82 Handmade Metal Towels",
+    "category": "bakery",
+    "price": 37.28,
+    "stock": 46,
+    "details": {
+      "brand": "Wisozk, Gerlach and Nikolaus",
+      "origin": "Marshall Islands"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

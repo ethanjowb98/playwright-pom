@@ -1,0 +1,15 @@
+{
+  "id": "10f1a4f9-e0e1-46f7-b2ff-eb27910f7a59",
+  "product_name": "QA-1-i4yzw2rh Sleek Bronze Shoes",
+  "category": "household",
+  "price": 42.21,
+  "stock": 25,
+  "details": {
+    "brand": "Legros - Welch",
+    "origin": "Bangladesh"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:45:05.000484+00:00"
+}

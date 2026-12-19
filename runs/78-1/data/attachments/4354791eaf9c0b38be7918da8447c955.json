@@ -1,0 +1,15 @@
+{
+  "id": "ef9f75e7-e8e0-45f0-bdae-63300d38f74d",
+  "product_name": "QA-8-n5v10djm sort Charlie",
+  "category": "frozen",
+  "price": 37.07,
+  "stock": 24,
+  "details": {
+    "brand": "O'Reilly, Doyle and Emard",
+    "origin": "Palau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:24.982491+00:00"
+}

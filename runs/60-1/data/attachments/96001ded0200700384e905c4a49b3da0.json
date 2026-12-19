@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-95t4mr5z Rustic Aluminum Fish",
+    "category": "pantry",
+    "price": 15.48,
+    "stock": 38,
+    "details": {
+      "brand": "Howell, Harvey and McKenzie",
+      "origin": "Mali"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-965lbhs8 Small Cotton Chips",
+    "category": "other",
+    "price": 2.53,
+    "stock": "x",
+    "details": {
+      "brand": "Medhurst, Wilderman and Effertz",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

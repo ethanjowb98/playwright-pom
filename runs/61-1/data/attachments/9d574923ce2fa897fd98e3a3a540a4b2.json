@@ -1,0 +1,15 @@
+{
+  "id": "876e0e77-6c75-4403-94ca-3ae5bce24f0a",
+  "product_name": "QA-2-5cnthent Luxurious Silk Salad",
+  "category": "fresh-produce",
+  "price": 9.33,
+  "stock": 43,
+  "details": {
+    "brand": "Hills, McClure and Wyman",
+    "origin": "Kyrgyz Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-01T20:12:20.118567+00:00"
+}

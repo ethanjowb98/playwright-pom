@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-kzdne7ij Refined Bamboo Cheese",
+    "category": "bakery",
+    "price": 22.89,
+    "stock": 26,
+    "details": {
+      "brand": "Ankunding Inc",
+      "origin": "Nepal"
+    }
+  }
+}

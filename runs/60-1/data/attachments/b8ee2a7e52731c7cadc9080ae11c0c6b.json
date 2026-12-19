@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ckm1hsia Unbranded Bronze Car",
+    "category": "pantry",
+    "price": 20.93,
+    "stock": 32,
+    "details": {
+      "brand": "Boyle, Wisoky and Roberts",
+      "origin": "Rwanda"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gc0h2nar Modern Bamboo Gloves",
+    "category": "pantry",
+    "price": 18.79,
+    "stock": 39,
+    "details": {
+      "brand": "Stehr, Graham and Kilback",
+      "origin": "Georgia"
+    }
+  }
+}

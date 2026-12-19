@@ -1,0 +1,15 @@
+{
+  "id": "b6739d75-a2f1-4dc6-ba67-3c6e718016f5",
+  "product_name": "QA-1-lya6e4fj Oriental Marble Tuna",
+  "category": "household",
+  "price": 24.24,
+  "stock": 49,
+  "details": {
+    "brand": "Gottlieb-Cassin, Feil and Halvorson",
+    "origin": "South Georgia and the South Sandwich Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:44:47.154997+00:00"
+}

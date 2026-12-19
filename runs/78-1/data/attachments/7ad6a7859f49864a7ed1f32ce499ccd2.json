@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-avaty8eh Rustic Marble Pants",
+    "category": "fresh-produce",
+    "price": 13.35,
+    "stock": 43,
+    "details": {
+      "brand": "Steuber, Corwin and Thompson",
+      "origin": "Bhutan"
+    }
+  }
+}

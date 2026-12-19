@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-oh17uef5 Elegant Granite Car",
+    "category": "bakery",
+    "price": 32.84,
+    "stock": 30,
+    "details": {
+      "brand": "Borer, Heidenreich and Collier",
+      "origin": "Bouvet Island"
+    }
+  }
+}

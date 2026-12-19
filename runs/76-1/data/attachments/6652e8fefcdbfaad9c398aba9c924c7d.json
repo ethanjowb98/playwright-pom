@@ -1,0 +1,15 @@
+{
+  "id": "98fdc986-4b7f-48c1-9ef6-fe5aa5d5204d",
+  "product_name": "QA-1-q5avact5 Handmade Granite Cheese",
+  "category": "meat-seafood",
+  "price": 12.11,
+  "stock": 44,
+  "details": {
+    "brand": "Nolan - Welch",
+    "origin": "Réunion"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:05:25.295663+00:00"
+}

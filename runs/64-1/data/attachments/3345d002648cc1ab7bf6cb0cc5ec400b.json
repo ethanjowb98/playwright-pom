@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "334b2a4e-0ee4-4ce3-8e37-5d0c8fd31a96",
+      "product_id": "84734533-abf5-495b-a86d-38a3c6383960",
+      "product_name": "QA-1-5ieqr68p Small Metal Table",
+      "price": 13.59,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-05T11:22:05.428159+00:00",
+      "updated_at": "2026-12-05T11:22:05.428159+00:00"
+    },
+    {
+      "id": "748ff875-417d-4f35-a721-5c4a12e807a3",
+      "product_id": "663d62a5-b78b-4596-8aaf-eadfbd4cbc22",
+      "product_name": "QA-1-9qkepgw7 Sleek Metal Gloves",
+      "price": 23.95,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-12-05T11:22:06.066559+00:00",
+      "updated_at": "2026-12-05T11:22:06.066559+00:00"
+    }
+  ]
+}

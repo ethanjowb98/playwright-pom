@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cuov4rcj Sleek Bronze Shirt",
+    "category": "meat-seafood",
+    "price": 9.94,
+    "stock": 44,
+    "details": {
+      "brand": "Quigley and Sons",
+      "origin": "Indonesia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "eef20ecb-fa76-43af-baeb-779246de2eb0",
+  "product_name": "QA-4-20746jlh Practical Plastic Car",
+  "category": "pantry",
+  "price": 4.75,
+  "stock": 19,
+  "details": {
+    "brand": "Stark, Fisher and Nienow",
+    "origin": "Bonaire, Sint Eustatius and Saba"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:37.162127+00:00"
+}

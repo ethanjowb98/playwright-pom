@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-f4zro3fp sort Charlie",
+    "category": "fresh-produce",
+    "price": 13.8,
+    "stock": 23,
+    "details": {
+      "brand": "Willms - Von-Farrell",
+      "origin": "Anguilla"
+    }
+  }
+}

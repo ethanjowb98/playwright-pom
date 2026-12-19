@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-aiek9ve9 Intelligent Gold Bike",
+    "category": "fresh-produce",
+    "price": 40.41,
+    "stock": 10,
+    "details": {
+      "brand": "O'Kon - Ruecker",
+      "origin": "Estonia"
+    },
+    "weighted": true
+  }
+}

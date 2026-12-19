@@ -1,0 +1,15 @@
+{
+  "id": "7d480cfd-61e9-499d-8cb8-5da690e7d9bc",
+  "product_name": "QA-2-rihwuao7 Intelligent Wooden Pizza",
+  "category": "dairy-eggs",
+  "price": 24.49,
+  "stock": 33,
+  "details": {
+    "brand": "Marks - Corkery",
+    "origin": "Iceland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:51:36.749687+00:00"
+}

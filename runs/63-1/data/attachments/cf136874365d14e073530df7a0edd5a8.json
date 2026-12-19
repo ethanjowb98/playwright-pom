@@ -1,0 +1,15 @@
+{
+  "id": "1c5e82dd-878f-4edf-9af2-cf4cfc0bea8e",
+  "product_name": "QA-1-d9nm2niy Recycled Cotton Hat",
+  "category": "beverages",
+  "price": 41.75,
+  "stock": 32,
+  "details": {
+    "brand": "Gerlach Group",
+    "origin": "Vanuatu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:46:33.879053+00:00"
+}

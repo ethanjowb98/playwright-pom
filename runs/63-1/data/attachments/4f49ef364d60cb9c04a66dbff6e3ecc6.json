@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-wcxf3l3g Small Marble Soap",
+    "category": "snacks",
+    "price": 11.46,
+    "stock": 47,
+    "details": {
+      "brand": "Walker, Bechtelar and Greenfelder",
+      "origin": "Israel"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9bmwq4u0 Modern Silk Keyboard",
+    "category": "dairy-eggs",
+    "price": 30.55,
+    "stock": 23,
+    "details": {
+      "brand": "Quigley, Stiedemann and Padberg",
+      "origin": "American Samoa"
+    }
+  }
+}

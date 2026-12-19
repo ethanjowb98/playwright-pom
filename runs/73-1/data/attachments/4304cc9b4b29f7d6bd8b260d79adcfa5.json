@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-tswnvyex Fresh Gold Pizza",
+    "category": "frozen",
+    "price": 29.25,
+    "stock": 37,
+    "details": {
+      "brand": "Murray - Williamson",
+      "origin": "Paraguay"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

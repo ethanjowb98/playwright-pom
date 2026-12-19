@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5dg044q8 Generic Bronze Computer",
+    "category": "fresh-produce",
+    "price": 4.33,
+    "stock": 24,
+    "details": {
+      "brand": "Wiegand, Upton and Kuphal-Franecki",
+      "origin": "Italy"
+    }
+  }
+}

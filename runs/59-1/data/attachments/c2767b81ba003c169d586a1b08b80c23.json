@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-59avsxlm Luxurious Steel Bike",
+    "category": "beverages",
+    "price": 48.74,
+    "stock": 42,
+    "details": {
+      "brand": "Kuhn and Sons",
+      "origin": "Mayotte"
+    }
+  }
+}

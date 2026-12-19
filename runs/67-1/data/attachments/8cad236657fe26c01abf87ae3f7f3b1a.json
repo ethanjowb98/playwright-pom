@@ -1,0 +1,15 @@
+{
+  "id": "bad76753-550a-4ea1-aac7-992c72fe869a",
+  "product_name": "QA-1-927nbrjf Oriental Metal Chair",
+  "category": "pantry",
+  "price": 10.34,
+  "stock": 13,
+  "details": {
+    "brand": "Jast - Tromp",
+    "origin": "Cocos (Keeling) Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:49:45.536899+00:00"
+}

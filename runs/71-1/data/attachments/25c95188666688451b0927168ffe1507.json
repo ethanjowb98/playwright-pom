@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "4f108506-3bed-4c6b-843a-724049ecbb80",
+      "product_id": "8c1b68c2-4dcf-46e2-9e7c-92b2f3422328",
+      "product_name": "QA-1-e9rh3h4m Bespoke Gold Chair",
+      "price": 30.8,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-12-12T17:36:08.210704+00:00",
+      "updated_at": "2026-12-12T17:36:08.210704+00:00"
+    },
+    {
+      "id": "abd41e2f-3d99-416d-a568-84bf5ff9d867",
+      "product_id": "e8e6d618-22bd-4cbe-9796-baab0a85516c",
+      "product_name": "QA-1-96f9ir2i Intelligent Concrete Computer",
+      "price": 34.06,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-12T17:36:08.864742+00:00",
+      "updated_at": "2026-12-12T17:36:08.864742+00:00"
+    }
+  ]
+}

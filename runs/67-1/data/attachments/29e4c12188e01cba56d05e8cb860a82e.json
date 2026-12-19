@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-oj3q5dlu Refined Plastic Keyboard",
+    "category": "pantry",
+    "price": 12.93,
+    "stock": 47,
+    "details": {
+      "brand": "Carroll - Stracke",
+      "origin": "Slovenia"
+    },
+    "weighted": true
+  }
+}

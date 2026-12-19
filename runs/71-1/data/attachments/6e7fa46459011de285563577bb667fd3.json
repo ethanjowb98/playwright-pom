@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ajml9dax Generic Ceramic Keyboard",
+    "category": "meat-seafood",
+    "price": 26.88,
+    "stock": 46,
+    "details": {
+      "brand": "Hoppe Group",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

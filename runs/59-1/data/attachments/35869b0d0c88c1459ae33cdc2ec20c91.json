@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ma65tsbl Sleek Rubber Hat",
+    "category": "beverages",
+    "price": 26.35,
+    "stock": 25,
+    "details": {
+      "brand": "Farrell and Sons",
+      "origin": "Madagascar"
+    }
+  }
+}

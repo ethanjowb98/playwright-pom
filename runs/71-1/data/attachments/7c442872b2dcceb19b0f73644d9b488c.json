@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-uj0anxt3 Fresh Ceramic Pizza",
+    "category": "pantry",
+    "price": 37.98,
+    "stock": 41,
+    "details": {
+      "brand": "Mann, Pagac and Bruen",
+      "origin": "Tokelau"
+    }
+  }
+}

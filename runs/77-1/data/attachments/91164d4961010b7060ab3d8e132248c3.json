@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "ea5f36b1-1acc-488c-b840-49fb2db668dc",
+      "product_id": "816a3428-a7aa-4533-ae59-5baf03343ced",
+      "product_name": "QA-1-gmqp52gq Incredible Wooden Mouse",
+      "price": 36.84,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-18T09:03:56.249394+00:00",
+      "updated_at": "2026-12-18T09:03:56.249394+00:00"
+    },
+    {
+      "id": "5da2b211-ccec-4392-a55a-a3bd3d60a58c",
+      "product_id": "8b8b5ead-c21f-4f58-a178-beb9d412727c",
+      "product_name": "QA-1-s299ohrx Gorgeous Concrete Table",
+      "price": 22.76,
+      "category": "beverages",
+      "quantity": 2,
+      "created_at": "2026-12-18T09:03:56.863667+00:00",
+      "updated_at": "2026-12-18T09:03:56.863667+00:00"
+    }
+  ]
+}

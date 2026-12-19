@@ -1,0 +1,19 @@
+{
+  "id": "3bd207d6-c158-40e1-8e80-96168f0c01e5",
+  "order_number": "O61466",
+  "status": "pending",
+  "total_amount": 137.4,
+  "notes": null,
+  "created_at": "2026-12-04T03:48:39.591619+00:00",
+  "updated_at": "2026-12-04T03:48:39.591619+00:00",
+  "items": [
+    {
+      "product_id": "4655bc6c-5278-4f73-9573-bfbe848893e5",
+      "product_name": "QA-1-kw9yn51p Soft Aluminum Table",
+      "category": "bakery",
+      "quantity": 3,
+      "price": 45.8,
+      "temperature_zone": null
+    }
+  ]
+}

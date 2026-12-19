@@ -1,0 +1,19 @@
+{
+  "id": "f84cb89c-a98e-4d32-916d-c2820417499e",
+  "order_number": "O14957",
+  "status": "pending",
+  "total_amount": 10.03,
+  "notes": null,
+  "created_at": "2026-12-04T03:48:27.864708+00:00",
+  "updated_at": "2026-12-04T03:48:27.864708+00:00",
+  "items": [
+    {
+      "product_id": "e535b7eb-9325-4580-833c-ebe0cb5eda6e",
+      "product_name": "QA-1-yz7y7gim Handmade Granite Bacon",
+      "category": "other",
+      "quantity": 1,
+      "price": 10.03,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "f1d338d3-0afb-48ff-85ef-42bcc6794047",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-yxkra82z Fresh Rubber Keyboard",
+    "category": "snacks",
+    "price": 42.75,
+    "details": {
+      "brand": "Beer - Prosacco",
+      "origin": "Malta"
+    },
+    "created_at": "2026-12-17T09:03:07.271087+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 27
+  },
+  {
+    "id": "3533610e-b5d5-49fb-978a-39b630269c21",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-pf7o2uxg sort Alpha",
+    "category": "snacks",
+    "price": 29.03,
+    "details": {
+      "brand": "Weimann - Legros",
+      "origin": "Jamaica"
+    },
+    "created_at": "2026-12-17T09:03:07.030323+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 33
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-cridtp54 Fantastic Cotton Fish",
+    "category": "frozen",
+    "price": 24.6,
+    "stock": 18,
+    "details": {
+      "brand": "Crist Inc",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-b9d0val0 Intelligent Ceramic Soap",
+    "category": "meat-seafood",
+    "price": 11.69,
+    "stock": 44,
+    "details": {
+      "brand": "Mills Inc",
+      "origin": "El Salvador"
+    },
+    "weighted": false
+  }
+}

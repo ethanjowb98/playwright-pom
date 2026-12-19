@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u21s6ho0 Rustic Steel Mouse",
+    "category": "household",
+    "price": 1.42,
+    "stock": 29,
+    "details": {
+      "brand": "Schumm Group",
+      "origin": "Sweden"
+    }
+  }
+}

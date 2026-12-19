@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-4ezpsvj4 sort Bravo",
+    "category": "beverages",
+    "price": 6.84,
+    "stock": 26,
+    "details": {
+      "brand": "Wilderman and Sons",
+      "origin": "Australia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7pemla69 Gorgeous Cotton Ball",
+    "category": "household",
+    "price": 9.68,
+    "stock": 14,
+    "details": {
+      "brand": "Lang Group",
+      "origin": "Cape Verde"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

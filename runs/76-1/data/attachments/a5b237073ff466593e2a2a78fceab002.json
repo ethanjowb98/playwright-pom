@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-1qb2maky Gorgeous Marble Soap",
+    "category": "beverages",
+    "price": 9.98,
+    "stock": 23,
+    "details": {
+      "brand": "Swift - Beer",
+      "origin": "Anguilla"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "f17e39d1-72a7-4aea-b9cd-c555a178deec",
+  "product_name": "QA-7-6ua5vcko sort Bravo",
+  "category": "snacks",
+  "price": 43.73,
+  "stock": 15,
+  "details": {
+    "brand": "Baumbach - Stamm",
+    "origin": "Singapore"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:11:01.999568+00:00"
+}

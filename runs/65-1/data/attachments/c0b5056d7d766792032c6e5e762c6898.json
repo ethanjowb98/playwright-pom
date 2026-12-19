@@ -1,0 +1,15 @@
+{
+  "id": "eb0e9c15-fec0-452d-8e76-44444255cb21",
+  "product_name": "QA-1-il9u3l55 Frozen Plastic Chips",
+  "category": "fresh-produce",
+  "price": 27.26,
+  "stock": 33,
+  "details": {
+    "brand": "Deckow Inc",
+    "origin": "France"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:10:42.971018+00:00"
+}

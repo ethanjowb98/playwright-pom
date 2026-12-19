@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j3ghkkhn Fantastic Concrete Fish",
+    "category": "snacks",
+    "price": 48.58,
+    "stock": 43,
+    "details": {
+      "brand": "Schmeler, Reilly and Stanton",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

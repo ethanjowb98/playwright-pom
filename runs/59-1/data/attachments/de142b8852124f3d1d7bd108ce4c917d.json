@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-351bcvk4 Gorgeous Marble Sausages",
+    "category": "frozen",
+    "price": 9.53,
+    "stock": 43,
+    "details": {
+      "brand": "Stiedemann - Skiles",
+      "origin": "New Zealand"
+    }
+  }
+}

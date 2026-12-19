@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "ed249c65-3e3e-4d4c-95fc-28a05ba119b3",
+    "order_number": "O40542",
+    "status": "pending",
+    "total_amount": 45.4,
+    "created_at": "2026-12-19T08:49:27.339793+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-e5cbkhyg Refined Wooden Table",
+        "category": "frozen",
+        "quantity": 1,
+        "price": 45.4,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

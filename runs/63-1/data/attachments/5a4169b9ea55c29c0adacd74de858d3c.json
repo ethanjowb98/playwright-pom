@@ -1,0 +1,15 @@
+{
+  "id": "825f8aa7-998f-4729-ab9a-76183b1b32cf",
+  "product_name": "QA-5-eyh4838v Elegant Steel Sausages",
+  "category": "snacks",
+  "price": 42.1,
+  "stock": 25,
+  "details": {
+    "brand": "Hauck - Welch-Greenholt",
+    "origin": "Tonga"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:48.525422+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0itkavi1 Practical Metal Shirt",
+    "category": "dairy-eggs",
+    "price": 42.6,
+    "stock": 29,
+    "details": {
+      "brand": "Jerde, Kerluke and McGlynn",
+      "origin": "Italy"
+    }
+  }
+}

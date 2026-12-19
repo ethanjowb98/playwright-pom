@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8k04uhvt Practical Marble Tuna",
+    "category": "bakery",
+    "price": 25.77,
+    "stock": 26,
+    "details": {
+      "brand": "Kub, Huels and Walter",
+      "origin": "Montserrat"
+    }
+  }
+}

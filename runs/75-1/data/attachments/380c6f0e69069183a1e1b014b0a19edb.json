@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-1t3eve9t Generic Concrete Pizza",
+    "category": "meat-seafood",
+    "stock": 34,
+    "details": {
+      "brand": "Cormier - Funk",
+      "origin": "Mayotte"
+    }
+  }
+}

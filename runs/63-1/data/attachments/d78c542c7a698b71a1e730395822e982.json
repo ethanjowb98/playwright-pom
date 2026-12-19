@@ -1,0 +1,15 @@
+{
+  "id": "59685033-7c6e-4c40-ac50-e8f064442838",
+  "product_name": "QA-8-si1l8suo sort Bravo",
+  "category": "bakery",
+  "price": 31.5,
+  "stock": 23,
+  "details": {
+    "brand": "Lebsack - Hettinger",
+    "origin": "Libyan Arab Jamahiriya"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-04T03:43:47.69802+00:00"
+}

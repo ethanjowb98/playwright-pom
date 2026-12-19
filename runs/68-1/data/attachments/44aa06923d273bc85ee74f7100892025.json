@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0zmbb6zk Recycled Bronze Shoes",
+    "category": "beverages",
+    "price": 40.17,
+    "stock": 39,
+    "details": {
+      "brand": "Cummings, Corwin and Considine",
+      "origin": "Isle of Man"
+    }
+  }
+}

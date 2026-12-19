@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ouj37ee1 Tasty Wooden Hat",
+    "category": "snacks",
+    "price": 34.9,
+    "stock": 39,
+    "details": {
+      "brand": "Oberbrunner LLC",
+      "origin": "Niue"
+    }
+  }
+}

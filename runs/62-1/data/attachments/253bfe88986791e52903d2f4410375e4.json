@@ -1,0 +1,15 @@
+{
+  "id": "6fdadb1c-34ad-4c41-b68b-d2165f3947ea",
+  "product_name": "QA-5-o8vmr6fi sort Charlie",
+  "category": "pantry",
+  "price": 32.51,
+  "stock": 16,
+  "details": {
+    "brand": "MacGyver - Thompson",
+    "origin": "Mauritania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:13.551831+00:00"
+}

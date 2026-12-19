@@ -1,0 +1,15 @@
+{
+  "id": "29d32b4f-24dd-4759-b912-c981c6e42c5f",
+  "product_name": "QA-1-8tlud0df Elegant Wooden Towels",
+  "category": "beverages",
+  "price": 27.58,
+  "stock": 19,
+  "details": {
+    "brand": "Graham - Auer",
+    "origin": "Curaçao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:33:23.182109+00:00"
+}

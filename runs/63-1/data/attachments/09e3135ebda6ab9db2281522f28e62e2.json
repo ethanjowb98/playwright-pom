@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-3cp5o0xf Gorgeous Silk Tuna",
+    "category": "frozen",
+    "price": 36.12,
+    "stock": 11,
+    "details": {
+      "brand": "Glover, Nader and Quitzon",
+      "origin": "Saint Kitts and Nevis"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

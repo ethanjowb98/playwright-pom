@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ybr97sw6 Refined Wooden Towels",
+    "category": "dairy-eggs",
+    "price": 43.16,
+    "stock": 43,
+    "details": {
+      "brand": "Koch-Batz, Heaney and Cummerata",
+      "origin": "Serbia"
+    },
+    "weighted": true
+  }
+}

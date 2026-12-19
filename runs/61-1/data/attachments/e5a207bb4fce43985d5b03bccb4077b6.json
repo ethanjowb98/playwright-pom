@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l3h2ma9j Rustic Plastic Bike",
+    "category": "snacks",
+    "price": 26.71,
+    "stock": 11,
+    "details": {
+      "brand": "Schneider LLC",
+      "origin": "Madagascar"
+    }
+  }
+}

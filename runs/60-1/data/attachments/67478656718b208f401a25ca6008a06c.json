@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-wfrtoirn Ergonomic Wooden Gloves",
+    "category": "fresh-produce",
+    "price": 46.23,
+    "stock": 44,
+    "details": {
+      "brand": "Leannon, Dietrich and Block",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

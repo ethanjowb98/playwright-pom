@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "5fdd40bb-4fbb-4bfb-9fc6-d75a73dd4377",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "cancelled",
+    "total_amount": 1.43,
+    "notes": null,
+    "created_at": "2026-12-07T12:23:34.181373+00:00",
+    "updated_at": "2026-12-07T12:23:34.181373+00:00",
+    "order_number": "O19292"
+  }
+}

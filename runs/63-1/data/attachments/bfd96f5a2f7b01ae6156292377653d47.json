@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-evws59i2 Gorgeous Plastic Bacon",
+    "category": "frozen",
+    "price": 18.97,
+    "stock": 10,
+    "details": {
+      "brand": "Kiehn - Krajcik",
+      "origin": "Nauru"
+    },
+    "weighted": false
+  }
+}

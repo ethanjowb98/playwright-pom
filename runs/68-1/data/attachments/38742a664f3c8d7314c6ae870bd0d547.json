@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g9ev7zwq Intelligent Marble Pizza",
+    "category": "bakery",
+    "price": 9.27,
+    "stock": 27,
+    "details": {
+      "brand": "Yundt - Harvey",
+      "origin": "Chad"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

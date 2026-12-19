@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ov40cxvb Handmade Aluminum Chips",
+    "category": "fresh-produce",
+    "price": 16.94,
+    "stock": -5,
+    "details": {
+      "brand": "Gorczany LLC",
+      "origin": "Anguilla"
+    }
+  }
+}

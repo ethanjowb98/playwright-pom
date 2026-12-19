@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-plpakerf Luxurious Gold Hat",
+    "category": "snacks",
+    "price": 25.15,
+    "stock": 18,
+    "details": {
+      "brand": "Hegmann-Bruen and Sons",
+      "origin": "Guinea"
+    }
+  }
+}

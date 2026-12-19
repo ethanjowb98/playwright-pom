@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1m86y2pi Fresh Bamboo Chips",
+    "category": "fresh-produce",
+    "price": 39.78,
+    "stock": 25,
+    "details": {
+      "brand": "King - Bechtelar",
+      "origin": "Sierra Leone"
+    }
+  }
+}

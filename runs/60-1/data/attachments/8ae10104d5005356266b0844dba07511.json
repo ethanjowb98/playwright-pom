@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ozhttdcs Fresh Granite Pants",
+    "category": "other",
+    "price": 5.91,
+    "stock": 23,
+    "details": {
+      "brand": "Block, Mraz and Trantow",
+      "origin": "Montserrat"
+    }
+  }
+}

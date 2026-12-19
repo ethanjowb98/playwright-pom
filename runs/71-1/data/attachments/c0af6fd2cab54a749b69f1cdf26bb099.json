@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "f9f0e571-35b8-4583-aeee-e04df499a790",
+    "order_number": "O84456",
+    "status": "pending",
+    "total_amount": 178.43,
+    "created_at": "2026-12-12T17:33:30.841762+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-8slmc0l9 Rustic Silk Gloves",
+        "category": "household",
+        "quantity": 1,
+        "price": 35.78,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-aaygtrb4 Intelligent Concrete Ball",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 42.82,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-nyxheuuq Licensed Cotton Table",
+        "category": "household",
+        "quantity": 3,
+        "price": 4.73,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

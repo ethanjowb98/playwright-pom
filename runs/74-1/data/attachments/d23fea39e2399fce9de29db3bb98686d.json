@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w9d827um Small Granite Pizza",
+    "category": "frozen",
+    "price": 49.13,
+    "stock": 37,
+    "details": {
+      "brand": "Ziemann - Zemlak",
+      "origin": "Peru"
+    }
+  }
+}

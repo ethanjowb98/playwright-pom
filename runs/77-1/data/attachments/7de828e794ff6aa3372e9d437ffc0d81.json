@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m0n914bp Frozen Ceramic Bacon",
+    "category": "frozen",
+    "price": 36.08,
+    "stock": 31,
+    "details": {
+      "brand": "Parker - Bartell",
+      "origin": "United Arab Emirates"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

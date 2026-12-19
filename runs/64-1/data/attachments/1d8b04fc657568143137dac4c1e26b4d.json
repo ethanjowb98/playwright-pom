@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5aojmp67 Handcrafted Silk Towels",
+    "category": "pantry",
+    "price": 34.38,
+    "stock": 50,
+    "details": {
+      "brand": "Jakubowski - Daniel",
+      "origin": "Curaçao"
+    }
+  }
+}

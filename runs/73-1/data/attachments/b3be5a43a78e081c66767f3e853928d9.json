@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "3ba85cec-a9da-4eed-a631-9c780e3c2b11",
+      "product_id": "da4a65d9-fe30-45e8-af7d-fb9868a3069e",
+      "product_name": "QA-1-b55j7h3m Fresh Steel Salad",
+      "price": 34.97,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-12-14T18:12:30.797441+00:00",
+      "updated_at": "2026-12-14T18:12:30.797441+00:00"
+    }
+  ]
+}

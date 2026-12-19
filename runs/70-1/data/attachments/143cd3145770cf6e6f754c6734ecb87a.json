@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-f8izmebs Ergonomic Metal Chips",
+    "category": "beverages",
+    "price": 1.22,
+    "stock": 49,
+    "details": {
+      "brand": "Wiegand - Veum",
+      "origin": "Indonesia"
+    },
+    "weighted": false
+  }
+}

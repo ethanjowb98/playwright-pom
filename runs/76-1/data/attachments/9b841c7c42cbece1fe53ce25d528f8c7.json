@@ -1,0 +1,15 @@
+{
+  "id": "ea9377b7-47fc-46a7-b5d2-a7d16e7b0136",
+  "product_name": "QA-1-i6asaaqj Fantastic Gold Chips",
+  "category": "fresh-produce",
+  "price": 21.7,
+  "stock": 34,
+  "details": {
+    "brand": "Kessler and Sons",
+    "origin": "Sierra Leone"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:05:16.915279+00:00"
+}

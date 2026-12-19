@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-we4yd9cv Incredible Concrete Mouse",
+    "category": "beverages",
+    "price": 5.36,
+    "stock": 23,
+    "details": {
+      "brand": "Larkin Group",
+      "origin": "Poland"
+    }
+  }
+}

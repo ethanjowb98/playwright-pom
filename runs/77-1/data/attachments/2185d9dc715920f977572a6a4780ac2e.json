@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-t379ww8k Fresh Silk Mouse",
+    "category": "snacks",
+    "price": 18.25,
+    "stock": 28,
+    "details": {
+      "brand": "Legros - Aufderhar",
+      "origin": "Croatia"
+    }
+  }
+}

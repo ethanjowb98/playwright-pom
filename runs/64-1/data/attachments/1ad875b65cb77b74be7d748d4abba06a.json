@@ -1,0 +1,15 @@
+{
+  "id": "aefb9af4-3b0f-4112-b395-fb1c0a98cbe8",
+  "product_name": "QA-3-x8n4c074 Awesome Steel Chicken",
+  "category": "household",
+  "price": 32.46,
+  "stock": 19,
+  "details": {
+    "brand": "Murray - D'Amore",
+    "origin": "Lebanon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-05T11:20:45.470569+00:00"
+}

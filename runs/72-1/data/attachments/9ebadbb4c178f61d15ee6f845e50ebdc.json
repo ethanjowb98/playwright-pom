@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-35xe6n7c Unbranded Steel Cheese",
+    "category": "household",
+    "price": 27.84,
+    "stock": 10,
+    "details": {
+      "brand": "Brown - Hermann",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

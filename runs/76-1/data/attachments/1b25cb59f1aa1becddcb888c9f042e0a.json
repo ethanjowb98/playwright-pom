@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6exg2xev Small Plastic Pants",
+    "category": "dairy-eggs",
+    "price": 41.53,
+    "stock": 32,
+    "details": {
+      "brand": "Rippin - Cormier",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-0trzd2f8 Handmade Bronze Hat",
+    "category": "household",
+    "price": 32.74,
+    "stock": 48,
+    "details": {
+      "brand": "Runte - Marvin",
+      "origin": "Azerbaijan"
+    }
+  }
+}

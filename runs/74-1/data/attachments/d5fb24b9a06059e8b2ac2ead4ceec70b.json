@@ -1,0 +1,15 @@
+{
+  "id": "77eadc97-7c84-47bf-b762-7b23c15dd982",
+  "product_name": "QA-8-pz2tb41j Oriental Marble Mouse",
+  "category": "beverages",
+  "price": 11.78,
+  "stock": 37,
+  "details": {
+    "brand": "McGlynn Inc",
+    "origin": "Chad"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:36.767229+00:00"
+}

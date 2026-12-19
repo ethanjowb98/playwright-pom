@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-11xwnsx0 Modern Bamboo Sausages",
+    "category": "beverages",
+    "price": 4.88,
+    "stock": 14,
+    "details": {
+      "brand": "DuBuque - Heathcote",
+      "origin": "Uganda"
+    }
+  }
+}

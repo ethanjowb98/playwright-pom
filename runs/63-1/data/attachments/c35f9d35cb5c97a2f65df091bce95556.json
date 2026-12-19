@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-558onpav Frozen Ceramic Bacon",
+    "category": "other",
+    "price": 48.17,
+    "stock": 33,
+    "details": {
+      "brand": "Anderson - Conroy",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

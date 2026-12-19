@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ygey7y08 Rustic Wooden Salad",
+    "category": "dairy-eggs",
+    "price": 49.38,
+    "stock": 17,
+    "details": {
+      "brand": "Muller - Dietrich",
+      "origin": "Isle of Man"
+    }
+  }
+}

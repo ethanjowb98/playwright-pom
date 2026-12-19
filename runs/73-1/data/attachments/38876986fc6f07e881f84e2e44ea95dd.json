@@ -1,0 +1,15 @@
+{
+  "id": "dbad1ed1-b2cd-4716-b485-3e3a1d2ab817",
+  "product_name": "QA-1-jaeyod2z Fresh Marble Car",
+  "category": "household",
+  "price": 43.57,
+  "stock": 47,
+  "details": {
+    "brand": "Hills, Kirlin and Konopelski",
+    "origin": "Svalbard & Jan Mayen Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:13:36.978405+00:00"
+}

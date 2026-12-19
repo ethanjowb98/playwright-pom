@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-fpfs4ct9 Practical Wooden Shirt",
+    "category": "other",
+    "price": 6.09,
+    "stock": 32,
+    "details": {
+      "brand": "Pacocha - Hoeger",
+      "origin": "Kyrgyz Republic"
+    },
+    "temperature_zone": "Dry"
+  }
+}

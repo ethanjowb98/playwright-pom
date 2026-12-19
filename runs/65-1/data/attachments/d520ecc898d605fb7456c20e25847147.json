@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "06b94276-966d-43dc-94e7-6f77ba1398b2",
+      "product_id": "a9ba33b7-2f4e-4105-88c3-38d1039e0d72",
+      "product_name": "QA-1-vli63251 Tasty Plastic Computer",
+      "price": 18.79,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-06T11:12:27.255939+00:00",
+      "updated_at": "2026-12-06T11:12:27.255939+00:00"
+    },
+    {
+      "id": "9e330b0b-573e-4b6b-a8f8-b5aaa6d0dd6d",
+      "product_id": "488a90b4-023b-471a-a47a-2fdd1779e4e7",
+      "product_name": "QA-1-mbp1qy6m Incredible Cotton Table",
+      "price": 36.64,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-06T11:12:27.855956+00:00",
+      "updated_at": "2026-12-06T11:12:27.855956+00:00"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "96784e38-911b-4c2a-bab4-07be4e21ccbc",
+    "order_number": "O64814",
+    "status": "pending",
+    "total_amount": 3.81,
+    "created_at": "2026-12-17T09:07:21.200717+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-47i843ty Rustic Marble Gloves",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 3.81,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

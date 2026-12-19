@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "id": "8d91f8f9-4134-4cf2-a24c-7be1f0767bdf",
+      "order_number": "O59237",
+      "status": "pending",
+      "total_amount": 115.82,
+      "notes": null,
+      "created_at": "2026-12-15T22:26:41.55755+00:00",
+      "updated_at": "2026-12-15T22:26:41.55755+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-6gpw518x Refined Rubber Gloves",
+          "category": "snacks",
+          "quantity": 2,
+          "price": 36.24,
+          "temperature_zone": null
+        },
+        {
+          "product_name": "QA-1-9chbhkbd Luxurious Metal Mouse",
+          "category": "dairy-eggs",
+          "quantity": 1,
+          "price": 43.34,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

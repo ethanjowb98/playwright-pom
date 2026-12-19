@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d2a26aqt Ergonomic Marble Shirt",
+    "category": "beverages",
+    "price": 45.35,
+    "stock": 17,
+    "details": {
+      "brand": "Vandervort, Davis and Bogisich",
+      "origin": "Comoros"
+    }
+  }
+}

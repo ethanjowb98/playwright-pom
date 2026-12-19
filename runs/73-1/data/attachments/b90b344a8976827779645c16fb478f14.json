@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-y1b88yu5 Frozen Cotton Soap",
+    "category": "frozen",
+    "price": 43.71,
+    "stock": 33,
+    "details": {
+      "brand": "Gutmann Inc",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

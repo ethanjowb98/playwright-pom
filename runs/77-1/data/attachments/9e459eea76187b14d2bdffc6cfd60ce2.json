@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pr1mx7ir Licensed Metal Fish",
+    "category": "household",
+    "price": 13.89,
+    "stock": 38,
+    "details": {
+      "brand": "Goyette - Rogahn",
+      "origin": "Ethiopia"
+    }
+  }
+}

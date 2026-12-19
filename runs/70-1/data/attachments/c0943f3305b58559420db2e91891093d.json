@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5mhp0x5y Awesome Plastic Gloves",
+    "category": "pantry",
+    "price": 28.18,
+    "stock": 14,
+    "details": {
+      "brand": "Gottlieb - Hills",
+      "origin": "Bermuda"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k3ewock1 Generic Steel Shirt",
+    "category": "frozen",
+    "price": 36.42,
+    "stock": 24,
+    "details": {
+      "brand": "Kassulke Inc",
+      "origin": "Antigua and Barbuda"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

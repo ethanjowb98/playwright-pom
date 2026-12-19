@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-gzrs1ryo Awesome Granite Hat",
+    "category": "meat-seafood",
+    "price": 14.98,
+    "stock": 31,
+    "details": {
+      "brand": "Ullrich - Schiller",
+      "origin": "Samoa"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vhllkavb Generic Bamboo Pants",
+    "category": "pantry",
+    "price": 7.02,
+    "stock": 20,
+    "details": {
+      "brand": "Torphy, Kutch-Christiansen and Becker",
+      "origin": "China"
+    }
+  }
+}

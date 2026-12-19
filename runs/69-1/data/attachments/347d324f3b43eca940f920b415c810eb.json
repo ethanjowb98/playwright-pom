@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "eee6e01c-de24-47b4-88ce-0380bb27c63f",
+    "order_number": "O62289",
+    "status": "pending",
+    "total_amount": 18.81,
+    "created_at": "2026-12-10T17:31:16.316429+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-in61zk1n Ergonomic Rubber Shoes",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 6.27,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

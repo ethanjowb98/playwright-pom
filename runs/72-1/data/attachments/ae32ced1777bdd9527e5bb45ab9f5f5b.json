@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ot5556gx Gorgeous Granite Bike",
+    "category": "snacks",
+    "price": 24.9,
+    "stock": 33,
+    "details": {
+      "brand": "D'Amore, Bosco and Dickens",
+      "origin": "Morocco"
+    }
+  }
+}

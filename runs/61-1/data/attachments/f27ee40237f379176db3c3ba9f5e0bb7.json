@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-u6bw5151 Tasty Silk Chicken",
+    "category": "household",
+    "price": 3.39,
+    "stock": 40,
+    "details": {
+      "brand": "Kreiger - Keeling",
+      "origin": "Hong Kong"
+    }
+  }
+}

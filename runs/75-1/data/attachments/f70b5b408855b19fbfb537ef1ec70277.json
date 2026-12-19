@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l4l6tay4 Electronic Aluminum Salad",
+    "category": "dairy-eggs",
+    "price": 35.58,
+    "stock": 19,
+    "details": {
+      "brand": "Konopelski, Shields and Hyatt",
+      "origin": "Tonga"
+    }
+  }
+}

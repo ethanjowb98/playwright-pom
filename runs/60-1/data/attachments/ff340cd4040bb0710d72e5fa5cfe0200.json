@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r2flcf9f Intelligent Ceramic Soap",
+    "category": "pantry",
+    "price": 10.2,
+    "stock": 2,
+    "details": {
+      "brand": "Ferry, Lakin and Daniel",
+      "origin": "Portugal"
+    }
+  }
+}

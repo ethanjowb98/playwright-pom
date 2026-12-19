@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-9azwjtjz sort Charlie",
+    "category": "pantry",
+    "price": 26.83,
+    "stock": 12,
+    "details": {
+      "brand": "Shanahan LLC",
+      "origin": "Macao"
+    }
+  }
+}

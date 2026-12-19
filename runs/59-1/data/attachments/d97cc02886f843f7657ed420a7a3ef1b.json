@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c0hkhppy Rustic Aluminum Shoes",
+    "category": "beverages",
+    "price": 8.44,
+    "stock": 2,
+    "details": {
+      "brand": "Thiel and Sons",
+      "origin": "Colombia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4ug5bq3f Ergonomic Granite Table",
+    "category": "dairy-eggs",
+    "price": 4.38,
+    "stock": 44,
+    "details": {
+      "brand": "Friesen Inc",
+      "origin": "Cameroon"
+    }
+  }
+}

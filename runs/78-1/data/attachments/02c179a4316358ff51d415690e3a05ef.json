@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "b67d1577-8118-4904-bfdd-327a0d9d2af8",
+    "order_number": "O74673",
+    "status": "pending",
+    "total_amount": 143.91,
+    "created_at": "2026-12-19T08:48:59.370376+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-v44owmj0 Fantastic Rubber Mouse",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 47.97,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

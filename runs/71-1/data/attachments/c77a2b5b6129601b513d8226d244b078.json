@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jtr41ly9 Gorgeous Cotton Tuna",
+    "category": "household",
+    "price": 25.49,
+    "stock": 37,
+    "details": {
+      "brand": "Walker and Sons",
+      "origin": "Slovenia"
+    }
+  }
+}

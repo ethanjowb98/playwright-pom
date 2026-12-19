@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-20sr9cxh Handmade Metal Chair",
+    "category": "bakery",
+    "price": 16.75,
+    "stock": 31,
+    "details": {
+      "brand": "Davis - Schaefer-Nitzsche",
+      "origin": "Nauru"
+    }
+  }
+}

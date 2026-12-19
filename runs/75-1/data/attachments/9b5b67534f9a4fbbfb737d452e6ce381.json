@@ -1,0 +1,15 @@
+{
+  "id": "4dc9971b-e3b8-4eb6-82d0-2a7fefc217f4",
+  "product_name": "QA-1-boonv5s6 Intelligent Metal Bacon",
+  "category": "beverages",
+  "price": 2.1,
+  "stock": 15,
+  "details": {
+    "brand": "Herman Inc",
+    "origin": "New Caledonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:52:02.93449+00:00"
+}

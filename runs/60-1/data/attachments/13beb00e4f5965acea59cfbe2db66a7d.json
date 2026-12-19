@@ -1,0 +1,15 @@
+{
+  "id": "0d3049bf-daac-4ce6-aee8-f05a60a02533",
+  "product_name": "QA-1-yppel89i Tasty Marble Shoes",
+  "category": "dairy-eggs",
+  "price": 40.71,
+  "stock": 24,
+  "details": {
+    "brand": "Moore LLC",
+    "origin": "Pitcairn Islands"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-11-30T12:37:19.499168+00:00"
+}

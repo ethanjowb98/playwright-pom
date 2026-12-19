@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-j0uqp9hg Ergonomic Gold Pizza",
+    "price": 50,
+    "stock": 14,
+    "details": {
+      "brand": "Ferry, Bashirian and Treutel",
+      "origin": "Bermuda"
+    }
+  }
+}

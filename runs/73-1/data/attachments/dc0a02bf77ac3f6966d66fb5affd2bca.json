@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-1ntnujjh Soft Steel Soap",
+    "category": "household",
+    "price": 37.88,
+    "stock": 17,
+    "details": {
+      "brand": "Considine Inc",
+      "origin": "Tanzania"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

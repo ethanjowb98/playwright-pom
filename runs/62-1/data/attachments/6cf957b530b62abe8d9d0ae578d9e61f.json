@@ -1,0 +1,15 @@
+{
+  "id": "1c742aa9-44ca-4efd-ba2a-9d26c29bc57e",
+  "product_name": "QA-1-iikts97x Fresh Wooden Car",
+  "category": "beverages",
+  "price": 46.24,
+  "stock": 39,
+  "details": {
+    "brand": "Kerluke-Doyle - Medhurst",
+    "origin": "Martinique"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-03T01:17:37.426706+00:00"
+}

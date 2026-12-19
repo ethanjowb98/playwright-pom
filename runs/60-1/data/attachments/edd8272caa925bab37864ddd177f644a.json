@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-08hyv07i Practical Bamboo Chips",
+    "category": "other",
+    "price": 6.84,
+    "stock": 40,
+    "details": {
+      "brand": "Sauer - Adams",
+      "origin": "Maldives"
+    },
+    "temperature_zone": "Dry"
+  }
+}

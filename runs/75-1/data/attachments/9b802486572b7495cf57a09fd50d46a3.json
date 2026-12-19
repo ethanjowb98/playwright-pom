@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-afq30qu7 Electronic Aluminum Chair",
+    "category": "frozen",
+    "price": 8.4,
+    "stock": 32,
+    "details": {
+      "brand": "Shanahan, Oberbrunner and Paucek",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

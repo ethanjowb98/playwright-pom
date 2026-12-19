@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ek5m1j8a Oriental Bamboo Pants",
+    "category": "snacks",
+    "price": 15.02,
+    "stock": 44,
+    "details": {
+      "brand": "Bruen, Hand and Kulas",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-0o1vft88 Ergonomic Aluminum Bacon",
+    "category": "snacks",
+    "price": 47,
+    "stock": 33,
+    "details": {
+      "brand": "Rippin Group",
+      "origin": "Botswana"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "26805d60-3230-4926-88cf-88ab2d219789",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-mg2mt0ls Licensed Granite Pants",
+    "category": "snacks",
+    "price": 48.7,
+    "details": {
+      "brand": "Herman - Kuhn",
+      "origin": "Cook Islands"
+    },
+    "created_at": "2026-12-03T01:17:00.738113+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 26
+  }
+]

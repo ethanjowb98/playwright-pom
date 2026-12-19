@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qe87k7ve Gorgeous Metal Tuna",
+    "category": "bakery",
+    "price": 25.81,
+    "stock": 23,
+    "details": {
+      "brand": "Osinski, Lockman and Jones",
+      "origin": "Honduras"
+    }
+  }
+}

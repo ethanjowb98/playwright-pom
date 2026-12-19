@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-q4di7q6q Sleek Metal Hat",
+    "category": "other",
+    "price": 9.24,
+    "stock": 22,
+    "details": {
+      "brand": "Lang - Morissette",
+      "origin": "Barbados"
+    },
+    "weighted": false
+  }
+}

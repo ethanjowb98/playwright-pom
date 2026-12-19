@@ -1,0 +1,15 @@
+{
+  "id": "8c5ecef3-9b37-4b27-bdae-3a78a5140f35",
+  "product_name": "QA-1-reqm3tp8 Incredible Granite Hat",
+  "category": "meat-seafood",
+  "price": 5.78,
+  "stock": 27,
+  "details": {
+    "brand": "Johnson LLC",
+    "origin": "North Macedonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-06T11:11:32.452968+00:00"
+}

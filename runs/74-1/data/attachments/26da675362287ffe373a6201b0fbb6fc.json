@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ocpxknx3 Soft Gold Table",
+    "category": "fresh-produce",
+    "price": 39.04,
+    "stock": 32,
+    "details": {
+      "brand": "Keebler Group",
+      "origin": "Norfolk Island"
+    }
+  }
+}

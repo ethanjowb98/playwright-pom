@@ -1,0 +1,17 @@
+[
+  {
+    "id": "0a4e38ed-2150-4dca-b6fa-f5043df45eb3",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-wy9jgpi0 Frozen Gold Fish",
+    "category": "frozen",
+    "price": 34.32,
+    "details": {
+      "brand": "Donnelly LLC",
+      "origin": "Egypt"
+    },
+    "created_at": "2026-12-13T16:51:37.212843+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": true,
+    "stock": 38
+  }
+]

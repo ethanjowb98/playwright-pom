@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qgirs80m Recycled Gold Cheese",
+    "category": "household",
+    "price": 11.51,
+    "stock": 35,
+    "details": {
+      "brand": "Cassin, Smitham and Johns",
+      "origin": "Iran"
+    }
+  }
+}

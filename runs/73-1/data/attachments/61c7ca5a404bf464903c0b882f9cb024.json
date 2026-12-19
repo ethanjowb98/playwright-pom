@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-323n5msb Handmade Metal Bike",
+    "category": "household",
+    "price": 5.64,
+    "stock": 23,
+    "details": {
+      "brand": "Treutel - Grimes",
+      "origin": "Central African Republic"
+    }
+  }
+}
