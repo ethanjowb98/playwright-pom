@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e9rh3h4m Bespoke Gold Chair",
+    "category": "frozen",
+    "price": 30.8,
+    "stock": 19,
+    "details": {
+      "brand": "Heathcote - Abbott",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

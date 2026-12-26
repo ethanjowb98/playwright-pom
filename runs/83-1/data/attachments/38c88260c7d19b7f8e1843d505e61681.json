@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bdr5xvc2 Intelligent Granite Chair",
+    "category": "beverages",
+    "price": 17.93,
+    "stock": 22,
+    "details": {
+      "brand": "Dare, Bogan and Stracke",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "e87f70f2-04f4-40c9-b906-dcdf95283fec",
+      "product_id": "3ebba632-75c3-4df5-9b38-8f40186e68ae",
+      "product_name": "QA-1-f766prpn Elegant Rubber Fish",
+      "price": 42.15,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-23T09:25:46.395094+00:00",
+      "updated_at": "2026-12-23T09:25:46.395094+00:00"
+    },
+    {
+      "id": "b851dee1-d405-42be-ad2d-6a5d892b6980",
+      "product_id": "0f918753-9c0f-44c3-b973-f46379a793fc",
+      "product_name": "QA-1-puh7opkr Modern Plastic Gloves",
+      "price": 47.84,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-12-23T09:25:46.974381+00:00",
+      "updated_at": "2026-12-23T09:25:46.974381+00:00"
+    }
+  ]
+}

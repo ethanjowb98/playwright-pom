@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jvzeaye0 Luxurious Cotton Cheese",
+    "category": "pantry",
+    "price": 15.61,
+    "stock": 38,
+    "details": {
+      "brand": "Pouros Group",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

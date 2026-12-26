@@ -1,0 +1,15 @@
+{
+  "id": "5171123b-5819-4bbb-8f27-2eb72e9539b7",
+  "product_name": "QA-1-damjmn1m Electronic Plastic Bike",
+  "category": "household",
+  "price": 29.49,
+  "stock": 20,
+  "details": {
+    "brand": "Cormier LLC",
+    "origin": "Saint Helena"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:50.01002+00:00"
+}

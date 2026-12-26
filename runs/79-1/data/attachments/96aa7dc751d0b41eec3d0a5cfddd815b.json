@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k1fr0k6m Ergonomic Steel Shoes",
+    "category": "household",
+    "price": 43.73,
+    "stock": 25,
+    "details": {
+      "brand": "Carroll - Kemmer",
+      "origin": "Nepal"
+    }
+  }
+}

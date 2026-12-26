@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z3rvid1y Oriental Ceramic Chicken",
+    "category": "bakery",
+    "price": 29.73,
+    "stock": 20,
+    "details": {
+      "brand": "Hudson, Wiza and Lemke",
+      "origin": "Madagascar"
+    }
+  }
+}

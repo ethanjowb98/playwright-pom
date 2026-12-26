@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4wwkls8q Generic Plastic Car",
+    "category": "bakery",
+    "price": 23.63,
+    "stock": 47,
+    "details": {
+      "brand": "Nicolas - Barrows",
+      "origin": "Congo"
+    }
+  }
+}

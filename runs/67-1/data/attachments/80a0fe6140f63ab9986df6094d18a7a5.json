@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-7rbvao7y Electronic Aluminum Chips",
+    "category": "dairy-eggs",
+    "price": 27.22,
+    "stock": 33,
+    "details": {
+      "brand": "Okuneva Inc",
+      "origin": "Afghanistan"
+    }
+  }
+}

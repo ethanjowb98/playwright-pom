@@ -1,0 +1,15 @@
+{
+  "id": "1fda9b02-c87f-43c5-a66e-9f6186cc52c7",
+  "product_name": "QA-3-bbe0zbds Licensed Bronze Soap",
+  "category": "household",
+  "price": 47.12,
+  "stock": 20,
+  "details": {
+    "brand": "Reinger, Quigley-Schiller and Koelpin",
+    "origin": "Haiti"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:37.558212+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-r3sfkeil Modern Concrete Pants",
+    "category": "snacks",
+    "price": 37.84,
+    "stock": 26,
+    "details": {
+      "brand": "Nolan Inc",
+      "origin": "Montenegro"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

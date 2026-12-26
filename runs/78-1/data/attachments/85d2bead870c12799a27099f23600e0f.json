@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o0f7u733 Small Marble Hat",
+    "category": "other",
+    "price": 25.41,
+    "stock": 47,
+    "details": {
+      "brand": "Roob, Gottlieb and Mitchell",
+      "origin": "Jamaica"
+    }
+  }
+}

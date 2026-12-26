@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "id": "52ee4410-5b62-48f4-b74a-9ec48f39d19d",
+      "order_number": "O98140",
+      "status": "pending",
+      "total_amount": 121.29,
+      "notes": null,
+      "created_at": "2026-12-23T09:25:58.477012+00:00",
+      "updated_at": "2026-12-23T09:25:58.477012+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-4ur9evp2 Oriental Concrete Pants",
+          "category": "beverages",
+          "quantity": 3,
+          "price": 39.4,
+          "temperature_zone": null
+        },
+        {
+          "product_name": "QA-1-vmhdjo31 Small Silk Chicken",
+          "category": "bakery",
+          "quantity": 1,
+          "price": 3.09,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

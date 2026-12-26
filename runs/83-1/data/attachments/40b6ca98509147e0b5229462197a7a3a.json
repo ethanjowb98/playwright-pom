@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ueumnqip Elegant Plastic Hat",
+    "category": "beverages",
+    "price": 21.5,
+    "stock": 18,
+    "details": {
+      "brand": "Olson - Reinger",
+      "origin": "Serbia"
+    },
+    "weighted": false
+  }
+}

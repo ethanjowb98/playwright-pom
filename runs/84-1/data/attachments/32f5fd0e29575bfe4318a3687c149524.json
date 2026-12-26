@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "7b2f51f6-0d63-47bf-bd88-4603e8d6ed61",
+    "order_number": "O26783",
+    "status": "pending",
+    "total_amount": 28.12,
+    "created_at": "2026-12-25T09:43:57.355745+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-47veul49 Fantastic Gold Tuna",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 28.12,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

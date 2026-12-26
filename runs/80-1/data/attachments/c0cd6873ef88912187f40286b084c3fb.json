@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kaldrnan Electronic Concrete Ball",
+    "category": "fresh-produce",
+    "price": 6.1,
+    "stock": 44,
+    "details": {
+      "brand": "Marks - Metz",
+      "origin": "Macao"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

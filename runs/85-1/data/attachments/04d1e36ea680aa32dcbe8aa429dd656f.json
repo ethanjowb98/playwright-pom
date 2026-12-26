@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-g9vv9dog sort Alpha",
+    "category": "other",
+    "price": 43.68,
+    "stock": 14,
+    "details": {
+      "brand": "Sporer, Parisian and Kassulke",
+      "origin": "Iran"
+    }
+  }
+}

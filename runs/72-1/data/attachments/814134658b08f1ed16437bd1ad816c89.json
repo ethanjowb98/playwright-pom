@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ku9kmmjt Recycled Wooden Car",
+    "category": "household",
+    "price": 16.72,
+    "stock": 40,
+    "details": {
+      "brand": "Hudson - Wilkinson",
+      "origin": "Solomon Islands"
+    }
+  }
+}

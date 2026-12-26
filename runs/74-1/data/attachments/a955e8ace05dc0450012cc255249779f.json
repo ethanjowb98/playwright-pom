@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-nxqn2bab Practical Aluminum Bike",
+    "category": "snacks",
+    "price": 35.16,
+    "stock": 17,
+    "details": {
+      "brand": "Cremin, Bode and Greenholt",
+      "origin": "Iceland"
+    }
+  }
+}

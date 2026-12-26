@@ -1,0 +1,19 @@
+{
+  "id": "14e0fc73-e39f-49d7-a8fa-861d20210eee",
+  "order_number": "O34211",
+  "status": "pending",
+  "total_amount": 45.99,
+  "notes": null,
+  "created_at": "2026-12-13T16:55:45.271389+00:00",
+  "updated_at": "2026-12-13T16:55:45.271389+00:00",
+  "items": [
+    {
+      "product_id": "60f64cba-4320-4d13-a29b-1b441aaaee51",
+      "product_name": "QA-1-vuj89qbz Sleek Steel Chicken",
+      "category": "household",
+      "quantity": 1,
+      "price": 45.99,
+      "temperature_zone": null
+    }
+  ]
+}

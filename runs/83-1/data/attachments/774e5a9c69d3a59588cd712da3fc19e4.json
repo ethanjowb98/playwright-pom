@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-c3132s0z Fresh Metal Soap",
+    "category": "fresh-produce",
+    "price": 21.54,
+    "stock": 22,
+    "details": {
+      "brand": "Graham, Gusikowski-Goodwin and O'Conner",
+      "origin": "Aruba"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "51585cf4-fef6-4016-829c-e1cfa41dcc85",
+    "order_number": "O80803",
+    "status": "pending",
+    "total_amount": 45.35,
+    "created_at": "2026-12-17T09:05:30.234795+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-94mic9gc Unbranded Bamboo Fish",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 45.35,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

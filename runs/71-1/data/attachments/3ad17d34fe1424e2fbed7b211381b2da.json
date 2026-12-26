@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-mto6758b Fantastic Metal Chicken",
+    "category": "dairy-eggs",
+    "price": 5.1,
+    "stock": 46,
+    "details": {
+      "brand": "Kris, Howell and Kovacek",
+      "origin": "Thailand"
+    },
+    "weighted": true
+  }
+}

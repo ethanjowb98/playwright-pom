@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "77e37d78-8d64-401f-8641-8b19ee4a8187",
+    "order_number": "O54036",
+    "status": "pending",
+    "total_amount": 31.77,
+    "created_at": "2026-12-24T09:39:59.673162+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-yi11p8mr Small Silk Sausages",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 10.59,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

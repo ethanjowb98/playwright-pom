@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xgnm1zhd Fresh Plastic Cheese",
+    "category": "snacks",
+    "price": 24.9,
+    "stock": 24,
+    "details": {
+      "brand": "Koelpin Group",
+      "origin": "France"
+    }
+  }
+}

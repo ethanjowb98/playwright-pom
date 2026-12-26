@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-4z2ye3qs Modern Bamboo Salad",
+    "category": "pantry",
+    "price": 12.85,
+    "stock": 27,
+    "details": {
+      "brand": "Ruecker, Lynch and Huels",
+      "origin": "Democratic People's Republic of Korea"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

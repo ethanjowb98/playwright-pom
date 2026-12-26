@@ -1,0 +1,15 @@
+{
+  "id": "a06b2b52-8764-456c-8dea-59a775912142",
+  "product_name": "QA-5-4mp2l1lz Soft Aluminum Bacon",
+  "category": "beverages",
+  "price": 34.48,
+  "stock": 28,
+  "details": {
+    "brand": "Lebsack - Lindgren",
+    "origin": "Russian Federation"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:34.399481+00:00"
+}

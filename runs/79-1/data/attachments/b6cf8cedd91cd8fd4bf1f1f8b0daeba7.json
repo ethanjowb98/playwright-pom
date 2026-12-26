@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-mkddp5a9 Luxurious Bamboo Keyboard",
+    "category": "bakery",
+    "price": 2.55,
+    "stock": 31,
+    "details": {
+      "brand": "Volkman, Beahan and Quitzon",
+      "origin": "Netherlands"
+    }
+  }
+}

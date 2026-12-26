@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-gmwvloq4 Oriental Bamboo Keyboard",
+    "category": "pantry",
+    "price": 27.1,
+    "stock": 12,
+    "details": {
+      "brand": "Kautzer LLC",
+      "origin": "Senegal"
+    },
+    "weighted": true
+  }
+}

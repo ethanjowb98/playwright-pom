@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ou0433pd Handcrafted Silk Ball",
+    "category": "frozen",
+    "price": 46.29,
+    "stock": "x",
+    "details": {
+      "brand": "Mosciski - Kihn",
+      "origin": "Chad"
+    }
+  }
+}

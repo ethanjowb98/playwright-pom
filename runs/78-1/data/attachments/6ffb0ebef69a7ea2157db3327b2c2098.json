@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v44owmj0 Fantastic Rubber Mouse",
+    "category": "meat-seafood",
+    "price": 47.97,
+    "stock": 15,
+    "details": {
+      "brand": "Wyman and Sons",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

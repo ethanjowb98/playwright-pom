@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-bcb6irzm Small Aluminum Table",
+    "category": "frozen",
+    "price": 30.87,
+    "stock": 28,
+    "details": {
+      "brand": "DuBuque - Harris",
+      "origin": "Republic of Korea"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

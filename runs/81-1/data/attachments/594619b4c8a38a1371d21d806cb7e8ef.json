@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-94qx2c3d Handmade Concrete Pants",
+    "category": "dairy-eggs",
+    "price": 29.51,
+    "stock": 34,
+    "details": {
+      "brand": "West and Sons",
+      "origin": "Antarctica"
+    }
+  }
+}

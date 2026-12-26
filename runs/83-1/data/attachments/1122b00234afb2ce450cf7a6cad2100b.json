@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-05fx1kn2 Oriental Aluminum Bacon",
+    "category": "bakery",
+    "price": 31.49,
+    "stock": -5,
+    "details": {
+      "brand": "Farrell, Parker-Muller and Sauer",
+      "origin": "Palestine"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6ad24f88-0184-4f4d-b247-f024ff2e5e44",
+  "product_name": "QA-1-8gts3aue Sleek Steel Soap",
+  "category": "meat-seafood",
+  "price": 8.1,
+  "stock": 10,
+  "details": {
+    "brand": "Corkery - Waters",
+    "origin": "Bulgaria"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:01.990474+00:00"
+}

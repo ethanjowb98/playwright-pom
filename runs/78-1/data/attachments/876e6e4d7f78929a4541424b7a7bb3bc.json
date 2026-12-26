@@ -1,0 +1,15 @@
+{
+  "id": "7b3edec7-b578-42e6-9ed2-b9204ecdc5d0",
+  "product_name": "QA-1-9nrbz9xt Bespoke Metal Chips",
+  "category": "beverages",
+  "price": 4.47,
+  "stock": 29,
+  "details": {
+    "brand": "Rogahn - Kris",
+    "origin": "Portugal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:52:08.307345+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u7ecxs1o Elegant Metal Table",
+    "category": "beverages",
+    "price": 30.26,
+    "stock": 27,
+    "details": {
+      "brand": "Kuvalis Group",
+      "origin": "Republic of Korea"
+    }
+  }
+}

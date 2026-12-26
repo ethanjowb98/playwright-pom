@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ffpnscji Sleek Bronze Ball",
+    "category": "fresh-produce",
+    "price": 29.04,
+    "stock": 0,
+    "details": {
+      "brand": "Conroy - Feest",
+      "origin": "Guernsey"
+    }
+  }
+}

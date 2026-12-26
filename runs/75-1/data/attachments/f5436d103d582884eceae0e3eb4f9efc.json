@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gl4gekd5 Intelligent Bronze Chips",
+    "category": "other",
+    "price": 10.08,
+    "stock": 46,
+    "details": {
+      "brand": "Corkery - Ritchie",
+      "origin": "Pakistan"
+    }
+  }
+}

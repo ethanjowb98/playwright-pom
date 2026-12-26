@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f9prp33a Gorgeous Concrete Fish",
+    "category": "meat-seafood",
+    "price": 46.83,
+    "stock": 20,
+    "details": {
+      "brand": "Keebler LLC",
+      "origin": "Portugal"
+    }
+  }
+}

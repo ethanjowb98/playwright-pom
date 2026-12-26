@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qk5nwg3d Licensed Steel Pants",
+    "category": "bakery",
+    "price": 44.74,
+    "stock": 33,
+    "details": {
+      "brand": "Heaney, Skiles and Doyle",
+      "origin": "Réunion"
+    }
+  }
+}

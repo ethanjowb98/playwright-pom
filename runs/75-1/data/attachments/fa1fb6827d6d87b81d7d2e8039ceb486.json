@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v2uzda8a Fantastic Bamboo Keyboard",
+    "category": "pantry",
+    "price": 49.51,
+    "stock": 22,
+    "details": {
+      "brand": "Champlin - Bartell",
+      "origin": "Andorra"
+    }
+  }
+}

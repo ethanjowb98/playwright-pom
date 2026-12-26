@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-g9vv9dog sort Charlie",
+    "category": "beverages",
+    "price": 44.04,
+    "stock": 17,
+    "details": {
+      "brand": "Grant, Rogahn and Brakus",
+      "origin": "Oman"
+    }
+  }
+}

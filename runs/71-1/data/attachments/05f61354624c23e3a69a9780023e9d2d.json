@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jcvvo8gc Modern Ceramic Pants",
+    "category": "dairy-eggs",
+    "price": 44.45,
+    "stock": 19,
+    "details": {
+      "brand": "Bode Inc",
+      "origin": "South Africa"
+    }
+  }
+}

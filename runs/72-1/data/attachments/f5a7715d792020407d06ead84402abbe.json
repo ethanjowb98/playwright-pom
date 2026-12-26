@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z07xr77q Intelligent Concrete Bacon",
+    "category": "bakery",
+    "price": 31.67,
+    "stock": 50,
+    "details": {
+      "brand": "Baumbach - Schmidt",
+      "origin": "Egypt"
+    }
+  }
+}

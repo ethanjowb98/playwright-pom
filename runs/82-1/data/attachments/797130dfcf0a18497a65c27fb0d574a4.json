@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-w3m083fm Sleek Granite Shirt",
+    "category": "bakery",
+    "price": 30.58,
+    "stock": 39,
+    "details": {
+      "brand": "Huels - Raynor",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

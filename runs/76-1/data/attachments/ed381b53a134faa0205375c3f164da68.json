@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-usepteun Practical Cotton Computer",
+    "category": "snacks",
+    "price": 38.61,
+    "stock": 13,
+    "details": {
+      "brand": "Little, Yost and Keebler",
+      "origin": "Seychelles"
+    }
+  }
+}

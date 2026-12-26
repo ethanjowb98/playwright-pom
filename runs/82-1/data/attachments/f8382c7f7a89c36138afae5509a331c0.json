@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1okxzvck Tasty Silk Pants",
+    "category": "meat-seafood",
+    "price": 8.17,
+    "stock": 37,
+    "details": {
+      "brand": "Little - Rohan",
+      "origin": "El Salvador"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

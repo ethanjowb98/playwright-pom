@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-mmsajirv Bespoke Cotton Pants",
+    "category": "snacks",
+    "price": 35.25,
+    "stock": 26,
+    "details": {
+      "brand": "Boyer, Fisher and Hickle",
+      "origin": "Paraguay"
+    },
+    "temperature_zone": "Dry"
+  }
+}

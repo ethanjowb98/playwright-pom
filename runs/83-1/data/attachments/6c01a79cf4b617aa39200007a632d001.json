@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-64lqp6je Intelligent Ceramic Chips",
+    "category": "dairy-eggs",
+    "price": 28.93,
+    "stock": 18,
+    "details": {
+      "brand": "Howe, Lind-Fadel and Greenfelder",
+      "origin": "Norway"
+    }
+  }
+}

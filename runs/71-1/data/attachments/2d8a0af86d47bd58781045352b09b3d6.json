@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0u0xac15 Handmade Cotton Mouse",
+    "category": "other",
+    "price": 22.58,
+    "stock": 17,
+    "details": {
+      "brand": "Bartell, Walter and Lesch",
+      "origin": "South Sudan"
+    }
+  }
+}

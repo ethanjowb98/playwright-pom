@@ -1,0 +1,15 @@
+{
+  "id": "075555f5-2648-4c59-a244-4f447f71f258",
+  "product_name": "QA-2-p9r29phy Modern Steel Pants",
+  "category": "dairy-eggs",
+  "price": 23.53,
+  "stock": 11,
+  "details": {
+    "brand": "Macejkovic, Kiehn and Bahringer",
+    "origin": "Angola"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:59.642316+00:00"
+}

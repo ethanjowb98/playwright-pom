@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qsrezks9 Gorgeous Cotton Hat",
+    "category": "fresh-produce",
+    "price": 4.56,
+    "stock": 22,
+    "details": {
+      "brand": "Turner Inc",
+      "origin": "Belarus"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "8e566726-61b9-4768-b2c7-adeafa6e814b",
+  "product_name": "QA-1-hosp6lsf Incredible Concrete Shirt",
+  "category": "fresh-produce",
+  "price": 9.16,
+  "stock": 17,
+  "details": {
+    "brand": "Schroeder and Sons",
+    "origin": "Nicaragua"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:11:46.379248+00:00"
+}

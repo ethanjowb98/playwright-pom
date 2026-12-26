@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-584puuy6 Ergonomic Marble Fish",
+    "category": "dairy-eggs",
+    "price": 18.55,
+    "stock": 13,
+    "details": {
+      "brand": "Morar - Moore",
+      "origin": "Bermuda"
+    }
+  }
+}

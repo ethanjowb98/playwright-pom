@@ -1,0 +1,15 @@
+{
+  "id": "7082ecdb-38ac-4a82-a941-e834f2e5ed91",
+  "product_name": "QA-1-60q221z1 Incredible Granite Sausages",
+  "category": "bakery",
+  "price": 46.32,
+  "stock": 30,
+  "details": {
+    "brand": "Gibson, Bayer and Kovacek",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:55.569173+00:00"
+}

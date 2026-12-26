@@ -1,0 +1,15 @@
+{
+  "id": "275c5701-4be8-44a3-9ed7-ce34e923af33",
+  "product_name": "QA-1-dsz0ncu7 Soft Concrete Pizza",
+  "category": "snacks",
+  "price": 27.75,
+  "stock": 2,
+  "details": {
+    "brand": "Kub, Beahan and Hoppe",
+    "origin": "Uzbekistan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:35.959757+00:00"
+}

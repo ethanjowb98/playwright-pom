@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6ehtt1hi Frozen Bronze Chair",
+    "category": "meat-seafood",
+    "price": 39.43,
+    "stock": 39,
+    "details": {
+      "brand": "Hintz and Sons",
+      "origin": "Namibia"
+    }
+  }
+}

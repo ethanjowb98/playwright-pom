@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "638481f4-6118-41c0-885f-37cfdcea2d63",
+    "order_number": "O82397",
+    "status": "pending",
+    "total_amount": 23.79,
+    "created_at": "2026-12-26T09:19:51.570477+00:00",
+    "items": [
+      {
+        "product_name": "QA-2-f3d4awga Elegant Cotton Bacon",
+        "category": "household",
+        "quantity": 1,
+        "price": 10.28,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-2-s0oqgw1q Rustic Aluminum Ball",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 13.51,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

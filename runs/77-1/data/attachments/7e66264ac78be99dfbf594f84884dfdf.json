@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ac5m43fw Licensed Granite Pizza",
+    "category": "dairy-eggs",
+    "price": 6.37,
+    "stock": 22,
+    "details": {
+      "brand": "Cartwright, Friesen and Harber",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

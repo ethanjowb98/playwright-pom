@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-mbfap2a7 sort Charlie",
+    "category": "meat-seafood",
+    "price": 13.88,
+    "stock": 41,
+    "details": {
+      "brand": "Roberts - O'Keefe",
+      "origin": "Kenya"
+    }
+  }
+}

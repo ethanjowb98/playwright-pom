@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-i500iszq Recycled Wooden Chicken",
+    "category": "dairy-eggs",
+    "price": 5.38,
+    "stock": 12,
+    "details": {
+      "brand": "Purdy Group",
+      "origin": "Serbia"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

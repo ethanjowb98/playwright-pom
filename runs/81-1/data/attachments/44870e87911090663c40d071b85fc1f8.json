@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-fw9ytd5y Soft Marble Tuna",
+    "category": "pantry",
+    "price": 37.43,
+    "stock": 14,
+    "details": {
+      "brand": "Luettgen, Towne and Streich",
+      "origin": "Bermuda"
+    }
+  }
+}

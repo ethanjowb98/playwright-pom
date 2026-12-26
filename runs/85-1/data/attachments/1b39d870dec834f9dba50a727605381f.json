@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ax8smymn Sleek Bamboo Salad",
+    "category": "fresh-produce",
+    "price": 33.95,
+    "stock": 39,
+    "details": {
+      "brand": "Pouros LLC",
+      "origin": "United Kingdom"
+    }
+  }
+}

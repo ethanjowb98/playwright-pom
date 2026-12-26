@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-3bo8jjyc sort Charlie",
+    "category": "frozen",
+    "price": 33.44,
+    "stock": 24,
+    "details": {
+      "brand": "Kuvalis-Buckridge - Walsh",
+      "origin": "Palau"
+    }
+  }
+}

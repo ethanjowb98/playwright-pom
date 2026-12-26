@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "e8514aa2-47c8-4cf2-9faa-bd7768189f36",
+    "order_number": "O21667",
+    "status": "pending",
+    "total_amount": 96.78,
+    "created_at": "2026-12-23T09:26:18.545919+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-bfsknxvn Modern Aluminum Computer",
+        "category": "other",
+        "quantity": 3,
+        "price": 32.26,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

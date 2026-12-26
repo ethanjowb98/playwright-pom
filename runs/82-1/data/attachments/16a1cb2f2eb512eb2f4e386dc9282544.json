@@ -1,0 +1,15 @@
+{
+  "id": "6e76c367-f6cd-4757-9a4e-81f0f9c5ed08",
+  "product_name": "QA-2-b3g4e4j8 Luxurious Aluminum Tuna",
+  "category": "dairy-eggs",
+  "price": 10.1,
+  "stock": 21,
+  "details": {
+    "brand": "Balistreri - Kozey",
+    "origin": "Oman"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:44.215247+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4d286fa7-07e6-4bf2-9e15-99f75b5a5985",
+  "product_name": "QA-1-plaw64jz Tasty Concrete Fish",
+  "category": "frozen",
+  "price": 3.64,
+  "stock": 17,
+  "details": {
+    "brand": "Mayert, Satterfield and Roberts",
+    "origin": "Micronesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:41.891117+00:00"
+}

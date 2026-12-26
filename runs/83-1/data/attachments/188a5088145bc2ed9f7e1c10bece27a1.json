@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "55749d23-320e-45bd-ac25-06b056593cf1",
+    "order_number": "O51447",
+    "status": "pending",
+    "total_amount": 71.22,
+    "created_at": "2026-12-24T09:42:59.047535+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-3xeeyz3j Licensed Plastic Tuna",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 23.74,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

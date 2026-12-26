@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "1898f269-08fd-40cc-b82e-caf4a3170609",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "shipped",
+    "total_amount": 87.46,
+    "notes": null,
+    "created_at": "2026-12-20T08:55:13.695034+00:00",
+    "updated_at": "2026-12-20T08:55:13.695034+00:00",
+    "order_number": "O76365"
+  }
+}

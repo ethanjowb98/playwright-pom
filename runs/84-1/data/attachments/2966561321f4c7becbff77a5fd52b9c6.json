@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jdp952uq Ergonomic Rubber Gloves",
+    "category": "household",
+    "price": 1.51,
+    "stock": 23,
+    "details": {
+      "brand": "Parisian LLC",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

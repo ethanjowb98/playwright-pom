@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s414x9c6 Frozen Steel Fish",
+    "category": "bakery",
+    "price": 49.76,
+    "stock": 16,
+    "details": {
+      "brand": "Runolfsdottir - Walter",
+      "origin": "Zambia"
+    }
+  }
+}

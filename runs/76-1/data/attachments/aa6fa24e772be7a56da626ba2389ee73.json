@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-hz4ucuhc Ergonomic Wooden Cheese",
+    "category": "bakery",
+    "price": 9.51,
+    "stock": 34,
+    "details": {
+      "brand": "Rosenbaum LLC",
+      "origin": "Somalia"
+    }
+  }
+}

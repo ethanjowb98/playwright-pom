@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "dbe1acc3-d896-45ff-843b-20aea8bdcc10",
+    "order_number": "O51804",
+    "status": "pending",
+    "total_amount": 21.88,
+    "created_at": "2026-12-24T09:40:30.403731+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-k2ozwvxh Handmade Ceramic Towels",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 21.88,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

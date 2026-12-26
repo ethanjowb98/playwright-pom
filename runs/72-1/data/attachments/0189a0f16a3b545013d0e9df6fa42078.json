@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-srz75qyu sort Alpha",
+    "category": "other",
+    "price": 17.67,
+    "stock": 32,
+    "details": {
+      "brand": "Welch Inc",
+      "origin": "Peru"
+    }
+  }
+}

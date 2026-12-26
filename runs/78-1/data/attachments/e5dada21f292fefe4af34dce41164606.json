@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-stvs7lmx Luxurious Concrete Computer",
+    "category": "frozen",
+    "price": 10.8,
+    "stock": 50,
+    "details": {
+      "brand": "Carter, Marks and Jaskolski",
+      "origin": "Liechtenstein"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

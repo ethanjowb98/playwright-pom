@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-qwme3mzq Intelligent Steel Salad",
+    "category": "bakery",
+    "price": 36.98,
+    "stock": 37,
+    "details": {
+      "brand": "Wiegand - Considine",
+      "origin": "New Zealand"
+    }
+  }
+}

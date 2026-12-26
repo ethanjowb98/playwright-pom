@@ -1,0 +1,15 @@
+{
+  "id": "da8f9ceb-8305-41d9-968f-1c79cf9ce7cf",
+  "product_name": "QA-1-1ilmco9l Frozen Bamboo Chicken",
+  "category": "frozen",
+  "price": 9.89,
+  "stock": 47,
+  "details": {
+    "brand": "Kessler Inc",
+    "origin": "Tonga"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:17:07.96942+00:00"
+}

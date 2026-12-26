@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-pymg2evc sort Charlie",
+    "category": "household",
+    "price": 45.66,
+    "stock": 38,
+    "details": {
+      "brand": "Reynolds, Howe and Krajcik",
+      "origin": "Norfolk Island"
+    }
+  }
+}

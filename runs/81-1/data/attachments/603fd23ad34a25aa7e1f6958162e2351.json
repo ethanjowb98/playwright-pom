@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-gc710w0y Gorgeous Wooden Salad",
+    "category": "bakery",
+    "price": 3.18,
+    "stock": 43,
+    "details": {
+      "brand": "Sauer, Dibbert and Ledner",
+      "origin": "Belgium"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-jhp9ry6w sort Alpha",
+    "category": "fresh-produce",
+    "price": 43.83,
+    "stock": 35,
+    "details": {
+      "brand": "Cassin Group",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

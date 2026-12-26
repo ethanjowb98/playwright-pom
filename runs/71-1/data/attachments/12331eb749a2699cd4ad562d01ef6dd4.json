@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pig5u0n5 Unbranded Aluminum Bacon",
+    "category": "beverages",
+    "price": 21.59,
+    "stock": 32,
+    "details": {
+      "brand": "Ebert, Wunsch and Watsica",
+      "origin": "Tajikistan"
+    }
+  }
+}

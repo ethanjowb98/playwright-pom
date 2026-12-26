@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-omvssefu Bespoke Metal Bike",
+    "category": "snacks",
+    "price": 16.88,
+    "stock": 40,
+    "details": {
+      "brand": "Sipes, Dietrich and Reichert",
+      "origin": "Puerto Rico"
+    }
+  }
+}

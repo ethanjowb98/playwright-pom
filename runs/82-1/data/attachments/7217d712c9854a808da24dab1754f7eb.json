@@ -1,0 +1,15 @@
+{
+  "id": "d9e03d57-ac5f-4085-a80d-310bcbc1911e",
+  "product_name": "QA-3-enf5wa4x Frozen Silk Chips",
+  "category": "fresh-produce",
+  "price": 3.15,
+  "stock": 46,
+  "details": {
+    "brand": "Cremin, Wilderman and Dickens",
+    "origin": "Qatar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:37.155041+00:00"
+}

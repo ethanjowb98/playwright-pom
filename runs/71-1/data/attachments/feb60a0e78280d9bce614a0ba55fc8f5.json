@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v4399way Soft Marble Cheese",
+    "category": "dairy-eggs",
+    "price": 34.02,
+    "stock": 27,
+    "details": {
+      "brand": "Luettgen - Luettgen",
+      "origin": "Montserrat"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wct48fvw Intelligent Gold Chair",
+    "category": "household",
+    "price": 41.82,
+    "stock": 2,
+    "details": {
+      "brand": "Pagac LLC",
+      "origin": "Uganda"
+    }
+  }
+}

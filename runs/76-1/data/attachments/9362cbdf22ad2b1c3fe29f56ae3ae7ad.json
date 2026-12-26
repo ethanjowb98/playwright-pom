@@ -1,0 +1,19 @@
+{
+  "id": "7c198eb2-f612-4d72-9ea1-5dd8108e3a16",
+  "order_number": "O17422",
+  "status": "pending",
+  "total_amount": 141.93,
+  "notes": null,
+  "created_at": "2026-12-17T09:05:22.840271+00:00",
+  "updated_at": "2026-12-17T09:05:22.840271+00:00",
+  "items": [
+    {
+      "product_id": "980d3963-25e3-42b5-86f8-b30cfc84033c",
+      "product_name": "QA-1-pnwpa2gd Generic Metal Car",
+      "category": "fresh-produce",
+      "quantity": 3,
+      "price": 47.31,
+      "temperature_zone": null
+    }
+  ]
+}

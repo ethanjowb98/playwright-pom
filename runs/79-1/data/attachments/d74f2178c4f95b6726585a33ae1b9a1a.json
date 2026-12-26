@@ -1,0 +1,15 @@
+{
+  "id": "3b949c49-cbcf-4409-9de2-0666a407cba3",
+  "product_name": "QA-8-3bo8jjyc sort Alpha",
+  "category": "frozen",
+  "price": 3.89,
+  "stock": 20,
+  "details": {
+    "brand": "Walker - Pollich",
+    "origin": "Luxembourg"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:11.463835+00:00"
+}

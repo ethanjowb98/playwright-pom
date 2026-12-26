@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o6y3pnzg Unbranded Cotton Tuna",
+    "category": "bakery",
+    "price": 4.52,
+    "stock": 42,
+    "details": {
+      "brand": "Murazik Group",
+      "origin": "Zimbabwe"
+    }
+  }
+}

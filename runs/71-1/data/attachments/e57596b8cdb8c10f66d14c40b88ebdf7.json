@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cr4d3qr3 Sleek Aluminum Ball",
+    "category": "fresh-produce",
+    "price": 47.76,
+    "stock": 34,
+    "details": {
+      "brand": "Hettinger LLC",
+      "origin": "United States of America"
+    }
+  }
+}

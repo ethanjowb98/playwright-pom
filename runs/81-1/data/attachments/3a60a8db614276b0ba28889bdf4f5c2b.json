@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jlbh9uek Incredible Gold Pizza",
+    "category": "bakery",
+    "price": 5.79,
+    "stock": 37,
+    "details": {
+      "brand": "Raynor Group",
+      "origin": "Anguilla"
+    }
+  }
+}

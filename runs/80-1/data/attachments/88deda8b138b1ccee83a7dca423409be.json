@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pzqtcpez Unbranded Steel Cheese",
+    "category": "frozen",
+    "price": 28.67,
+    "stock": 44,
+    "details": {
+      "brand": "Jenkins-Bradtke, Kuvalis and Veum",
+      "origin": "Guinea"
+    }
+  }
+}

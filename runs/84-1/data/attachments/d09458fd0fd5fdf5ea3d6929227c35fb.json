@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "af1cb308-513e-4815-9bca-dc33c3248fe7",
+    "order_number": "O78307",
+    "status": "pending",
+    "total_amount": 159.72,
+    "created_at": "2026-12-25T09:46:00.491382+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-41u3g5r6 Gorgeous Cotton Gloves",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 37.12,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-oia9oqrw Sleek Metal Car",
+        "category": "other",
+        "quantity": 1,
+        "price": 48.36,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

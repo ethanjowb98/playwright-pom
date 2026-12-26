@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oi0s2f0h Rustic Granite Sausages",
+    "category": "pantry",
+    "price": 43.62,
+    "stock": 40,
+    "details": {
+      "brand": "Hoeger, Hickle and Hamill",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

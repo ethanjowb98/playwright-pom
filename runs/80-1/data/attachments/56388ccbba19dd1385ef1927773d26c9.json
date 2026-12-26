@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "7df183b3-8765-4c19-8f02-21cede7f5fac",
+      "product_id": "69f2042e-4b6a-4fe9-ae84-71643175035c",
+      "product_name": "QA-1-a7yugakq Ergonomic Granite Pizza",
+      "price": 35.89,
+      "category": "bakery",
+      "quantity": 3,
+      "created_at": "2026-12-21T09:55:00.652785+00:00",
+      "updated_at": "2026-12-21T09:55:01.183839+00:00"
+    }
+  ]
+}

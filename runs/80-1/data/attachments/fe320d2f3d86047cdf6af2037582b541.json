@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3onbyobz Soft Granite Pants",
+    "category": "beverages",
+    "price": 49.11,
+    "stock": 13,
+    "details": {
+      "brand": "Lockman - Stehr",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hc7n50lf Practical Cotton Towels",
+    "category": "pantry",
+    "price": 17.8,
+    "stock": 42,
+    "details": {
+      "brand": "Mueller LLC",
+      "origin": "Isle of Man"
+    }
+  }
+}

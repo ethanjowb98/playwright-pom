@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ci3cp7xt Practical Concrete Tuna",
+    "category": "household",
+    "price": 49.66,
+    "stock": 37,
+    "details": {
+      "brand": "Denesik, Hickle and Buckridge",
+      "origin": "Panama"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-8mg7out4 Electronic Ceramic Chair",
+    "category": "frozen",
+    "price": 21,
+    "stock": 20,
+    "details": {
+      "brand": "McClure - Blick",
+      "origin": "Slovakia"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qh44x2g4 sort Charlie",
+    "category": "meat-seafood",
+    "price": 39.41,
+    "stock": 11,
+    "details": {
+      "brand": "Gleason, Willms and Hansen",
+      "origin": "Madagascar"
+    }
+  }
+}

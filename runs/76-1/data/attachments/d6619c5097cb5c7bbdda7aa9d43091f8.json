@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-iycg75py Licensed Marble Bike",
+    "category": "other",
+    "price": 19.98,
+    "stock": 27,
+    "details": {
+      "brand": "Russel - Cummings",
+      "origin": "Vanuatu"
+    }
+  }
+}

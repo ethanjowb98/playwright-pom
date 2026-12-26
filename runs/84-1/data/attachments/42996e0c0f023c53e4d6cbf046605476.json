@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mswfysov Licensed Marble Shoes",
+    "category": "meat-seafood",
+    "price": 5.61,
+    "stock": 21,
+    "details": {
+      "brand": "Reichert Group",
+      "origin": "United States of America"
+    }
+  }
+}

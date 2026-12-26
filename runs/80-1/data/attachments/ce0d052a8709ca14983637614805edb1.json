@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-au9s83pr sort Charlie",
+    "category": "meat-seafood",
+    "price": 10.86,
+    "stock": 23,
+    "details": {
+      "brand": "Goodwin - Schinner",
+      "origin": "Lesotho"
+    }
+  }
+}

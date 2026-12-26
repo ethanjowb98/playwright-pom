@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "30787880-159c-4761-97d2-e46dd4109177",
+    "order_number": "O57168",
+    "status": "pending",
+    "total_amount": 256.77,
+    "created_at": "2026-12-14T18:15:11.450489+00:00",
+    "items": [
+      {
+        "product_name": "QA-2-uc6lhd84 Elegant Bamboo Ball",
+        "category": "beverages",
+        "quantity": 3,
+        "price": 45.9,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-2-kpnjg53q Intelligent Metal Table",
+        "category": "household",
+        "quantity": 3,
+        "price": 39.69,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

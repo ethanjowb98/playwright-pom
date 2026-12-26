@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-yg9sk0o5 Recycled Gold Towels",
+    "price": 36.28,
+    "stock": 39,
+    "details": {
+      "brand": "Ryan, Mann and Lehner",
+      "origin": "Eritrea"
+    }
+  }
+}

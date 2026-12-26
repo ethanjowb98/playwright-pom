@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-drolqj5g Electronic Ceramic Gloves",
+    "category": "frozen",
+    "price": 6.29,
+    "stock": 10,
+    "details": {
+      "brand": "Kuphal - Von",
+      "origin": "Japan"
+    }
+  }
+}

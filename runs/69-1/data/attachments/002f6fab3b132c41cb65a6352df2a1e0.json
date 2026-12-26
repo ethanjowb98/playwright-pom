@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rnzjh8qy Unbranded Aluminum Pizza",
+    "category": "pantry",
+    "price": 6.46,
+    "stock": 33,
+    "details": {
+      "brand": "Little, Metz and Ryan",
+      "origin": "Malawi"
+    }
+  }
+}

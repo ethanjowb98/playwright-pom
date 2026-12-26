@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-louha1ui Tasty Steel Table",
+    "category": "snacks",
+    "price": 8.33,
+    "stock": 13,
+    "details": {
+      "brand": "Mills - Waters",
+      "origin": "Somalia"
+    }
+  }
+}

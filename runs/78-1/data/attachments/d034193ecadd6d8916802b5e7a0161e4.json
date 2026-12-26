@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-6v0c7t3g Incredible Concrete Pants",
+    "category": "frozen",
+    "price": 3.98,
+    "stock": 16,
+    "details": {
+      "brand": "Schumm, Lowe and Casper",
+      "origin": "Japan"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

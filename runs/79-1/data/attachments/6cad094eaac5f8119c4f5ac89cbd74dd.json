@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l6gxzwhy Handcrafted Marble Gloves",
+    "category": "snacks",
+    "price": 20.44,
+    "stock": 40,
+    "details": {
+      "brand": "Keeling Group",
+      "origin": "Nepal"
+    }
+  }
+}

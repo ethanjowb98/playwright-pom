@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-l4z44z94 Bespoke Ceramic Car",
+    "category": "pantry",
+    "price": 17.96,
+    "stock": 15,
+    "details": {
+      "brand": "Rempel and Sons",
+      "origin": "Bermuda"
+    }
+  }
+}

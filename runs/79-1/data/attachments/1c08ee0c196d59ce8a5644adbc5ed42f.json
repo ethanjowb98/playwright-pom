@@ -1,0 +1,15 @@
+{
+  "id": "c930f746-44d7-4030-888d-438095c5f9eb",
+  "product_name": "QA-3-p1u2pp61 Small Granite Pizza",
+  "category": "frozen",
+  "price": 44.85,
+  "stock": 18,
+  "details": {
+    "brand": "Roberts LLC",
+    "origin": "New Zealand"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:07.564702+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w1eqay17 Frozen Rubber Towels",
+    "category": "household",
+    "price": 7.19,
+    "stock": 17,
+    "details": {
+      "brand": "Tromp - Orn",
+      "origin": "Cameroon"
+    }
+  }
+}

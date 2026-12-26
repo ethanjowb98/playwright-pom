@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w5a95frr Gorgeous Metal Cheese",
+    "category": "frozen",
+    "price": 30.85,
+    "stock": 30,
+    "details": {
+      "brand": "Price Inc",
+      "origin": "Republic of Korea"
+    }
+  }
+}

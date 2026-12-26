@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n1cvq9m5 Refined Granite Hat",
+    "category": "bakery",
+    "price": 28.48,
+    "stock": 2,
+    "details": {
+      "brand": "Corkery - Dietrich",
+      "origin": "Kenya"
+    }
+  }
+}

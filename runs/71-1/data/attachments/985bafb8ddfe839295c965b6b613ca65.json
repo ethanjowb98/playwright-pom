@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-weu0qrh4 Electronic Ceramic Computer",
+    "category": "snacks",
+    "price": 17.58,
+    "stock": 12,
+    "details": {
+      "brand": "Thompson, Murphy and Keeling",
+      "origin": "Ethiopia"
+    }
+  }
+}

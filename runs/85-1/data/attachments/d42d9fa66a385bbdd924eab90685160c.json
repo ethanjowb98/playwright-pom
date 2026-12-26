@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-79lcnaz9 Oriental Rubber Chair",
+    "category": "pantry",
+    "price": 22.85,
+    "stock": 10,
+    "details": {
+      "brand": "Reichert, Murphy and Rippin",
+      "origin": "Bermuda"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

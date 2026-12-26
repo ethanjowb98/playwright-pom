@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "46906bd7-00b3-4b15-9b11-1b4ba2d8231e",
+      "product_id": "48a84cd5-ee90-4f08-af33-79509856fefe",
+      "product_name": "QA-1-c67dc51v Practical Concrete Ball",
+      "price": 36.54,
+      "category": "household",
+      "quantity": 2,
+      "created_at": "2026-12-22T09:43:47.888791+00:00",
+      "updated_at": "2026-12-22T09:43:47.888791+00:00"
+    },
+    {
+      "id": "9b33172f-dab1-4d1c-a251-cf612ad4991f",
+      "product_id": "1f2db5d5-c9b9-4cf5-bb04-3b872d831e4f",
+      "product_name": "QA-1-qnwsss35 Awesome Steel Hat",
+      "price": 16.8,
+      "category": "household",
+      "quantity": 2,
+      "created_at": "2026-12-22T09:43:48.723945+00:00",
+      "updated_at": "2026-12-22T09:43:48.723945+00:00"
+    }
+  ]
+}

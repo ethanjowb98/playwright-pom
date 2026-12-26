@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s299ohrx Gorgeous Concrete Table",
+    "category": "beverages",
+    "price": 22.76,
+    "stock": 27,
+    "details": {
+      "brand": "Ward, Bartell and Gerlach-Mitchell",
+      "origin": "Cook Islands"
+    }
+  }
+}

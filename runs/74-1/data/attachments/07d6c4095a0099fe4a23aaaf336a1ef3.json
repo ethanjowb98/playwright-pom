@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-0kv6ifrs sort Alpha",
+    "category": "pantry",
+    "price": 17.83,
+    "stock": 38,
+    "details": {
+      "brand": "Lueilwitz - Konopelski",
+      "origin": "Greenland"
+    }
+  }
+}

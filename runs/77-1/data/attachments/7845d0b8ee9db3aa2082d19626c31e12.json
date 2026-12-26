@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6wr3op18 Generic Silk Car",
+    "category": "frozen",
+    "price": "abc",
+    "stock": 17,
+    "details": {
+      "brand": "Hand, Kohler and Cummerata",
+      "origin": "Myanmar"
+    }
+  }
+}

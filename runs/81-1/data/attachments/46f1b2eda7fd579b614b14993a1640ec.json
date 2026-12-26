@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ys72hb4l sort Charlie",
+    "category": "beverages",
+    "price": 16.89,
+    "stock": 46,
+    "details": {
+      "brand": "Halvorson, McKenzie-Lang and Runolfsson",
+      "origin": "United Kingdom"
+    }
+  }
+}

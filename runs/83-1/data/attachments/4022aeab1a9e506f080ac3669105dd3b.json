@@ -1,0 +1,19 @@
+{
+  "id": "922965a2-6cd7-4706-9c1f-050a219ace9d",
+  "order_number": "O60602",
+  "status": "cancelled",
+  "total_amount": 30.57,
+  "notes": null,
+  "created_at": "2026-12-24T09:40:05.131883+00:00",
+  "updated_at": "2026-12-24T09:40:05.131883+00:00",
+  "items": [
+    {
+      "product_id": "100f6a28-e5ce-4189-9b6b-acc3545c59dc",
+      "product_name": "QA-1-z49setkq Ergonomic Concrete Soap",
+      "category": "meat-seafood",
+      "quantity": 3,
+      "price": 10.19,
+      "temperature_zone": null
+    }
+  ]
+}

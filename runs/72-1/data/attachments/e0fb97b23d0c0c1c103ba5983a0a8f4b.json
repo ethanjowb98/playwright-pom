@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-rihwuao7 Intelligent Wooden Pizza",
+    "category": "dairy-eggs",
+    "price": 24.49,
+    "stock": 33,
+    "details": {
+      "brand": "Marks - Corkery",
+      "origin": "Iceland"
+    },
+    "weighted": false
+  }
+}

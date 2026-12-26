@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "other",
+    "price": 25.48,
+    "stock": 26,
+    "details": {
+      "brand": "Rodriguez - Reichel",
+      "origin": "Mauritius"
+    }
+  }
+}

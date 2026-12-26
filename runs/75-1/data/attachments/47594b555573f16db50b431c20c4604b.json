@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-1rxb5868 Sleek Gold Shoes",
+    "category": "bakery",
+    "price": 5.22,
+    "stock": 36,
+    "details": {
+      "brand": "Mitchell - Powlowski",
+      "origin": "Belgium"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-2w78cu06 Incredible Cotton Fish",
+    "category": "frozen",
+    "price": 1.39,
+    "stock": 35,
+    "details": {
+      "brand": "Hickle Inc",
+      "origin": "Netherlands"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

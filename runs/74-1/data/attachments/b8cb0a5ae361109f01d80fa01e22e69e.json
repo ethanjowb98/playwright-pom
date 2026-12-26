@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a5ixc0hj Oriental Ceramic Shirt",
+    "category": "beverages",
+    "price": 23.45,
+    "stock": 19,
+    "details": {
+      "brand": "Bosco, MacGyver and Erdman",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

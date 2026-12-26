@@ -1,0 +1,15 @@
+{
+  "id": "c6743de2-bf7c-4319-961e-e7fb2ed072bc",
+  "product_name": "QA-7-ch3ri4q9 sort Alpha",
+  "category": "frozen",
+  "price": 15.7,
+  "stock": 19,
+  "details": {
+    "brand": "Terry, Ryan and Bahringer",
+    "origin": "Solomon Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:37.057872+00:00"
+}

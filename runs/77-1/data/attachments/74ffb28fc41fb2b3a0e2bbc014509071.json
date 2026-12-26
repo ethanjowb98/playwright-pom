@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qeo0wpzq Luxurious Rubber Soap",
+    "category": "bakery",
+    "price": 41.68,
+    "stock": 12,
+    "details": {
+      "brand": "Hartmann LLC",
+      "origin": "Mozambique"
+    }
+  }
+}

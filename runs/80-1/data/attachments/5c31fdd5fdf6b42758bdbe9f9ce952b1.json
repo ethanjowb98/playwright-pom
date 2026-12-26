@@ -1,0 +1,15 @@
+{
+  "id": "32e5bac6-bd56-406a-882f-eb98ad815990",
+  "product_name": "QA-2-dxrvt81g Modern Silk Fish",
+  "category": "beverages",
+  "price": 40.37,
+  "stock": 0,
+  "details": {
+    "brand": "Hammes Group",
+    "origin": "Vietnam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:55:02.74466+00:00"
+}

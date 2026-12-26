@@ -1,0 +1,15 @@
+{
+  "id": "c821087e-2739-4b16-8d22-b5e8547fabea",
+  "product_name": "QA-1-jq9hch7x Refined Aluminum Chicken",
+  "category": "meat-seafood",
+  "price": 39.54,
+  "stock": 20,
+  "details": {
+    "brand": "Kulas - Mueller",
+    "origin": "Armenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:56:50.12769+00:00"
+}

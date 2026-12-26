@@ -1,0 +1,15 @@
+{
+  "id": "9d7659e9-9be6-43cb-8b6a-098aa80b2ee2",
+  "product_name": "QA-8-esv6kxwr sort Alpha",
+  "category": "other",
+  "price": 45.9,
+  "stock": 42,
+  "details": {
+    "brand": "Strosin, Pollich and Cormier",
+    "origin": "Slovakia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:47.287719+00:00"
+}

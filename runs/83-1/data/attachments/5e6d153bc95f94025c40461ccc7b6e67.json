@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k2ozwvxh Handmade Ceramic Towels",
+    "category": "snacks",
+    "price": 21.88,
+    "stock": 39,
+    "details": {
+      "brand": "Hyatt LLC",
+      "origin": "Samoa"
+    }
+  }
+}

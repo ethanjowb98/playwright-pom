@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uja3sx7n Fantastic Concrete Towels",
+    "category": "other",
+    "price": 37.19,
+    "stock": 29,
+    "details": {
+      "brand": "Strosin and Sons",
+      "origin": "Montserrat"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2v3kpx37 Fantastic Gold Table",
+    "category": "beverages",
+    "price": 44.58,
+    "stock": 34,
+    "details": {
+      "brand": "Beier - Beier",
+      "origin": "Dominica"
+    }
+  }
+}

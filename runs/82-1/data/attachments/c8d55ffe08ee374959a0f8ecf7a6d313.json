@@ -1,0 +1,15 @@
+{
+  "id": "1a2afc78-20eb-4b99-85d3-99b21a2c704f",
+  "product_name": "QA-1-ctw21p9e Generic Bamboo Cheese",
+  "category": "dairy-eggs",
+  "price": 30.36,
+  "stock": 15,
+  "details": {
+    "brand": "Homenick - McKenzie",
+    "origin": "Tunisia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:35.990493+00:00"
+}

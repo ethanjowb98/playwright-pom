@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-j4ju8hxq Licensed Bamboo Towels",
+    "category": "household",
+    "price": 32.77,
+    "stock": 15,
+    "details": {
+      "brand": "Mosciski and Sons",
+      "origin": "Mozambique"
+    }
+  }
+}

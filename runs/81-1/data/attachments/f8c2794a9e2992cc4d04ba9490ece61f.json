@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nsuz5lr7 Oriental Bamboo Bacon",
+    "category": "beverages",
+    "price": 2.56,
+    "stock": 24,
+    "details": {
+      "brand": "Effertz - Hyatt",
+      "origin": "San Marino"
+    }
+  }
+}

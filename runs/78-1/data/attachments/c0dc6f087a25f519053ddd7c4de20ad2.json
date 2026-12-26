@@ -1,0 +1,15 @@
+{
+  "id": "38f52168-fdc4-44d3-b0ac-f0f9523dfb2a",
+  "product_name": "QA-1-50r35ld5 Awesome Silk Gloves",
+  "category": "meat-seafood",
+  "price": 27.51,
+  "stock": 33,
+  "details": {
+    "brand": "Robel LLC",
+    "origin": "Brunei Darussalam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:43.233921+00:00"
+}

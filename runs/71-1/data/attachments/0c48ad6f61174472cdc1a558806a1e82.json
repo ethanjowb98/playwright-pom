@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i5zd36j1 Practical Bamboo Mouse",
+    "category": "fresh-produce",
+    "price": 40.62,
+    "stock": 34,
+    "details": {
+      "brand": "McCullough - Waters",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

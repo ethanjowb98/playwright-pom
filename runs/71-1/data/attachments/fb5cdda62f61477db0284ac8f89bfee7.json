@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-377ebe13 Handmade Gold Shirt",
+    "category": "frozen",
+    "price": 3.32,
+    "stock": 41,
+    "details": {
+      "brand": "Gorczany, Gorczany and Marquardt",
+      "origin": "Chile"
+    }
+  }
+}

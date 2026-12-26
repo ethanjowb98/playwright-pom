@@ -1,0 +1,97 @@
+[
+  {
+    "id": "f8fadac0-631c-4e52-bb3b-2b7780c64101",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Earl Grey Loose Leaf Tea",
+    "category": "beverages",
+    "price": 3.5,
+    "details": {
+      "origin": "India",
+      "caffeinated": true,
+      "ingredients": [
+        "Black Tea",
+        "Bergamot Oil"
+      ]
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": true,
+    "stock": 10
+  },
+  {
+    "id": "8dc33970-e7e7-4e0c-b9cd-8264ae293a70",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-ldbib502 Soft Silk Salad",
+    "category": "snacks",
+    "price": 44.55,
+    "details": {
+      "brand": "Emmerich - Tremblay",
+      "origin": "Syrian Arab Republic"
+    },
+    "created_at": "2026-12-21T09:54:37.840268+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 44
+  },
+  {
+    "id": "74658816-a8ca-4ccc-b852-01fae464b34e",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-uozxa0ru Rustic Ceramic Ball",
+    "category": "meat-seafood",
+    "price": 48.82,
+    "details": {
+      "brand": "Fadel - Kunde-Legros",
+      "origin": "Guatemala"
+    },
+    "created_at": "2026-12-21T09:54:37.730539+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 46
+  },
+  {
+    "id": "47a504dc-5841-4434-87a9-0c88b5649ed1",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-6-4xce491x Gorgeous Aluminum Hat",
+    "category": "meat-seafood",
+    "price": 20.61,
+    "details": {
+      "brand": "Haley, Fisher and Keeling",
+      "origin": "Pitcairn Islands"
+    },
+    "created_at": "2026-12-21T09:54:37.895768+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 20
+  },
+  {
+    "id": "1dd85c75-2b4b-4e24-910a-6dee69f2fa2a",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Red Onions",
+    "category": "fresh-produce",
+    "price": 1.2,
+    "details": {
+      "local": true,
+      "flavor_profile": "Sharp"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": true,
+    "stock": 10
+  },
+  {
+    "id": "08b5239e-9c3e-4683-94dd-afdd738cf77a",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Russet Potatoes (5lb)",
+    "category": "fresh-produce",
+    "price": 5.5,
+    "details": {
+      "type": "Starchy",
+      "origin": "Idaho",
+      "bag_size": "5lb"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 10
+  }
+]

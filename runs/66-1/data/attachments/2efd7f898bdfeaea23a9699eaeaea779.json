@@ -1,0 +1,15 @@
+{
+  "id": "c53f81ee-db4f-4baf-aa4e-693511b40963",
+  "product_name": "QA-8-sgkuep2h sort Charlie",
+  "category": "dairy-eggs",
+  "price": 47.09,
+  "stock": 22,
+  "details": {
+    "brand": "Spencer, Mills and Steuber",
+    "origin": "Switzerland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:22:02.615748+00:00"
+}

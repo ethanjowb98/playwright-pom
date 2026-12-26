@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-569gy7fo Awesome Bronze Sausages",
+    "category": "snacks",
+    "price": 23.22,
+    "stock": 49,
+    "details": {
+      "brand": "Denesik LLC",
+      "origin": "Philippines"
+    },
+    "weighted": false
+  }
+}

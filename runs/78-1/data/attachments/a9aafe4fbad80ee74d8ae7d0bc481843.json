@@ -1,0 +1,15 @@
+{
+  "id": "af6805df-6425-4ae4-8752-b0a7fef17cf0",
+  "product_name": "QA-1-mju0bmyq Oriental Plastic Shirt",
+  "category": "pantry",
+  "price": 31.91,
+  "stock": 40,
+  "details": {
+    "brand": "Kozey, Goldner and Crona",
+    "origin": "North Macedonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:51.270158+00:00"
+}

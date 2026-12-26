@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-stcne4mk Handcrafted Marble Salad",
+    "category": "fresh-produce",
+    "price": 43.25,
+    "stock": -5,
+    "details": {
+      "brand": "Conroy - Legros",
+      "origin": "Taiwan"
+    }
+  }
+}

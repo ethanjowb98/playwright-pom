@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-swkvnczr Small Bamboo Shirt",
+    "category": "frozen",
+    "price": 44.81,
+    "stock": 2,
+    "details": {
+      "brand": "Reinger Inc",
+      "origin": "Tonga"
+    }
+  }
+}

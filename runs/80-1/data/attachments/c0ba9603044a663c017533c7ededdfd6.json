@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a7yugakq Ergonomic Granite Pizza",
+    "category": "bakery",
+    "price": 35.89,
+    "stock": 12,
+    "details": {
+      "brand": "Lehner and Sons",
+      "origin": "Belgium"
+    }
+  }
+}

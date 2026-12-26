@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-eetii1p4 Modern Bamboo Fish",
+    "category": "household",
+    "price": 17.87,
+    "stock": 15,
+    "details": {
+      "brand": "Torphy-Wehner LLC",
+      "origin": "Latvia"
+    }
+  }
+}

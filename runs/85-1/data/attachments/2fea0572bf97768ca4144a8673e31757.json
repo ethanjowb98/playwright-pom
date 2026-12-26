@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "e5e045dc-bd6e-4515-a4bd-9a476780030d",
+    "order_number": "O21598",
+    "status": "pending",
+    "total_amount": 19.58,
+    "created_at": "2026-12-26T09:17:55.901391+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-a8wmxazt Soft Cotton Chair",
+        "category": "frozen",
+        "quantity": 1,
+        "price": 19.58,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

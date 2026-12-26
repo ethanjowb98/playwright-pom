@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "d3785ab3-f134-48ce-ab5f-202ce825bdf6",
+      "product_id": "3b123fd4-a3fd-4dc2-bc35-88c5e75edf3e",
+      "product_name": "QA-1-jr18fl1p Handmade Silk Tuna",
+      "price": 16.86,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-09T15:47:30.805298+00:00",
+      "updated_at": "2026-12-09T15:47:30.805298+00:00"
+    },
+    {
+      "id": "0293c179-e75e-415b-916f-efebe795c372",
+      "product_id": "1890eecc-025b-4157-882a-fe2f7b1c6ea6",
+      "product_name": "QA-1-8w1yp1n1 Sleek Steel Soap",
+      "price": 27.97,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-09T15:47:31.50885+00:00",
+      "updated_at": "2026-12-09T15:47:31.50885+00:00"
+    }
+  ]
+}

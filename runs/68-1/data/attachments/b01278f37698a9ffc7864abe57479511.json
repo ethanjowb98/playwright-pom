@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sqdasjav Handmade Ceramic Car",
+    "category": "other",
+    "price": 12.94,
+    "stock": 10,
+    "details": {
+      "brand": "Turcotte and Sons",
+      "origin": "Saint Martin"
+    }
+  }
+}

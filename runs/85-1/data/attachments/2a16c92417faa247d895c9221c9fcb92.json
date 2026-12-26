@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-fjiimjm2 Tasty Granite Pizza",
+    "category": "dairy-eggs",
+    "price": 1.01,
+    "stock": 1.5,
+    "details": {
+      "brand": "West, Jaskolski and Barton",
+      "origin": "Turks and Caicos Islands"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "420eeef2-4826-4123-8b9b-d68f7fd9e63c",
+  "product_name": "QA-7-vqkdgrln Electronic Gold Car",
+  "category": "fresh-produce",
+  "price": 6.38,
+  "stock": 13,
+  "details": {
+    "brand": "Bartell - Ward",
+    "origin": "Isle of Man"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:22:06.687997+00:00"
+}

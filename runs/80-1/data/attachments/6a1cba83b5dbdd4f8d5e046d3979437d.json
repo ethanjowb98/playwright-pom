@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "92d6b844-7bf5-4f9e-92b6-23941977129f",
+    "order_number": "O38869",
+    "status": "pending",
+    "total_amount": 13.68,
+    "created_at": "2026-12-21T09:59:19.530686+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-qsrezks9 Gorgeous Cotton Hat",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 4.56,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

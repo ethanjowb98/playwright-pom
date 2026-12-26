@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-07npfk4e Electronic Silk Soap",
+    "category": "household",
+    "price": 22.18,
+    "stock": 31,
+    "details": {
+      "brand": "Lemke - Cole",
+      "origin": "Anguilla"
+    }
+  }
+}

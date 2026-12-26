@@ -1,0 +1,15 @@
+{
+  "id": "a802d8e7-bb7b-4eb5-908e-369057a22d79",
+  "product_name": "QA-2-3u04yzm2 Soft Wooden Chips",
+  "category": "bakery",
+  "price": 30.49,
+  "stock": 46,
+  "details": {
+    "brand": "Walter and Sons",
+    "origin": "Nauru"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:29.266662+00:00"
+}

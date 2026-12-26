@@ -1,0 +1,15 @@
+{
+  "id": "62b12e8a-4f0b-4a5c-a574-b5ecb2ce18eb",
+  "product_name": "QA-6-z9ubgxno Frozen Ceramic Bike",
+  "category": "meat-seafood",
+  "price": 11.98,
+  "stock": 25,
+  "details": {
+    "brand": "Cummerata-Mueller Inc",
+    "origin": "Holy See (Vatican City State)"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:26.232054+00:00"
+}

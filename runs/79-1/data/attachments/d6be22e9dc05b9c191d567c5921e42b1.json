@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-beutyn2k Recycled Aluminum Pants",
+    "category": "meat-seafood",
+    "price": 40.54,
+    "stock": 50,
+    "details": {
+      "brand": "Rempel - Lang",
+      "origin": "Kyrgyz Republic"
+    },
+    "weighted": false
+  }
+}

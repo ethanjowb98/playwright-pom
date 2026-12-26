@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-arsno5v7 Frozen Rubber Bacon",
+    "category": "household",
+    "price": 40.29,
+    "stock": 18,
+    "details": {
+      "brand": "Carroll, Conn and Torphy",
+      "origin": "Argentina"
+    }
+  }
+}

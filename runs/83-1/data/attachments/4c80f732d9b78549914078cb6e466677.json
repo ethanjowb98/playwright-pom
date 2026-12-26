@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-fi6tgiyg Luxurious Rubber Cheese",
+    "category": "dairy-eggs",
+    "stock": 46,
+    "details": {
+      "brand": "Lebsack Inc",
+      "origin": "Antarctica"
+    }
+  }
+}

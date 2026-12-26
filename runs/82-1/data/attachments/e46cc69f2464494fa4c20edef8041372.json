@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j87h3i8x Recycled Wooden Salad",
+    "category": "dairy-eggs",
+    "price": 27.22,
+    "stock": 23,
+    "details": {
+      "brand": "Renner - Skiles-Lemke",
+      "origin": "France"
+    }
+  }
+}

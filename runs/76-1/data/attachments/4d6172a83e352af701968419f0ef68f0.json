@@ -1,0 +1,19 @@
+{
+  "id": "5b7814b6-8046-4084-9d41-90f206ffa973",
+  "order_number": "O74015",
+  "status": "cancelled",
+  "total_amount": 49.89,
+  "notes": null,
+  "created_at": "2026-12-17T09:04:48.988289+00:00",
+  "updated_at": "2026-12-17T09:04:48.988289+00:00",
+  "items": [
+    {
+      "product_id": "aeb83dbf-48a8-4e06-a689-5a10ff556def",
+      "product_name": "QA-1-0gjyyyib Ergonomic Metal Shirt",
+      "category": "snacks",
+      "quantity": 1,
+      "price": 49.89,
+      "temperature_zone": null
+    }
+  ]
+}

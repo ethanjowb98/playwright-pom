@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-638fwnlr Recycled Plastic Table",
+    "category": "snacks",
+    "price": 49.99,
+    "stock": 22,
+    "details": {
+      "brand": "Considine - Spencer",
+      "origin": "Azerbaijan"
+    }
+  }
+}

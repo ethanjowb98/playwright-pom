@@ -1,0 +1,15 @@
+{
+  "id": "cc91f516-65cd-40d7-8146-eede50310b09",
+  "product_name": "QA-1-6cn11ug0 Rustic Steel Shoes",
+  "category": "pantry",
+  "price": 3.06,
+  "stock": 18,
+  "details": {
+    "brand": "Douglas - Spencer",
+    "origin": "Netherlands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:43.749628+00:00"
+}

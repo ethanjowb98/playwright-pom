@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vy5cekhu sort Alpha",
+    "category": "bakery",
+    "price": 16.34,
+    "stock": 46,
+    "details": {
+      "brand": "Hahn, Prosacco and Barton",
+      "origin": "Costa Rica"
+    }
+  }
+}

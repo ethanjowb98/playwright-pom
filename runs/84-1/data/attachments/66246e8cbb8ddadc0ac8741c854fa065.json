@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2s7h51x1 Incredible Metal Salad",
+    "category": "frozen",
+    "price": 26.67,
+    "stock": 31,
+    "details": {
+      "brand": "Mills, Schuppe and Stracke",
+      "origin": "Saint Lucia"
+    }
+  }
+}

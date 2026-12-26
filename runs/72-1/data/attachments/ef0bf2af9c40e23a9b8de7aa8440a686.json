@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3pna9l9f Handmade Cotton Pants",
+    "category": "fresh-produce",
+    "price": 28.78,
+    "stock": 31,
+    "details": {
+      "brand": "Keeling, Gerlach and D'Amore",
+      "origin": "Hungary"
+    }
+  }
+}

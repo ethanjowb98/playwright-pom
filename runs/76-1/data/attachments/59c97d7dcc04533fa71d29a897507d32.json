@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-pf7o2uxg sort Charlie",
+    "category": "other",
+    "price": 45.01,
+    "stock": 11,
+    "details": {
+      "brand": "Klein Group",
+      "origin": "Aruba"
+    }
+  }
+}

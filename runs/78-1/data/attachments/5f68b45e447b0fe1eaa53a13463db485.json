@@ -1,0 +1,15 @@
+{
+  "id": "22ef60bb-d106-456b-9683-ac6e5acc7255",
+  "product_name": "QA-5-nd02uj6a Fresh Aluminum Bacon",
+  "category": "snacks",
+  "price": 28.8,
+  "stock": 46,
+  "details": {
+    "brand": "Rippin Group",
+    "origin": "Uganda"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:25.648208+00:00"
+}

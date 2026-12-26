@@ -1,0 +1,19 @@
+{
+  "id": "a09b7fed-b6ba-4708-b982-52035cbfb484",
+  "order_number": "O61697",
+  "status": "processing",
+  "total_amount": 28.73,
+  "notes": null,
+  "created_at": "2026-12-23T09:23:57.727107+00:00",
+  "updated_at": "2026-12-23T09:23:57.727107+00:00",
+  "items": [
+    {
+      "product_id": "ee9107b7-674c-4eca-b7e5-3a47f047057b",
+      "product_name": "QA-1-vx3bg7rh Ergonomic Ceramic Mouse",
+      "category": "snacks",
+      "quantity": 1,
+      "price": 28.73,
+      "temperature_zone": null
+    }
+  ]
+}

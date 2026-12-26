@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vfw8uybs Fantastic Ceramic Bacon",
+    "category": "household",
+    "price": 32.77,
+    "stock": 35,
+    "details": {
+      "brand": "Fritsch, D'Amore and Gutkowski",
+      "origin": "Italy"
+    }
+  }
+}

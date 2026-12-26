@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-g29jt453 sort Charlie",
+    "category": "dairy-eggs",
+    "price": 4.35,
+    "stock": 17,
+    "details": {
+      "brand": "Fahey - Wehner",
+      "origin": "Belgium"
+    }
+  }
+}

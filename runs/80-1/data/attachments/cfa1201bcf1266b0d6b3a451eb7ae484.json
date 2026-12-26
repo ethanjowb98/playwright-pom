@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-u7mxvqk8 Generic Bronze Towels",
+    "category": "bakery",
+    "price": 47.07,
+    "stock": 33,
+    "details": {
+      "brand": "Emmerich, Baumbach and Zulauf",
+      "origin": "Botswana"
+    }
+  }
+}

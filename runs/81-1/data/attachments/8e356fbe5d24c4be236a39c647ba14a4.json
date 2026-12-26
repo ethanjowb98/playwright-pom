@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vkrkrq6b Bespoke Steel Computer",
+    "category": "household",
+    "price": 49.04,
+    "stock": 36,
+    "details": {
+      "brand": "Williamson - Flatley",
+      "origin": "Guadeloupe"
+    }
+  }
+}

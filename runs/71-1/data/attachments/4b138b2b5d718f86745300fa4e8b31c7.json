@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-y9b93xtq Bespoke Ceramic Ball",
+    "category": "snacks",
+    "price": 26.73,
+    "stock": 21,
+    "details": {
+      "brand": "Grady LLC",
+      "origin": "Mauritius"
+    },
+    "weighted": false
+  }
+}

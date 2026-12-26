@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-avcyrmta Generic Steel Soap",
+    "category": "household",
+    "price": 18.32,
+    "stock": 35,
+    "details": {
+      "brand": "Wunsch-Johns, Sipes and Waters",
+      "origin": "Andorra"
+    }
+  }
+}

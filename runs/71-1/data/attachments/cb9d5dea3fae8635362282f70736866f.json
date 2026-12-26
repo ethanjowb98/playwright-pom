@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1as12onl Handcrafted Wooden Shoes",
+    "category": "frozen",
+    "price": 48.83,
+    "stock": 47,
+    "details": {
+      "brand": "Bosco - Harris",
+      "origin": "Iraq"
+    }
+  }
+}

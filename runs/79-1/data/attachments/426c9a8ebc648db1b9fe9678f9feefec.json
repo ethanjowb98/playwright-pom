@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "bakery",
+    "price": 8.62,
+    "stock": 18,
+    "details": {
+      "brand": "Stoltenberg Inc",
+      "origin": "Romania"
+    }
+  }
+}

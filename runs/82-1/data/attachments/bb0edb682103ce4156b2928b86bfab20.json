@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m65mlns0 Bespoke Aluminum Keyboard",
+    "category": "meat-seafood",
+    "price": 28.41,
+    "stock": 39,
+    "details": {
+      "brand": "Nicolas, Ernser and Kulas",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

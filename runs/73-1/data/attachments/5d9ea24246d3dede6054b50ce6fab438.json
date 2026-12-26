@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-rv4b5dm5 Incredible Wooden Soap",
+    "category": "bakery",
+    "price": 33.8,
+    "stock": 27,
+    "details": {
+      "brand": "Altenwerth, Walsh-Prosacco and Denesik",
+      "origin": "United Arab Emirates"
+    },
+    "weighted": true
+  }
+}

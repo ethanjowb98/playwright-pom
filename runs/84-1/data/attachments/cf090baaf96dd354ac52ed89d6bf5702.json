@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ngl1wxj2 Fresh Bronze Towels",
+    "category": "bakery",
+    "price": 29.39,
+    "stock": 12,
+    "details": {
+      "brand": "O'Reilly - Kemmer-Luettgen",
+      "origin": "Paraguay"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-orem63z5 Luxurious Metal Mouse",
+    "category": "dairy-eggs",
+    "price": 9.35,
+    "stock": 34,
+    "details": {
+      "brand": "Waelchi-Kilback and Sons",
+      "origin": "Samoa"
+    }
+  }
+}

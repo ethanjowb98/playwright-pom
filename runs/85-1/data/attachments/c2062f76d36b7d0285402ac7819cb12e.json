@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a5mpdnwh Sleek Silk Hat",
+    "category": "beverages",
+    "price": 43.03,
+    "stock": 22,
+    "details": {
+      "brand": "Kautzer - Haley",
+      "origin": "Oman"
+    }
+  }
+}

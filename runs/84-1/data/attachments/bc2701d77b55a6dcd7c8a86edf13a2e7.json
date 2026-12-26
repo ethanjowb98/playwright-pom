@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-4j2tol9d sort Charlie",
+    "category": "fresh-produce",
+    "price": 41.79,
+    "stock": 34,
+    "details": {
+      "brand": "Kirlin-Simonis and Sons",
+      "origin": "American Samoa"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4fc68f3e-483f-45ef-9afd-f8ef673051ae",
+  "product_name": "QA-1-mssknq5c Frozen Bronze Soap",
+  "category": "pantry",
+  "price": 9.54,
+  "stock": 49,
+  "details": {
+    "brand": "Towne Group",
+    "origin": "Brazil"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:55:18.00883+00:00"
+}

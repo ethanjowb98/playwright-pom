@@ -1,0 +1,15 @@
+{
+  "id": "1fc0beae-6a65-4672-9e96-ac3506eaf345",
+  "product_name": "QA-7-su9xxdwx Fresh Rubber Cheese",
+  "category": "snacks",
+  "price": 23.61,
+  "stock": 33,
+  "details": {
+    "brand": "Jenkins and Sons",
+    "origin": "Democratic People's Republic of Korea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:22:03.172463+00:00"
+}

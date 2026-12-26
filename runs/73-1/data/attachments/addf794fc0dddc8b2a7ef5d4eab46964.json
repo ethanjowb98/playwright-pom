@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p903j3px Unbranded Wooden Towels",
+    "category": "snacks",
+    "price": 25.83,
+    "stock": 42,
+    "details": {
+      "brand": "Herman, Klein and Gulgowski",
+      "origin": "Taiwan"
+    }
+  }
+}

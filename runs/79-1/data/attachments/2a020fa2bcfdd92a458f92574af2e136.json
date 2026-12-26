@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-0jts09ex Incredible Wooden Shoes",
+    "category": "snacks",
+    "price": 24.5,
+    "stock": 22,
+    "details": {
+      "brand": "Greenholt - Labadie",
+      "origin": "Vanuatu"
+    }
+  }
+}

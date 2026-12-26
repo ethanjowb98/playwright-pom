@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-gtnek7g5 Refined Silk Bacon",
+    "category": "household",
+    "price": 17.53,
+    "stock": 29,
+    "details": {
+      "brand": "Beer and Sons",
+      "origin": "Azerbaijan"
+    }
+  }
+}

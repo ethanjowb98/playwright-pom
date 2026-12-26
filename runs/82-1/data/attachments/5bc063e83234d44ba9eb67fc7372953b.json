@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xsqwysh3 Handcrafted Bronze Table",
+    "category": "fresh-produce",
+    "price": 24.22,
+    "stock": 39,
+    "details": {
+      "brand": "Dibbert, Reichert and White",
+      "origin": "New Zealand"
+    }
+  }
+}

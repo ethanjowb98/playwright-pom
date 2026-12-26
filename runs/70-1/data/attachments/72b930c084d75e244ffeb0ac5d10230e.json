@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-w2i8kj20 Ergonomic Cotton Gloves",
+    "category": "beverages",
+    "price": 28.78,
+    "stock": 12,
+    "details": {
+      "brand": "Padberg - Batz",
+      "origin": "Bahamas"
+    },
+    "temperature_zone": "Dry"
+  }
+}

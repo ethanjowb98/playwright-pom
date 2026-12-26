@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-pymg2evc sort Alpha",
+    "category": "dairy-eggs",
+    "price": 27.8,
+    "stock": 26,
+    "details": {
+      "brand": "Goodwin, Lebsack and Blanda",
+      "origin": "Serbia"
+    }
+  }
+}

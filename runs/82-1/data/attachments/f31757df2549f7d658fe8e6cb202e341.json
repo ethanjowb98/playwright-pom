@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-31w200wl Refined Cotton Bacon",
+    "category": "other",
+    "price": 5.85,
+    "stock": 34,
+    "details": {
+      "brand": "Kunde LLC",
+      "origin": "Cape Verde"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-g9vj0o2a Practical Gold Salad",
+    "category": "snacks",
+    "price": 45.01,
+    "stock": 14,
+    "details": {
+      "brand": "Schuppe Group",
+      "origin": "Malawi"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

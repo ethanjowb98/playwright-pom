@@ -1,0 +1,15 @@
+{
+  "id": "7c8dd0bd-9c6d-45ae-9f7d-61e30cc78cbc",
+  "product_name": "QA-1-cl0b86wz Generic Cotton Keyboard",
+  "category": "household",
+  "price": 8.15,
+  "stock": 26,
+  "details": {
+    "brand": "Nader and Sons",
+    "origin": "Slovenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:47.31727+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5901ff5d-66ac-4182-b810-55e61fb8141d",
+  "product_name": "QA-6-ad72l37j Sleek Concrete Computer",
+  "category": "snacks",
+  "price": 4.94,
+  "stock": 27,
+  "details": {
+    "brand": "Hegmann Inc",
+    "origin": "Estonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:12.721906+00:00"
+}

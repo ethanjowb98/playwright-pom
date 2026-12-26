@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wqms6q7u Intelligent Ceramic Bacon",
+    "category": "snacks",
+    "price": 48.05,
+    "stock": 20,
+    "details": {
+      "brand": "Bahringer, Quitzon-Herzog and Kovacek-Zulauf",
+      "origin": "Austria"
+    }
+  }
+}

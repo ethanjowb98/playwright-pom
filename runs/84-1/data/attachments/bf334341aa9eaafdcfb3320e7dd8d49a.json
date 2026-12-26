@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3uud3tt2 Oriental Wooden Shoes",
+    "category": "bakery",
+    "price": 43,
+    "stock": 17,
+    "details": {
+      "brand": "Champlin, Frami and Ullrich",
+      "origin": "Vietnam"
+    }
+  }
+}

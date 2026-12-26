@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ovq0wjrw Intelligent Aluminum Gloves",
+    "category": "meat-seafood",
+    "price": 11.21,
+    "stock": 25,
+    "details": {
+      "brand": "Wuckert and Sons",
+      "origin": "Haiti"
+    }
+  }
+}

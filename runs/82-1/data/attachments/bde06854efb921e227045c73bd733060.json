@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-mpkieuxy Awesome Bronze Shirt",
+    "category": "frozen",
+    "price": 4.76,
+    "stock": 29,
+    "details": {
+      "brand": "Hyatt, Russel and Batz",
+      "origin": "French Polynesia"
+    }
+  }
+}

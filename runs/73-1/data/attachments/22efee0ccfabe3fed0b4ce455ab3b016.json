@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ywfwmysq Rustic Gold Cheese",
+    "category": "other",
+    "price": 6.66,
+    "stock": 38,
+    "details": {
+      "brand": "Corkery, Thiel and Bashirian",
+      "origin": "Saint Martin"
+    }
+  }
+}

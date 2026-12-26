@@ -1,0 +1,15 @@
+{
+  "id": "c4434104-b0fe-41f0-a67c-0de76e139514",
+  "product_name": "QA-1-743ew12e Fantastic Bamboo Towels",
+  "category": "snacks",
+  "price": 48.12,
+  "stock": 23,
+  "details": {
+    "brand": "Fisher, McLaughlin and Lesch",
+    "origin": "Sudan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:42:30.811694+00:00"
+}

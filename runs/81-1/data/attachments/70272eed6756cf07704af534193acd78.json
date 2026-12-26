@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7ctz8h6b Recycled Gold Table",
+    "category": "meat-seafood",
+    "price": 36.18,
+    "stock": 28,
+    "details": {
+      "brand": "Koss, Mayert and Bruen",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

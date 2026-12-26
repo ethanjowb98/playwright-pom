@@ -1,0 +1,15 @@
+{
+  "id": "b507b52c-1a72-41e2-852c-2fab12f27417",
+  "product_name": "QA-8-tyx0m84w sort Alpha",
+  "category": "beverages",
+  "price": 26.88,
+  "stock": 48,
+  "details": {
+    "brand": "Rosenbaum LLC",
+    "origin": "Saint Pierre and Miquelon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:42:44.90877+00:00"
+}

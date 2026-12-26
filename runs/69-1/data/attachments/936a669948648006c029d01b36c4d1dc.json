@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-q8lq4aqs Luxurious Plastic Gloves",
+    "category": "beverages",
+    "price": 10.31,
+    "stock": 35,
+    "details": {
+      "brand": "Stiedemann - O'Hara-Russel",
+      "origin": "Saint Martin"
+    },
+    "temperature_zone": "Hot"
+  }
+}

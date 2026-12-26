@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u14frcwy Fantastic Silk Computer",
+    "category": "meat-seafood",
+    "price": 8.68,
+    "stock": 33,
+    "details": {
+      "brand": "Bruen Group",
+      "origin": "Bulgaria"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

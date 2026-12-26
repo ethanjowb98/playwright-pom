@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mssknq5c Frozen Bronze Soap",
+    "category": "pantry",
+    "price": 9.54,
+    "stock": 49,
+    "details": {
+      "brand": "Towne Group",
+      "origin": "Brazil"
+    }
+  }
+}

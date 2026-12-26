@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g83o1xpx Ergonomic Metal Towels",
+    "category": "frozen",
+    "price": 46.66,
+    "stock": 21,
+    "details": {
+      "brand": "Wyman - Klocko",
+      "origin": "Portugal"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

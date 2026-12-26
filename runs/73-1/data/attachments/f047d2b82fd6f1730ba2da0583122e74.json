@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-6ua5vcko sort Alpha",
+    "category": "pantry",
+    "price": 30.48,
+    "stock": 26,
+    "details": {
+      "brand": "Dach, Block and Dare",
+      "origin": "Saint Lucia"
+    }
+  }
+}

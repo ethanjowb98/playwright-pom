@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-nhq7krpo Elegant Metal Table",
+    "category": "household",
+    "price": 35.59,
+    "stock": 17,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

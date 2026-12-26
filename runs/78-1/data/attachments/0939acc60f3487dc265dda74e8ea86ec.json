@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h7xm7iws Incredible Marble Fish",
+    "category": "meat-seafood",
+    "price": 35.34,
+    "stock": 13,
+    "details": {
+      "brand": "Dach - Conn",
+      "origin": "Hong Kong"
+    }
+  }
+}

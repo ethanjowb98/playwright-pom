@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-sho8s6p9 Elegant Marble Sausages",
+    "category": "bakery",
+    "price": 36.31,
+    "stock": 18,
+    "details": {
+      "brand": "Runolfsson Group",
+      "origin": "Uganda"
+    },
+    "weighted": true
+  }
+}

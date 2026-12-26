@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vgbkgc9v Frozen Ceramic Computer",
+    "category": "household",
+    "price": 13.75,
+    "stock": 25,
+    "details": {
+      "brand": "Kassulke and Sons",
+      "origin": "Bhutan"
+    }
+  }
+}

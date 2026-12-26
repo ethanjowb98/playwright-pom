@@ -1,0 +1,15 @@
+{
+  "id": "a1d1d879-6b3a-402b-b38f-3625bcf65a0e",
+  "product_name": "QA-7-0tgbvy9i sort Alpha",
+  "category": "fresh-produce",
+  "price": 11.4,
+  "stock": 15,
+  "details": {
+    "brand": "Huel-Aufderhar, Reichert and Graham",
+    "origin": "Uruguay"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:34.208532+00:00"
+}

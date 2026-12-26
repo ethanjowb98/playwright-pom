@@ -1,0 +1,15 @@
+{
+  "id": "a67c3f54-058c-4643-84bf-a8237ca1cea8",
+  "product_name": "QA-1-o0mcxx6f Awesome Gold Towels",
+  "category": "beverages",
+  "price": 41.1,
+  "stock": 20,
+  "details": {
+    "brand": "Deckow Inc",
+    "origin": "Costa Rica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:14:22.204174+00:00"
+}

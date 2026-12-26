@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-27e1fgvi Handcrafted Cotton Pants",
+    "category": "fresh-produce",
+    "price": 24.95,
+    "stock": 28,
+    "details": {
+      "brand": "Wolf-Reilly - Spinka",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k8abg2zv Bespoke Granite Fish",
+    "category": "meat-seafood",
+    "price": 7.52,
+    "stock": 2,
+    "details": {
+      "brand": "Langosh-Olson - Will",
+      "origin": "Qatar"
+    }
+  }
+}

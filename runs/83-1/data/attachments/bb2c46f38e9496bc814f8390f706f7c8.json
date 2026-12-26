@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "1a05edcc-c6ae-483b-ae87-976db45e558d",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "shipped",
+    "total_amount": 14.9,
+    "notes": null,
+    "created_at": "2026-12-24T09:39:54.507732+00:00",
+    "updated_at": "2026-12-24T09:39:54.507732+00:00",
+    "order_number": "O28245"
+  }
+}

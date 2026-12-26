@@ -1,0 +1,15 @@
+{
+  "id": "a7a1712f-43f7-428f-ab1e-88ef02200f9e",
+  "product_name": "QA-1-qze4fqsf Refined Wooden Pizza",
+  "category": "dairy-eggs",
+  "price": 15.61,
+  "stock": 10,
+  "details": {
+    "brand": "Cruickshank, Reinger-O'Conner and Pouros",
+    "origin": "Guinea-Bissau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:47:53.638461+00:00"
+}

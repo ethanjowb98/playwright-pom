@@ -1,0 +1,15 @@
+{
+  "id": "2b409ef9-8222-462f-9677-c1c881c892ca",
+  "product_name": "QA-2-oe9ic9s8 Incredible Wooden Chicken",
+  "category": "meat-seafood",
+  "price": 24.99,
+  "stock": 41,
+  "details": {
+    "brand": "Morar, Kerluke and O'Reilly",
+    "origin": "Kuwait"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:04:31.617635+00:00"
+}

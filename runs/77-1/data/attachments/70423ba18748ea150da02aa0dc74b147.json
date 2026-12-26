@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ge6euea1 sort Alpha",
+    "category": "bakery",
+    "price": 16.95,
+    "stock": 19,
+    "details": {
+      "brand": "Murazik - Langosh",
+      "origin": "Pitcairn Islands"
+    }
+  }
+}

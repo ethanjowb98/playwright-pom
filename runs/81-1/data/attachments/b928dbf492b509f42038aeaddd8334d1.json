@@ -1,0 +1,15 @@
+{
+  "id": "6e59fbf4-91d9-4500-80c6-fa9afdbeb740",
+  "product_name": "QA-1-sga0g46g Small Cotton Salad",
+  "category": "household",
+  "price": 27.17,
+  "stock": 21,
+  "details": {
+    "brand": "Lockman, Kemmer and Zemlak",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:46:12.896844+00:00"
+}

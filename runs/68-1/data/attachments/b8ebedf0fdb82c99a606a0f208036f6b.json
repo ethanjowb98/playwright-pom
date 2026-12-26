@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hhfscbq8 Luxurious Steel Chair",
+    "category": "beverages",
+    "price": 43.76,
+    "stock": 2,
+    "details": {
+      "brand": "Gulgowski and Sons",
+      "origin": "Djibouti"
+    }
+  }
+}

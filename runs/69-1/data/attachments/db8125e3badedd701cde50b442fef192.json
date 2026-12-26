@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-ll6rsgck sort Bravo",
+    "category": "fresh-produce",
+    "price": 14.96,
+    "stock": 26,
+    "details": {
+      "brand": "Kris, Cassin and Keebler",
+      "origin": "Russian Federation"
+    }
+  }
+}

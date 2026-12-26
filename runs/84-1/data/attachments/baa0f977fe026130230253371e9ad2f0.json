@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "565d0430-47cc-412a-aa28-cbec9264fd97",
+    "order_number": "O95821",
+    "status": "pending",
+    "total_amount": 148.86,
+    "created_at": "2026-12-25T09:46:41.800842+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-tzteawck Rustic Rubber Chair",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 49.62,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-7xz353vf Oriental Rubber Chicken",
+    "category": "snacks",
+    "price": 25.28,
+    "stock": 21,
+    "details": {
+      "brand": "Welch and Sons",
+      "origin": "United States of America"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

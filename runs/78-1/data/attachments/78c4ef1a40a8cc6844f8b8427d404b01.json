@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-8x1j5id2 Bespoke Cotton Bacon",
+    "category": "pantry",
+    "price": 37.15,
+    "stock": 1.5,
+    "details": {
+      "brand": "Smith, Lebsack and Bins",
+      "origin": "Iceland"
+    }
+  }
+}

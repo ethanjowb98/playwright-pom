@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-xr1iqfiu Generic Wooden Shirt",
+    "category": "household",
+    "price": 1.38,
+    "stock": 26,
+    "details": {
+      "brand": "Kris-Fay - Schowalter",
+      "origin": "Congo"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-pjk2czvn Soft Concrete Car",
+    "category": "meat-seafood",
+    "price": 46.11,
+    "stock": 28,
+    "details": {
+      "brand": "Dickinson - Walker-Goodwin",
+      "origin": "Grenada"
+    }
+  }
+}

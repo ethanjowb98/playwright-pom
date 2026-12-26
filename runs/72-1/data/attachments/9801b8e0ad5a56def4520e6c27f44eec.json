@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-usoio22w Modern Concrete Chips",
+    "category": "dairy-eggs",
+    "price": 9.21,
+    "stock": 11,
+    "details": {
+      "brand": "Erdman - Stokes",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

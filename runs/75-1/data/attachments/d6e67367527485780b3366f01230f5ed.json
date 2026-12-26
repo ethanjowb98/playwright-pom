@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-bztdzzb6 sort Charlie",
+    "category": "meat-seafood",
+    "price": 1.67,
+    "stock": 42,
+    "details": {
+      "brand": "Koepp - Kuhic",
+      "origin": "Mali"
+    }
+  }
+}

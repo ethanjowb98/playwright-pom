@@ -1,0 +1,82 @@
+[
+  {
+    "id": "f8fadac0-631c-4e52-bb3b-2b7780c64101",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Earl Grey Loose Leaf Tea",
+    "category": "beverages",
+    "price": 3.5,
+    "details": {
+      "origin": "India",
+      "caffeinated": true,
+      "ingredients": [
+        "Black Tea",
+        "Bergamot Oil"
+      ]
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": true,
+    "stock": 10
+  },
+  {
+    "id": "d2135f02-a9f2-4e29-a2f4-4f1151278733",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-n37plvw8 Bespoke Bamboo Chicken",
+    "category": "meat-seafood",
+    "price": 2.91,
+    "details": {
+      "brand": "Quigley, Treutel and Nikolaus",
+      "origin": "Georgia"
+    },
+    "created_at": "2026-12-15T22:23:03.981405+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 15
+  },
+  {
+    "id": "39857709-3202-426a-998b-47f7186df15f",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-22uqddkd Small Bamboo Shoes",
+    "category": "frozen",
+    "price": 41.75,
+    "details": {
+      "brand": "Greenholt, O'Kon and Koelpin",
+      "origin": "Tokelau"
+    },
+    "created_at": "2026-12-15T22:23:04.766339+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 50
+  },
+  {
+    "id": "1dd85c75-2b4b-4e24-910a-6dee69f2fa2a",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Red Onions",
+    "category": "fresh-produce",
+    "price": 1.2,
+    "details": {
+      "local": true,
+      "flavor_profile": "Sharp"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": true,
+    "stock": 10
+  },
+  {
+    "id": "08b5239e-9c3e-4683-94dd-afdd738cf77a",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Russet Potatoes (5lb)",
+    "category": "fresh-produce",
+    "price": 5.5,
+    "details": {
+      "type": "Starchy",
+      "origin": "Idaho",
+      "bag_size": "5lb"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 10
+  }
+]

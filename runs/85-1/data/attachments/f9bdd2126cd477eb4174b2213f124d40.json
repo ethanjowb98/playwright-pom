@@ -1,0 +1,15 @@
+{
+  "id": "e130110d-691c-4624-9371-228843f0a59d",
+  "product_name": "QA-1-5lzum17f Rustic Gold Shoes",
+  "category": "beverages",
+  "price": 36.79,
+  "stock": 2,
+  "details": {
+    "brand": "Gerhold, Torp and Flatley",
+    "origin": "Chad"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:18:39.278096+00:00"
+}

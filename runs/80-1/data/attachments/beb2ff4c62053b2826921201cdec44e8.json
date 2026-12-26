@@ -1,0 +1,15 @@
+{
+  "id": "7ed09a08-d42a-4d89-8c20-fd65331c400a",
+  "product_name": "QA-1-7j58jz8a Small Steel Fish",
+  "category": "snacks",
+  "price": 21.39,
+  "stock": 29,
+  "details": {
+    "brand": "West, Towne and Abernathy",
+    "origin": "Iran"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:56:29.348537+00:00"
+}

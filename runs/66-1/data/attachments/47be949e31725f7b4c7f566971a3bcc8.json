@@ -1,0 +1,15 @@
+{
+  "id": "b2246923-1f2d-4a00-9e55-dec6b255da29",
+  "product_name": "QA-2-d5na7eye Fresh Cotton Chips",
+  "category": "frozen",
+  "price": 42.55,
+  "stock": 28,
+  "details": {
+    "brand": "Crooks, Schamberger and Harber",
+    "origin": "Ghana"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:21:48.350211+00:00"
+}

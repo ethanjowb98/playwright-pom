@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-swpi7qhh Licensed Bamboo Tuna",
+    "category": "snacks",
+    "price": 31.74,
+    "stock": 30,
+    "details": {
+      "brand": "Marquardt, Boehm and Smitham",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

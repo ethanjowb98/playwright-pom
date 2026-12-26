@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fraishcn Intelligent Marble Table",
+    "category": "household",
+    "price": 20.67,
+    "stock": 38,
+    "details": {
+      "brand": "Lowe, Kunze and Gorczany",
+      "origin": "Central African Republic"
+    }
+  }
+}

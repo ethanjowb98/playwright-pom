@@ -1,0 +1,15 @@
+{
+  "id": "fba5b741-1b5e-41b7-bb25-f014cfdb5325",
+  "product_name": "QA-3-fuo3qs1w sort Bravo",
+  "category": "pantry",
+  "price": 38.33,
+  "stock": 37,
+  "details": {
+    "brand": "Auer LLC",
+    "origin": "Jordan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:33.456732+00:00"
+}

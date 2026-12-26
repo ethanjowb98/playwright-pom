@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5326e2f4-5c0f-43bd-bbfa-1a01c3b06483",
+    "order_number": "O24029",
+    "status": "pending",
+    "total_amount": 3.64,
+    "created_at": "2026-12-25T09:46:48.872206+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-33oeahvl Bespoke Aluminum Bike",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 3.64,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

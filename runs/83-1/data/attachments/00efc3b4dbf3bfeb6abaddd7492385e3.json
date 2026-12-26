@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zn6u98g4 Bespoke Steel Bacon",
+    "category": "snacks",
+    "price": 48.66,
+    "stock": 48,
+    "details": {
+      "brand": "Goodwin, Jaskolski and Wiza",
+      "origin": "Western Sahara"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

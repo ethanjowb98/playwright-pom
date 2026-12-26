@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-b4t2b0wr Incredible Bronze Towels",
+    "category": "bakery",
+    "price": 14.58,
+    "stock": 31,
+    "details": {
+      "brand": "Wintheiser-Schowalter - Hessel",
+      "origin": "Taiwan"
+    }
+  }
+}

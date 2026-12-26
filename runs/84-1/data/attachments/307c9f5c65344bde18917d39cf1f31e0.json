@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-35oahmk8 Bespoke Concrete Gloves",
+    "category": "other",
+    "price": 42.71,
+    "stock": 33,
+    "details": {
+      "brand": "Connelly - Dickens",
+      "origin": "Sao Tome and Principe"
+    },
+    "weighted": true
+  }
+}

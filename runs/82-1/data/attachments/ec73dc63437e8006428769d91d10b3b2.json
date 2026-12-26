@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9xgukf9n Generic Granite Soap",
+    "category": "fresh-produce",
+    "price": 45.78,
+    "stock": 22,
+    "details": {
+      "brand": "Larson, Swaniawski and Luettgen",
+      "origin": "French Southern Territories"
+    }
+  }
+}

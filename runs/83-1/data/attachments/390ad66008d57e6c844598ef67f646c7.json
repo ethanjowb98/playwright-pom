@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-86ix7739 Ergonomic Ceramic Gloves",
+    "category": "pantry",
+    "price": 1.79,
+    "stock": 35,
+    "details": {
+      "brand": "Wiegand and Sons",
+      "origin": "Mozambique"
+    }
+  }
+}

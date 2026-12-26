@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xp5ao27w Licensed Bamboo Tuna",
+    "category": "snacks",
+    "price": 5.98,
+    "stock": 36,
+    "details": {
+      "brand": "Dickinson, Moen and Frami",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

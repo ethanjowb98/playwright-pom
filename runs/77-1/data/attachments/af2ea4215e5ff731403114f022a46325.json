@@ -1,0 +1,15 @@
+{
+  "id": "79bbaa8c-2984-48be-9bcf-035c4d43761d",
+  "product_name": "QA-1-ge6euea1 sort Alpha",
+  "category": "bakery",
+  "price": 16.95,
+  "stock": 19,
+  "details": {
+    "brand": "Murazik - Langosh",
+    "origin": "Pitcairn Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:03.067836+00:00"
+}

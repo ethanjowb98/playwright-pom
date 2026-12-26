@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7z8bwx6v Ergonomic Aluminum Hat",
+    "category": "bakery",
+    "price": 8.42,
+    "stock": 14,
+    "details": {
+      "brand": "Doyle, Spencer and Mueller",
+      "origin": "Nicaragua"
+    }
+  }
+}

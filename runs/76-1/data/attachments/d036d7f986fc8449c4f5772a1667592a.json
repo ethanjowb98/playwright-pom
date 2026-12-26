@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "9839f25f-daa0-4d8d-b3de-2ea984324b83",
+    "order_number": "O84053",
+    "status": "pending",
+    "total_amount": 259.38,
+    "created_at": "2026-12-17T09:04:03.541344+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-qj5jhr0b Oriental Aluminum Hat",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 36.87,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-fif19ego Fresh Rubber Computer",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 37.34,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-8oanj37e Frozen Aluminum Towels",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 36.75,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

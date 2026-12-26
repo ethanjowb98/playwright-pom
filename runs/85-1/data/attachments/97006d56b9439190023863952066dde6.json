@@ -1,0 +1,15 @@
+{
+  "id": "a6da3ba0-4b78-4d7f-84c0-b33fde58f394",
+  "product_name": "QA-2-edy6ekrm Generic Gold Bacon",
+  "category": "household",
+  "price": 49.68,
+  "stock": 31,
+  "details": {
+    "brand": "Marvin, Haag and Kunde",
+    "origin": "Brazil"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:04.037147+00:00"
+}

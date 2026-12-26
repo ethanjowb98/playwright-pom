@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-00gdgk3f Elegant Silk Computer",
+    "category": "pantry",
+    "price": 22.53,
+    "stock": 31,
+    "details": {
+      "brand": "Smith - Bahringer",
+      "origin": "Albania"
+    }
+  }
+}

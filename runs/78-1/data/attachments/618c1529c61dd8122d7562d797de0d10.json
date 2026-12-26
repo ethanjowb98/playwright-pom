@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-fhh4ampr Licensed Granite Gloves",
+    "category": "frozen",
+    "price": 33.45,
+    "stock": 31,
+    "details": {
+      "brand": "Parisian, Keeling and Erdman",
+      "origin": "Egypt"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "b16b7533-df1c-409b-9fae-0723935b5626",
+  "order_number": "O83116",
+  "status": "pending",
+  "total_amount": 24.48,
+  "notes": null,
+  "created_at": "2026-12-19T08:52:17.254521+00:00",
+  "updated_at": "2026-12-19T08:52:17.254521+00:00",
+  "items": [
+    {
+      "product_id": "d99decfa-550b-4439-a16b-c1ec022b2536",
+      "product_name": "QA-1-yquvuzar Licensed Plastic Ball",
+      "category": "other",
+      "quantity": 1,
+      "price": 24.48,
+      "temperature_zone": null
+    }
+  ]
+}

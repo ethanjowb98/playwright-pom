@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-f65m5lsl Tasty Gold Chicken",
+    "category": "household",
+    "price": 35.54,
+    "stock": 16,
+    "details": {
+      "brand": "Wiegand - Bernhard",
+      "origin": "Åland Islands"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-828il045 Small Rubber Ball",
+    "category": "household",
+    "price": 44.12,
+    "stock": 30,
+    "details": {
+      "brand": "Oberbrunner, Muller and Block",
+      "origin": "Macao"
+    }
+  }
+}

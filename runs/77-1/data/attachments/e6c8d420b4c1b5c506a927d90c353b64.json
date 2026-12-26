@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "91810bca-c4f6-4935-8c99-4964100b6195",
+    "order_number": "O76414",
+    "status": "pending",
+    "total_amount": 81.78,
+    "created_at": "2026-12-18T09:02:31.80641+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-d3gmgdup Intelligent Granite Pants",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 27.26,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

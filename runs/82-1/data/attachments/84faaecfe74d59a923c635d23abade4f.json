@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bdvhej5s Gorgeous Marble Shirt",
+    "category": "snacks",
+    "price": 11.37,
+    "stock": 31,
+    "details": {
+      "brand": "Rice - Bogisich",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-cgt1lefr Electronic Plastic Gloves",
+    "category": "snacks",
+    "price": 45.81,
+    "stock": 36,
+    "details": {
+      "brand": "Gutkowski-McGlynn - Walsh",
+      "origin": "Croatia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d0729715-5f67-4013-ac46-c933a01d5c1c",
+  "product_name": "QA-1-imrmmoat Recycled Bronze Pants",
+  "category": "fresh-produce",
+  "price": 12.12,
+  "stock": 35,
+  "details": {
+    "brand": "Lubowitz, Denesik and Bednar-Dibbert",
+    "origin": "Virgin Islands, U.S."
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:56:14.758506+00:00"
+}

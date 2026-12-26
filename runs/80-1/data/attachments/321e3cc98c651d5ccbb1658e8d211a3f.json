@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "14aff9ae-895e-4686-8ffa-661640983ca9",
+    "order_number": "O31561",
+    "status": "pending",
+    "total_amount": 48.18,
+    "created_at": "2026-12-21T09:57:12.585793+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-txzjsuvt Recycled Gold Shoes",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 48.18,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

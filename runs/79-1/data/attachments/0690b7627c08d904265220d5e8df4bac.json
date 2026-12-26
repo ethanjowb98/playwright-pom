@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-q8q4jr7a Handcrafted Bronze Table",
+    "category": "bakery",
+    "price": 48.48,
+    "stock": 41,
+    "details": {
+      "brand": "Berge, Pacocha and Schmeler",
+      "origin": "Samoa"
+    }
+  }
+}

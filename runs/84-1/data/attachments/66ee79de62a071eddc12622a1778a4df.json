@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vq39k7c3 Unbranded Silk Bacon",
+    "category": "snacks",
+    "price": 6.39,
+    "stock": 13,
+    "details": {
+      "brand": "Jaskolski - Goyette",
+      "origin": "Cyprus"
+    }
+  }
+}

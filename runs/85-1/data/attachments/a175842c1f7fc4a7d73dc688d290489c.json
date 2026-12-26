@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "b46f4429-c895-4591-a6d0-727d5b209ada",
+    "order_number": "O77298",
+    "status": "pending",
+    "total_amount": 47.88,
+    "created_at": "2026-12-26T09:20:21.842427+00:00",
+    "items": [
+      {
+        "product_name": "QA-2-tgzqqpof Fantastic Ceramic Salad",
+        "category": "household",
+        "quantity": 3,
+        "price": 11.1,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-2-psu2352m Gorgeous Wooden Chicken",
+        "category": "bakery",
+        "quantity": 2,
+        "price": 7.29,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

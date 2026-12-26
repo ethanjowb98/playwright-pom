@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nwyj8z9j Frozen Plastic Soap",
+    "category": "pantry",
+    "price": 49.25,
+    "stock": 41,
+    "details": {
+      "brand": "Dare-Blick - Cole",
+      "origin": "Oman"
+    }
+  }
+}

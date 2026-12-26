@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fw7oqv87 Small Bamboo Shirt",
+    "category": "household",
+    "price": 30.87,
+    "stock": 36,
+    "details": {
+      "brand": "Johns, Jerde and Bahringer",
+      "origin": "Gabon"
+    }
+  }
+}

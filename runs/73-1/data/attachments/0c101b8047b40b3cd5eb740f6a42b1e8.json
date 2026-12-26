@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lrbap3vj Luxurious Bamboo Pants",
+    "category": "household",
+    "price": 35.59,
+    "stock": 28,
+    "details": {
+      "brand": "Lueilwitz LLC",
+      "origin": "Switzerland"
+    }
+  }
+}

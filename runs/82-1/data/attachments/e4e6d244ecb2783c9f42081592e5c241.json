@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-xedhxril Frozen Granite Chair",
+    "category": "other",
+    "price": 25.75,
+    "stock": 14,
+    "details": {
+      "brand": "McKenzie Group",
+      "origin": "Slovenia"
+    }
+  }
+}

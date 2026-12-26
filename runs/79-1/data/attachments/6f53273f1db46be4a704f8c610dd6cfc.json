@@ -1,0 +1,15 @@
+{
+  "id": "d5ae659a-a9ef-4157-b8a7-944d0c8d43f3",
+  "product_name": "QA-1-8cttduzi Frozen Marble Sausages",
+  "category": "bakery",
+  "price": 34.59,
+  "stock": 41,
+  "details": {
+    "brand": "Robel - Denesik",
+    "origin": "Ethiopia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:55:56.516276+00:00"
+}

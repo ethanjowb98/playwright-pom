@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x43hd5sp Rustic Metal Chair",
+    "category": "bakery",
+    "price": 38.62,
+    "stock": 19,
+    "details": {
+      "brand": "Schmidt Inc",
+      "origin": "Eritrea"
+    }
+  }
+}

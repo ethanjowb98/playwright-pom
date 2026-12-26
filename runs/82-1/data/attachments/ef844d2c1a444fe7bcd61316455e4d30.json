@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-5ew5oy0u Soft Wooden Bike",
+    "category": "pantry",
+    "price": 30.92,
+    "stock": 21,
+    "details": {
+      "brand": "Bogisich, Pagac and Auer",
+      "origin": "Palau"
+    }
+  }
+}

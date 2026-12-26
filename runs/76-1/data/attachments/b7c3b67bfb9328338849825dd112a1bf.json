@@ -1,0 +1,14 @@
+{
+  "id": "9794aea4-4071-4d9c-8bf2-58d83e147fbb",
+  "product_name": "QA-6-w8octumf Bespoke Concrete Chicken",
+  "category": "snacks",
+  "price": 34.5,
+  "stock": 48,
+  "details": {
+    "batch": "QA-6-d8lc324e batch"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:20.08463+00:00"
+}

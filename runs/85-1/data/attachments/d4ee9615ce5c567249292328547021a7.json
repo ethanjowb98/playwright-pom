@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "3ed2ae63-3609-483a-aea0-13955c84d2a9",
+    "order_number": "O22613",
+    "status": "pending",
+    "total_amount": 148.05,
+    "created_at": "2026-12-26T09:16:46.09349+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-nyjt9a4m Sleek Marble Pants",
+        "category": "snacks",
+        "quantity": 2,
+        "price": 9.99,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-0jrklxx0 Modern Silk Salad",
+        "category": "other",
+        "quantity": 3,
+        "price": 39.63,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-6cn11ug0 Rustic Steel Shoes",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 3.06,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

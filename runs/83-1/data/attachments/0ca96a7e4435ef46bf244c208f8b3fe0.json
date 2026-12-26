@@ -1,0 +1,15 @@
+{
+  "id": "5d2c6c1d-029a-4d6e-9a6f-b2602b6570b9",
+  "product_name": "QA-1-tgzto4ia Practical Bamboo Chair",
+  "category": "bakery",
+  "price": 27.06,
+  "stock": 45,
+  "details": {
+    "brand": "Schinner - Nader",
+    "origin": "Cuba"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:41:50.262311+00:00"
+}

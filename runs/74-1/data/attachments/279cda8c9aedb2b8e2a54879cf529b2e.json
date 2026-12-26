@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-r4c5pw29 Elegant Concrete Soap",
+    "category": "snacks",
+    "price": 38.2,
+    "stock": 22,
+    "details": {
+      "brand": "Kuvalis - Swift",
+      "origin": "Armenia"
+    },
+    "temperature_zone": "Dry"
+  }
+}

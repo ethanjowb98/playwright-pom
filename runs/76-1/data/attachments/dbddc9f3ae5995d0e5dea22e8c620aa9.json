@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0fulbo32 Recycled Plastic Tuna",
+    "category": "beverages",
+    "price": 45.67,
+    "stock": 35,
+    "details": {
+      "brand": "Schowalter, Kub and Bayer",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

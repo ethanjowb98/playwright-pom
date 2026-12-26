@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "916cdbf2-d872-4551-a71d-0ecb2b022c4e",
+    "order_number": "O26667",
+    "status": "pending",
+    "total_amount": 60.28,
+    "created_at": "2026-12-24T09:39:36.10318+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-20702ekr Tasty Bamboo Pants",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 27.99,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-p8tvoqsl Tasty Rubber Sausages",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 32.29,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

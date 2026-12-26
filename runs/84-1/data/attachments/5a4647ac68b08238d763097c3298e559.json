@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-r52fucgc Sleek Bronze Salad",
+    "category": "frozen",
+    "price": 29.36,
+    "stock": 27,
+    "details": {
+      "brand": "Shields, Wunsch and Lehner",
+      "origin": "Pitcairn Islands"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

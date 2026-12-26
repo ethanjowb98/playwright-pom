@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4fwl5r7z Soft Silk Shirt",
+    "category": "frozen",
+    "price": 14.43,
+    "stock": -5,
+    "details": {
+      "brand": "Donnelly Inc",
+      "origin": "Cameroon"
+    }
+  }
+}

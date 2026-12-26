@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-pis8v925 Elegant Rubber Towels",
+    "category": "household",
+    "price": 3.62,
+    "stock": 15,
+    "details": {
+      "brand": "Durgan, Carroll and Will",
+      "origin": "Albania"
+    }
+  }
+}

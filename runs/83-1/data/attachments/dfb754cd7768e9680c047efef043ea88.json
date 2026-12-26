@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-0mcfszon Licensed Ceramic Keyboard",
+    "category": "meat-seafood",
+    "price": 37.74,
+    "stock": 41,
+    "details": {
+      "brand": "Cormier - Nikolaus",
+      "origin": "Gabon"
+    }
+  }
+}

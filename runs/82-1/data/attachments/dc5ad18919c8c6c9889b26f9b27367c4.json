@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-2mrwf632 sort Alpha",
+    "category": "beverages",
+    "price": 29.92,
+    "stock": 10,
+    "details": {
+      "brand": "Hermiston - Collier-Beatty",
+      "origin": "Réunion"
+    }
+  }
+}

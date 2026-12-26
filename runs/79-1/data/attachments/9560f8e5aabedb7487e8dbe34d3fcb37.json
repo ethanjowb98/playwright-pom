@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ndw58hwn Electronic Concrete Bacon",
+    "category": "dairy-eggs",
+    "price": 14.83,
+    "stock": 37,
+    "details": {
+      "brand": "Kerluke and Sons",
+      "origin": "New Zealand"
+    }
+  }
+}

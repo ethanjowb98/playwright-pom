@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-sblyru63 Frozen Aluminum Gloves",
+    "category": "fresh-produce",
+    "price": 48.82,
+    "stock": 33,
+    "details": {
+      "brand": "Gorczany, Wolff and Price",
+      "origin": "Israel"
+    },
+    "temperature_zone": "Dry"
+  }
+}

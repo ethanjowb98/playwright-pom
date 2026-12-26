@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ubk555b7 Gorgeous Granite Sausages",
+    "category": "bakery",
+    "price": 6.58,
+    "stock": 50,
+    "details": {
+      "brand": "Haag, Mohr and Rath",
+      "origin": "Saint Lucia"
+    }
+  }
+}

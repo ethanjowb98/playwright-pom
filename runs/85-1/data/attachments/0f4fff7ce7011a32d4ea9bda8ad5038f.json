@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-la0817n9 Rustic Concrete Pizza",
+    "category": "bakery",
+    "price": 39.55,
+    "stock": 33,
+    "details": {
+      "brand": "Kuhn - Champlin-Stroman",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

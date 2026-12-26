@@ -1,0 +1,15 @@
+{
+  "id": "b7db3b16-6630-4f22-9c52-7288aa590fb6",
+  "product_name": "QA-1-4ozxexe7 Fantastic Concrete Car",
+  "category": "fresh-produce",
+  "price": 18.52,
+  "stock": 2,
+  "details": {
+    "brand": "Kirlin - Volkman",
+    "origin": "Uzbekistan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:53.107744+00:00"
+}

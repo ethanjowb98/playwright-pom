@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9hdxxiwr Handmade Silk Chair",
+    "category": "beverages",
+    "price": 16.54,
+    "stock": 25,
+    "details": {
+      "brand": "Schulist, Kassulke and Frami",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

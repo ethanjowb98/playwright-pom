@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-evdlhnxs Rustic Ceramic Hat",
+    "category": "other",
+    "price": 15.7,
+    "stock": 38,
+    "details": {
+      "brand": "Luettgen - Murray",
+      "origin": "Fiji"
+    }
+  }
+}

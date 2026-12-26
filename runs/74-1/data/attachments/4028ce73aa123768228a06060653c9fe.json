@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-47guwhp3 Awesome Cotton Chicken",
+    "category": "dairy-eggs",
+    "price": 13.31,
+    "stock": 13,
+    "details": {
+      "brand": "Cole Group",
+      "origin": "Malaysia"
+    }
+  }
+}

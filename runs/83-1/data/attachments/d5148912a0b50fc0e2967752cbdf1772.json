@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-iyobwvac Generic Gold Bike",
+    "category": "household",
+    "price": 11.98,
+    "stock": 11,
+    "details": {
+      "brand": "D'Amore, Renner and Wolff",
+      "origin": "San Marino"
+    },
+    "weighted": false
+  }
+}

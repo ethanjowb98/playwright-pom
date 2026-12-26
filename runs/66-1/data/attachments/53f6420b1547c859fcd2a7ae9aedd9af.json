@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "786d29a0-2ce4-4682-8acd-fc2cd4474288",
+    "order_number": "O62929",
+    "status": "pending",
+    "total_amount": 73.29,
+    "created_at": "2026-12-07T12:26:34.079663+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-h0ynm4t8 Gorgeous Steel Tuna",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 24.43,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

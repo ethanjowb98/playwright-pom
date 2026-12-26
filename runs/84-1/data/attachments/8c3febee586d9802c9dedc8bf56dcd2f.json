@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-jhp9ry6w sort Charlie",
+    "category": "other",
+    "price": 27.16,
+    "stock": 21,
+    "details": {
+      "brand": "Metz - Pollich",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

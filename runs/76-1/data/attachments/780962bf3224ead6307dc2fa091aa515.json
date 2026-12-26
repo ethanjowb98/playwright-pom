@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-g5ur3d1n Tasty Silk Table",
+    "category": "bakery",
+    "price": 9.6,
+    "stock": 32,
+    "details": {
+      "brand": "Hand, Cassin and Bechtelar",
+      "origin": "Sweden"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

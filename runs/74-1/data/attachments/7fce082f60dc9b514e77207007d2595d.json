@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5w71tiwu Incredible Bamboo Tuna",
+    "category": "pantry",
+    "price": 33.29,
+    "stock": 38,
+    "details": {
+      "brand": "Robel - Schaden",
+      "origin": "Peru"
+    }
+  }
+}

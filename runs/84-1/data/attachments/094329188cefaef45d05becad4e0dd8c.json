@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s65ttc4d Ergonomic Ceramic Ball",
+    "category": "bakery",
+    "price": 23.15,
+    "stock": 33,
+    "details": {
+      "brand": "Frami Group",
+      "origin": "Uganda"
+    }
+  }
+}

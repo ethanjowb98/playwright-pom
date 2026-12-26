@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b6u0w83g Generic Granite Chips",
+    "category": "fresh-produce",
+    "price": 8.64,
+    "stock": 47,
+    "details": {
+      "brand": "Senger, Carter and Hagenes",
+      "origin": "Tokelau"
+    }
+  }
+}

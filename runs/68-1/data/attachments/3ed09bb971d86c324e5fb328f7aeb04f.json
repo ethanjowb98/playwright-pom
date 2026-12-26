@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-mb9gb0fj Unbranded Bronze Car",
+    "category": "beverages",
+    "price": 10.88,
+    "stock": 29,
+    "details": {
+      "brand": "Dibbert Inc",
+      "origin": "Ukraine"
+    },
+    "temperature_zone": "Hot"
+  }
+}

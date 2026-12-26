@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-60uavwmi Rustic Bronze Chips",
+    "category": "bakery",
+    "price": 48.25,
+    "stock": 19,
+    "details": {
+      "brand": "Barton - Lebsack",
+      "origin": "Costa Rica"
+    }
+  }
+}

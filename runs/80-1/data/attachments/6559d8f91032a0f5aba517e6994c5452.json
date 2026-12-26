@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ptjhsz2a Licensed Ceramic Chicken",
+    "category": "other",
+    "price": 41.8,
+    "stock": 24,
+    "details": {
+      "brand": "Kihn, Purdy and Kirlin-Vandervort",
+      "origin": "Sudan"
+    }
+  }
+}

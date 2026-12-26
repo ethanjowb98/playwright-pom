@@ -1,0 +1,15 @@
+{
+  "id": "de8d415a-3894-45e1-8fde-780cbeb05bb7",
+  "product_name": "QA-5-6wymojej Tasty Granite Chair",
+  "category": "meat-seafood",
+  "price": 36.37,
+  "stock": 49,
+  "details": {
+    "brand": "Lowe, Nitzsche and Walsh",
+    "origin": "Barbados"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:12.92944+00:00"
+}

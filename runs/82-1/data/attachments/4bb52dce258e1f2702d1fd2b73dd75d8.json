@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gh131fsg Elegant Marble Chicken",
+    "category": "pantry",
+    "price": 15.24,
+    "stock": 22,
+    "details": {
+      "brand": "Schuster Group",
+      "origin": "Poland"
+    }
+  }
+}

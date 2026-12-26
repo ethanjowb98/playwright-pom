@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u0rq6qzt Soft Bronze Chair",
+    "category": "frozen",
+    "price": 48.96,
+    "stock": 44,
+    "details": {
+      "brand": "O'Reilly-Pouros LLC",
+      "origin": "Netherlands"
+    }
+  }
+}

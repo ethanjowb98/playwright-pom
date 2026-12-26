@@ -1,0 +1,15 @@
+{
+  "id": "7d83d569-1efa-4407-868e-91c4e1c10214",
+  "product_name": "QA-2-z9yz086u Fresh Plastic Fish",
+  "category": "frozen",
+  "price": 34.23,
+  "stock": 20,
+  "details": {
+    "brand": "Rohan and Sons",
+    "origin": "Cape Verde"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:02.480192+00:00"
+}

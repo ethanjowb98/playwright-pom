@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4ny821kc Elegant Cotton Chips",
+    "category": "pantry",
+    "price": 13.01,
+    "stock": 41,
+    "details": {
+      "brand": "O'Hara and Sons",
+      "origin": "Malawi"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ezobgack Incredible Metal Bike",
+    "category": "meat-seafood",
+    "price": 22,
+    "stock": 30,
+    "details": {
+      "brand": "Considine - Rodriguez",
+      "origin": "Montenegro"
+    }
+  }
+}

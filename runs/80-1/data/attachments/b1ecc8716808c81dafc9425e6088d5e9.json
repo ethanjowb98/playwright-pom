@@ -1,0 +1,15 @@
+{
+  "id": "ab6a5c53-04e6-40a9-852b-c15807f84139",
+  "product_name": "QA-1-wpnunbqd Sleek Granite Shirt",
+  "category": "beverages",
+  "price": 23.95,
+  "stock": 30,
+  "details": {
+    "brand": "Nikolaus - Crist",
+    "origin": "Curaçao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:56:10.498095+00:00"
+}

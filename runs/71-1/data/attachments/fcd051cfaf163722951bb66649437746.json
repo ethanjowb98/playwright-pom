@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-nduqcgl7 Ergonomic Bronze Bike",
+    "category": "frozen",
+    "price": 29.81,
+    "stock": 48,
+    "details": {
+      "brand": "O'Hara-Strosin Inc",
+      "origin": "Guyana"
+    },
+    "weighted": true
+  }
+}

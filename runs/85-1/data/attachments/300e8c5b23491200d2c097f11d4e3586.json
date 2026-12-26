@@ -1,0 +1,15 @@
+{
+  "id": "74a206db-8034-4b0c-9d23-13613c03320b",
+  "product_name": "QA-1-twm0c1ho Licensed Granite Pizza",
+  "category": "other",
+  "price": 41.86,
+  "stock": 23,
+  "details": {
+    "brand": "Denesik - Bergstrom",
+    "origin": "Norway"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:19:02.337982+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-txzjsuvt Recycled Gold Shoes",
+    "category": "beverages",
+    "price": 48.18,
+    "stock": 33,
+    "details": {
+      "brand": "Dietrich Group",
+      "origin": "Peru"
+    }
+  }
+}

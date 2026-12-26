@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-05p5hvwj Awesome Bronze Pizza",
+    "category": "beverages",
+    "price": 6.49,
+    "stock": 32,
+    "details": {
+      "brand": "Wintheiser and Sons",
+      "origin": "Norway"
+    }
+  }
+}

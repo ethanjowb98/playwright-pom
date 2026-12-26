@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cqt2bsh0 Licensed Gold Shirt",
+    "price": 36.12,
+    "stock": 27,
+    "details": {
+      "brand": "Bechtelar and Sons",
+      "origin": "Gambia"
+    }
+  }
+}

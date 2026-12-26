@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hhe8199k Handmade Steel Cheese",
+    "category": "other",
+    "price": 6.45,
+    "stock": 17,
+    "details": {
+      "brand": "Hartmann - Larkin",
+      "origin": "Peru"
+    }
+  }
+}

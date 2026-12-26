@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "ebf5e169-c892-483b-911a-ed2aa5c089ce",
+      "product_id": "a4a25292-87f8-49b5-8517-27a79a58475c",
+      "product_name": "QA-1-zutenjol Handcrafted Steel Sausages",
+      "price": 7.45,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-12-24T09:39:53.538164+00:00",
+      "updated_at": "2026-12-24T09:39:53.538164+00:00"
+    }
+  ]
+}

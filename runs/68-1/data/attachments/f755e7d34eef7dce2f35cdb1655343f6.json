@@ -1,0 +1,15 @@
+{
+  "id": "3b123fd4-a3fd-4dc2-bc35-88c5e75edf3e",
+  "product_name": "QA-1-jr18fl1p Handmade Silk Tuna",
+  "category": "snacks",
+  "price": 16.86,
+  "stock": 39,
+  "details": {
+    "brand": "Muller, Mante and Zemlak",
+    "origin": "Dominica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:47:30.169365+00:00"
+}

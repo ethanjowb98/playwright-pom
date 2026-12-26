@@ -1,0 +1,15 @@
+{
+  "id": "5bac5a00-aa89-4ae4-a686-b3d348f7f3f8",
+  "product_name": "QA-1-gad9oc37 Incredible Granite Salad",
+  "category": "other",
+  "price": 35.54,
+  "stock": 17,
+  "details": {
+    "brand": "Bailey, Runte and Mosciski",
+    "origin": "Sao Tome and Principe"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:27:15.988498+00:00"
+}

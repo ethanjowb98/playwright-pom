@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-luax5uoy Recycled Gold Tuna",
+    "category": "snacks",
+    "price": 14.51,
+    "stock": 0,
+    "details": {
+      "brand": "Zboncak, Wehner and Hodkiewicz",
+      "origin": "Tajikistan"
+    }
+  }
+}

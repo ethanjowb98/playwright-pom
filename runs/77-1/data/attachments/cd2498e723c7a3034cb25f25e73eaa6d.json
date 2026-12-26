@@ -1,0 +1,15 @@
+{
+  "id": "7e3d5442-b812-44d3-8f62-e6518275262f",
+  "product_name": "QA-2-6slrbo9z sort Charlie",
+  "category": "dairy-eggs",
+  "price": 49.21,
+  "stock": 37,
+  "details": {
+    "brand": "Wisozk-Satterfield - Grant",
+    "origin": "Rwanda"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:02.485846+00:00"
+}

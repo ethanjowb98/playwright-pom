@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-98u2v0bz Electronic Steel Mouse",
+    "category": "beverages",
+    "price": 2.15,
+    "stock": 50,
+    "details": {
+      "brand": "Gislason, Jenkins and Schiller",
+      "origin": "Sri Lanka"
+    }
+  }
+}

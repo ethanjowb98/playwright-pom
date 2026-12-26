@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-8u3rjr1u Licensed Aluminum Towels",
+    "category": "bakery",
+    "price": 45.29,
+    "stock": 48,
+    "details": {
+      "brand": "Pfeffer-Kunde and Sons",
+      "origin": "Bulgaria"
+    }
+  }
+}

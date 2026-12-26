@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wiv3v52d Sleek Metal Table",
+    "category": "beverages",
+    "price": 41.18,
+    "stock": 2,
+    "details": {
+      "brand": "Bogisich Group",
+      "origin": "Mexico"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oxr5dlqh Fresh Aluminum Fish",
+    "category": "household",
+    "price": 35.44,
+    "stock": 23,
+    "details": {
+      "brand": "Schmitt Inc",
+      "origin": "Singapore"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

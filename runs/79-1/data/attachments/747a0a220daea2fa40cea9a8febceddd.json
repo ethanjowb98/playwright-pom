@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-2ykdtcei Handcrafted Granite Bacon",
+    "category": "fresh-produce",
+    "price": 1.37,
+    "stock": 43,
+    "details": {
+      "brand": "McCullough-Schimmel - Carroll",
+      "origin": "Mayotte"
+    },
+    "temperature_zone": "Dry"
+  }
+}

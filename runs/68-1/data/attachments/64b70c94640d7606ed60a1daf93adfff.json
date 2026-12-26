@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-74o8q8wo Gorgeous Steel Bike",
+    "category": "other",
+    "price": 33.53,
+    "stock": 11,
+    "details": {
+      "brand": "Gulgowski, Schowalter and Gutmann",
+      "origin": "Italy"
+    },
+    "temperature_zone": "Dry"
+  }
+}

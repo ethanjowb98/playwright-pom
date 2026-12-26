@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9wmubs5a Incredible Ceramic Towels",
+    "category": "fresh-produce",
+    "price": 17.95,
+    "stock": 45,
+    "details": {
+      "brand": "Gislason Group",
+      "origin": "Costa Rica"
+    }
+  }
+}

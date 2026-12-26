@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-7kgtgsa7 Unbranded Plastic Sausages",
+    "category": "other",
+    "price": 45.12,
+    "stock": 49,
+    "details": {
+      "brand": "Gutkowski LLC",
+      "origin": "Pakistan"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

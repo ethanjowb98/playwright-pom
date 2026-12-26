@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-b7bwb84k sort Alpha",
+    "category": "meat-seafood",
+    "price": 27.67,
+    "stock": 16,
+    "details": {
+      "brand": "Grady LLC",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

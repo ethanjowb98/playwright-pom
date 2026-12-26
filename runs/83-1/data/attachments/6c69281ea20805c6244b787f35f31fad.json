@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "9a3d9d0c-22e7-4813-98b7-0d344853e7bb",
+    "order_number": "O30377",
+    "status": "pending",
+    "total_amount": 73.76,
+    "created_at": "2026-12-24T09:42:40.337036+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-phd1opc8 Bespoke Bamboo Chicken",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 2.84,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-2n8e4bgu Frozen Bronze Cheese",
+        "category": "meat-seafood",
+        "quantity": 2,
+        "price": 32.62,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

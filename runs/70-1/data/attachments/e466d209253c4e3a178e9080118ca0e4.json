@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uhnb4525 Fresh Plastic Ball",
+    "category": "household",
+    "price": 41.53,
+    "stock": 10,
+    "details": {
+      "brand": "Goyette - Dach",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

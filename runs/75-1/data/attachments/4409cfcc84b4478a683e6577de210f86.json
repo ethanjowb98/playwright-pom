@@ -1,0 +1,15 @@
+{
+  "id": "c0f86431-36f4-43c5-83ab-73514aee7d83",
+  "product_name": "QA-1-7pmjcw8n Fresh Ceramic Pizza",
+  "category": "beverages",
+  "price": 22.8,
+  "stock": 29,
+  "details": {
+    "brand": "Bechtelar, Hyatt and O'Hara",
+    "origin": "Kenya"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:55:11.507952+00:00"
+}

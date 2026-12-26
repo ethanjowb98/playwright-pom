@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lolu3u5e Electronic Bronze Chair",
+    "category": "dairy-eggs",
+    "price": 25.39,
+    "stock": 18,
+    "details": {
+      "brand": "Lindgren, Wisozk-Langosh and Wisoky-Marquardt",
+      "origin": "Uganda"
+    }
+  }
+}

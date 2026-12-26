@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f5cua2fc Gorgeous Silk Chicken",
+    "category": "pantry",
+    "price": 17.21,
+    "stock": 38,
+    "details": {
+      "brand": "McKenzie - Nader",
+      "origin": "Samoa"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "fc04db7b-f399-4ffc-a1cf-cc527e304898",
+  "product_name": "QA-2-2kmwxitf Tasty Silk Towels",
+  "category": "frozen",
+  "price": 43.68,
+  "stock": 12,
+  "details": {
+    "brand": "Kutch - Hand",
+    "origin": "Netherlands"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:38.052388+00:00"
+}

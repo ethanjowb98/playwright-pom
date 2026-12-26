@@ -1,0 +1,15 @@
+{
+  "id": "9b800e19-92d5-4f80-8a3d-9c5ea2df3916",
+  "product_name": "QA-1-sa8awwh1 Fresh Plastic Sausages",
+  "category": "pantry",
+  "price": 46.47,
+  "stock": 44,
+  "details": {
+    "brand": "Fisher, Heathcote and Green",
+    "origin": "Libyan Arab Jamahiriya"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:18:14.339697+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-6nre8wht Electronic Silk Towels",
+    "category": "other",
+    "price": 19.07,
+    "stock": 31,
+    "details": {
+      "brand": "O'Keefe - Crooks",
+      "origin": "Christmas Island"
+    },
+    "weighted": true
+  }
+}

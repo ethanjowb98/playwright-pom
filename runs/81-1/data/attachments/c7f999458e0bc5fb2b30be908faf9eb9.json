@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "frozen",
+    "price": 1.81,
+    "stock": 15,
+    "details": {
+      "brand": "Schoen, Tromp and Lebsack",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

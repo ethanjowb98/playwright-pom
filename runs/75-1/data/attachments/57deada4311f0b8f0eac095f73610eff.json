@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-73hzcbht Incredible Marble Bacon",
+    "category": "pantry",
+    "price": 36.85,
+    "stock": "x",
+    "details": {
+      "brand": "Huels - Schuppe",
+      "origin": "Myanmar"
+    }
+  }
+}

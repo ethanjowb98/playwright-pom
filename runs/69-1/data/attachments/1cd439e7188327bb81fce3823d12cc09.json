@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3f3urnie Practical Steel Tuna",
+    "category": "frozen",
+    "price": 8.18,
+    "stock": 31,
+    "details": {
+      "brand": "Torp - Torphy-Goodwin",
+      "origin": "Tunisia"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-exiz0zpf Bespoke Ceramic Chicken",
+    "category": "fresh-produce",
+    "price": 7.32,
+    "stock": 16,
+    "details": {
+      "brand": "Wiza, McGlynn and Heller",
+      "origin": "Faroe Islands"
+    }
+  }
+}

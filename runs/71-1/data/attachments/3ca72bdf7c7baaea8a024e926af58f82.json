@@ -1,0 +1,15 @@
+{
+  "id": "8ea86aef-ff27-4756-97b6-f68d07d02676",
+  "product_name": "QA-1-vozk0fyo Practical Silk Bike",
+  "category": "meat-seafood",
+  "price": 4.06,
+  "stock": 45,
+  "details": {
+    "brand": "Schultz - Kautzer",
+    "origin": "Belize"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:37:14.361335+00:00"
+}

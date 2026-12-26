@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "3a3afa17-1f62-4d9f-80b7-9e7f206e6d0d",
+      "product_id": "26667d9c-4a53-4f41-8d35-64a2ff3d0805",
+      "product_name": "QA-1-lvcqtcrp Generic Aluminum Computer",
+      "price": 34.13,
+      "category": "meat-seafood",
+      "quantity": 3,
+      "created_at": "2026-12-24T09:39:49.542085+00:00",
+      "updated_at": "2026-12-24T09:39:49.542085+00:00"
+    }
+  ]
+}

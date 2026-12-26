@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-48excz03 Luxurious Steel Chips",
+    "category": "dairy-eggs",
+    "price": 9.24,
+    "stock": 21,
+    "details": {
+      "brand": "Lesch, Roberts and Cummings",
+      "origin": "Lesotho"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-s0oqgw1q Rustic Aluminum Ball",
+    "category": "dairy-eggs",
+    "price": 13.51,
+    "stock": 29,
+    "details": {
+      "brand": "Braun - Walker",
+      "origin": "Liberia"
+    }
+  }
+}

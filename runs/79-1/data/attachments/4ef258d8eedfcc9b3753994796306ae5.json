@@ -1,0 +1,15 @@
+{
+  "id": "afbdeb7f-5c33-4094-bafc-cd27eecca3ea",
+  "product_name": "QA-1-zg3bpl14 Frozen Wooden Pants",
+  "category": "beverages",
+  "price": 1.28,
+  "stock": 49,
+  "details": {
+    "brand": "Kub Inc",
+    "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:55:59.924633+00:00"
+}

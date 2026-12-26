@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-va7ek452 Fantastic Cotton Computer",
+    "category": "bakery",
+    "price": 24.96,
+    "stock": 26,
+    "details": {
+      "brand": "McGlynn, Macejkovic and Wehner",
+      "origin": "Australia"
+    }
+  }
+}

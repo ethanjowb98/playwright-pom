@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-oq02sqgy Incredible Aluminum Hat",
+    "category": "pantry",
+    "price": 12.45,
+    "stock": 34,
+    "details": {
+      "brand": "Gleichner Group",
+      "origin": "Suriname"
+    }
+  }
+}

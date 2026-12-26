@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-saq5zc6o Awesome Plastic Keyboard",
+    "category": "household",
+    "price": 32.76,
+    "stock": 37,
+    "details": {
+      "brand": "Greenholt - Hudson",
+      "origin": "Nauru"
+    }
+  }
+}

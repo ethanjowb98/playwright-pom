@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-yripkfsu Refined Granite Chair",
+    "category": "beverages",
+    "price": 18.44,
+    "stock": 31,
+    "details": {
+      "brand": "Ebert Group",
+      "origin": "Argentina"
+    }
+  }
+}

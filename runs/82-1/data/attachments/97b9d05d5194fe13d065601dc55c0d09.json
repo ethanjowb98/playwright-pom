@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5245f8a4-bbc0-41c0-b586-088f9a5e3589",
+    "order_number": "O98292",
+    "status": "pending",
+    "total_amount": 75.06,
+    "created_at": "2026-12-23T09:26:44.340936+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-yfomu8an Fresh Bamboo Car",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 25.02,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

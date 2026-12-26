@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-881tlzcj Fantastic Aluminum Hat",
+    "category": "frozen",
+    "price": 12.9,
+    "stock": 41,
+    "details": {
+      "brand": "Wisoky, Rempel and Gusikowski",
+      "origin": "Western Sahara"
+    }
+  }
+}

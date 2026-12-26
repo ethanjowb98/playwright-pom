@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-z29ohib6 Tasty Silk Shirt",
+    "category": "dairy-eggs",
+    "price": 19.86,
+    "stock": 45,
+    "details": {
+      "brand": "Prohaska - Hermann",
+      "origin": "Slovenia"
+    }
+  }
+}

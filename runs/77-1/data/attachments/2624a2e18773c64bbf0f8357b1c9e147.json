@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-nrvaauyl Frozen Plastic Towels",
+    "category": "snacks",
+    "price": 13.96,
+    "stock": 30,
+    "details": {
+      "brand": "Botsford and Sons",
+      "origin": "Saint Martin"
+    }
+  }
+}

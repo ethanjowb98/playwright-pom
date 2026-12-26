@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fccx4kx6 Tasty Bamboo Fish",
+    "category": "meat-seafood",
+    "price": 31.95,
+    "stock": 25,
+    "details": {
+      "brand": "Little Group",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

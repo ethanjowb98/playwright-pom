@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-93lixss9 Electronic Gold Bike",
+    "category": "fresh-produce",
+    "price": 17.56,
+    "stock": 1.5,
+    "details": {
+      "brand": "Botsford, Schroeder and Powlowski",
+      "origin": "Israel"
+    }
+  }
+}

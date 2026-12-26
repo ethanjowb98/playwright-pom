@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9li3jsqu sort Alpha",
+    "category": "other",
+    "price": 17.76,
+    "stock": 43,
+    "details": {
+      "brand": "Buckridge, Lind and Ledner",
+      "origin": "Ecuador"
+    }
+  }
+}

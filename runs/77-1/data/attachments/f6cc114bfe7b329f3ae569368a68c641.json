@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4xp6bobk Recycled Bamboo Soap",
+    "category": "frozen",
+    "price": 46.1,
+    "stock": 13,
+    "details": {
+      "brand": "Zieme, Willms and Koch",
+      "origin": "Australia"
+    }
+  }
+}

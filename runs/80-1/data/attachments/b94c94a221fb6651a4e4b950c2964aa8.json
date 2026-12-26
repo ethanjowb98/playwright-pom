@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-bh809wms Handmade Plastic Fish",
+    "category": "bakery",
+    "price": 13.55,
+    "stock": 49,
+    "details": {
+      "brand": "Conn, Flatley and Morissette",
+      "origin": "Western Sahara"
+    }
+  }
+}

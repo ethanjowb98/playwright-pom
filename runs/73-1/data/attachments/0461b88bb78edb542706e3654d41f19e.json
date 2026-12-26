@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-l3sxqr0f Sleek Aluminum Chips",
+    "category": "frozen",
+    "price": 31.55,
+    "stock": 33,
+    "details": {
+      "brand": "Walsh - Crona",
+      "origin": "Botswana"
+    }
+  }
+}

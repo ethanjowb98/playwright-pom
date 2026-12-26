@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oqj6yi9y Awesome Metal Salad",
+    "category": "household",
+    "price": 18.64,
+    "stock": 34,
+    "details": {
+      "brand": "Pouros, Prohaska and Weber",
+      "origin": "Estonia"
+    }
+  }
+}

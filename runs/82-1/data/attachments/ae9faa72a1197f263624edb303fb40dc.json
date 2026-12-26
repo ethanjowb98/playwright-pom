@@ -1,0 +1,15 @@
+{
+  "id": "17f9f657-9fd4-4719-be8e-591bfe78e709",
+  "product_name": "QA-1-phqxtqdd Luxurious Concrete Bike",
+  "category": "fresh-produce",
+  "price": 39.5,
+  "stock": 13,
+  "details": {
+    "brand": "Jacobson, Abernathy and Kunze",
+    "origin": "Cameroon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:23:37.250562+00:00"
+}

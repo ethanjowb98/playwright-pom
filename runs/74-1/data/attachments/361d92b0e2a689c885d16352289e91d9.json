@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-22uqddkd Small Bamboo Shoes",
+    "category": "frozen",
+    "price": 41.75,
+    "stock": 50,
+    "details": {
+      "brand": "Greenholt, O'Kon and Koelpin",
+      "origin": "Tokelau"
+    },
+    "temperature_zone": "Dry"
+  }
+}

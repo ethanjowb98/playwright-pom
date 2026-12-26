@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f6x9xo45 Small Metal Towels",
+    "category": "fresh-produce",
+    "price": 34.31,
+    "stock": 31,
+    "details": {
+      "brand": "Harber, Kessler and Rempel",
+      "origin": "Mali"
+    }
+  }
+}

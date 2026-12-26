@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1x6to88x Awesome Bronze Shirt",
+    "category": "bakery",
+    "price": 20.87,
+    "stock": 12,
+    "details": {
+      "brand": "Schamberger - Heidenreich",
+      "origin": "Malawi"
+    }
+  }
+}

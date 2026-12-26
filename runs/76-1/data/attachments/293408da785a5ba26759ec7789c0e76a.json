@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e9bnc4qi Rustic Steel Chair",
+    "category": "household",
+    "price": 47.32,
+    "stock": 22,
+    "details": {
+      "brand": "Bode-Hermann - Sipes",
+      "origin": "Åland Islands"
+    }
+  }
+}

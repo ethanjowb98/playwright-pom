@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-r3ejq1nu Incredible Cotton Salad",
+    "category": "bakery",
+    "price": 25.72,
+    "stock": 35,
+    "details": {
+      "brand": "Kohler - Daugherty",
+      "origin": "Palestine"
+    }
+  }
+}

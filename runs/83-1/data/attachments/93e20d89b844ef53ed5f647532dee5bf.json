@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-j8yub4si Gorgeous Steel Hat",
+    "category": "pantry",
+    "price": 35.67,
+    "stock": 13,
+    "details": {
+      "brand": "Hoppe Inc",
+      "origin": "Kazakhstan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-iemnrubv Luxurious Bamboo Bacon",
+    "category": "dairy-eggs",
+    "price": 25.42,
+    "stock": 21,
+    "details": {
+      "brand": "Ziemann Inc",
+      "origin": "Eritrea"
+    }
+  }
+}

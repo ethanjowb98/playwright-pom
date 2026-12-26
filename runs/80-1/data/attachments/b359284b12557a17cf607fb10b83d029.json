@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-n6oii7pe Recycled Granite Computer",
+    "price": 45.63,
+    "stock": 27,
+    "details": {
+      "brand": "Stroman, Dibbert and Bradtke",
+      "origin": "Tuvalu"
+    }
+  }
+}

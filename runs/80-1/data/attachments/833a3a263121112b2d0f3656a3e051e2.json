@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gvs9rri7 Practical Silk Table",
+    "category": "fresh-produce",
+    "price": 27.61,
+    "stock": 32,
+    "details": {
+      "brand": "Zboncak - Cummerata",
+      "origin": "Philippines"
+    }
+  }
+}

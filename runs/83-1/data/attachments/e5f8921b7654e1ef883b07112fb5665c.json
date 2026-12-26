@@ -1,0 +1,15 @@
+{
+  "id": "5f05ee8a-2d76-4f52-8aac-5bfccd6885bf",
+  "product_name": "QA-1-8caifkbe Elegant Plastic Towels",
+  "category": "frozen",
+  "price": 20.5,
+  "stock": 2,
+  "details": {
+    "brand": "Kiehn, Wyman and Krajcik",
+    "origin": "Ecuador"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:49.780025+00:00"
+}

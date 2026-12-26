@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-azonwol6 Unbranded Concrete Bacon",
+    "category": "household",
+    "price": 44.08,
+    "stock": 35,
+    "details": {
+      "brand": "Harris-Lockman, Cremin and Roob",
+      "origin": "Belize"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

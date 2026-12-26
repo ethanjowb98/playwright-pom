@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s3v99twc Intelligent Wooden Fish",
+    "category": "meat-seafood",
+    "price": 26.1,
+    "stock": 30,
+    "details": {
+      "brand": "Parisian - Conn",
+      "origin": "Cayman Islands"
+    }
+  }
+}

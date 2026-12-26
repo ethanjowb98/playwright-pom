@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ut4nr6mg Rustic Gold Chips",
+    "category": "snacks",
+    "price": 11.52,
+    "stock": 14,
+    "details": {
+      "brand": "Wilkinson - Zieme",
+      "origin": "Norfolk Island"
+    }
+  }
+}

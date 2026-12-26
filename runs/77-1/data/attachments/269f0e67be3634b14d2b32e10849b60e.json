@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nyioro1o Modern Silk Salad",
+    "category": "household",
+    "price": 11.59,
+    "stock": 34,
+    "details": {
+      "brand": "Runolfsdottir LLC",
+      "origin": "Turks and Caicos Islands"
+    }
+  }
+}

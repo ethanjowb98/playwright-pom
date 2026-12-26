@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-3a2msmhh Oriental Gold Bike",
+    "category": "pantry",
+    "price": "abc",
+    "stock": 24,
+    "details": {
+      "brand": "Lueilwitz, Schulist and Sawayn",
+      "origin": "Chad"
+    }
+  }
+}

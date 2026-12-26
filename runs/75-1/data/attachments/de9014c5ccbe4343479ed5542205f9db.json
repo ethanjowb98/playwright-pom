@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3c0pp9cg Gorgeous Metal Ball",
+    "category": "fresh-produce",
+    "price": 10.81,
+    "stock": 45,
+    "details": {
+      "brand": "Rath Inc",
+      "origin": "American Samoa"
+    }
+  }
+}

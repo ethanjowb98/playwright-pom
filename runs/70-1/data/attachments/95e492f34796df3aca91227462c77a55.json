@@ -1,0 +1,15 @@
+{
+  "id": "cb89dd78-c008-4973-995b-72b45b219635",
+  "product_name": "QA-1-exda254m Soft Gold Soap",
+  "category": "beverages",
+  "price": 18.78,
+  "stock": 30,
+  "details": {
+    "brand": "Weber and Sons",
+    "origin": "Trinidad and Tobago"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:52:50.273662+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "ca92bc15-9b28-46a8-93a0-9316b02895bc",
+    "order_number": "O92114",
+    "status": "pending",
+    "total_amount": 34.92,
+    "created_at": "2026-12-16T13:53:42.53174+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-y28je48m Intelligent Concrete Gloves",
+        "category": "other",
+        "quantity": 3,
+        "price": 11.64,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

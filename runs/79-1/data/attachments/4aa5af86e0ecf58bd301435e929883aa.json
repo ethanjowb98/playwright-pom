@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "b1304c14-22ff-4515-a8f1-5cb67cdc2eac",
+    "order_number": "O92050",
+    "status": "pending",
+    "total_amount": 44.07,
+    "created_at": "2026-12-20T08:55:31.648308+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ouurjcmc Generic Metal Computer",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 44.07,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

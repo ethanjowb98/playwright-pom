@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dqcdq46a Licensed Plastic Hat",
+    "category": "fresh-produce",
+    "price": 22.47,
+    "stock": 42,
+    "details": {
+      "brand": "Schamberger, Lind and Swaniawski-Franecki",
+      "origin": "Poland"
+    }
+  }
+}

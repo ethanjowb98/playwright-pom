@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-epkz5pzf Small Ceramic Mouse",
+    "category": "pantry",
+    "price": 26.57,
+    "stock": 50,
+    "details": {
+      "brand": "Cormier, Herman and Stamm-Johns",
+      "origin": "Andorra"
+    }
+  }
+}

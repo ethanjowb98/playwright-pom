@@ -1,0 +1,15 @@
+{
+  "id": "c396d686-5c26-4df9-a031-f8196ad619e6",
+  "product_name": "QA-1-5pau2bgp Intelligent Plastic Keyboard",
+  "category": "beverages",
+  "price": 12.57,
+  "stock": 19,
+  "details": {
+    "brand": "Cole Group",
+    "origin": "Netherlands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:04:33.072126+00:00"
+}

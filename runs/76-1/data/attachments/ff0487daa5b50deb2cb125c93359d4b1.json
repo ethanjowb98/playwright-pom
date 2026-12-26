@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-85ov6nbm Ergonomic Steel Shoes",
+    "category": "beverages",
+    "price": 17.14,
+    "stock": 41,
+    "details": {
+      "brand": "Braun - Fahey",
+      "origin": "China"
+    }
+  }
+}

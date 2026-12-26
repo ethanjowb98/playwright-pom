@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kwayr1jd Awesome Marble Gloves",
+    "category": "snacks",
+    "price": 38.75,
+    "stock": 38,
+    "details": {
+      "brand": "Cartwright, Lind and Dibbert",
+      "origin": "Afghanistan"
+    }
+  }
+}

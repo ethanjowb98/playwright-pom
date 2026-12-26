@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-95ffaio7 Generic Metal Tuna",
+    "category": "dairy-eggs",
+    "price": 18.75,
+    "stock": 48,
+    "details": {
+      "brand": "Ortiz and Sons",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

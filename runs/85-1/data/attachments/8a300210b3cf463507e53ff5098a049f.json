@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0xcqybi3 Licensed Steel Pizza",
+    "category": "beverages",
+    "price": 25.82,
+    "stock": 30,
+    "details": {
+      "brand": "Raynor, Morar and Nitzsche",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "0ecc1c32-f470-4d98-b244-c972ba03d6f3",
+    "order_number": "O97136",
+    "status": "pending",
+    "total_amount": 3.45,
+    "created_at": "2026-12-23T09:24:22.158381+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-a32hzcpy Frozen Granite Bacon",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 3.45,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

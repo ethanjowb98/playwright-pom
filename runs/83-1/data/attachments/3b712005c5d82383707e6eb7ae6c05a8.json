@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-yxbtgtlz sort Bravo",
+    "category": "snacks",
+    "price": 29.82,
+    "stock": 28,
+    "details": {
+      "brand": "Casper - Sporer",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

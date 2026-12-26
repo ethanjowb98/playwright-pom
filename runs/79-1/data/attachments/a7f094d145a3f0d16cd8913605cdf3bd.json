@@ -1,0 +1,15 @@
+{
+  "id": "ad1d83b8-d0a6-451c-8859-010c0cd099d3",
+  "product_name": "QA-3-m5cmxg2q Soft Bamboo Computer",
+  "category": "snacks",
+  "price": 26.29,
+  "stock": 46,
+  "details": {
+    "brand": "Corkery, Bailey and Hickle",
+    "origin": "Zambia"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:00.159849+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1ccf8srn Licensed Rubber Chips",
+    "category": "frozen",
+    "price": 47.84,
+    "stock": 10,
+    "details": {
+      "brand": "Crona and Sons",
+      "origin": "Christmas Island"
+    }
+  }
+}

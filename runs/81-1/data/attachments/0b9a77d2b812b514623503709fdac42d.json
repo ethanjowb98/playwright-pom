@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2wzsx05t Refined Rubber Chips",
+    "category": "beverages",
+    "price": 1.53,
+    "stock": 48,
+    "details": {
+      "brand": "O'Connell Group",
+      "origin": "Vanuatu"
+    }
+  }
+}

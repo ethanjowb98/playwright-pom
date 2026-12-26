@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6gk59yh8 Handmade Aluminum Bacon",
+    "category": "household",
+    "price": 44.82,
+    "stock": 10,
+    "details": {
+      "brand": "Denesik, Langworth and Murray",
+      "origin": "Tajikistan"
+    }
+  }
+}

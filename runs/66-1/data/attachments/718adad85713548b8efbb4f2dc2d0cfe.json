@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-g1x6kzi6 Small Marble Salad",
+    "category": "fresh-produce",
+    "price": 42.3,
+    "stock": 42,
+    "details": {
+      "brand": "Fay LLC",
+      "origin": "Hungary"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

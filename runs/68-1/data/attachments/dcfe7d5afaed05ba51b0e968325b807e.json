@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "fa56844d-1204-4d0f-9249-d343294855f3",
+      "product_id": "66e4f521-ba6e-4146-89a2-bd06596a156f",
+      "product_name": "QA-1-1m86y2pi Fresh Bamboo Chips",
+      "price": 39.78,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-12-09T15:47:24.940148+00:00",
+      "updated_at": "2026-12-09T15:47:24.940148+00:00"
+    },
+    {
+      "id": "0baabcca-86f7-409b-be33-354b5cf856b3",
+      "product_id": "d849a487-502e-458f-b28a-3adc647dcbb8",
+      "product_name": "QA-1-l22xebsu Handmade Cotton Mouse",
+      "price": 9.51,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-12-09T15:47:24.3174+00:00",
+      "updated_at": "2026-12-09T15:47:24.3174+00:00"
+    }
+  ]
+}

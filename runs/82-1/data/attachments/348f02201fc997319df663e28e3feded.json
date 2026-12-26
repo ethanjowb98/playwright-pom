@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jnhgg0rr Ergonomic Silk Table",
+    "category": "frozen",
+    "price": 25.08,
+    "stock": 42,
+    "details": {
+      "brand": "Lebsack and Sons",
+      "origin": "Haiti"
+    }
+  }
+}

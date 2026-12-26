@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-stdg07ib Small Bamboo Shirt",
+    "category": "bakery",
+    "price": 11.76,
+    "stock": 12,
+    "details": {
+      "brand": "Osinski, Morar and Harris",
+      "origin": "Zambia"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "48f11d7f-a7a6-47f8-8a09-9f553b1bcce3",
+      "product_id": "e7192983-b16e-4769-afaf-0bd99ab34abf",
+      "product_name": "QA-1-wvwvh3p4 Incredible Silk Pizza",
+      "price": 18.08,
+      "category": "other",
+      "quantity": 3,
+      "created_at": "2026-12-18T09:01:48.163857+00:00",
+      "updated_at": "2026-12-18T09:01:48.163857+00:00"
+    },
+    {
+      "id": "eb3c4b99-dc9e-4004-9392-5544fe8a515f",
+      "product_id": "217f9aa7-28ff-4d39-af81-f4a67558fd6f",
+      "product_name": "QA-1-ly2wc08v Rustic Ceramic Fish",
+      "price": 26.39,
+      "category": "pantry",
+      "quantity": 2,
+      "created_at": "2026-12-18T09:01:48.875603+00:00",
+      "updated_at": "2026-12-18T09:01:48.875603+00:00"
+    }
+  ]
+}

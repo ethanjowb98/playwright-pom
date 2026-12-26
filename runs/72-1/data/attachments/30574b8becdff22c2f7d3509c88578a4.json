@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-decbmh26 Modern Concrete Salad",
+    "category": "fresh-produce",
+    "price": 6.36,
+    "stock": 42,
+    "details": {
+      "brand": "Little - Anderson",
+      "origin": "Puerto Rico"
+    }
+  }
+}

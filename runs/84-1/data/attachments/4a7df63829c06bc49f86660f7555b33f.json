@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1773b885-6309-4824-8cc2-db48fdc25149",
+    "order_number": "O89916",
+    "status": "pending",
+    "total_amount": 23.15,
+    "created_at": "2026-12-25T09:44:22.669715+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-s65ttc4d Ergonomic Ceramic Ball",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 23.15,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

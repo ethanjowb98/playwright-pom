@@ -1,0 +1,19 @@
+{
+  "id": "4b3fdce6-ff0a-4781-a2c1-d4ccfbbb30a7",
+  "order_number": "O73392",
+  "status": "shipped",
+  "total_amount": 23.67,
+  "notes": null,
+  "created_at": "2026-12-18T09:02:25.665965+00:00",
+  "updated_at": "2026-12-18T09:02:25.665965+00:00",
+  "items": [
+    {
+      "product_id": "f84fddcd-75e8-4e72-980f-e400986e91fe",
+      "product_name": "QA-1-hppj7oh8 Elegant Steel Sausages",
+      "category": "bakery",
+      "quantity": 3,
+      "price": 7.89,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "76071734-ab5e-41ce-8563-71cfe8a1cd1f",
+  "order_number": "O56455",
+  "status": "delivered",
+  "total_amount": 38.22,
+  "notes": null,
+  "created_at": "2026-12-23T09:24:27.232662+00:00",
+  "updated_at": "2026-12-23T09:24:27.232662+00:00",
+  "items": [
+    {
+      "product_id": "ec417a00-3e1d-400e-8a34-508594ddf8b6",
+      "product_name": "QA-1-gpg9qjen Elegant Plastic Shirt",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 38.22,
+      "temperature_zone": null
+    }
+  ]
+}

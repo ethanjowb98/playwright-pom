@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-31fmlrzf Intelligent Bamboo Bike",
+    "category": "bakery",
+    "price": 47.72,
+    "stock": 30,
+    "details": {
+      "brand": "Weimann, Paucek and Lehner",
+      "origin": "Mauritania"
+    }
+  }
+}

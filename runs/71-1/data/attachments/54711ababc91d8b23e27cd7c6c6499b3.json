@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3mx002ew Licensed Marble Tuna",
+    "category": "household",
+    "price": 41.06,
+    "stock": 14,
+    "details": {
+      "brand": "Beatty - Hayes",
+      "origin": "Cambodia"
+    }
+  }
+}

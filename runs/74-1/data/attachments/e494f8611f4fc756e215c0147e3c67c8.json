@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0nazj60g Rustic Silk Hat",
+    "category": "fresh-produce",
+    "price": 28.53,
+    "stock": 25,
+    "details": {
+      "brand": "Hagenes-Kulas - Hansen",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

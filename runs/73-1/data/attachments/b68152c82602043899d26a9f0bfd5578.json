@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s2mdfqda Oriental Silk Keyboard",
+    "category": "meat-seafood",
+    "price": 45.77,
+    "stock": 13,
+    "details": {
+      "brand": "Lowe, Kris and Bode",
+      "origin": "Macao"
+    }
+  }
+}

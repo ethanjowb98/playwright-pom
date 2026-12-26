@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j06vnvam Electronic Silk Pizza",
+    "category": "pantry",
+    "price": 32.81,
+    "stock": 26,
+    "details": {
+      "brand": "Hyatt, Predovic and Kohler",
+      "origin": "Saint Lucia"
+    }
+  }
+}

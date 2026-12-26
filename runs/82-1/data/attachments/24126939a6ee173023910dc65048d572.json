@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-9pavbvp7 Rustic Metal Keyboard",
+    "category": "household",
+    "price": 20.13,
+    "stock": 39,
+    "details": {
+      "brand": "Kerluke-Wolff and Sons",
+      "origin": "Bahamas"
+    }
+  }
+}

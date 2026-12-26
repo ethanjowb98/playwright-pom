@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-4po8vky6 Modern Metal Bacon",
+    "price": 16.38,
+    "stock": 24,
+    "details": {
+      "brand": "Swaniawski-Reichert and Sons",
+      "origin": "New Zealand"
+    }
+  }
+}

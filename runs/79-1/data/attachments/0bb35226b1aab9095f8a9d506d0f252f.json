@@ -1,0 +1,15 @@
+{
+  "id": "354bfe3c-6ca9-4371-b3b7-29edc04804c8",
+  "product_name": "QA-4-1ikiowfd sort Bravo",
+  "category": "bakery",
+  "price": 36.58,
+  "stock": 33,
+  "details": {
+    "brand": "Torphy Inc",
+    "origin": "Chad"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:52:58.128856+00:00"
+}

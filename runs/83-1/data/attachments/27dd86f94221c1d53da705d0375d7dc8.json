@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3xeeyz3j Licensed Plastic Tuna",
+    "category": "pantry",
+    "price": 23.74,
+    "stock": 46,
+    "details": {
+      "brand": "Russel, Krajcik and Jerde",
+      "origin": "Palau"
+    }
+  }
+}

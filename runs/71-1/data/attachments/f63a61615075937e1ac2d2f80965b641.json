@@ -1,0 +1,19 @@
+{
+  "id": "2166377f-94a7-4ab4-94a4-288d58e5faf3",
+  "order_number": "O98896",
+  "status": "shipped",
+  "total_amount": 35.57,
+  "notes": null,
+  "created_at": "2026-12-12T17:34:30.35365+00:00",
+  "updated_at": "2026-12-12T17:34:30.35365+00:00",
+  "items": [
+    {
+      "product_id": "3739377b-c3c0-4fb6-b1e4-9a42a8fba286",
+      "product_name": "QA-1-hc73x5ls Rustic Aluminum Table",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 35.57,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1ef327b2-d558-4652-a848-50ac1f245031",
+  "product_name": "QA-1-hachm28s Soft Granite Car",
+  "category": "pantry",
+  "price": 47.84,
+  "stock": 2,
+  "details": {
+    "brand": "Zboncak Inc",
+    "origin": "French Polynesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:55.320572+00:00"
+}

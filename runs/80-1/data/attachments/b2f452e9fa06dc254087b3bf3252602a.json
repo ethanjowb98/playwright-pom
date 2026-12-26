@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o3o5qtus Handmade Aluminum Sausages",
+    "category": "frozen",
+    "price": 15.74,
+    "stock": 34,
+    "details": {
+      "brand": "Feest - Towne",
+      "origin": "Denmark"
+    }
+  }
+}

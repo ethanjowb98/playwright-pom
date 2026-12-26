@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-7djzusm3 Bespoke Steel Car",
+    "category": "dairy-eggs",
+    "price": 45.16,
+    "stock": 28,
+    "details": {
+      "brand": "Hegmann Inc",
+      "origin": "Serbia"
+    }
+  }
+}

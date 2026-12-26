@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z16gj34h Ergonomic Concrete Table",
+    "category": "snacks",
+    "price": 4.37,
+    "stock": 15,
+    "details": {
+      "brand": "Gleichner, Spencer and Weissnat-Farrell",
+      "origin": "Guernsey"
+    }
+  }
+}

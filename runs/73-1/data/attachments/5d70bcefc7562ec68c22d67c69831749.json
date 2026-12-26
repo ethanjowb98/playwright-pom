@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hdelep5j Soft Concrete Keyboard",
+    "category": "dairy-eggs",
+    "price": 42.54,
+    "stock": 11,
+    "details": {
+      "brand": "Kuhlman Inc",
+      "origin": "Albania"
+    }
+  }
+}

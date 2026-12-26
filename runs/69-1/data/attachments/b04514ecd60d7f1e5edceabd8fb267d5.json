@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zlg1m9i7 Refined Bronze Bike",
+    "category": "fresh-produce",
+    "price": 11.48,
+    "stock": 24,
+    "details": {
+      "brand": "Jerde - Rosenbaum",
+      "origin": "Liberia"
+    }
+  }
+}

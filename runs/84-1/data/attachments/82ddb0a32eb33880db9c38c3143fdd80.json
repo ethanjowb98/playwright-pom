@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-bvaj8rav Fantastic Aluminum Computer",
+    "category": "other",
+    "price": 37.51,
+    "stock": 49,
+    "details": {
+      "brand": "Ullrich and Sons",
+      "origin": "Faroe Islands"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6c3a60c5-3797-45b3-afcb-007c02f75e35",
+  "product_name": "QA-1-d3gmgdup Intelligent Granite Pants",
+  "category": "meat-seafood",
+  "price": 27.26,
+  "stock": 43,
+  "details": {
+    "brand": "Watsica - Fisher",
+    "origin": "Northern Mariana Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:02:29.837078+00:00"
+}

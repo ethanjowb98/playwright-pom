@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r4dn0lnh Rustic Wooden Table",
+    "category": "household",
+    "price": 2.84,
+    "stock": 27,
+    "details": {
+      "brand": "O'Connell Group",
+      "origin": "American Samoa"
+    }
+  }
+}

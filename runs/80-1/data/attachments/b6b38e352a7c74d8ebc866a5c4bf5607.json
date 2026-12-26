@@ -1,0 +1,27 @@
+{
+  "id": "7891f4e6-a03a-410e-9a2c-020d60cbfcd6",
+  "order_number": "O70580",
+  "status": "pending",
+  "total_amount": 195.09,
+  "notes": "Leave at the door",
+  "created_at": "2026-12-21T09:56:05.628283+00:00",
+  "updated_at": "2026-12-21T09:56:05.628283+00:00",
+  "items": [
+    {
+      "product_id": "9676ce48-30f2-491f-8581-f8a0d61a121f",
+      "product_name": "QA-1-fji722yn Electronic Concrete Chair",
+      "category": "other",
+      "quantity": 2,
+      "price": 32.37,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "f960b411-960c-46ef-9831-8b1dee0e5765",
+      "product_name": "QA-1-fyurval3 Oriental Concrete Sausages",
+      "category": "beverages",
+      "quantity": 3,
+      "price": 43.45,
+      "temperature_zone": null
+    }
+  ]
+}

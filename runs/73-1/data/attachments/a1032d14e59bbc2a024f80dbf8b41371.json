@@ -1,0 +1,8 @@
+{
+  "method": "POST",
+  "path": "/api/basket",
+  "body": {
+    "product_id": "921f2fbb-9b56-452b-8640-6cea01151c03",
+    "quantity": 1
+  }
+}

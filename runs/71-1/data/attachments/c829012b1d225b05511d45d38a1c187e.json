@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kfl0sbqh Intelligent Silk Fish",
+    "category": "fresh-produce",
+    "price": 27.74,
+    "stock": 47,
+    "details": {
+      "brand": "Anderson, Koepp and Deckow",
+      "origin": "Haiti"
+    }
+  }
+}

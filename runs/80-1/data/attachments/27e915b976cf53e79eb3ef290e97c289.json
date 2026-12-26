@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-h9ocs2yn sort Alpha",
+    "category": "pantry",
+    "price": 7.86,
+    "stock": 41,
+    "details": {
+      "brand": "Langworth - Bashirian",
+      "origin": "Micronesia"
+    }
+  }
+}

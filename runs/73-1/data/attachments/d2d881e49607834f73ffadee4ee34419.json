@@ -1,0 +1,15 @@
+{
+  "id": "09a2f911-d7be-4767-b44e-96b4db578642",
+  "product_name": "QA-1-hfuj7ixp Licensed Ceramic Gloves",
+  "category": "bakery",
+  "price": 12.01,
+  "stock": 2,
+  "details": {
+    "brand": "Quigley, Williamson and Bechtelar",
+    "origin": "Netherlands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:13:51.340912+00:00"
+}

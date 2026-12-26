@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-yb51k0gf Licensed Gold Hat",
+    "category": "bakery",
+    "price": 48.18,
+    "stock": 42,
+    "details": {
+      "brand": "Mayer - Gutmann",
+      "origin": "Philippines"
+    }
+  }
+}

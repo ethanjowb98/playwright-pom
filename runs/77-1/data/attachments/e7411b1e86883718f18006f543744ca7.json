@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "8a17769c-d97d-4f04-88cb-584da3dd32d0",
+    "order_number": "O29840",
+    "status": "pending",
+    "total_amount": 110.73,
+    "created_at": "2026-12-18T09:02:50.199827+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-a3z4lpoy Rustic Rubber Pizza",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 36.91,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

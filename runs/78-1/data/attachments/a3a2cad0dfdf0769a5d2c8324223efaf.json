@@ -1,0 +1,15 @@
+{
+  "id": "45ee28f1-3f52-4829-b5fc-143ac7391fec",
+  "product_name": "QA-1-3llsh05c Soft Wooden Shirt",
+  "category": "household",
+  "price": 23.46,
+  "stock": 16,
+  "details": {
+    "brand": "Fay, Bailey and Volkman",
+    "origin": "Western Sahara"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:50:21.01218+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x3kjdpcu Bespoke Rubber Pizza",
+    "category": "beverages",
+    "price": 27.65,
+    "stock": 30,
+    "details": {
+      "brand": "Feeney - Renner",
+      "origin": "Aruba"
+    }
+  }
+}

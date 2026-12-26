@@ -1,0 +1,15 @@
+{
+  "id": "7c11ddf1-423d-43fa-8295-9102fa58eed7",
+  "product_name": "QA-4-0q8s04tr Handmade Plastic Chicken",
+  "category": "beverages",
+  "price": 49.46,
+  "stock": 38,
+  "details": {
+    "brand": "Ryan and Sons",
+    "origin": "Chile"
+  },
+  "temperature_zone": "Dry",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:06.038243+00:00"
+}

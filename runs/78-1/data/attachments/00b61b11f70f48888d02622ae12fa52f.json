@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h26098zr Recycled Wooden Sausages",
+    "category": "meat-seafood",
+    "price": 31.34,
+    "stock": 2,
+    "details": {
+      "brand": "Rau Group",
+      "origin": "Namibia"
+    }
+  }
+}

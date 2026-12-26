@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "5ba0c416-145d-4c3f-a746-d09b0318b279",
+      "product_id": "c0fedf35-d906-4200-a5d6-5950d3b00c5a",
+      "product_name": "QA-1-aqqeb8g9 Gorgeous Bamboo Keyboard",
+      "price": 11.66,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-21T09:55:59.569204+00:00",
+      "updated_at": "2026-12-21T09:55:59.569204+00:00"
+    },
+    {
+      "id": "51205afd-6896-41a7-8bae-1dcf10082724",
+      "product_id": "ad02c717-33f6-461a-9457-ec57fe14e6f9",
+      "product_name": "QA-1-ulwebbcf Modern Cotton Chicken",
+      "price": 27.15,
+      "category": "pantry",
+      "quantity": 1,
+      "created_at": "2026-12-21T09:55:58.940339+00:00",
+      "updated_at": "2026-12-21T09:55:58.940339+00:00"
+    }
+  ]
+}

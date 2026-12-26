@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2nk5p0al Generic Steel Shoes",
+    "category": "beverages",
+    "price": 23.06,
+    "stock": 28,
+    "details": {
+      "brand": "Davis - Hodkiewicz",
+      "origin": "United States of America"
+    }
+  }
+}

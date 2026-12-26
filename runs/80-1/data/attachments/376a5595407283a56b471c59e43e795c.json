@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-281em8c7 Soft Gold Tuna",
+    "category": "meat-seafood",
+    "stock": 46,
+    "details": {
+      "brand": "Labadie Group",
+      "origin": "New Caledonia"
+    }
+  }
+}

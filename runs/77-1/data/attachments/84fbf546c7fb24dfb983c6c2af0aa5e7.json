@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-oe9ic9s8 Incredible Wooden Chicken",
+    "category": "meat-seafood",
+    "price": 24.99,
+    "stock": 41,
+    "details": {
+      "brand": "Morar, Kerluke and O'Reilly",
+      "origin": "Kuwait"
+    }
+  }
+}

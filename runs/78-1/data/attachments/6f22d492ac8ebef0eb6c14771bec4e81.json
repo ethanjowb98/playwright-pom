@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z6dbou8l Small Concrete Shirt",
+    "category": "snacks",
+    "price": 41.1,
+    "stock": 32,
+    "details": {
+      "brand": "Konopelski Group",
+      "origin": "Moldova"
+    }
+  }
+}

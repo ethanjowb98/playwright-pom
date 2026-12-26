@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ctsec180 Ergonomic Ceramic Cheese",
+    "category": "other",
+    "price": 33.51,
+    "stock": 26,
+    "details": {
+      "brand": "Heidenreich Group",
+      "origin": "Finland"
+    }
+  }
+}

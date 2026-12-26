@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-uozxa0ru Rustic Ceramic Ball",
+    "category": "meat-seafood",
+    "price": 48.82,
+    "stock": 46,
+    "details": {
+      "brand": "Fadel - Kunde-Legros",
+      "origin": "Guatemala"
+    },
+    "temperature_zone": "Dry"
+  }
+}

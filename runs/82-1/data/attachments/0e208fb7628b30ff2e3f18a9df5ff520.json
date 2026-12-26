@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0bwlk1jv Handmade Granite Chicken",
+    "category": "snacks",
+    "price": 37.42,
+    "stock": 46,
+    "details": {
+      "brand": "Kub LLC",
+      "origin": "Afghanistan"
+    }
+  }
+}

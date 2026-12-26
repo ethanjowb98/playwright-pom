@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q6alf789 Handcrafted Cotton Ball",
+    "category": "bakery",
+    "price": 48.95,
+    "stock": 42,
+    "details": {
+      "brand": "Hartmann - Mertz",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

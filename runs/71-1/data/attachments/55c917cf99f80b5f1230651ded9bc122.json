@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rvoyfc0o Awesome Aluminum Keyboard",
+    "category": "beverages",
+    "price": 32.77,
+    "stock": 14,
+    "details": {
+      "brand": "Feil, DuBuque and Kreiger",
+      "origin": "Nigeria"
+    }
+  }
+}

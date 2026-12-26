@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cxw93r2c Elegant Concrete Cheese",
+    "category": "other",
+    "price": 1.14,
+    "stock": 29,
+    "details": {
+      "brand": "Hamill LLC",
+      "origin": "Seychelles"
+    }
+  }
+}

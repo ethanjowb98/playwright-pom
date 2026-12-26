@@ -1,0 +1,15 @@
+{
+  "id": "44962f05-f439-438b-b9a1-b015c9bbb214",
+  "product_name": "QA-1-ga98ocqr Licensed Steel Bacon",
+  "category": "fresh-produce",
+  "price": 38.01,
+  "stock": 19,
+  "details": {
+    "brand": "Schaefer, Zieme and Pouros",
+    "origin": "Isle of Man"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:45:39.85447+00:00"
+}

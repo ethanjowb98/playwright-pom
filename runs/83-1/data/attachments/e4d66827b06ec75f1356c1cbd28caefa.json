@@ -1,0 +1,15 @@
+{
+  "id": "bbf19cc7-1eae-4ce5-86b3-2b833486cd08",
+  "product_name": "QA-1-8d9l70tx Luxurious Bamboo Chair",
+  "category": "fresh-produce",
+  "price": 20.03,
+  "stock": 32,
+  "details": {
+    "brand": "Johnson - Ratke",
+    "origin": "Togo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:39:03.876949+00:00"
+}

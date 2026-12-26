@@ -1,0 +1,19 @@
+{
+  "id": "2bac5458-9698-47c2-8964-2a55db4a7316",
+  "order_number": "O56164",
+  "status": "cancelled",
+  "total_amount": 16.84,
+  "notes": null,
+  "created_at": "2026-12-23T09:24:12.548335+00:00",
+  "updated_at": "2026-12-23T09:24:12.548335+00:00",
+  "items": [
+    {
+      "product_id": "a4fd19b4-e02b-4078-bc46-6c572d18d628",
+      "product_name": "QA-1-rjicml2h Licensed Concrete Soap",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 16.84,
+      "temperature_zone": null
+    }
+  ]
+}

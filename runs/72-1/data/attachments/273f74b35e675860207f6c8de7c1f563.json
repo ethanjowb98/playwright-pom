@@ -1,0 +1,15 @@
+{
+  "id": "edf89e09-7bc0-4e4d-843c-e7145202f630",
+  "product_name": "QA-4-d5dab63j Ergonomic Marble Chicken",
+  "category": "dairy-eggs",
+  "price": 21.15,
+  "stock": 43,
+  "details": {
+    "brand": "Cormier, Weber and Wolf-Lind",
+    "origin": "Cayman Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:51:41.191312+00:00"
+}

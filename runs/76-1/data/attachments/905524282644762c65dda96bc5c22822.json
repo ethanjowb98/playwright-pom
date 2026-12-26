@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-dd6whi03 Fresh Granite Sausages",
+    "category": "bakery",
+    "price": 17.47,
+    "stock": 45,
+    "details": {
+      "brand": "Corwin - Mertz",
+      "origin": "Romania"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-utq3zqqj Electronic Metal Soap",
+    "category": "snacks",
+    "price": 28.74,
+    "stock": 31,
+    "details": {
+      "brand": "Hand, Goodwin and Lueilwitz",
+      "origin": "Sint Maarten"
+    }
+  }
+}

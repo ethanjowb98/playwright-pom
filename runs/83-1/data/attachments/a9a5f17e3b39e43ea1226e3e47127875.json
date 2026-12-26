@@ -1,0 +1,27 @@
+{
+  "id": "c8c1d07b-dd60-4457-9c72-758088277132",
+  "order_number": "O88572",
+  "status": "pending",
+  "total_amount": 90.1,
+  "notes": null,
+  "created_at": "2026-12-24T09:41:57.464115+00:00",
+  "updated_at": "2026-12-24T09:41:57.464115+00:00",
+  "items": [
+    {
+      "product_id": "341065c7-88c9-45f7-bda8-745d5fbb3283",
+      "product_name": "QA-1-j06vnvam Electronic Silk Pizza",
+      "category": "pantry",
+      "quantity": 2,
+      "price": 32.81,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "d9f2a2d6-b7db-485e-808d-4d949ed07f18",
+      "product_name": "QA-1-jclpg32b Refined Cotton Car",
+      "category": "other",
+      "quantity": 2,
+      "price": 12.24,
+      "temperature_zone": null
+    }
+  ]
+}

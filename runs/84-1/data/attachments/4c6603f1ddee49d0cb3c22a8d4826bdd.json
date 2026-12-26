@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-0n9cpqdq Bespoke Bronze Fish",
+    "category": "snacks",
+    "price": 33.75,
+    "stock": 1.5,
+    "details": {
+      "brand": "Keebler - Schuster",
+      "origin": "Norway"
+    }
+  }
+}

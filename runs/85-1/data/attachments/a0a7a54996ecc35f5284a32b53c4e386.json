@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-v4udivun Fresh Granite Keyboard",
+    "category": "bakery",
+    "price": 42.35,
+    "stock": 25,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

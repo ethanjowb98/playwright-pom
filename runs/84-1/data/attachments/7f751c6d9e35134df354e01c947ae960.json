@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-el4jikhn Luxurious Plastic Soap",
+    "category": "bakery",
+    "price": 43,
+    "stock": 17,
+    "details": {
+      "brand": "Mills - Kozey",
+      "origin": "Italy"
+    }
+  }
+}

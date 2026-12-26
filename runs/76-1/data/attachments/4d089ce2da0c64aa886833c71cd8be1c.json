@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0gjyyyib Ergonomic Metal Shirt",
+    "category": "snacks",
+    "price": 49.89,
+    "stock": 13,
+    "details": {
+      "brand": "Mueller - Maggio",
+      "origin": "Faroe Islands"
+    }
+  }
+}

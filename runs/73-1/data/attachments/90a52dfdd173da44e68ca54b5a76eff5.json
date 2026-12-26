@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "c7cd2eac-b370-43c6-a6c4-06cb990be17c",
+      "product_id": "7e4ba369-ff8b-49b9-99e5-5e67e4ec6f8e",
+      "product_name": "QA-2-rgnsdaeo Generic Rubber Shirt",
+      "price": 23.1,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-14T18:15:35.081759+00:00",
+      "updated_at": "2026-12-14T18:15:35.081759+00:00"
+    }
+  ]
+}

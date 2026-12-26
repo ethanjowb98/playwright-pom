@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-j5gxsp7n Fantastic Ceramic Towels",
+    "category": "household",
+    "stock": 26,
+    "details": {
+      "brand": "Goodwin - Bernhard",
+      "origin": "Argentina"
+    }
+  }
+}

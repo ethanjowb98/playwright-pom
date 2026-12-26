@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "id": "70ea4f87-083c-4944-8806-39f5d8c78591",
+      "order_number": "O54612",
+      "status": "pending",
+      "total_amount": 81.05,
+      "notes": null,
+      "created_at": "2026-12-25T09:45:44.139597+00:00",
+      "updated_at": "2026-12-25T09:45:44.139597+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-9l4j13nw Frozen Steel Salad",
+          "category": "pantry",
+          "quantity": 2,
+          "price": 17.11,
+          "temperature_zone": null
+        },
+        {
+          "product_name": "QA-1-jvzeaye0 Luxurious Cotton Cheese",
+          "category": "pantry",
+          "quantity": 3,
+          "price": 15.61,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

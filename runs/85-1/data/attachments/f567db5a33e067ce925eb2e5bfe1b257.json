@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-c7jn19nu Oriental Marble Chair",
+    "category": "other",
+    "price": 25.8,
+    "stock": 26,
+    "details": {
+      "brand": "Koss Inc",
+      "origin": "China"
+    }
+  }
+}

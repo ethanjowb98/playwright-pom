@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-blxdkoli Incredible Steel Mouse",
+    "category": "snacks",
+    "price": 31.94,
+    "stock": 16,
+    "details": {
+      "brand": "Dach-Murazik, Wilderman and Hills",
+      "origin": "Denmark"
+    }
+  }
+}

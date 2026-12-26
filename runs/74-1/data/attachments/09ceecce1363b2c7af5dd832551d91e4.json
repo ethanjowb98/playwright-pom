@@ -1,0 +1,15 @@
+{
+  "id": "da07e73e-896e-4267-8781-f22897bffbf1",
+  "product_name": "QA-1-mebrsu8a Ergonomic Metal Soap",
+  "category": "meat-seafood",
+  "price": 8,
+  "stock": 12,
+  "details": {
+    "brand": "Denesik, Reichert and Sanford",
+    "origin": "Bangladesh"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:51.806401+00:00"
+}

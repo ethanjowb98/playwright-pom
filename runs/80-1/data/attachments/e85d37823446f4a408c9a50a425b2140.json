@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "24e2ce15-3ec1-4c55-a639-cf0dc2e74a79",
+      "product_id": "7ed09a08-d42a-4d89-8c20-fd65331c400a",
+      "product_name": "QA-1-7j58jz8a Small Steel Fish",
+      "price": 21.39,
+      "category": "snacks",
+      "quantity": 3,
+      "created_at": "2026-12-21T09:56:29.989319+00:00",
+      "updated_at": "2026-12-21T09:56:29.989319+00:00"
+    }
+  ]
+}

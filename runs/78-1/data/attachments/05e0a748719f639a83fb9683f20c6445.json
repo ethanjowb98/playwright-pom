@@ -1,0 +1,15 @@
+{
+  "id": "3b1a5e3e-aa82-44f8-a734-82a3d332a54b",
+  "product_name": "QA-1-awsgx87h Modern Marble Pizza",
+  "category": "dairy-eggs",
+  "price": 13.22,
+  "stock": 39,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:03.361061+00:00"
+}

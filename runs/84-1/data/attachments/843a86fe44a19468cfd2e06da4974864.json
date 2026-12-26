@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-jhp9ry6w sort Bravo",
+    "category": "snacks",
+    "price": 1.08,
+    "stock": 25,
+    "details": {
+      "brand": "Hammes, Emmerich and Ferry",
+      "origin": "Liechtenstein"
+    }
+  }
+}

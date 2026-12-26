@@ -1,0 +1,15 @@
+{
+  "id": "222746d8-cbc7-46e4-a282-6fa531486932",
+  "product_name": "QA-2-qyfa928g Practical Steel Chicken",
+  "category": "household",
+  "price": 32.84,
+  "stock": 15,
+  "details": {
+    "brand": "Von Inc",
+    "origin": "Cyprus"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:48.022184+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-2u38z2tk Generic Ceramic Table",
+    "category": "snacks",
+    "price": 39.91,
+    "stock": 45,
+    "details": {
+      "brand": "Nikolaus, Thompson and Streich",
+      "origin": "Vanuatu"
+    }
+  }
+}

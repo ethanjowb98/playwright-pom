@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-ll6rsgck sort Alpha",
+    "category": "bakery",
+    "price": 24.62,
+    "stock": 28,
+    "details": {
+      "brand": "Wilderman Inc",
+      "origin": "Mauritania"
+    }
+  }
+}

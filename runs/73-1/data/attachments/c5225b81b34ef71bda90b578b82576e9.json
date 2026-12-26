@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cs7emdln Tasty Cotton Ball",
+    "category": "frozen",
+    "price": 23.24,
+    "stock": 41,
+    "details": {
+      "brand": "Buckridge, Kozey and Metz",
+      "origin": "Colombia"
+    }
+  }
+}

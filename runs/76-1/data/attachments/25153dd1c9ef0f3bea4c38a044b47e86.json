@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qj5jhr0b Oriental Aluminum Hat",
+    "category": "meat-seafood",
+    "price": 36.87,
+    "stock": 24,
+    "details": {
+      "brand": "Simonis-Willms - Rolfson",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

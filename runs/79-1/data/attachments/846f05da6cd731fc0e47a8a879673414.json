@@ -1,0 +1,15 @@
+{
+  "id": "d59c4e2f-b9b6-46e3-8917-a384c271b091",
+  "product_name": "QA-1-351kedku Generic Steel Chair",
+  "category": "frozen",
+  "price": 33.28,
+  "stock": 37,
+  "details": {
+    "brand": "Romaguera - Ernser",
+    "origin": "Bosnia and Herzegovina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:56:14.31972+00:00"
+}

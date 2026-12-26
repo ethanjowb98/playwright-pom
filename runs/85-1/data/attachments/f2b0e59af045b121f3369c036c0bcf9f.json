@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-7f7e4eyt Soft Cotton Pizza",
+    "category": "beverages",
+    "price": 26.58,
+    "stock": 39,
+    "details": {
+      "batch": "QA-6-lrcx8bng batch"
+    }
+  }
+}

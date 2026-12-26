@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ygpyamvh Fantastic Plastic Bike",
+    "category": "frozen",
+    "price": 32.93,
+    "stock": 22,
+    "details": {
+      "brand": "O'Kon, Rogahn and Legros",
+      "origin": "Thailand"
+    }
+  }
+}

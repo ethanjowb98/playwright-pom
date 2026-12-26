@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8y1f821o Awesome Plastic Chicken",
+    "category": "household",
+    "price": 35.98,
+    "stock": 41,
+    "details": {
+      "brand": "Mosciski Group",
+      "origin": "Gambia"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

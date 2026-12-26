@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8il4wron Ergonomic Bamboo Computer",
+    "category": "meat-seafood",
+    "price": 46.08,
+    "stock": 18,
+    "details": {
+      "brand": "Hintz - Hilpert",
+      "origin": "Honduras"
+    }
+  }
+}

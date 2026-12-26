@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8tsh5q1h Handcrafted Ceramic Car",
+    "category": "beverages",
+    "price": 6.37,
+    "stock": 17,
+    "details": {
+      "brand": "Kirlin, Pfannerstill and Witting",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

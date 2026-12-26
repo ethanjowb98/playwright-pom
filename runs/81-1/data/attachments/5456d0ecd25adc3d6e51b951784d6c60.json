@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-usdxwlbz Refined Aluminum Cheese",
+    "category": "other",
+    "price": 14.79,
+    "stock": 22,
+    "details": {
+      "brand": "Lynch, Gottlieb and Kilback",
+      "origin": "Philippines"
+    }
+  }
+}

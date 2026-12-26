@@ -1,0 +1,15 @@
+{
+  "id": "a133c686-bca6-4f13-acb7-83dbb4916890",
+  "product_name": "QA-1-9h99c7gk sort Charlie",
+  "category": "beverages",
+  "price": 10.83,
+  "stock": 33,
+  "details": {
+    "brand": "Nienow - Toy",
+    "origin": "Saint Helena"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:21:43.995952+00:00"
+}

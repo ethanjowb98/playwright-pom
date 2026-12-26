@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p434kyl7 Small Aluminum Sausages",
+    "category": "dairy-eggs",
+    "price": 42.51,
+    "stock": 31,
+    "details": {
+      "brand": "Fritsch Group",
+      "origin": "Angola"
+    }
+  }
+}

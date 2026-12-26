@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3xlfp6pd Licensed Metal Sausages",
+    "category": "bakery",
+    "price": 9.55,
+    "stock": 46,
+    "details": {
+      "brand": "Block - King",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

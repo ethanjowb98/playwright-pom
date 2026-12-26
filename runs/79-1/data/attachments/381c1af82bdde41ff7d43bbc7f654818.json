@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-hbr5376n sort Alpha",
+    "category": "dairy-eggs",
+    "price": 33.74,
+    "stock": 17,
+    "details": {
+      "brand": "DuBuque - Schmitt",
+      "origin": "Bulgaria"
+    }
+  }
+}

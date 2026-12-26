@@ -1,0 +1,15 @@
+{
+  "id": "8e714a58-01c9-49af-a75a-a74db59b39ed",
+  "product_name": "QA-1-20702ekr Tasty Bamboo Pants",
+  "category": "fresh-produce",
+  "price": 27.99,
+  "stock": 17,
+  "details": {
+    "brand": "Osinski - Carter",
+    "origin": "Denmark"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:39:34.282471+00:00"
+}

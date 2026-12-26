@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3oi264fr Modern Silk Shirt",
+    "category": "dairy-eggs",
+    "price": 43.26,
+    "stock": 41,
+    "details": {
+      "brand": "Nicolas - Howell",
+      "origin": "Kuwait"
+    }
+  }
+}

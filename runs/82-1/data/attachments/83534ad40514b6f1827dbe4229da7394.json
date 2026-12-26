@@ -1,0 +1,15 @@
+{
+  "id": "5c86d03b-08e8-45e8-865c-528b992ad32c",
+  "product_name": "QA-1-u4jadpzk Soft Marble Salad",
+  "category": "bakery",
+  "price": 17.74,
+  "stock": 36,
+  "details": {
+    "brand": "Zboncak - Skiles",
+    "origin": "Syrian Arab Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:28.440361+00:00"
+}

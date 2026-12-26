@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5hp6fy1n Awesome Silk Shirt",
+    "category": "frozen",
+    "price": 11.16,
+    "stock": 43,
+    "details": {
+      "brand": "Pouros, Hills and O'Kon",
+      "origin": "Saint Helena"
+    }
+  }
+}

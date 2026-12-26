@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1a8gu185 Oriental Silk Hat",
+    "category": "snacks",
+    "price": 14.88,
+    "stock": 11,
+    "details": {
+      "brand": "Kreiger - Mertz",
+      "origin": "Namibia"
+    }
+  }
+}

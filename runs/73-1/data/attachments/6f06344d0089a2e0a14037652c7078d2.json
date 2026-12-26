@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-x4gjtuhs Unbranded Bamboo Cheese",
+    "category": "snacks",
+    "price": 42.69,
+    "stock": 49,
+    "details": {
+      "brand": "Bechtelar - Hackett",
+      "origin": "Guam"
+    }
+  }
+}

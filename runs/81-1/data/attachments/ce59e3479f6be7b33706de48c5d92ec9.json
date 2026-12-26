@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-ofprfta8 Unbranded Bamboo Bike",
+    "category": "snacks",
+    "price": 14.2,
+    "stock": 22,
+    "details": {
+      "brand": "Barton - Sanford",
+      "origin": "Niue"
+    }
+  }
+}

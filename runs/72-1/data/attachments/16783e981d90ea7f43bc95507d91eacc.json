@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "6b20d05f-34e8-4b38-a657-0b954b837d7d",
+    "order_number": "O47035",
+    "status": "pending",
+    "total_amount": 128.31,
+    "created_at": "2026-12-13T16:53:50.741396+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-qbkx7zd5 Gorgeous Metal Cheese",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 42.77,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "040925d5-b39d-49a8-98bc-01f611ef3dd7",
+  "product_name": "QA-1-u7awbvgu sort Bravo",
+  "category": "pantry",
+  "price": 1.01,
+  "stock": 20,
+  "details": {
+    "brand": "Kertzmann, Hansen and Legros",
+    "origin": "Greece"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:52:58.052275+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-tm28r6j8 Sleek Steel Keyboard",
+    "category": "frozen",
+    "price": 36.49,
+    "stock": 49,
+    "details": {
+      "brand": "Goyette LLC",
+      "origin": "Cameroon"
+    },
+    "weighted": true
+  }
+}

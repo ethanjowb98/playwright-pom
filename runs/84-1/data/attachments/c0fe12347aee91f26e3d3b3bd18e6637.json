@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-3ho4lru3 Elegant Bamboo Keyboard",
+    "category": "bakery",
+    "price": 9.35,
+    "stock": 44,
+    "details": {
+      "brand": "Skiles, Robel and Lang",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

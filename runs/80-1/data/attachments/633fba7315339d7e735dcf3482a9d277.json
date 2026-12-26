@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-47y5ynle Intelligent Wooden Pizza",
+    "category": "meat-seafood",
+    "price": 13.6,
+    "stock": 22,
+    "details": {
+      "brand": "O'Connell - Wisoky",
+      "origin": "Slovenia"
+    }
+  }
+}

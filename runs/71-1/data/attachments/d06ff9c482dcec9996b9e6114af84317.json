@@ -1,0 +1,15 @@
+{
+  "id": "ba938c3f-aeae-474e-8684-27654d241f16",
+  "product_name": "QA-2-pff48w9u Awesome Silk Shirt",
+  "category": "household",
+  "price": 16.03,
+  "stock": 41,
+  "details": {
+    "brand": "Goyette LLC",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:27.875066+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zmxtmpc5 Gorgeous Aluminum Bike",
+    "category": "bakery",
+    "price": 27.93,
+    "stock": 41,
+    "details": {
+      "brand": "Balistreri - Veum",
+      "origin": "Japan"
+    }
+  }
+}

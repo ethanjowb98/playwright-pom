@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-cchxndnd Luxurious Wooden Chicken",
+    "category": "dairy-eggs",
+    "price": 7.03,
+    "stock": 14,
+    "details": {
+      "brand": "Marquardt - Hermiston",
+      "origin": "Tokelau"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

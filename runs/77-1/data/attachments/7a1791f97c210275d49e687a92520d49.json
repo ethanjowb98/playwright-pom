@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-70guc5hc sort Charlie",
+    "category": "fresh-produce",
+    "price": 42.33,
+    "stock": 28,
+    "details": {
+      "brand": "Schumm, Gibson and Corwin",
+      "origin": "Tanzania"
+    }
+  }
+}

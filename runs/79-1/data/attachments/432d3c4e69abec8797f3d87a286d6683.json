@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w5ysuheu Soft Plastic Fish",
+    "category": "dairy-eggs",
+    "price": 19.2,
+    "stock": 37,
+    "details": {
+      "brand": "Bins Inc",
+      "origin": "North Macedonia"
+    }
+  }
+}

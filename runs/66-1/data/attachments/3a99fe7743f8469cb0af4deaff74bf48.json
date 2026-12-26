@@ -1,0 +1,15 @@
+{
+  "id": "9a7153c3-7e98-4100-96d1-3b3e5f1a39ec",
+  "product_name": "QA-2-6v90xmr5 Elegant Silk Pants",
+  "category": "meat-seafood",
+  "price": 4.23,
+  "stock": 32,
+  "details": {
+    "brand": "McDermott - Lindgren",
+    "origin": "Congo"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:21:46.455575+00:00"
+}

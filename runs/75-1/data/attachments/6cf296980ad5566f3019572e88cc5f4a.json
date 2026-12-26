@@ -1,0 +1,19 @@
+{
+  "id": "b4fdbf41-7d64-47b8-8529-5a8a40a364c0",
+  "order_number": "O33796",
+  "status": "pending",
+  "total_amount": 15.02,
+  "notes": "updated",
+  "created_at": "2026-12-16T13:54:06.687791+00:00",
+  "updated_at": "2026-12-16T13:54:06.687791+00:00",
+  "items": [
+    {
+      "product_id": "14604635-2c91-47fa-b2f4-c3052f83f242",
+      "product_name": "QA-1-ek5m1j8a Oriental Bamboo Pants",
+      "category": "snacks",
+      "quantity": 1,
+      "price": 15.02,
+      "temperature_zone": null
+    }
+  ]
+}

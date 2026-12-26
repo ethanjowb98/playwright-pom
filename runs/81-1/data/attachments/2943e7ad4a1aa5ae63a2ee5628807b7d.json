@@ -1,0 +1,15 @@
+{
+  "id": "edc4f55c-3a89-4f61-85ef-a6ba3e50e808",
+  "product_name": "QA-1-ruduxeko Handmade Ceramic Soap",
+  "category": "pantry",
+  "price": 4.55,
+  "stock": 19,
+  "details": {
+    "brand": "Abbott, McLaughlin and Ankunding",
+    "origin": "Sint Maarten"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:46:00.157293+00:00"
+}

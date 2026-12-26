@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2i1j3uxy Refined Plastic Tuna",
+    "category": "fresh-produce",
+    "price": 22.94,
+    "stock": 19,
+    "details": {
+      "brand": "Braun, Hayes and Pfeffer",
+      "origin": "Martinique"
+    }
+  }
+}

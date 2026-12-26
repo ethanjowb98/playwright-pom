@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-koe15f8y Soft Plastic Hat",
+    "category": "beverages",
+    "price": 46.56,
+    "stock": 36,
+    "details": {
+      "brand": "Bayer - Gusikowski",
+      "origin": "Iraq"
+    }
+  }
+}

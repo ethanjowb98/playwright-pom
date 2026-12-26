@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o2f76y2w Ergonomic Gold Fish",
+    "category": "frozen",
+    "price": 32.91,
+    "stock": 13,
+    "details": {
+      "brand": "Schmidt LLC",
+      "origin": "Comoros"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "c01256e4-10c2-4db7-b311-95fd547914ff",
+  "order_number": "O60912",
+  "status": "pending",
+  "total_amount": 44.15,
+  "notes": null,
+  "created_at": "2026-12-23T09:23:50.524011+00:00",
+  "updated_at": "2026-12-23T09:23:50.524011+00:00",
+  "items": [
+    {
+      "product_id": "a821643f-af56-497f-b7b6-7733be7aedbf",
+      "product_name": "QA-1-nttzmi72 Generic Silk Computer",
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "price": 10.97,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "ae31bc2c-448d-499d-95eb-83ca489b2292",
+      "product_name": "QA-1-zc65bg5l Recycled Bronze Pizza",
+      "category": "beverages",
+      "quantity": 2,
+      "price": 5.62,
+      "temperature_zone": null
+    }
+  ]
+}

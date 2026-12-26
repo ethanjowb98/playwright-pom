@@ -1,0 +1,15 @@
+{
+  "id": "39b6476b-5307-4f6f-be83-3afb09c1b563",
+  "product_name": "QA-8-n5v10djm sort Bravo",
+  "category": "meat-seafood",
+  "price": 34.05,
+  "stock": 49,
+  "details": {
+    "brand": "McClure Group",
+    "origin": "Vanuatu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:24.97239+00:00"
+}

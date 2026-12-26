@@ -1,0 +1,15 @@
+{
+  "id": "8fa5770f-2c83-46fe-b05c-e12ea9e0be99",
+  "product_name": "QA-1-sdnfulw4 Luxurious Metal Hat",
+  "category": "snacks",
+  "price": 6.97,
+  "stock": 12,
+  "details": {
+    "brand": "Macejkovic LLC",
+    "origin": "Poland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:57:46.818831+00:00"
+}

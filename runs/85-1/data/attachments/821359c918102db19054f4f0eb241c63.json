@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-aga99y2r Handmade Granite Computer",
+    "category": "bakery",
+    "price": 17.44,
+    "stock": 19,
+    "details": {
+      "brand": "Swaniawski - Bergstrom",
+      "origin": "Germany"
+    }
+  }
+}

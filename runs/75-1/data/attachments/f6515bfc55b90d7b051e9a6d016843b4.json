@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "6fbfa853-b3c1-4bf1-9878-1508080974da",
+    "order_number": "O39347",
+    "status": "pending",
+    "total_amount": 33.34,
+    "created_at": "2026-12-16T13:55:47.302054+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-aknzmfpi Handmade Rubber Soap",
+        "category": "household",
+        "quantity": 1,
+        "price": 33.34,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

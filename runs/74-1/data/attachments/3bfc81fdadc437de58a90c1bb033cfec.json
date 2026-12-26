@@ -1,0 +1,15 @@
+{
+  "id": "72a82592-c4a6-45ff-ac6e-1b9398d2fb05",
+  "product_name": "QA-7-0tgbvy9i sort Bravo",
+  "category": "frozen",
+  "price": 31.58,
+  "stock": 43,
+  "details": {
+    "brand": "Oberbrunner - Carroll",
+    "origin": "Kazakhstan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:34.046584+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-5mqmi2at Tasty Concrete Chair",
+    "category": "snacks",
+    "price": 43.47,
+    "stock": 30,
+    "details": {
+      "brand": "Christiansen - Miller",
+      "origin": "Malta"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

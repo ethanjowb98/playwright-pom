@@ -1,0 +1,15 @@
+{
+  "id": "23404f65-2826-419a-a015-4bb209239d2f",
+  "product_name": "QA-2-oyvp25w7 Oriental Wooden Car",
+  "category": "meat-seafood",
+  "price": 42.76,
+  "stock": 27,
+  "details": {
+    "brand": "Konopelski-Gottlieb - Treutel",
+    "origin": "Guadeloupe"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:28:55.718131+00:00"
+}

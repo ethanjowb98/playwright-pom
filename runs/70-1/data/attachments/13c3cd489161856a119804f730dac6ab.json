@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2ghc5v6w Elegant Wooden Tuna",
+    "category": "meat-seafood",
+    "price": 13.68,
+    "stock": 35,
+    "details": {
+      "brand": "Leffler, Bahringer-Ondricka and Schumm",
+      "origin": "Monaco"
+    }
+  }
+}

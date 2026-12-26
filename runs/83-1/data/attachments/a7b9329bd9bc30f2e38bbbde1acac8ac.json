@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pym88mgo Intelligent Plastic Table",
+    "category": "bakery",
+    "price": 46.05,
+    "stock": 20,
+    "details": {
+      "brand": "Stanton, Bins and Wisoky",
+      "origin": "Cameroon"
+    }
+  }
+}

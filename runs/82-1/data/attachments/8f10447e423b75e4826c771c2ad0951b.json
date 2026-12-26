@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uyrzw2e3 Intelligent Wooden Gloves",
+    "category": "other",
+    "price": 29.91,
+    "stock": 47,
+    "details": {
+      "brand": "Terry, Jast and Carter",
+      "origin": "Germany"
+    }
+  }
+}

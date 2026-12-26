@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5pbtb2oa Intelligent Metal Table",
+    "category": "frozen",
+    "price": 44.94,
+    "stock": 50,
+    "details": {
+      "brand": "Considine-Green, Cummings and Ortiz-Smith",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

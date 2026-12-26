@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-hxu2gs4q Handmade Plastic Bike",
+    "category": "other",
+    "price": 15.46,
+    "stock": 45,
+    "details": {
+      "brand": "Pacocha and Sons",
+      "origin": "Honduras"
+    }
+  }
+}

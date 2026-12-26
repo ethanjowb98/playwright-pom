@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0yu0iylo Fantastic Granite Car",
+    "category": "household",
+    "price": 37.83,
+    "stock": 18,
+    "details": {
+      "brand": "Boyer - McClure",
+      "origin": "Bahrain"
+    }
+  }
+}

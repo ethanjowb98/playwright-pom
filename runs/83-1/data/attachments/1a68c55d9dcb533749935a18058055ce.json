@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-z0llbgqw Gorgeous Metal Shoes",
+    "category": "bakery",
+    "price": 14.41,
+    "stock": 30,
+    "details": {
+      "brand": "Beatty - Kertzmann",
+      "origin": "Burundi"
+    },
+    "temperature_zone": "Dry"
+  }
+}

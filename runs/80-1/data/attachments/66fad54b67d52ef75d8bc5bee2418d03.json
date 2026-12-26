@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zj393vg3 Small Marble Mouse",
+    "category": "pantry",
+    "price": 21.82,
+    "stock": 30,
+    "details": {
+      "brand": "Bartell, Predovic and Greenholt",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

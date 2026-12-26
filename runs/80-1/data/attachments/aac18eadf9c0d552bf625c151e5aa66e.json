@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-y4p3dwgs Generic Steel Bike",
+    "category": "household",
+    "price": 44.36,
+    "stock": 23,
+    "details": {
+      "brand": "Farrell - Rice",
+      "origin": "South Sudan"
+    }
+  }
+}

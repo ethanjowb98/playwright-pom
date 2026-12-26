@@ -1,0 +1,15 @@
+{
+  "id": "d35979aa-3dd6-47af-b661-80c369ba943b",
+  "product_name": "QA-3-q7m894dr Electronic Bamboo Sausages",
+  "category": "snacks",
+  "price": 37.18,
+  "stock": 28,
+  "details": {
+    "brand": "Aufderhar Group",
+    "origin": "Italy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:33.181345+00:00"
+}

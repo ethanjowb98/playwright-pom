@@ -1,0 +1,15 @@
+{
+  "id": "108e616c-be56-4833-bf70-954ec2fbbb71",
+  "product_name": "QA-1-dtvjkk1h Generic Granite Bike",
+  "category": "fresh-produce",
+  "price": 47.15,
+  "stock": 22,
+  "details": {
+    "brand": "Baumbach-Kohler, Cartwright and Ernser",
+    "origin": "Australia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:54:36.195379+00:00"
+}

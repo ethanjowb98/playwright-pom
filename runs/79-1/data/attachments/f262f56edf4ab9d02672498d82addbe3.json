@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-k5fncj6j Frozen Concrete Pizza",
+    "category": "bakery",
+    "price": 32.12,
+    "stock": 12,
+    "details": {
+      "brand": "Greenholt - Cole",
+      "origin": "Costa Rica"
+    }
+  }
+}

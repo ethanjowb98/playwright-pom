@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4e0h4b90 Fresh Gold Bike",
+    "category": "household",
+    "price": 44.23,
+    "stock": 41,
+    "details": {
+      "brand": "Gulgowski - Schneider",
+      "origin": "Sweden"
+    }
+  }
+}

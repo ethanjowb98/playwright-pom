@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tav1podf Unbranded Plastic Cheese",
+    "category": "dairy-eggs",
+    "price": 45.53,
+    "stock": 13,
+    "details": {
+      "brand": "Lakin, O'Conner and Jast-Rau",
+      "origin": "Turkey"
+    }
+  }
+}

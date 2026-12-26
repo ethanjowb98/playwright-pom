@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-50o36zpj Bespoke Bronze Car",
+    "category": "pantry",
+    "price": 41.84,
+    "stock": 48,
+    "details": {
+      "brand": "Cassin - Lehner",
+      "origin": "Malawi"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-a5vim9jv Rustic Plastic Car",
+    "category": "household",
+    "price": 11.65,
+    "stock": 18,
+    "details": {
+      "brand": "Okuneva LLC",
+      "origin": "Marshall Islands"
+    }
+  }
+}

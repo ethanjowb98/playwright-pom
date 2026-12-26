@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "212ac020-a622-4399-87f8-f15e95a2cab9",
+    "order_number": "O33306",
+    "status": "pending",
+    "total_amount": 82.48,
+    "created_at": "2026-12-23T09:26:49.258987+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ec7xc29y Small Marble Fish",
+        "category": "fresh-produce",
+        "quantity": 2,
+        "price": 41.24,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

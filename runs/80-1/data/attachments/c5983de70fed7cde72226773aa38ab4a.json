@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hs8pfusb Oriental Rubber Computer",
+    "category": "meat-seafood",
+    "price": 40.74,
+    "stock": 2,
+    "details": {
+      "brand": "Schultz, Waelchi and Cremin",
+      "origin": "United Kingdom"
+    }
+  }
+}

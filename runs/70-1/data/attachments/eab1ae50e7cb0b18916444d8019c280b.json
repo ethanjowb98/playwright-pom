@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lrsw55cr Gorgeous Ceramic Salad",
+    "category": "snacks",
+    "price": 17.31,
+    "stock": 15,
+    "details": {
+      "brand": "Russel - Franey",
+      "origin": "Cyprus"
+    }
+  }
+}

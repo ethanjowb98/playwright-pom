@@ -1,0 +1,1 @@
+{"id":"77c94a157568c505660675c06a36101b.259864bbb84e0941359ea9e4c0db04ac","fullName":"api/auth.api.spec.ts › Auth API › should return 401 when a product is updated with a missing api key","name":"should return 401 when a product is updated with a missing api key","status":"passed","testResultsByEnv":{"default":"1967a2a307b1dd4c3b94e3a4a2e662c6"}}

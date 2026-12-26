@@ -1,0 +1,15 @@
+{
+  "id": "7264b34f-95e9-4a02-a121-fc45bef8ecce",
+  "product_name": "QA-1-p9vv0xhe Elegant Gold Bike",
+  "category": "frozen",
+  "price": 14.15,
+  "stock": 35,
+  "details": {
+    "brand": "Predovic LLC",
+    "origin": "Antarctica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:43:02.644646+00:00"
+}

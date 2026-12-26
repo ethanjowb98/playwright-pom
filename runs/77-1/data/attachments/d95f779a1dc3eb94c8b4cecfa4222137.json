@@ -1,0 +1,15 @@
+{
+  "id": "f5e3b872-2b60-4cd3-9aa7-8c32e7caf68d",
+  "product_name": "QA-8-h7xg9j24 Electronic Wooden Salad",
+  "category": "pantry",
+  "price": 30.96,
+  "stock": 20,
+  "details": {
+    "brand": "Morissette-O'Reilly, Christiansen and Bahringer",
+    "origin": "Liechtenstein"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:31.856331+00:00"
+}

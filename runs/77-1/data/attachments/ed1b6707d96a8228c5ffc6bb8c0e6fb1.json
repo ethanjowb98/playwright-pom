@@ -1,0 +1,27 @@
+{
+  "id": "1c57114c-392e-4026-890f-c0f162266ab9",
+  "order_number": "O68982",
+  "status": "pending",
+  "total_amount": 107.02,
+  "notes": null,
+  "created_at": "2026-12-18T09:01:49.858571+00:00",
+  "updated_at": "2026-12-18T09:01:49.858571+00:00",
+  "items": [
+    {
+      "product_id": "e7192983-b16e-4769-afaf-0bd99ab34abf",
+      "product_name": "QA-1-wvwvh3p4 Incredible Silk Pizza",
+      "category": "other",
+      "quantity": 3,
+      "price": 18.08,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "217f9aa7-28ff-4d39-af81-f4a67558fd6f",
+      "product_name": "QA-1-ly2wc08v Rustic Ceramic Fish",
+      "category": "pantry",
+      "quantity": 2,
+      "price": 26.39,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-uwjd9gp5 Ergonomic Silk Soap",
+    "category": "meat-seafood",
+    "price": 30.33,
+    "stock": 43,
+    "details": {
+      "brand": "Frami LLC",
+      "origin": "Cyprus"
+    },
+    "weighted": true
+  }
+}

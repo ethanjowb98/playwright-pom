@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ccvo755y Gorgeous Concrete Chicken",
+    "category": "household",
+    "price": 47.38,
+    "stock": 40,
+    "details": {
+      "brand": "Brown-Cronin LLC",
+      "origin": "Tajikistan"
+    }
+  }
+}

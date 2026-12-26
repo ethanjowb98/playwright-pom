@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "b9ba858e-5509-437d-8403-a01373205757",
+    "order_number": "O65061",
+    "status": "pending",
+    "total_amount": 92.33,
+    "created_at": "2026-12-21T09:55:49.276983+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-xsl2ggpz Fantastic Cotton Sausages",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 46.1,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-fi5tbdyg Intelligent Metal Chair",
+        "category": "household",
+        "quantity": 3,
+        "price": 13.59,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-3hazy4r9 Awesome Silk Chips",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 5.46,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

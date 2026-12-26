@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3fo0ib32 Soft Metal Towels",
+    "category": "bakery",
+    "price": 26.59,
+    "stock": 48,
+    "details": {
+      "brand": "Kihn Inc",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

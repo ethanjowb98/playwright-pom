@@ -1,0 +1,15 @@
+{
+  "id": "43badd91-7455-4aaa-b781-0508f1fd1d3d",
+  "product_name": "QA-1-kj6ne5xc Frozen Metal Chicken",
+  "category": "household",
+  "price": 8.24,
+  "stock": 34,
+  "details": {
+    "brand": "Kuvalis, Torp and Terry",
+    "origin": "French Southern Territories"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:44:38.526007+00:00"
+}

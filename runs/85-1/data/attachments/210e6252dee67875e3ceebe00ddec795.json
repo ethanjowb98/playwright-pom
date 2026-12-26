@@ -1,0 +1,15 @@
+{
+  "id": "8e96fba2-a16b-4ecc-899b-dbc4184acf5c",
+  "product_name": "QA-1-0jjepbfc Electronic Silk Mouse",
+  "category": "meat-seafood",
+  "price": 18.41,
+  "stock": 37,
+  "details": {
+    "brand": "Windler LLC",
+    "origin": "French Southern Territories"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:15:43.017936+00:00"
+}

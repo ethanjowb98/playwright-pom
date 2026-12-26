@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-4ygzvvfh Awesome Steel Towels",
+    "category": "snacks",
+    "price": 42.67,
+    "stock": 39,
+    "details": {
+      "brand": "Conroy LLC",
+      "origin": "Uruguay"
+    }
+  }
+}

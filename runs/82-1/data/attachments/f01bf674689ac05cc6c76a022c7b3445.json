@@ -1,0 +1,15 @@
+{
+  "id": "cb8c7831-86e8-4821-9038-6d7d9db3ddd4",
+  "product_name": "QA-1-cxw93r2c Elegant Concrete Cheese",
+  "category": "other",
+  "price": 1.14,
+  "stock": 29,
+  "details": {
+    "brand": "Hamill LLC",
+    "origin": "Seychelles"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:25:08.257353+00:00"
+}

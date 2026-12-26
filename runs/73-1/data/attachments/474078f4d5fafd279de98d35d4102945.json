@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "6a3a4faa-89b9-4607-83c8-0f0de6a9b98a",
+    "order_number": "O57691",
+    "status": "pending",
+    "total_amount": 68.77,
+    "created_at": "2026-12-14T18:15:44.976403+00:00",
+    "items": [
+      {
+        "product_name": "QA-2-jhuf4soh Refined Bamboo Ball",
+        "category": "other",
+        "quantity": 3,
+        "price": 19.55,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-2-oi7kua8z Gorgeous Silk Sausages",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 10.12,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

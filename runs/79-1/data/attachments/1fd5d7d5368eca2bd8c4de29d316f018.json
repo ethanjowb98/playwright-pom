@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m2moxwxe Intelligent Marble Shirt",
+    "category": "dairy-eggs",
+    "price": 9.26,
+    "stock": 41,
+    "details": {
+      "brand": "Hoppe LLC",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5b9y8r3q Oriental Granite Keyboard",
+    "category": "bakery",
+    "price": 49.73,
+    "stock": 49,
+    "details": {
+      "brand": "Bechtelar, Ziemann and Christiansen",
+      "origin": "Kiribati"
+    }
+  }
+}

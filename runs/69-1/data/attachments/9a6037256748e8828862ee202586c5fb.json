@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s9sdkuro Awesome Concrete Tuna",
+    "category": "pantry",
+    "price": 11.74,
+    "stock": 35,
+    "details": {
+      "brand": "Leannon - Streich",
+      "origin": "China"
+    }
+  }
+}

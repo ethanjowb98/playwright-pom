@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g4g0y9km Practical Rubber Bacon",
+    "category": "frozen",
+    "price": 29.11,
+    "stock": 40,
+    "details": {
+      "brand": "Thiel, Herman and Hauck",
+      "origin": "Kazakhstan"
+    }
+  }
+}

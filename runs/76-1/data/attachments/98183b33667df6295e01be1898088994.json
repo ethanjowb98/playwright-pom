@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rqq9vp4c Gorgeous Silk Bike",
+    "category": "snacks",
+    "price": 45.5,
+    "stock": 2,
+    "details": {
+      "brand": "Hickle - Zieme",
+      "origin": "Liberia"
+    }
+  }
+}

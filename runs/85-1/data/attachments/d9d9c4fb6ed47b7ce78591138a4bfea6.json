@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sc9b80ny Recycled Steel Cheese",
+    "category": "other",
+    "price": 1.2,
+    "stock": 31,
+    "details": {
+      "brand": "Parker, Herzog and Konopelski",
+      "origin": "San Marino"
+    }
+  }
+}

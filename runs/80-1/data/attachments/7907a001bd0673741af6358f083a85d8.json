@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qf63nt5f sort Bravo",
+    "category": "fresh-produce",
+    "price": 37.63,
+    "stock": 47,
+    "details": {
+      "brand": "Gleason, Hickle and Collier",
+      "origin": "Moldova"
+    }
+  }
+}

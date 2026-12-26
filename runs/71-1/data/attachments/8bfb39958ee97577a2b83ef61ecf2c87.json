@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wvca4v2k Soft Granite Ball",
+    "price": 33.91,
+    "stock": 11,
+    "details": {
+      "brand": "Krajcik - Lueilwitz",
+      "origin": "Taiwan"
+    }
+  }
+}

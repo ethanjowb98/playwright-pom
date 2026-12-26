@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-gkp6tt4o Intelligent Plastic Pants",
+    "category": "frozen",
+    "price": 35.4,
+    "stock": 30,
+    "details": {
+      "brand": "Grady - Abbott",
+      "origin": "Ireland"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

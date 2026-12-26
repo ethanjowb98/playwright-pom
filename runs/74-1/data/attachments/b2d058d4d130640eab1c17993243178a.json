@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-q0begpw0 Fresh Metal Shirt",
+    "category": "beverages",
+    "price": 19.77,
+    "stock": 30,
+    "details": {
+      "brand": "Schroeder, Barton and Reilly",
+      "origin": "Jersey"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

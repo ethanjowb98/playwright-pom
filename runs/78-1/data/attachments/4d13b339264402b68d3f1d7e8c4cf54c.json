@@ -1,0 +1,11 @@
+{
+  "message": "Quantity updated",
+  "data": {
+    "id": "e16d4365-3eb1-4619-abb5-fdf8842a47f5",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "product_id": "077f85fa-c2eb-47ba-ab89-e61198c6555f",
+    "quantity": 2,
+    "created_at": "2026-12-19T08:48:48.87079+00:00",
+    "updated_at": "2026-12-19T08:48:49.44916+00:00"
+  }
+}

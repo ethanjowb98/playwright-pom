@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-98hdhj8o Incredible Cotton Pants",
+    "category": "fresh-produce",
+    "price": 46.73,
+    "stock": 15,
+    "details": {
+      "brand": "Hayes Group",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

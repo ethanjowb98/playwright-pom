@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f9wdhsf8 Practical Granite Chips",
+    "category": "frozen",
+    "price": 25.09,
+    "stock": 16,
+    "details": {
+      "brand": "Gusikowski - Schmitt",
+      "origin": "Japan"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

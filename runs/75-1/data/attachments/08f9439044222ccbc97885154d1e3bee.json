@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-7jvaxwky Handmade Aluminum Ball",
+    "category": "frozen",
+    "price": 43.04,
+    "stock": 27,
+    "details": {
+      "brand": "Medhurst - Muller-Ferry",
+      "origin": "Zimbabwe"
+    }
+  }
+}

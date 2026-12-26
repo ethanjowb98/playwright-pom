@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-837gawzb sort Charlie",
+    "category": "frozen",
+    "price": 41.09,
+    "stock": 29,
+    "details": {
+      "brand": "Bogisich Group",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

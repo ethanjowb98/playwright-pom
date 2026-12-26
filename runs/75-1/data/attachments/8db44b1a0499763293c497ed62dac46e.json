@@ -1,0 +1,15 @@
+{
+  "id": "2c55d975-1633-41c4-a50b-c7ca01ec9cbd",
+  "product_name": "QA-7-50j3z7ss sort Bravo",
+  "category": "bakery",
+  "price": 12.77,
+  "stock": 44,
+  "details": {
+    "brand": "Langosh Group",
+    "origin": "French Guiana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:50.526721+00:00"
+}

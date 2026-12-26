@@ -1,0 +1,15 @@
+{
+  "id": "28b3eda1-9550-4bc1-9f76-fc1a67e077ea",
+  "product_name": "QA-5-l1wcur6q Luxurious Silk Pants",
+  "category": "bakery",
+  "price": 9.44,
+  "stock": 36,
+  "details": {
+    "brand": "Bauch - Steuber",
+    "origin": "Egypt"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:15:32.935398+00:00"
+}

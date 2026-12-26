@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oluuxpno Rustic Metal Tuna",
+    "category": "bakery",
+    "price": 14.62,
+    "stock": 31,
+    "details": {
+      "brand": "Bednar, Terry and Gottlieb",
+      "origin": "Gabon"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rwgnwsjj Unbranded Ceramic Soap",
+    "category": "household",
+    "price": 34.96,
+    "stock": 35,
+    "details": {
+      "brand": "West - Herzog",
+      "origin": "Armenia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0hy4onu1 Practical Aluminum Soap",
+    "category": "bakery",
+    "price": 35.2,
+    "stock": 31,
+    "details": {
+      "brand": "O'Hara and Sons",
+      "origin": "Brazil"
+    }
+  }
+}

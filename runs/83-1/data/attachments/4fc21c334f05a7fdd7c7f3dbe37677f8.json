@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4ih7fet4 Sleek Silk Chips",
+    "category": "frozen",
+    "price": 36.4,
+    "stock": 37,
+    "details": {
+      "brand": "Hickle, Kunze and Daniel",
+      "origin": "Liechtenstein"
+    }
+  }
+}

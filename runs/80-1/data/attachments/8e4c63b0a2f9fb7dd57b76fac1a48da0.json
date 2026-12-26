@@ -1,0 +1,15 @@
+{
+  "id": "c8d7d339-fecf-427d-8661-73ed14fe28d4",
+  "product_name": "QA-1-3hazy4r9 Awesome Silk Chips",
+  "category": "fresh-produce",
+  "price": 5.46,
+  "stock": 48,
+  "details": {
+    "brand": "Koss - Durgan",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:55:46.127215+00:00"
+}

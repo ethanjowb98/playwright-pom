@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-scauytrk Incredible Plastic Ball",
+    "category": "household",
+    "price": 49.21,
+    "stock": 24,
+    "details": {
+      "brand": "Brown Inc",
+      "origin": "Norway"
+    }
+  }
+}

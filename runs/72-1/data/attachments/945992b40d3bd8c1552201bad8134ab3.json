@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-gaj9rj1p Handcrafted Plastic Pants",
+    "category": "dairy-eggs",
+    "price": 39.74,
+    "stock": 25,
+    "details": {
+      "brand": "Simonis - Beatty",
+      "origin": "Cayman Islands"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

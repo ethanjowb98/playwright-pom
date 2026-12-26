@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rkypjt5h Incredible Metal Pizza",
+    "category": "other",
+    "price": 28.2,
+    "stock": 39,
+    "details": {
+      "brand": "Lemke and Sons",
+      "origin": "Eswatini"
+    }
+  }
+}

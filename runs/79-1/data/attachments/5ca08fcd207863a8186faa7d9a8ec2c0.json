@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "other",
+    "price": 36.17,
+    "stock": 29,
+    "details": {
+      "brand": "Bednar LLC",
+      "origin": "Zambia"
+    }
+  }
+}

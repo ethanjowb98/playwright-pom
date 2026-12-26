@@ -1,0 +1,15 @@
+{
+  "id": "c63d382a-7c17-4e8c-9154-d7ce337af94d",
+  "product_name": "QA-2-56ktzeke Awesome Granite Shirt",
+  "category": "pantry",
+  "price": 35.07,
+  "stock": 21,
+  "details": {
+    "brand": "Lehner - Skiles",
+    "origin": "Botswana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:01.322934+00:00"
+}

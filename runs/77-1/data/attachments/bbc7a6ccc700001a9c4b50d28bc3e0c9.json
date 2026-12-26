@@ -1,0 +1,15 @@
+{
+  "id": "f167a44c-9603-4191-becc-50536db5ca4a",
+  "product_name": "QA-1-jsze5l1t Practical Steel Towels",
+  "category": "beverages",
+  "price": 25.05,
+  "stock": 35,
+  "details": {
+    "brand": "Fadel, Weissnat and Gottlieb",
+    "origin": "Nicaragua"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:02:36.818833+00:00"
+}

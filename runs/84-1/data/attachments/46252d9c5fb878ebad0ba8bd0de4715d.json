@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5s4mlm4w Unbranded Bronze Shoes",
+    "category": "fresh-produce",
+    "price": 47.02,
+    "stock": 38,
+    "details": {
+      "brand": "Pollich Group",
+      "origin": "Montenegro"
+    }
+  }
+}

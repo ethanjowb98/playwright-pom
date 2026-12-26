@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-i59hcvpg Fantastic Bronze Computer",
+    "category": "beverages",
+    "price": 44.03,
+    "stock": 35,
+    "details": {
+      "brand": "Bogan - Hayes",
+      "origin": "Sint Maarten"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

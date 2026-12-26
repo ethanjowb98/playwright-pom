@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3ki66kqx Oriental Concrete Bike",
+    "category": "fresh-produce",
+    "price": 12.09,
+    "stock": 22,
+    "details": {
+      "brand": "Rippin LLC",
+      "origin": "Japan"
+    },
+    "temperature_zone": "Dry"
+  }
+}

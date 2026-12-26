@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-kvxe8t3u Unbranded Bronze Pants",
+    "category": "dairy-eggs",
+    "price": 24.05,
+    "stock": 12,
+    "details": {
+      "brand": "Batz - Hyatt",
+      "origin": "Solomon Islands"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

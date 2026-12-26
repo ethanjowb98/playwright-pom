@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-70guc5hc sort Bravo",
+    "category": "fresh-produce",
+    "price": 24.31,
+    "stock": 15,
+    "details": {
+      "brand": "McDermott - Legros",
+      "origin": "Ecuador"
+    }
+  }
+}

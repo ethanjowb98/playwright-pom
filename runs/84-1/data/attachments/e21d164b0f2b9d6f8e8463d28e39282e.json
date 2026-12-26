@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-7vp56kir Bespoke Ceramic Hat",
+    "category": "snacks",
+    "price": 26.84,
+    "stock": 48,
+    "details": {
+      "brand": "Connelly - Bogisich",
+      "origin": "Afghanistan"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nprq86jo Intelligent Granite Salad",
+    "category": "other",
+    "price": 38.95,
+    "stock": 19,
+    "details": {
+      "brand": "Satterfield - Breitenberg",
+      "origin": "Tonga"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0guw2qfm Handmade Rubber Bike",
+    "category": "other",
+    "price": 8.03,
+    "stock": 18,
+    "details": {
+      "brand": "Considine, Armstrong and Donnelly",
+      "origin": "Iraq"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2xaquwlc Elegant Bronze Shoes",
+    "category": "meat-seafood",
+    "price": 18.5,
+    "stock": 23,
+    "details": {
+      "brand": "Monahan Inc",
+      "origin": "Lebanon"
+    }
+  }
+}

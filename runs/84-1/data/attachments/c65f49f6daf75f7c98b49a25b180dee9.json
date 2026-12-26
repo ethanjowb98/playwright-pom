@@ -1,0 +1,19 @@
+{
+  "id": "e5101165-1f29-4ebe-b3a2-1f491484e4c9",
+  "order_number": "O63460",
+  "status": "processing",
+  "total_amount": 99.32,
+  "notes": null,
+  "created_at": "2026-12-25T09:46:06.005926+00:00",
+  "updated_at": "2026-12-25T09:46:06.005926+00:00",
+  "items": [
+    {
+      "product_id": "071b3a18-574b-405c-89c4-d00ba80d4f53",
+      "product_name": "QA-1-ci3cp7xt Practical Concrete Tuna",
+      "category": "household",
+      "quantity": 2,
+      "price": 49.66,
+      "temperature_zone": null
+    }
+  ]
+}

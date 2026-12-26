@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ncy7vbaq Rustic Granite Ball",
+    "category": "meat-seafood",
+    "price": 22.82,
+    "stock": 23,
+    "details": {
+      "brand": "Langosh, Johns and Brakus",
+      "origin": "Austria"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3gzunow0 Handmade Bamboo Sausages",
+    "category": "bakery",
+    "price": 16.51,
+    "stock": 24,
+    "details": {
+      "brand": "Huel Inc",
+      "origin": "Equatorial Guinea"
+    }
+  }
+}

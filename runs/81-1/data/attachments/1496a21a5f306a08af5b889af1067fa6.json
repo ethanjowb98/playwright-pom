@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-eflzs5dq Gorgeous Bronze Tuna",
+    "category": "snacks",
+    "price": 39.38,
+    "stock": 30,
+    "details": {
+      "brand": "O'Kon - Borer",
+      "origin": "Oman"
+    }
+  }
+}

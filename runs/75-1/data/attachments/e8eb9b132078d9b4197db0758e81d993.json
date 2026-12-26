@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g24sqrtu Licensed Plastic Bacon",
+    "category": "other",
+    "price": 12.27,
+    "stock": 47,
+    "details": {
+      "brand": "Kassulke, Keeling and Fahey",
+      "origin": "Curaçao"
+    }
+  }
+}

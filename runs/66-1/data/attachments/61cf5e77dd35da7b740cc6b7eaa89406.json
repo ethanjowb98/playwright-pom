@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0vpk5k8c Sleek Aluminum Soap",
+    "category": "pantry",
+    "price": 13.4,
+    "stock": 34,
+    "details": {
+      "brand": "Sipes and Sons",
+      "origin": "Burundi"
+    }
+  }
+}

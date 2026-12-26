@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-81c42f7n Generic Bronze Table",
+    "category": "pantry",
+    "price": 28.21,
+    "stock": 16,
+    "details": {
+      "brand": "Shields, Romaguera and Ferry",
+      "origin": "Costa Rica"
+    }
+  }
+}

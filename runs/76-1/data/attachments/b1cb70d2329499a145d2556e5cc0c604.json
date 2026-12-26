@@ -1,0 +1,15 @@
+{
+  "id": "80c93e51-4428-404a-8f03-2aa8bd082efe",
+  "product_name": "QA-1-y1ob558d Fantastic Concrete Computer",
+  "category": "bakery",
+  "price": 32.7,
+  "stock": 18,
+  "details": {
+    "brand": "Bergstrom, Hilpert and Harvey",
+    "origin": "Jordan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:30.185798+00:00"
+}

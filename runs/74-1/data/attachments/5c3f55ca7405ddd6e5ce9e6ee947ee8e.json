@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vbywoy9l Intelligent Wooden Keyboard",
+    "category": "snacks",
+    "price": 11.2,
+    "stock": 20,
+    "details": {
+      "brand": "Ebert - Cummings",
+      "origin": "Ghana"
+    }
+  }
+}

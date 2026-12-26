@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vd0zh41n Small Concrete Keyboard",
+    "category": "fresh-produce",
+    "price": 2.34,
+    "stock": 26,
+    "details": {
+      "brand": "Reinger, Friesen and Schiller",
+      "origin": "Eswatini"
+    }
+  }
+}

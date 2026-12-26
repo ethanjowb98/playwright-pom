@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "a62e9573-3a09-4138-a3f6-217d460efbaa",
+    "order_number": "O87599",
+    "status": "pending",
+    "total_amount": 17.72,
+    "created_at": "2026-12-08T13:50:24.401754+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-jhcgtq2q Fresh Steel Bike",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 17.72,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

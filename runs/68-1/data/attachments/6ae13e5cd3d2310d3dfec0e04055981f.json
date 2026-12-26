@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bjoo9795 Rustic Cotton Gloves",
+    "category": "pantry",
+    "price": 46.96,
+    "stock": 42,
+    "details": {
+      "brand": "Moore and Sons",
+      "origin": "Bangladesh"
+    }
+  }
+}

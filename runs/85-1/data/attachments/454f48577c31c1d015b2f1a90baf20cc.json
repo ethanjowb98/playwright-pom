@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "35170a84-acb8-437c-b405-5e147a665ac6",
+    "order_number": "O34468",
+    "status": "pending",
+    "total_amount": 180.68,
+    "created_at": "2026-12-26T09:17:03.302137+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-eakoweqk Tasty Plastic Mouse",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 48.91,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-ax8smymn Sleek Bamboo Salad",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 33.95,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

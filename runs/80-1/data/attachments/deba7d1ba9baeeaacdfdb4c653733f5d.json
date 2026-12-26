@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "fc72ca8f-e493-4293-af34-e1ec8aaecbaa",
+      "product_id": "90fe7a09-a117-423d-8add-ad99f2292f57",
+      "product_name": "QA-1-60uavwmi Rustic Bronze Chips",
+      "price": 48.25,
+      "category": "bakery",
+      "quantity": 3,
+      "created_at": "2026-12-21T09:57:19.745826+00:00",
+      "updated_at": "2026-12-21T09:57:19.745826+00:00"
+    }
+  ]
+}

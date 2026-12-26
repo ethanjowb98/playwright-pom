@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-c26ho63f sort Alpha",
+    "category": "fresh-produce",
+    "price": 32.65,
+    "stock": 37,
+    "details": {
+      "brand": "Blanda - Pfannerstill",
+      "origin": "Mongolia"
+    }
+  }
+}

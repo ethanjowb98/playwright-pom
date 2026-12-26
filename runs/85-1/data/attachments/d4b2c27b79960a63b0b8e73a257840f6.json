@@ -1,0 +1,15 @@
+{
+  "id": "56f797a6-a118-4e76-8d01-4a3bd178309c",
+  "product_name": "QA-3-gpletohj Frozen Granite Keyboard",
+  "category": "fresh-produce",
+  "price": 48.93,
+  "stock": 10,
+  "details": {
+    "brand": "Ruecker and Sons",
+    "origin": "Botswana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:05.262528+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "56afcdeb-6d46-410f-a11b-c5e3291eac01",
+  "order_number": "O45828",
+  "status": "cancelled",
+  "total_amount": 92.52,
+  "notes": null,
+  "created_at": "2026-12-12T17:34:43.060395+00:00",
+  "updated_at": "2026-12-12T17:34:43.060395+00:00",
+  "items": [
+    {
+      "product_id": "c5d3601b-332c-4a1e-8b33-6af754ed43cc",
+      "product_name": "QA-1-945bld7c Bespoke Bamboo Chair",
+      "category": "meat-seafood",
+      "quantity": 2,
+      "price": 46.26,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d7354515-d4a9-4642-b3b5-148198b0a7bf",
+  "product_name": "QA-1-zepq31ya Oriental Marble Chicken",
+  "category": "snacks",
+  "price": 39.54,
+  "stock": 34,
+  "details": {
+    "brand": "Effertz - Boyer-Feil",
+    "origin": "Democratic Republic of the Congo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:24:15.450959+00:00"
+}

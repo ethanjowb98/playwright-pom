@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nshup53c Frozen Concrete Gloves",
+    "category": "household",
+    "price": 4.31,
+    "stock": 11,
+    "details": {
+      "brand": "Grant Inc",
+      "origin": "Mongolia"
+    }
+  }
+}

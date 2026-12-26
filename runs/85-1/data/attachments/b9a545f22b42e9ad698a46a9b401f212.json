@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1uq1dq8r Rustic Ceramic Chair",
+    "category": "fresh-produce",
+    "price": 14.55,
+    "stock": 44,
+    "details": {
+      "brand": "O'Connell LLC",
+      "origin": "Ghana"
+    }
+  }
+}

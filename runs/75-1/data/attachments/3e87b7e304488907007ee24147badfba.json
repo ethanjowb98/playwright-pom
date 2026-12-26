@@ -1,0 +1,15 @@
+{
+  "id": "a447877d-2f22-4102-9c62-694695ca2cbd",
+  "product_name": "QA-1-9bq1hvb8 Small Silk Sausages",
+  "category": "bakery",
+  "price": 3.82,
+  "stock": 32,
+  "details": {
+    "brand": "Fahey LLC",
+    "origin": "Cambodia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:54.916107+00:00"
+}

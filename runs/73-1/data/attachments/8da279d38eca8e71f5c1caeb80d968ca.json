@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-oi7kua8z Gorgeous Silk Sausages",
+    "category": "fresh-produce",
+    "price": 10.12,
+    "stock": 44,
+    "details": {
+      "brand": "Macejkovic, Schmeler and Ryan",
+      "origin": "Faroe Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-o0mcxx6f Awesome Gold Towels",
+    "category": "beverages",
+    "price": 41.1,
+    "stock": 20,
+    "details": {
+      "brand": "Deckow Inc",
+      "origin": "Costa Rica"
+    }
+  }
+}

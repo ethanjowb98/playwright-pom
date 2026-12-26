@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "5ac09391-9f1a-483e-95cb-9346b3deee70",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "delivered",
+    "total_amount": 15.99,
+    "notes": null,
+    "created_at": "2026-12-16T13:53:54.051309+00:00",
+    "updated_at": "2026-12-16T13:53:54.051309+00:00",
+    "order_number": "O45017"
+  }
+}

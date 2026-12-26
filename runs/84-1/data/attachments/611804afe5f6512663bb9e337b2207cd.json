@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u6g9nrmv Refined Steel Pants",
+    "category": "bakery",
+    "price": 42.63,
+    "stock": 31,
+    "details": {
+      "brand": "Raynor - Von",
+      "origin": "Ecuador"
+    }
+  }
+}

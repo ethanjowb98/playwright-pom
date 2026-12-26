@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f766prpn Elegant Rubber Fish",
+    "category": "other",
+    "price": 42.15,
+    "stock": 29,
+    "details": {
+      "brand": "Kling, Ferry and Price",
+      "origin": "Jamaica"
+    }
+  }
+}

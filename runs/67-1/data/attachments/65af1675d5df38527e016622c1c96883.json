@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2u6qj81e Modern Ceramic Towels",
+    "category": "other",
+    "price": 5.02,
+    "stock": 32,
+    "details": {
+      "brand": "Kilback Inc",
+      "origin": "Netherlands"
+    }
+  }
+}

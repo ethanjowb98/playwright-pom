@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ly2wc08v Rustic Ceramic Fish",
+    "category": "pantry",
+    "price": 26.39,
+    "stock": 10,
+    "details": {
+      "brand": "Brown, Herman and Bailey",
+      "origin": "Mayotte"
+    }
+  }
+}

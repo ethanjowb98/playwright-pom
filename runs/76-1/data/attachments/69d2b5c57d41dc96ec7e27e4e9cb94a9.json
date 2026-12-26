@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d391dbbb Elegant Metal Table",
+    "category": "pantry",
+    "price": 49.73,
+    "stock": 26,
+    "details": {
+      "brand": "Schroeder - Gottlieb",
+      "origin": "Central African Republic"
+    }
+  }
+}

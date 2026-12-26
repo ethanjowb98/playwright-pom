@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-c97m2djp Intelligent Concrete Mouse",
+    "category": "snacks",
+    "price": 39.9,
+    "stock": 12,
+    "details": {
+      "brand": "Rodriguez, Braun and Rowe",
+      "origin": "Germany"
+    }
+  }
+}

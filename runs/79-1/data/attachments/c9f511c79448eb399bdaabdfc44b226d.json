@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u7awbvgu sort Alpha",
+    "category": "household",
+    "price": 21.6,
+    "stock": 36,
+    "details": {
+      "brand": "Abshire-Hickle and Sons",
+      "origin": "Mozambique"
+    }
+  }
+}

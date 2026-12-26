@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n45hzerq Intelligent Gold Chicken",
+    "category": "fresh-produce",
+    "price": 2.49,
+    "stock": 19,
+    "details": {
+      "brand": "Tremblay LLC",
+      "origin": "Saint Pierre and Miquelon"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

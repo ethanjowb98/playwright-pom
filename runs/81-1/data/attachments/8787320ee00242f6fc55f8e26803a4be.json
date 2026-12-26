@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ru6zdqel Recycled Bronze Cheese",
+    "category": "bakery",
+    "price": 5.2,
+    "stock": 19,
+    "details": {
+      "brand": "Jakubowski LLC",
+      "origin": "Antigua and Barbuda"
+    }
+  }
+}

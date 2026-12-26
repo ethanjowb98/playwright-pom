@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "b4fdbf41-7d64-47b8-8529-5a8a40a364c0",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "pending",
+    "total_amount": 15.02,
+    "notes": "updated",
+    "created_at": "2026-12-16T13:54:06.687791+00:00",
+    "updated_at": "2026-12-16T13:54:06.687791+00:00",
+    "order_number": "O33796"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7no7thog Oriental Cotton Soap",
+    "category": "frozen",
+    "price": 34.36,
+    "stock": 36,
+    "details": {
+      "brand": "Zemlak, Gleason-Rau and Orn",
+      "origin": "Anguilla"
+    }
+  }
+}

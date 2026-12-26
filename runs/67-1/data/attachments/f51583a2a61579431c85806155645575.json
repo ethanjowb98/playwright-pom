@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-6tyqcsn2 Intelligent Rubber Hat",
+    "category": "fresh-produce",
+    "price": 42.59,
+    "stock": 19,
+    "details": {
+      "brand": "Yundt - Considine",
+      "origin": "Djibouti"
+    }
+  }
+}

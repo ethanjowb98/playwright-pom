@@ -1,0 +1,15 @@
+{
+  "id": "c3d423c9-0724-4e15-a9fd-e5cbb985f17c",
+  "product_name": "QA-1-kwmpz148 Luxurious Bronze Chips",
+  "category": "other",
+  "price": 10.24,
+  "stock": 39,
+  "details": {
+    "brand": "Cassin - Herman",
+    "origin": "Eritrea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:23:25.575477+00:00"
+}

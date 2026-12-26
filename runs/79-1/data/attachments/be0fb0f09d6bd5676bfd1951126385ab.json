@@ -1,0 +1,15 @@
+{
+  "id": "1ba38c67-df80-4e8f-9b69-9df54ec70e1a",
+  "product_name": "QA-2-xno7c7vy Soft Aluminum Car",
+  "category": "meat-seafood",
+  "price": 20.05,
+  "stock": 20,
+  "details": {
+    "brand": "Donnelly - Bailey",
+    "origin": "Nigeria"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:38.826273+00:00"
+}

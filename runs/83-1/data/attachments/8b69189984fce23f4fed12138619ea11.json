@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pxtuyvg2 Oriental Gold Shirt",
+    "category": "meat-seafood",
+    "price": 43.59,
+    "stock": 2,
+    "details": {
+      "brand": "Halvorson - Hagenes",
+      "origin": "Bahamas"
+    }
+  }
+}

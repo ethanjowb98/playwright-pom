@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6hc2qje5 Awesome Marble Shoes",
+    "category": "fresh-produce",
+    "price": 28.1,
+    "stock": 42,
+    "details": {
+      "brand": "Champlin Group",
+      "origin": "Niue"
+    }
+  }
+}

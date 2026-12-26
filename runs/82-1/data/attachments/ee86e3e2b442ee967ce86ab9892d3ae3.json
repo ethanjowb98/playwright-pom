@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-srujyjlr Rustic Concrete Salad",
+    "category": "snacks",
+    "price": 44.77,
+    "stock": 33,
+    "details": {
+      "brand": "Bernier and Sons",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yp4awf6i Intelligent Concrete Cheese",
+    "category": "pantry",
+    "price": 37.05,
+    "stock": 10,
+    "details": {
+      "brand": "Boyle, Murray and Hoeger",
+      "origin": "New Zealand"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "b9d37a71-b7f7-4bb6-9a04-36db654bb290",
+  "order_number": "O32699",
+  "status": "delivered",
+  "total_amount": 19.08,
+  "notes": null,
+  "created_at": "2026-12-20T08:55:19.585654+00:00",
+  "updated_at": "2026-12-20T08:55:19.585654+00:00",
+  "items": [
+    {
+      "product_id": "4fc68f3e-483f-45ef-9afd-f8ef673051ae",
+      "product_name": "QA-1-mssknq5c Frozen Bronze Soap",
+      "category": "pantry",
+      "quantity": 2,
+      "price": 9.54,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-boonv5s6 Intelligent Metal Bacon",
+    "category": "beverages",
+    "price": 2.1,
+    "stock": 15,
+    "details": {
+      "brand": "Herman Inc",
+      "origin": "New Caledonia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sumpmrrv Refined Plastic Pizza",
+    "category": "household",
+    "price": 10.83,
+    "stock": 36,
+    "details": {
+      "brand": "Wiza - Kemmer",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

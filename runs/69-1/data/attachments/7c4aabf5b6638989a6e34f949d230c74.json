@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4ym6pq48 Awesome Granite Hat",
+    "category": "bakery",
+    "price": 42.19,
+    "stock": 14,
+    "details": {
+      "brand": "Greenfelder LLC",
+      "origin": "Guatemala"
+    }
+  }
+}

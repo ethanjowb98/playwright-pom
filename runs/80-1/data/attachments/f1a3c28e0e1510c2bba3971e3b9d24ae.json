@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qf63nt5f sort Alpha",
+    "category": "meat-seafood",
+    "price": 32.05,
+    "stock": 46,
+    "details": {
+      "brand": "Mertz - Raynor",
+      "origin": "Philippines"
+    }
+  }
+}

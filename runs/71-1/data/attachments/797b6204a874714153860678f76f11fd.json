@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-aaygtrb4 Intelligent Concrete Ball",
+    "category": "fresh-produce",
+    "price": 42.82,
+    "stock": 32,
+    "details": {
+      "brand": "Hamill, Russel and Padberg",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

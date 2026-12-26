@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "81f3d0af-e931-43af-a942-782a408ab65a",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "cancelled",
+    "total_amount": 81.94,
+    "notes": null,
+    "created_at": "2026-12-21T09:56:47.090257+00:00",
+    "updated_at": "2026-12-21T09:56:47.090257+00:00",
+    "order_number": "O87403"
+  }
+}

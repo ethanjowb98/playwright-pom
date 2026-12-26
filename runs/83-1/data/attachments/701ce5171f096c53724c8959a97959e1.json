@@ -1,0 +1,15 @@
+{
+  "id": "6f1c34ee-c601-4d51-80e3-befa50576a39",
+  "product_name": "QA-7-u5cwy938 Oriental Concrete Sausages",
+  "category": "dairy-eggs",
+  "price": 32.28,
+  "stock": 33,
+  "details": {
+    "brand": "VonRueden Inc",
+    "origin": "Poland"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:39:04.330349+00:00"
+}

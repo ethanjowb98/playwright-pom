@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-q8ocvh5i Refined Aluminum Towels",
+    "category": "household",
+    "price": 9.9,
+    "stock": 22,
+    "details": {
+      "brand": "Abbott Group",
+      "origin": "Guam"
+    }
+  }
+}

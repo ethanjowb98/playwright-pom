@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fi5tbdyg Intelligent Metal Chair",
+    "category": "household",
+    "price": 13.59,
+    "stock": 36,
+    "details": {
+      "brand": "Ward, Ryan and Cassin",
+      "origin": "Morocco"
+    }
+  }
+}

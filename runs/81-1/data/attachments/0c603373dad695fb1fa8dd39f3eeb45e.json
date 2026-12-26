@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e84e0g4k Small Silk Computer",
+    "category": "fresh-produce",
+    "price": 13.87,
+    "stock": 45,
+    "details": {
+      "brand": "Lang - Beer",
+      "origin": "Monaco"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mto8w7a2 Frozen Marble Ball",
+    "category": "meat-seafood",
+    "price": 19.31,
+    "stock": 17,
+    "details": {
+      "brand": "Jaskolski, Predovic and Klein",
+      "origin": "Sierra Leone"
+    }
+  }
+}

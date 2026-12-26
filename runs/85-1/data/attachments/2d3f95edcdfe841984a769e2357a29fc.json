@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-q9x92gsj Handmade Granite Mouse",
+    "category": "frozen",
+    "price": 24.42,
+    "stock": 39,
+    "details": {
+      "brand": "Lynch, Cummings and Watsica",
+      "origin": "Congo"
+    }
+  }
+}

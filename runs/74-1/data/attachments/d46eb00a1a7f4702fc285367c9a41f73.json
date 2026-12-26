@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lxu2dtbx Luxurious Cotton Fish",
+    "category": "fresh-produce",
+    "price": 22.45,
+    "stock": 40,
+    "details": {
+      "brand": "Emmerich, Ratke and Cremin",
+      "origin": "Macao"
+    }
+  }
+}

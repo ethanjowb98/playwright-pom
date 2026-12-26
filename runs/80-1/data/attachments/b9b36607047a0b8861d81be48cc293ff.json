@@ -1,0 +1,15 @@
+{
+  "id": "c9bbbb62-500c-4754-9aa0-6bd7fc89c684",
+  "product_name": "QA-1-qf63nt5f sort Alpha",
+  "category": "meat-seafood",
+  "price": 32.05,
+  "stock": 46,
+  "details": {
+    "brand": "Mertz - Raynor",
+    "origin": "Philippines"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:36.276856+00:00"
+}

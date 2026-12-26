@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cxbvu86h Frozen Rubber Towels",
+    "category": "pantry",
+    "price": 22.59,
+    "stock": 37,
+    "details": {
+      "brand": "Hudson - Mante",
+      "origin": "Western Sahara"
+    }
+  }
+}

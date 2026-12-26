@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qejc1wab Modern Granite Chair",
+    "category": "other",
+    "price": 17.6,
+    "stock": 18,
+    "details": {
+      "brand": "Mueller Inc",
+      "origin": "Sweden"
+    }
+  }
+}

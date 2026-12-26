@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2n8e4bgu Frozen Bronze Cheese",
+    "category": "meat-seafood",
+    "price": 32.62,
+    "stock": 21,
+    "details": {
+      "brand": "Fahey - Mohr",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

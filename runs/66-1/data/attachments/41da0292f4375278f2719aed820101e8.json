@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-di8vos0r Intelligent Metal Shoes",
+    "category": "fresh-produce",
+    "price": 35.96,
+    "stock": 11,
+    "details": {
+      "brand": "D'Amore Inc",
+      "origin": "Ukraine"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-62litfy0 Electronic Aluminum Cheese",
+    "category": "dairy-eggs",
+    "price": 25.49,
+    "stock": 12,
+    "details": {
+      "brand": "Bernhard and Sons",
+      "origin": "Senegal"
+    }
+  }
+}

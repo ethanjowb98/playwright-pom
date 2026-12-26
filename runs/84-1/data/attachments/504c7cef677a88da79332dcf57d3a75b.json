@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-w0xpvi17 Incredible Metal Gloves",
+    "category": "frozen",
+    "price": 5.14,
+    "stock": 35,
+    "details": {
+      "brand": "Olson - Hills",
+      "origin": "Pakistan"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

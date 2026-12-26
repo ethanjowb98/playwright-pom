@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fevekv4p Practical Silk Bacon",
+    "category": "beverages",
+    "price": 15.38,
+    "stock": 29,
+    "details": {
+      "brand": "Leuschke - Collier",
+      "origin": "Sri Lanka"
+    }
+  }
+}

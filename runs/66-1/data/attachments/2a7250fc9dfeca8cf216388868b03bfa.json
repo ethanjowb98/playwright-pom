@@ -1,0 +1,15 @@
+{
+  "id": "0090d2b8-7097-45e7-bf86-5d11e8172595",
+  "product_name": "QA-1-tnoexsa0 Tasty Metal Tuna",
+  "category": "pantry",
+  "price": 8.41,
+  "stock": 28,
+  "details": {
+    "brand": "Pacocha LLC",
+    "origin": "Egypt"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:21:48.040932+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ateqsulu Sleek Bronze Salad",
+    "category": "pantry",
+    "price": 12.57,
+    "stock": 42,
+    "details": {
+      "brand": "Grady-Pfeffer and Sons",
+      "origin": "Qatar"
+    }
+  }
+}

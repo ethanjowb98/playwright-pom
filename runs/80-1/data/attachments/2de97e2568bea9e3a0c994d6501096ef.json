@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jk1k83y2 Handcrafted Wooden Mouse",
+    "category": "bakery",
+    "price": 41.37,
+    "stock": 36,
+    "details": {
+      "brand": "Rodriguez-Runolfsson and Sons",
+      "origin": "Myanmar"
+    }
+  }
+}

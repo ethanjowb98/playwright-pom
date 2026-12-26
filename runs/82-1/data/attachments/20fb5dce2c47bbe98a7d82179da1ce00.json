@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-1jzq2i2g sort Charlie",
+    "category": "frozen",
+    "price": 22.23,
+    "stock": 28,
+    "details": {
+      "brand": "Wiza Group",
+      "origin": "Mozambique"
+    }
+  }
+}

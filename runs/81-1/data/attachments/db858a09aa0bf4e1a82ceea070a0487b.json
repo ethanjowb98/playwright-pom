@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-tnsc4cmr Gorgeous Concrete Table",
+    "category": "bakery",
+    "price": 43.58,
+    "stock": 37,
+    "details": {
+      "brand": "Metz, Smitham and Wolff",
+      "origin": "French Polynesia"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

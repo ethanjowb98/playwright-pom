@@ -1,0 +1,15 @@
+{
+  "id": "d509c717-905e-4488-8db2-be30056a1baf",
+  "product_name": "QA-1-475n7lca Rustic Bronze Cheese",
+  "category": "household",
+  "price": 44.95,
+  "stock": 13,
+  "details": {
+    "brand": "Brekke Inc",
+    "origin": "Tonga"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:50:20.994314+00:00"
+}

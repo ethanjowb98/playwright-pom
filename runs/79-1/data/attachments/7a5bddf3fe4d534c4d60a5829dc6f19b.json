@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-gf5ppv7y Handmade Rubber Car",
+    "category": "fresh-produce",
+    "price": 29.44,
+    "stock": 25,
+    "details": {
+      "brand": "Feeney Inc",
+      "origin": "Guinea-Bissau"
+    },
+    "weighted": true
+  }
+}

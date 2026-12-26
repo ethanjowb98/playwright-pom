@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-n5v10djm sort Charlie",
+    "category": "frozen",
+    "price": 37.07,
+    "stock": 24,
+    "details": {
+      "brand": "O'Reilly, Doyle and Emard",
+      "origin": "Palau"
+    }
+  }
+}

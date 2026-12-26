@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u7awbvgu sort Bravo",
+    "category": "pantry",
+    "price": 1.01,
+    "stock": 20,
+    "details": {
+      "brand": "Kertzmann, Hansen and Legros",
+      "origin": "Greece"
+    }
+  }
+}

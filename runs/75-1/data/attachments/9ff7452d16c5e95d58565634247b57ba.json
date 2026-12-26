@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "7ade1f3b-295f-415c-a020-af633f820521",
+    "order_number": "O73004",
+    "status": "pending",
+    "total_amount": 64.64,
+    "created_at": "2026-12-16T13:53:15.065779+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-1cr0mkxu Ergonomic Marble Soap",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 47.33,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-i80suhyx Tasty Aluminum Chicken",
+        "category": "household",
+        "quantity": 3,
+        "price": 5.77,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

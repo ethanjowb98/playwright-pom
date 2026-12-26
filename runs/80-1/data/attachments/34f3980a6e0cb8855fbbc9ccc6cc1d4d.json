@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-a3lb11i3 Bespoke Cotton Cheese",
+    "category": "fresh-produce",
+    "price": 7.91,
+    "stock": 11,
+    "details": {
+      "brand": "Lindgren LLC",
+      "origin": "Virgin Islands, British"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

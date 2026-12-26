@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5c0sifd2 Recycled Granite Ball",
+    "category": "dairy-eggs",
+    "price": 34.66,
+    "stock": 44,
+    "details": {
+      "brand": "Connelly and Sons",
+      "origin": "United States of America"
+    }
+  }
+}

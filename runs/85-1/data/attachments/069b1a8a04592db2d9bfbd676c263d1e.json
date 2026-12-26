@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-lna9nq2m Refined Granite Fish",
+    "category": "dairy-eggs",
+    "price": 1.56,
+    "stock": 26,
+    "details": {
+      "brand": "Ondricka, Adams and Schulist",
+      "origin": "Philippines"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

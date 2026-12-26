@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1d1e3969-5c74-4f5a-8610-acb1682c0735",
+    "order_number": "O59695",
+    "status": "pending",
+    "total_amount": 95.19,
+    "created_at": "2026-12-15T22:27:45.68304+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-2wna2at1 Oriental Ceramic Shoes",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 31.73,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

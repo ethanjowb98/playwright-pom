@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-tyx0m84w sort Alpha",
+    "category": "beverages",
+    "price": 26.88,
+    "stock": 48,
+    "details": {
+      "brand": "Rosenbaum LLC",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

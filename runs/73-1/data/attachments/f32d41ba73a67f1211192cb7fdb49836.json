@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-armfnmv8 Licensed Steel Ball",
+    "category": "bakery",
+    "price": 38.83,
+    "stock": 34,
+    "details": {
+      "brand": "Dach, Mohr and Crist",
+      "origin": "Cape Verde"
+    }
+  }
+}

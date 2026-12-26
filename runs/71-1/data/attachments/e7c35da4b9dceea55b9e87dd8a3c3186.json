@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "be7c189a-8d8d-4cb9-83ee-50a1d45e39ce",
+      "product_id": "15efa144-aa21-4fe2-b130-37d274d0a157",
+      "product_name": "QA-1-43121z39 Sleek Ceramic Sausages",
+      "price": 29.48,
+      "category": "fresh-produce",
+      "quantity": 1,
+      "created_at": "2026-12-12T17:34:48.652047+00:00",
+      "updated_at": "2026-12-12T17:34:48.652047+00:00"
+    }
+  ]
+}

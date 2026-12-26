@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-we1saz5p Handcrafted Ceramic Tuna",
+    "category": "meat-seafood",
+    "price": 21.98,
+    "stock": 10,
+    "details": {
+      "brand": "Cruickshank Group",
+      "origin": "Sint Maarten"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

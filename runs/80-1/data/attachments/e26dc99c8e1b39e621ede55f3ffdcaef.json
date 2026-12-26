@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rnjjppm4 Electronic Marble Pants",
+    "category": "other",
+    "price": 2.83,
+    "stock": 19,
+    "details": {
+      "brand": "Oberbrunner and Sons",
+      "origin": "Madagascar"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "664fd9a2-8c9f-45ba-9495-43d85a644fd4",
+  "product_name": "QA-1-y9befedr Awesome Gold Bacon",
+  "category": "pantry",
+  "price": 16.56,
+  "stock": 25,
+  "details": {
+    "brand": "Watsica, Reynolds and Wiza",
+    "origin": "France"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:53.676655+00:00"
+}

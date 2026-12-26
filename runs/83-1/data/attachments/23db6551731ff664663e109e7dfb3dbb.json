@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-v08acfma Refined Gold Bacon",
+    "category": "meat-seafood",
+    "price": 35.91,
+    "stock": 26,
+    "details": {
+      "brand": "Connelly LLC",
+      "origin": "France"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "04878754-a413-4027-9185-ee7374ad1a9a",
+  "order_number": "O27577",
+  "status": "processing",
+  "total_amount": 52.14,
+  "notes": null,
+  "created_at": "2026-12-21T09:58:49.962773+00:00",
+  "updated_at": "2026-12-21T09:58:49.962773+00:00",
+  "items": [
+    {
+      "product_id": "9885730a-fe2e-4711-a847-c2affc0b1fec",
+      "product_name": "QA-1-elgr83jm Tasty Gold Chair",
+      "category": "fresh-produce",
+      "quantity": 3,
+      "price": 17.38,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-upp91eiy Elegant Ceramic Hat",
+    "category": "meat-seafood",
+    "price": 28.41,
+    "stock": 12,
+    "details": {
+      "brand": "McLaughlin Group",
+      "origin": "Eswatini"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

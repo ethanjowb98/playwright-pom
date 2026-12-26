@@ -1,0 +1,15 @@
+{
+  "id": "637bfd94-6b3b-4600-9c2a-baa7fd12b122",
+  "product_name": "QA-1-4r5rs8v8 Elegant Cotton Shoes",
+  "category": "bakery",
+  "price": 39.13,
+  "stock": 24,
+  "details": {
+    "brand": "Anderson Inc",
+    "origin": "Tajikistan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:31.682231+00:00"
+}

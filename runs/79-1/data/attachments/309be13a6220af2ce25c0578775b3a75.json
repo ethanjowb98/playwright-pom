@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-acrs6a27 Bespoke Granite Bike",
+    "category": "pantry",
+    "price": 37.76,
+    "stock": 48,
+    "details": {
+      "brand": "Herman, Harber and Rolfson-Gorczany",
+      "origin": "Mongolia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pyi3jo0c Generic Ceramic Pants",
+    "category": "beverages",
+    "price": 31.51,
+    "stock": 48,
+    "details": {
+      "brand": "Bode Group",
+      "origin": "Nauru"
+    }
+  }
+}

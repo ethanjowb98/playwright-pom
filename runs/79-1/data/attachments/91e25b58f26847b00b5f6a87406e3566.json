@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n3nc82ew Luxurious Steel Cheese",
+    "category": "household",
+    "price": 5.91,
+    "stock": 23,
+    "details": {
+      "brand": "Dicki Group",
+      "origin": "South Africa"
+    }
+  }
+}

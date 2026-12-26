@@ -1,0 +1,19 @@
+{
+  "id": "2499189e-4810-4087-8f32-8f30c1756a46",
+  "order_number": "O19574",
+  "status": "shipped",
+  "total_amount": 41.58,
+  "notes": null,
+  "created_at": "2026-12-25T09:44:03.051382+00:00",
+  "updated_at": "2026-12-25T09:44:03.051382+00:00",
+  "items": [
+    {
+      "product_id": "103d5040-3c1b-4f1a-8d31-5dceea660770",
+      "product_name": "QA-1-u9mz219h Gorgeous Plastic Chair",
+      "category": "snacks",
+      "quantity": 3,
+      "price": 13.86,
+      "temperature_zone": null
+    }
+  ]
+}

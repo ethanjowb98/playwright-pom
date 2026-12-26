@@ -1,0 +1,15 @@
+{
+  "id": "1fdc99ec-1a2a-457e-a534-07cf6b94223e",
+  "product_name": "QA-1-ehqz6kqa Fantastic Bamboo Pizza",
+  "category": "other",
+  "price": 16.06,
+  "stock": 42,
+  "details": {
+    "brand": "Gusikowski Inc",
+    "origin": "Andorra"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:30:48.429846+00:00"
+}

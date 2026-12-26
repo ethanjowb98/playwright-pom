@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-ad72l37j Sleek Concrete Computer",
+    "category": "snacks",
+    "price": 4.94,
+    "stock": 27,
+    "details": {
+      "brand": "Hegmann Inc",
+      "origin": "Estonia"
+    }
+  }
+}

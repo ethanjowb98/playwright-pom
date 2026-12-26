@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j8fwa8yw Gorgeous Ceramic Shoes",
+    "category": "household",
+    "price": 22.93,
+    "stock": 47,
+    "details": {
+      "brand": "Stehr, Kilback and Watsica",
+      "origin": "Belarus"
+    }
+  }
+}

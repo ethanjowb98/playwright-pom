@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-51antkm3 Rustic Cotton Chair",
+    "category": "bakery",
+    "price": 11.35,
+    "stock": 20,
+    "details": {
+      "brand": "Dibbert, O'Connell and Barrows",
+      "origin": "Bolivia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-j4idvtdk Fantastic Ceramic Car",
+    "category": "bakery",
+    "price": 19.12,
+    "stock": 13,
+    "details": {
+      "brand": "Wisozk Inc",
+      "origin": "Svalbard & Jan Mayen Islands"
+    },
+    "temperature_zone": "Dry"
+  }
+}

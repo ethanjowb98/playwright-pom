@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a6fy6f1c Practical Steel Soap",
+    "category": "beverages",
+    "price": 18.48,
+    "stock": 40,
+    "details": {
+      "brand": "Feeney - Nicolas",
+      "origin": "France"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5e82e766-58a6-40b9-b5da-41500f721f58",
+  "product_name": "QA-4-j4cv843q Handmade Silk Bacon",
+  "category": "meat-seafood",
+  "price": 6.2,
+  "stock": 12,
+  "details": {
+    "brand": "Schamberger LLC",
+    "origin": "Norway"
+  },
+  "temperature_zone": "Dry",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:32.4177+00:00"
+}

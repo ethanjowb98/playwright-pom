@@ -1,0 +1,15 @@
+{
+  "id": "a2ac18a7-7b2b-494f-ba93-267846802c0d",
+  "product_name": "QA-1-wzs19arn Awesome Metal Ball",
+  "category": "meat-seafood",
+  "price": 9.88,
+  "stock": 42,
+  "details": {
+    "brand": "Rath and Sons",
+    "origin": "Portugal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:15.751947+00:00"
+}

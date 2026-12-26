@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a5y9w8hc Handcrafted Steel Sausages",
+    "category": "beverages",
+    "price": 12.24,
+    "stock": 33,
+    "details": {
+      "brand": "Bernier, Bailey and Murphy",
+      "origin": "Croatia"
+    }
+  }
+}

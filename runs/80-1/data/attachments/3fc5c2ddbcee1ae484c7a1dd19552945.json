@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8wy4p2rj Tasty Gold Table",
+    "category": "other",
+    "price": 9,
+    "stock": 46,
+    "details": {
+      "brand": "Collins and Sons",
+      "origin": "Luxembourg"
+    }
+  }
+}

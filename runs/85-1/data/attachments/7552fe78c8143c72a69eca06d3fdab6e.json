@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "da6ba7f5-0da6-4c80-a940-8435af2d98cb",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "delivered",
+    "total_amount": 41.04,
+    "notes": null,
+    "created_at": "2026-12-26T09:17:49.447861+00:00",
+    "updated_at": "2026-12-26T09:17:49.447861+00:00",
+    "order_number": "O20880"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4ac166dd-a380-4338-8979-2ce34c8b7ccd",
+  "product_name": "QA-1-zr0k09ex Sleek Metal Computer",
+  "category": "snacks",
+  "price": 5.26,
+  "stock": 10,
+  "details": {
+    "brand": "Homenick Inc",
+    "origin": "Chad"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:43.554169+00:00"
+}

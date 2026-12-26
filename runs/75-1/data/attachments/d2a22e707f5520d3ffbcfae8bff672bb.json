@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-50j3z7ss sort Alpha",
+    "category": "snacks",
+    "price": 8.07,
+    "stock": 28,
+    "details": {
+      "brand": "Mills and Sons",
+      "origin": "Ukraine"
+    }
+  }
+}

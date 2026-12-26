@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y32uk1u2 Gorgeous Granite Hat",
+    "category": "frozen",
+    "price": 16.18,
+    "stock": 40,
+    "details": {
+      "brand": "Frami - Fisher",
+      "origin": "New Zealand"
+    }
+  }
+}

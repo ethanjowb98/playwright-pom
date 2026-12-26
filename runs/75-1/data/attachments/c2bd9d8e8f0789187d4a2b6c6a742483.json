@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r645v9qo Ergonomic Concrete Bacon",
+    "category": "frozen",
+    "price": 7.85,
+    "stock": 2,
+    "details": {
+      "brand": "Hahn, Herman and Marquardt",
+      "origin": "Tokelau"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2uy8aopc Handmade Plastic Cheese",
+    "category": "household",
+    "price": 36.22,
+    "stock": 36,
+    "details": {
+      "brand": "Skiles, Dicki and Thiel",
+      "origin": "Moldova"
+    },
+    "weighted": true
+  }
+}

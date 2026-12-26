@@ -1,0 +1,15 @@
+{
+  "id": "5b7c27cf-ebb4-44ad-8d6c-d32f27ef8ff3",
+  "product_name": "QA-7-scswiukq Small Bronze Shoes",
+  "category": "snacks",
+  "price": 22.64,
+  "stock": 44,
+  "details": {
+    "brand": "Powlowski - Roob",
+    "origin": "Congo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:41.032243+00:00"
+}

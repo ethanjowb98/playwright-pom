@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-f1nhekek Luxurious Aluminum Bacon",
+    "category": "snacks",
+    "price": 21.83,
+    "stock": 42,
+    "details": {
+      "brand": "Labadie - Waters",
+      "origin": "Senegal"
+    }
+  }
+}

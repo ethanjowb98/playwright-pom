@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kn7wv4oh Handcrafted Bamboo Tuna",
+    "category": "dairy-eggs",
+    "price": 2.23,
+    "stock": 13,
+    "details": {
+      "brand": "Swaniawski and Sons",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

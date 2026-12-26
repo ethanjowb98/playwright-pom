@@ -1,0 +1,15 @@
+{
+  "id": "7ff30364-af7a-4701-b739-5455f1afebf0",
+  "product_name": "QA-5-fbnq8m4s Fantastic Plastic Computer",
+  "category": "snacks",
+  "price": 3.08,
+  "stock": 18,
+  "details": {
+    "brand": "Bayer - Lemke",
+    "origin": "San Marino"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:26.941986+00:00"
+}

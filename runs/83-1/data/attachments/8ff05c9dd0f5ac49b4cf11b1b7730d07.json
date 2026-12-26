@@ -1,0 +1,32 @@
+[
+  {
+    "id": "a847bba6-bccf-4eaf-8224-118f84a6a117",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-y54n20v5 Ergonomic Metal Tuna",
+    "category": "snacks",
+    "price": 20.62,
+    "details": {
+      "brand": "Zieme-Koelpin LLC",
+      "origin": "Morocco"
+    },
+    "created_at": "2026-12-24T09:38:29.325318+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 48
+  },
+  {
+    "id": "457833f7-942a-4114-9cea-442e3cda445b",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-4-mbfap2a7 sort Alpha",
+    "category": "snacks",
+    "price": 2.13,
+    "details": {
+      "brand": "Veum - Feest",
+      "origin": "Colombia"
+    },
+    "created_at": "2026-12-24T09:38:29.434736+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 24
+  }
+]

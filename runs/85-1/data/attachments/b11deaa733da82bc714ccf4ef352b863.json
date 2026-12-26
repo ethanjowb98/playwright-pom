@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rhqj2oq9 Bespoke Silk Chicken",
+    "category": "pantry",
+    "price": 34.84,
+    "stock": 33,
+    "details": {
+      "brand": "Bradtke, Gerlach and Osinski",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

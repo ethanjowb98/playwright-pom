@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i4yzw2rh Sleek Bronze Shoes",
+    "category": "household",
+    "price": 42.21,
+    "stock": 25,
+    "details": {
+      "brand": "Legros - Welch",
+      "origin": "Bangladesh"
+    }
+  }
+}

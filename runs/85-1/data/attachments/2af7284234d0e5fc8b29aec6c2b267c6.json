@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6ciglguf Handmade Marble Table",
+    "category": "beverages",
+    "price": 40.95,
+    "stock": 19,
+    "details": {
+      "brand": "Schmitt - Steuber",
+      "origin": "Vietnam"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-eb75lpzz sort Bravo",
+    "category": "household",
+    "price": 14.64,
+    "stock": 47,
+    "details": {
+      "brand": "Dickinson - Murazik",
+      "origin": "Hungary"
+    }
+  }
+}

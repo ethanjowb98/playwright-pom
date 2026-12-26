@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tnzszwp0 Intelligent Marble Pizza",
+    "category": "meat-seafood",
+    "price": 20.58,
+    "stock": 2,
+    "details": {
+      "brand": "Swaniawski, Baumbach and Marvin",
+      "origin": "Qatar"
+    }
+  }
+}

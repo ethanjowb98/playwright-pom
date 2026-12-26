@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zogq07h7 Bespoke Silk Mouse",
+    "category": "beverages",
+    "price": 15.71,
+    "stock": 14,
+    "details": {
+      "brand": "Ward Inc",
+      "origin": "Singapore"
+    }
+  }
+}

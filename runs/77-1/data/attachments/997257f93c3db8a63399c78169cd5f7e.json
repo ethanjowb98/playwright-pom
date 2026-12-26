@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yn7rbzmb Sleek Wooden Shoes",
+    "category": "fresh-produce",
+    "price": 13.54,
+    "stock": 18,
+    "details": {
+      "brand": "Grant Group",
+      "origin": "Zimbabwe"
+    }
+  }
+}

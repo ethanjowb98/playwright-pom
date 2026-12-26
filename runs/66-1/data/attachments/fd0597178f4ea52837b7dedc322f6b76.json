@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "ec4ea2dc-048c-45d7-a5f5-43cf4bb6b4f3",
+      "product_id": "d2053529-fd1b-4be1-b52e-e56380a7b427",
+      "product_name": "QA-1-esnhvga7 Awesome Ceramic Fish",
+      "price": 29.79,
+      "category": "fresh-produce",
+      "quantity": 1,
+      "created_at": "2026-12-07T12:23:48.151035+00:00",
+      "updated_at": "2026-12-07T12:23:48.151035+00:00"
+    },
+    {
+      "id": "083622d4-90f2-4541-b101-97413466ea8e",
+      "product_id": "393a83de-d05e-4fba-ab76-2a33c3b07694",
+      "product_name": "QA-1-d7fclmxl Unbranded Plastic Soap",
+      "price": 12.56,
+      "category": "meat-seafood",
+      "quantity": 3,
+      "created_at": "2026-12-07T12:23:48.723348+00:00",
+      "updated_at": "2026-12-07T12:23:48.723348+00:00"
+    }
+  ]
+}

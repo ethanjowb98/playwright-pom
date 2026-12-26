@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-hijdqfv8 Luxurious Gold Towels",
+    "category": "pantry",
+    "price": 32.34,
+    "stock": -5,
+    "details": {
+      "brand": "Ortiz - Blick",
+      "origin": "Bulgaria"
+    }
+  }
+}

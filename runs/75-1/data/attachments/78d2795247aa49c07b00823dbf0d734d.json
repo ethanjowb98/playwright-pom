@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "99c93e95-b431-439e-86e7-b835d3f346c7",
+      "product_id": "3334b0dc-588a-49d3-9e69-eb79b45d4c1e",
+      "product_name": "QA-1-e39yl1zq Generic Marble Pants",
+      "price": 5.93,
+      "category": "snacks",
+      "quantity": 1,
+      "created_at": "2026-12-16T13:54:56.268787+00:00",
+      "updated_at": "2026-12-16T13:54:58.273782+00:00"
+    }
+  ]
+}

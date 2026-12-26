@@ -1,0 +1,15 @@
+{
+  "id": "cbf764be-eb37-4f4b-a34a-e6ff27c309cd",
+  "product_name": "QA-1-pxtuyvg2 Oriental Gold Shirt",
+  "category": "meat-seafood",
+  "price": 43.59,
+  "stock": 2,
+  "details": {
+    "brand": "Halvorson - Hagenes",
+    "origin": "Bahamas"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:52.691458+00:00"
+}

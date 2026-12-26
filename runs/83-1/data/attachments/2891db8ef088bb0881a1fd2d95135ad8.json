@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8d9l70tx Luxurious Bamboo Chair",
+    "category": "fresh-produce",
+    "price": 20.03,
+    "stock": 32,
+    "details": {
+      "brand": "Johnson - Ratke",
+      "origin": "Togo"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "7028e026-0ea0-46ac-bdbf-306ef3f9463a",
+  "product_name": "QA-6-569gy7fo Awesome Bronze Sausages",
+  "category": "snacks",
+  "price": 23.22,
+  "stock": 49,
+  "details": {
+    "brand": "Denesik LLC",
+    "origin": "Philippines"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:32.446114+00:00"
+}

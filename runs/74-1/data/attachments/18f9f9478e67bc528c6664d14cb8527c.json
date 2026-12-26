@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "cac109c0-36d7-4cfa-a712-89c2f67d8649",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "pending",
+    "total_amount": 92.54,
+    "notes": "updated",
+    "created_at": "2026-12-15T22:25:21.144676+00:00",
+    "updated_at": "2026-12-15T22:25:21.144676+00:00",
+    "order_number": "O17271"
+  }
+}

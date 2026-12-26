@@ -1,0 +1,15 @@
+{
+  "id": "3bb492df-bef5-4116-8a0e-0b8064ad81b8",
+  "product_name": "QA-1-05moyozx Sleek Wooden Shirt",
+  "category": "meat-seafood",
+  "price": 4.14,
+  "stock": 45,
+  "details": {
+    "brand": "Schiller - Herman",
+    "origin": "Singapore"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:37.2432+00:00"
+}

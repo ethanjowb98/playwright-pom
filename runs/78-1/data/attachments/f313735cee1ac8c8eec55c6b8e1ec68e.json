@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cfjuygtu Handcrafted Aluminum Towels",
+    "category": "dairy-eggs",
+    "price": 29.15,
+    "stock": 15,
+    "details": {
+      "brand": "Spinka LLC",
+      "origin": "Morocco"
+    }
+  }
+}

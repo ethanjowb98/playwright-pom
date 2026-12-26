@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rukaqsme Recycled Bronze Hat",
+    "category": "pantry",
+    "price": 9.74,
+    "stock": 13,
+    "details": {
+      "brand": "Gulgowski Inc",
+      "origin": "Uruguay"
+    }
+  }
+}

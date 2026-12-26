@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-klzwjgb7 Elegant Concrete Car",
+    "category": "other",
+    "price": 2.32,
+    "stock": 28,
+    "details": {
+      "brand": "Pouros - Carroll",
+      "origin": "Grenada"
+    },
+    "temperature_zone": "Dry"
+  }
+}

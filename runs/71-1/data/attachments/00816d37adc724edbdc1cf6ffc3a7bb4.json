@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "b5ddef2f-f7c8-44c5-b08d-09ca3a147f86",
+      "product_id": "0a0fc81d-c14f-43c5-a41b-5384bd6a92ac",
+      "product_name": "QA-1-ncy7vbaq Rustic Granite Ball",
+      "price": 22.82,
+      "category": "meat-seafood",
+      "quantity": 3,
+      "created_at": "2026-12-12T17:33:41.201279+00:00",
+      "updated_at": "2026-12-12T17:33:41.201279+00:00"
+    },
+    {
+      "id": "29eaf026-177d-4f63-b128-40fa3647b5b9",
+      "product_id": "3ef57e3c-ff42-4c48-8057-57e4165ee637",
+      "product_name": "QA-1-ed9t5hy6 Electronic Aluminum Bacon",
+      "price": 47.44,
+      "category": "pantry",
+      "quantity": 3,
+      "created_at": "2026-12-12T17:33:41.910897+00:00",
+      "updated_at": "2026-12-12T17:33:41.910897+00:00"
+    }
+  ]
+}

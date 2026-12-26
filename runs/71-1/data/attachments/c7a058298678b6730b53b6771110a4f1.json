@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hc73x5ls Rustic Aluminum Table",
+    "category": "frozen",
+    "price": 35.57,
+    "stock": 40,
+    "details": {
+      "brand": "Rempel - Beier",
+      "origin": "Bhutan"
+    }
+  }
+}

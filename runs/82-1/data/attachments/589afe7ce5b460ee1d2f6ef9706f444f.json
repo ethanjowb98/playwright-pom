@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-udph85i7 Recycled Wooden Cheese",
+    "category": "bakery",
+    "price": 19.48,
+    "stock": 10,
+    "details": {
+      "brand": "Corwin, McGlynn and Spencer",
+      "origin": "Kiribati"
+    }
+  }
+}

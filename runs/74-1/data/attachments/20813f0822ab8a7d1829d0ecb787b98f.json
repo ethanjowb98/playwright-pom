@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "c8c90780-b134-4b2d-a96f-cf1c88521893",
+      "product_id": "26cc3817-ffb7-4064-80d4-7ab69563b160",
+      "product_name": "QA-1-6oa4dvrd Bespoke Granite Ball",
+      "price": 19.08,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-15T22:26:34.14192+00:00",
+      "updated_at": "2026-12-15T22:26:34.14192+00:00"
+    },
+    {
+      "id": "e9a83787-b016-4242-a816-efb682321308",
+      "product_id": "f2be3907-7701-4359-94c3-1c9331d1bdab",
+      "product_name": "QA-1-487mkfed Electronic Cotton Chips",
+      "price": 19.94,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-15T22:26:34.78117+00:00",
+      "updated_at": "2026-12-15T22:26:34.78117+00:00"
+    }
+  ]
+}

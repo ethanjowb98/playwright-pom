@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ax89vzqx Awesome Marble Shirt",
+    "category": "fresh-produce",
+    "price": 46.52,
+    "stock": 37,
+    "details": {
+      "brand": "Kertzmann - Block",
+      "origin": "Ireland"
+    }
+  }
+}

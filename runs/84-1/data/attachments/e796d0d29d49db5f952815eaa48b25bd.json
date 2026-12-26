@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "fresh-produce",
+    "price": 33.17,
+    "stock": 10,
+    "details": {
+      "brand": "Littel LLC",
+      "origin": "Indonesia"
+    }
+  }
+}

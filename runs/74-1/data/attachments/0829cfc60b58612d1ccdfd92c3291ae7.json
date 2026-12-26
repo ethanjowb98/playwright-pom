@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-h8jnnb5x Small Aluminum Salad",
+    "category": "other",
+    "price": 36.2,
+    "stock": 33,
+    "details": {
+      "brand": "Zieme, Herzog and Schroeder",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

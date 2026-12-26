@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-d2o4cdhr Elegant Bamboo Shirt",
+    "category": "other",
+    "price": 2.11,
+    "stock": 47,
+    "details": {
+      "brand": "Gislason Group",
+      "origin": "Ukraine"
+    }
+  }
+}

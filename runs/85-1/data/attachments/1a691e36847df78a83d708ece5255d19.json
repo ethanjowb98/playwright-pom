@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-27hlsa1p Intelligent Aluminum Car",
+    "category": "pantry",
+    "price": 41.04,
+    "stock": 16,
+    "details": {
+      "brand": "Hayes, Ernser and Moen",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

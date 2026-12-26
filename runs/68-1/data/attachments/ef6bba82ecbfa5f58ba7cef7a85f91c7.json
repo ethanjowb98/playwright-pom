@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n2nci8f7 Frozen Cotton Shirt",
+    "category": "bakery",
+    "price": 3.93,
+    "stock": 13,
+    "details": {
+      "brand": "Kuhic, Lueilwitz and Mueller",
+      "origin": "Liechtenstein"
+    }
+  }
+}

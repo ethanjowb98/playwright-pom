@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vmifqxfe Rustic Gold Pants",
+    "category": "fresh-produce",
+    "price": 13.89,
+    "stock": 48,
+    "details": {
+      "brand": "Daniel - Waters",
+      "origin": "Madagascar"
+    }
+  }
+}

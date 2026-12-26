@@ -1,0 +1,15 @@
+{
+  "id": "66b86dc0-70bd-4e77-9e07-2d30543910db",
+  "product_name": "QA-1-gpituc8r Licensed Bamboo Computer",
+  "category": "bakery",
+  "price": 2.31,
+  "stock": 12,
+  "details": {
+    "brand": "Hackett Group",
+    "origin": "Kuwait"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:05:42.898282+00:00"
+}

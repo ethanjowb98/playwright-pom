@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qyfgttus Sleek Bronze Cheese",
+    "category": "bakery",
+    "price": 27.11,
+    "stock": 38,
+    "details": {
+      "brand": "Jerde-Lowe LLC",
+      "origin": "Cape Verde"
+    }
+  }
+}

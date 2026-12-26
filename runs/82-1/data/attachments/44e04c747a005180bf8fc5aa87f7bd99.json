@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "5ba24ad1-dde4-4441-a795-ab6de5cd8717",
+      "product_id": "216e4c0a-c57f-404a-8daf-e23406d5d01c",
+      "product_name": "QA-1-bmab2b4n Luxurious Granite Salad",
+      "price": 2.9,
+      "category": "bakery",
+      "quantity": 3,
+      "created_at": "2026-12-23T09:24:59.467574+00:00",
+      "updated_at": "2026-12-23T09:24:59.467574+00:00"
+    },
+    {
+      "id": "08a272f0-a493-4093-9728-eb22f17f3b8e",
+      "product_id": "49f4aa2d-4064-4e9f-b20e-361dedd69251",
+      "product_name": "QA-1-gfu6n683 Handcrafted Marble Table",
+      "price": 40.74,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-23T09:24:58.891422+00:00",
+      "updated_at": "2026-12-23T09:24:58.891422+00:00"
+    }
+  ]
+}

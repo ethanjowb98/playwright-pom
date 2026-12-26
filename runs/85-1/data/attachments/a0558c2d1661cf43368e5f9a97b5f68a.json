@@ -1,0 +1,19 @@
+{
+  "id": "a1318263-21bb-42b8-bcd8-723edd97790f",
+  "order_number": "O30805",
+  "status": "processing",
+  "total_amount": 77.4,
+  "notes": null,
+  "created_at": "2026-12-26T09:19:57.069021+00:00",
+  "updated_at": "2026-12-26T09:19:57.069021+00:00",
+  "items": [
+    {
+      "product_id": "1b2c7063-1c25-47f5-93ff-cb93456403bf",
+      "product_name": "QA-2-c7jn19nu Oriental Marble Chair",
+      "category": "other",
+      "quantity": 3,
+      "price": 25.8,
+      "temperature_zone": null
+    }
+  ]
+}

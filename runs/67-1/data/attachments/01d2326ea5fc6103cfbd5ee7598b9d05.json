@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kq42jn2x Recycled Metal Car",
+    "category": "snacks",
+    "price": 3.93,
+    "stock": 15,
+    "details": {
+      "brand": "Green-Douglas Group",
+      "origin": "Mongolia"
+    }
+  }
+}

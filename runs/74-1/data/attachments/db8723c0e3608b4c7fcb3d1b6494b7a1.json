@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-7kyfgmh0 Handcrafted Bamboo Mouse",
+    "category": "pantry",
+    "price": 32.06,
+    "stock": 29,
+    "details": {
+      "brand": "Shanahan-Stracke - Heathcote",
+      "origin": "Venezuela"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

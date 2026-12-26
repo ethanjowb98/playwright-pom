@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j1ekvx6i Sleek Cotton Hat",
+    "category": "fresh-produce",
+    "price": 35.06,
+    "stock": 43,
+    "details": {
+      "brand": "Jacobi and Sons",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

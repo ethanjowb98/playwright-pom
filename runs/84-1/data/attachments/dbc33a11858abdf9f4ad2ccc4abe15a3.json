@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-8eg36ho5 Frozen Rubber Bacon",
+    "category": "snacks",
+    "price": 18.09,
+    "stock": 38,
+    "details": {
+      "brand": "Fisher LLC",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

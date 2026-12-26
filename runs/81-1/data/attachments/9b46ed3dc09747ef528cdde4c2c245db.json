@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-sul6ubah Handcrafted Steel Chips",
+    "price": 45.82,
+    "stock": 21,
+    "details": {
+      "brand": "Buckridge Group",
+      "origin": "Norway"
+    }
+  }
+}

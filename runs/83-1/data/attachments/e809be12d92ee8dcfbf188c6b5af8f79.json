@@ -1,0 +1,15 @@
+{
+  "id": "77c74d01-3b99-41ee-8d7a-ff20c238dc02",
+  "product_name": "QA-1-1b2volzh Elegant Bronze Soap",
+  "category": "meat-seafood",
+  "price": 11.51,
+  "stock": 2,
+  "details": {
+    "brand": "Runolfsdottir Inc",
+    "origin": "Micronesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:47.592671+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wpnunbqd Sleek Granite Shirt",
+    "category": "beverages",
+    "price": 23.95,
+    "stock": 30,
+    "details": {
+      "brand": "Nikolaus - Crist",
+      "origin": "Curaçao"
+    }
+  }
+}

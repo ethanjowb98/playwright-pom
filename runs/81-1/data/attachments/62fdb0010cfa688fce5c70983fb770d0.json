@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vptecnwl Fresh Plastic Mouse",
+    "category": "frozen",
+    "price": 13.14,
+    "stock": 17,
+    "details": {
+      "brand": "Vandervort, Kassulke and Sauer",
+      "origin": "Guadeloupe"
+    }
+  }
+}

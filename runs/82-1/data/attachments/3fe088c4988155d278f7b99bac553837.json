@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-55pv5zam Modern Plastic Mouse",
+    "category": "bakery",
+    "price": 43.83,
+    "stock": 49,
+    "details": {
+      "brand": "Walter, Kertzmann and Johnston",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

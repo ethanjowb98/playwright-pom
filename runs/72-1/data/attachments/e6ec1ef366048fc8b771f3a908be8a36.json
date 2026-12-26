@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-nfn47o6q Recycled Ceramic Tuna",
+    "category": "fresh-produce",
+    "price": 29.49,
+    "stock": 14,
+    "details": {
+      "brand": "Conroy, Mosciski and Huels-Reilly",
+      "origin": "Tuvalu"
+    }
+  }
+}

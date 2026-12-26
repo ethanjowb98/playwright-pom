@@ -1,0 +1,15 @@
+{
+  "id": "d5f8fac9-a86d-4e0a-89ef-0d70c9400744",
+  "product_name": "QA-3-1d3i1z22 Sleek Aluminum Fish",
+  "category": "beverages",
+  "price": 8.96,
+  "stock": 29,
+  "details": {
+    "brand": "Moore - Schuppe",
+    "origin": "Guernsey"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:28.568366+00:00"
+}

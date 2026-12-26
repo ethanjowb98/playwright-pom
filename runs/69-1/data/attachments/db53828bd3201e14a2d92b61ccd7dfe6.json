@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b3made53 Elegant Wooden Cheese",
+    "category": "pantry",
+    "price": 19.42,
+    "stock": 32,
+    "details": {
+      "brand": "Kunze, Pagac and Emard",
+      "origin": "Slovenia"
+    }
+  }
+}

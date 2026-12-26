@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-nd02uj6a Fresh Aluminum Bacon",
+    "category": "snacks",
+    "price": 28.8,
+    "stock": 46,
+    "details": {
+      "brand": "Rippin Group",
+      "origin": "Uganda"
+    }
+  }
+}

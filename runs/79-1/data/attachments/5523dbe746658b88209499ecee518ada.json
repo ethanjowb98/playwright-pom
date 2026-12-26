@@ -1,0 +1,15 @@
+{
+  "id": "1768c15e-e3f6-43fd-a41a-6bd69874d5bd",
+  "product_name": "QA-6-k5fncj6j Frozen Concrete Pizza",
+  "category": "bakery",
+  "price": 32.12,
+  "stock": 12,
+  "details": {
+    "brand": "Greenholt - Cole",
+    "origin": "Costa Rica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:15.358751+00:00"
+}

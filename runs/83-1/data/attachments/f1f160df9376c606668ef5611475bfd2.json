@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-phd1opc8 Bespoke Bamboo Chicken",
+    "category": "frozen",
+    "price": 2.84,
+    "stock": 12,
+    "details": {
+      "brand": "Ferry, Windler and Shields",
+      "origin": "Uganda"
+    }
+  }
+}

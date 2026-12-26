@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-932l6hi2 Rustic Wooden Computer",
+    "category": "dairy-eggs",
+    "price": 41.81,
+    "stock": 46,
+    "details": {
+      "brand": "Sanford LLC",
+      "origin": "Timor-Leste"
+    }
+  }
+}

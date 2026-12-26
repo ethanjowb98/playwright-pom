@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-xxak0ba6 Bespoke Rubber Table",
+    "category": "snacks",
+    "price": 30.91,
+    "stock": 15,
+    "details": {
+      "brand": "Wiza - Rutherford",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

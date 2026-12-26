@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tgzto4ia Practical Bamboo Chair",
+    "category": "bakery",
+    "price": 27.06,
+    "stock": 45,
+    "details": {
+      "brand": "Schinner - Nader",
+      "origin": "Cuba"
+    }
+  }
+}

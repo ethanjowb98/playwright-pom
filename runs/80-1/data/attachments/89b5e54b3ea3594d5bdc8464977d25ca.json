@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-64ynj282 Generic Ceramic Keyboard",
+    "category": "snacks",
+    "price": 31.83,
+    "stock": 41,
+    "details": {
+      "brand": "Buckridge, Champlin and Frami",
+      "origin": "Sierra Leone"
+    }
+  }
+}

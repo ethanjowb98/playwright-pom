@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b7121tq7 Handcrafted Plastic Chips",
+    "category": "bakery",
+    "price": 48.8,
+    "stock": 15,
+    "details": {
+      "brand": "Runte, Skiles and Beatty",
+      "origin": "Montenegro"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-xnvq640p Elegant Plastic Towels",
+    "category": "fresh-produce",
+    "price": 46.86,
+    "stock": 13,
+    "details": {
+      "brand": "Towne and Sons",
+      "origin": "Uruguay"
+    },
+    "temperature_zone": "Dry"
+  }
+}

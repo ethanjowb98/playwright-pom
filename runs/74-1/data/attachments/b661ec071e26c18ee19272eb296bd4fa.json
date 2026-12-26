@@ -1,0 +1,15 @@
+{
+  "id": "557fc52c-fef8-4c3a-9033-4c49316f0dba",
+  "product_name": "QA-1-2wna2at1 Oriental Ceramic Shoes",
+  "category": "frozen",
+  "price": 31.73,
+  "stock": 37,
+  "details": {
+    "brand": "Hermann - Hyatt",
+    "origin": "Macao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:27:44.122389+00:00"
+}

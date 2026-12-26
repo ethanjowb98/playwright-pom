@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-losz4zdz Fantastic Wooden Cheese",
+    "category": "household",
+    "price": 25.66,
+    "stock": 21,
+    "details": {
+      "brand": "Lesch - Zboncak",
+      "origin": "Israel"
+    }
+  }
+}

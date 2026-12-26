@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mrsj271e Oriental Marble Chicken",
+    "category": "pantry",
+    "price": 5.85,
+    "stock": 15,
+    "details": {
+      "brand": "Heidenreich Inc",
+      "origin": "Fiji"
+    }
+  }
+}

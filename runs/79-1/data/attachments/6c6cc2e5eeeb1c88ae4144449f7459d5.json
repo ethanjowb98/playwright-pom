@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wlf4cvfp Soft Concrete Gloves",
+    "category": "beverages",
+    "price": 37.28,
+    "stock": 13,
+    "details": {
+      "brand": "Orn - Bergstrom",
+      "origin": "Norway"
+    }
+  }
+}

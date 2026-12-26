@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-ee013vll Elegant Bamboo Gloves",
+    "category": "dairy-eggs",
+    "price": 14.07,
+    "stock": 43,
+    "details": {
+      "brand": "Raynor-Simonis - Bosco",
+      "origin": "Congo"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

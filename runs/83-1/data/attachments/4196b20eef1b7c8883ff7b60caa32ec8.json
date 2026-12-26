@@ -1,0 +1,15 @@
+{
+  "id": "76ad2737-32e7-412c-aa2d-331297193b98",
+  "product_name": "QA-1-fj1656xn Ergonomic Plastic Soap",
+  "category": "snacks",
+  "price": 32.98,
+  "stock": 32,
+  "details": {
+    "brand": "Satterfield, Hahn and Gulgowski",
+    "origin": "Puerto Rico"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:32.940496+00:00"
+}

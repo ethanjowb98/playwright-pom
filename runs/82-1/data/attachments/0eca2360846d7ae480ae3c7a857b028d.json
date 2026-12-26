@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yctu1g1s Awesome Metal Soap",
+    "category": "snacks",
+    "price": 22.51,
+    "stock": 34,
+    "details": {
+      "brand": "Ruecker-Mertz Group",
+      "origin": "Cayman Islands"
+    }
+  }
+}

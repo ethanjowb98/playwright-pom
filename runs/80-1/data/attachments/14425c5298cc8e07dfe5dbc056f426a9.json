@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "cd42fd1a-ed10-4b6b-a5da-8e7112dac4be",
+    "order_number": "O13577",
+    "status": "pending",
+    "total_amount": 57.34,
+    "created_at": "2026-12-21T09:59:25.290006+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-pzqtcpez Unbranded Steel Cheese",
+        "category": "frozen",
+        "quantity": 2,
+        "price": 28.67,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

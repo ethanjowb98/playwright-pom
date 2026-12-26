@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c3cdee24-eb67-48b1-a9c9-fd8b2216603f",
+    "order_number": "O94051",
+    "status": "pending",
+    "total_amount": 164.09,
+    "created_at": "2026-12-17T09:05:36.472631+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-kfb9g96v Oriental Steel Fish",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 23.91,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-gyo3zelg Rustic Cotton Bike",
+        "category": "snacks",
+        "quantity": 2,
+        "price": 46.18,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

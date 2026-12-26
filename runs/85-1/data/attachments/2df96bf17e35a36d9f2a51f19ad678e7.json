@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i2uup3va Elegant Aluminum Mouse",
+    "category": "pantry",
+    "price": 27.32,
+    "stock": 40,
+    "details": {
+      "brand": "Heathcote LLC",
+      "origin": "Thailand"
+    }
+  }
+}

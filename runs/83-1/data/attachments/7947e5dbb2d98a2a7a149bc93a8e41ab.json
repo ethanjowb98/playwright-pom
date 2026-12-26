@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-yxbtgtlz sort Charlie",
+    "category": "pantry",
+    "price": 24.44,
+    "stock": 50,
+    "details": {
+      "brand": "Mertz Inc",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

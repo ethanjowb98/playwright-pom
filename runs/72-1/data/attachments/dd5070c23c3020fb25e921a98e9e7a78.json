@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2hlg4cw9 Bespoke Plastic Sausages",
+    "category": "snacks",
+    "price": 33.23,
+    "stock": 22,
+    "details": {
+      "brand": "Thompson - White",
+      "origin": "Saint Lucia"
+    }
+  }
+}

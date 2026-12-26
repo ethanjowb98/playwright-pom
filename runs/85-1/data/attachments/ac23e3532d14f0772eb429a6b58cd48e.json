@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6n44zw42 Handcrafted Gold Mouse",
+    "category": "bakery",
+    "price": 25.65,
+    "stock": 45,
+    "details": {
+      "brand": "Spinka - Reichert",
+      "origin": "India"
+    }
+  }
+}

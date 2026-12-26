@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-juqpaakc Ergonomic Ceramic Pants",
+    "category": "beverages",
+    "price": 38.42,
+    "stock": 17,
+    "details": {
+      "brand": "Gibson - Wintheiser",
+      "origin": "Eswatini"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-p5s1iz9w Gorgeous Marble Salad",
+    "category": "other",
+    "price": 20.89,
+    "stock": 48,
+    "details": {
+      "batch": "QA-6-cw4ltmnx batch"
+    }
+  }
+}

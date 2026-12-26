@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5dqo7pzt Elegant Silk Pants",
+    "category": "dairy-eggs",
+    "price": 34.85,
+    "stock": 34,
+    "details": {
+      "brand": "Lubowitz, Keebler and Ruecker",
+      "origin": "Slovakia"
+    }
+  }
+}

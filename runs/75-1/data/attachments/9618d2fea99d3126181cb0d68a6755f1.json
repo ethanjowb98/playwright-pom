@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e39yl1zq Generic Marble Pants",
+    "category": "snacks",
+    "price": 5.93,
+    "stock": 15,
+    "details": {
+      "brand": "Blanda - Swaniawski",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

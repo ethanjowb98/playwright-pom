@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cym48l26 Sleek Wooden Soap",
+    "category": "beverages",
+    "price": 28.39,
+    "stock": 15,
+    "details": {
+      "brand": "Wiza Inc",
+      "origin": "Finland"
+    }
+  }
+}

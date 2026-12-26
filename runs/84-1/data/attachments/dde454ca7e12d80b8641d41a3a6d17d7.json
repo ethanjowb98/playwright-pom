@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oia9oqrw Sleek Metal Car",
+    "category": "other",
+    "price": 48.36,
+    "stock": 25,
+    "details": {
+      "brand": "Carroll-Bruen - Ziemann",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

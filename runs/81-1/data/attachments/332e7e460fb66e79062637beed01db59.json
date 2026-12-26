@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f6wes0tv Fantastic Silk Mouse",
+    "category": "bakery",
+    "price": 33.97,
+    "stock": 21,
+    "details": {
+      "brand": "Windler - Beatty",
+      "origin": "Niger"
+    }
+  }
+}

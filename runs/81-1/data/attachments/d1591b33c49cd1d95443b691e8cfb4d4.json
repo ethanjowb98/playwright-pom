@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-d2bhpvao Gorgeous Gold Chips",
+    "category": "other",
+    "price": 43.4,
+    "stock": 50,
+    "details": {
+      "brand": "White and Sons",
+      "origin": "Chile"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

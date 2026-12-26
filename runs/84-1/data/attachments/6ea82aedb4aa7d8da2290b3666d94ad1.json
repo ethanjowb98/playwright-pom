@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-32dn4ifj Fresh Plastic Table",
+    "category": "beverages",
+    "price": 32.79,
+    "stock": 31,
+    "details": {
+      "brand": "Hyatt - White",
+      "origin": "Saint Barthélemy"
+    },
+    "weighted": true
+  }
+}

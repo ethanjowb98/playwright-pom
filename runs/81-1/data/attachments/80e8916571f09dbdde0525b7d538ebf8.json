@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-seedp9uc Licensed Silk Salad",
+    "category": "beverages",
+    "price": 47.43,
+    "stock": 15,
+    "details": {
+      "brand": "Howell, Schuppe and Zieme",
+      "origin": "Qatar"
+    }
+  }
+}

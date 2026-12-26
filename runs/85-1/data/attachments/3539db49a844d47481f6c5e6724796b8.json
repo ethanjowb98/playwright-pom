@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "320a4da8-d5ba-4247-b036-46dccab3c37a",
+    "order_number": "O22667",
+    "status": "pending",
+    "total_amount": 22.7,
+    "created_at": "2026-12-26T09:17:15.165612+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-tyofri39 Refined Gold Ball",
+        "category": "household",
+        "quantity": 1,
+        "price": 22.7,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

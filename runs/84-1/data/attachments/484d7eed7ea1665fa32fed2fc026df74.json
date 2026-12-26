@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wsz931qi Fantastic Wooden Pants",
+    "category": "other",
+    "price": 45.05,
+    "stock": 18,
+    "details": {
+      "brand": "Blick LLC",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

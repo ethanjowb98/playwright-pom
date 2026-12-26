@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yycli9hu Intelligent Ceramic Hat",
+    "category": "dairy-eggs",
+    "price": 21.87,
+    "stock": 16,
+    "details": {
+      "brand": "Kling Inc",
+      "origin": "Cameroon"
+    }
+  }
+}

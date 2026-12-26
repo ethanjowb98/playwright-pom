@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-khybpy9g Licensed Metal Tuna",
+    "category": "frozen",
+    "price": 36.74,
+    "stock": 13,
+    "details": {
+      "brand": "Sipes and Sons",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

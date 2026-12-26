@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4gz3oajd Electronic Marble Cheese",
+    "category": "dairy-eggs",
+    "price": 8.39,
+    "stock": 14,
+    "details": {
+      "brand": "Jast Inc",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

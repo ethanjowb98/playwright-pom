@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-uvm0wgoa Frozen Rubber Cheese",
+    "category": "pantry",
+    "stock": 19,
+    "details": {
+      "brand": "Kihn, Hayes and Spinka",
+      "origin": "Turkey"
+    }
+  }
+}

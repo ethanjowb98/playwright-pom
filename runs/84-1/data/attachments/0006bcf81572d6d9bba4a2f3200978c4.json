@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-bks1h1av Tasty Plastic Car",
+    "category": "beverages",
+    "price": 6.92,
+    "stock": 30,
+    "details": {
+      "brand": "Mann Group",
+      "origin": "Curaçao"
+    }
+  }
+}

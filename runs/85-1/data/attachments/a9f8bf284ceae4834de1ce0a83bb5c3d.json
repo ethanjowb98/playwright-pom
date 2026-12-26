@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-mco8kzn9 Fresh Gold Gloves",
+    "category": "beverages",
+    "price": 41.79,
+    "stock": 15,
+    "details": {
+      "brand": "Daniel and Sons",
+      "origin": "Luxembourg"
+    }
+  }
+}

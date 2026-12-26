@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-12c6tiwx Recycled Rubber Mouse",
+    "category": "frozen",
+    "price": 11.91,
+    "stock": 29,
+    "details": {
+      "brand": "Weissnat, DuBuque and Mills",
+      "origin": "Kenya"
+    }
+  }
+}

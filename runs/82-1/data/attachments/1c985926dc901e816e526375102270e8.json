@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-3pyx1q1e Handmade Ceramic Table",
+    "category": "frozen",
+    "price": 24.16,
+    "stock": 21,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

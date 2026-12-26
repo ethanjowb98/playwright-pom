@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "75c0fa90-d0ef-4ad6-a8a3-e35ea29aed87",
+      "product_id": "d509c717-905e-4488-8db2-be30056a1baf",
+      "product_name": "QA-1-475n7lca Rustic Bronze Cheese",
+      "price": 44.95,
+      "category": "household",
+      "quantity": 2,
+      "created_at": "2026-12-19T08:50:21.807364+00:00",
+      "updated_at": "2026-12-19T08:50:21.807364+00:00"
+    },
+    {
+      "id": "2bcb304d-3044-4dde-be77-b980100b64b2",
+      "product_id": "45ee28f1-3f52-4829-b5fc-143ac7391fec",
+      "product_name": "QA-1-3llsh05c Soft Wooden Shirt",
+      "price": 23.46,
+      "category": "household",
+      "quantity": 2,
+      "created_at": "2026-12-19T08:50:22.539746+00:00",
+      "updated_at": "2026-12-19T08:50:22.539746+00:00"
+    }
+  ]
+}

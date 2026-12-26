@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "abc37ae6-ee3c-4f1f-bc5a-a250e450c3bd",
+    "order_number": "O95848",
+    "status": "pending",
+    "total_amount": 62.49,
+    "created_at": "2026-12-22T09:44:25.393139+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-9xsugqv8 Soft Concrete Mouse",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 20.83,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

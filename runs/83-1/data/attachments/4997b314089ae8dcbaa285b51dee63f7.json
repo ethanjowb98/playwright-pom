@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k3wkumio Frozen Cotton Salad",
+    "category": "frozen",
+    "price": 38.94,
+    "stock": 33,
+    "details": {
+      "brand": "Ledner, Goyette and Volkman",
+      "origin": "Serbia"
+    }
+  }
+}

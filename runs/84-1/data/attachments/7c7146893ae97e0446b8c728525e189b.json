@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i6dgrup4 Incredible Cotton Cheese",
+    "category": "snacks",
+    "price": 36.84,
+    "stock": 35,
+    "details": {
+      "brand": "Schulist, Upton and Wisoky",
+      "origin": "Azerbaijan"
+    }
+  }
+}

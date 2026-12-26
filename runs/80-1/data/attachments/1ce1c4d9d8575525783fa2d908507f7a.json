@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "76123f79-0832-4e89-9633-b56a626f29c4",
+      "product_id": "76b2cef3-d4a7-42de-9120-a09af7343f90",
+      "product_name": "QA-1-on40mqwc Small Aluminum Soap",
+      "price": 6.73,
+      "category": "fresh-produce",
+      "quantity": 2,
+      "created_at": "2026-12-21T09:58:20.996158+00:00",
+      "updated_at": "2026-12-21T09:58:20.996158+00:00"
+    },
+    {
+      "id": "abdaa12e-6957-493a-9f44-44208f447bf1",
+      "product_id": "0722a1b8-0578-459c-80a1-1b2afe27e440",
+      "product_name": "QA-1-xgbxgqcx Fantastic Concrete Computer",
+      "price": 14.02,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-12-21T09:58:21.595004+00:00",
+      "updated_at": "2026-12-21T09:58:21.595004+00:00"
+    }
+  ]
+}

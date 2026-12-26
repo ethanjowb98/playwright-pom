@@ -1,0 +1,15 @@
+{
+  "id": "e7192983-b16e-4769-afaf-0bd99ab34abf",
+  "product_name": "QA-1-wvwvh3p4 Incredible Silk Pizza",
+  "category": "other",
+  "price": 18.08,
+  "stock": 45,
+  "details": {
+    "brand": "Kuhn Group",
+    "origin": "Belarus"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:01:47.476065+00:00"
+}

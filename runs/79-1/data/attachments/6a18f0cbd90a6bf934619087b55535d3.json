@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gnnkxkz6 Tasty Plastic Chicken",
+    "category": "dairy-eggs",
+    "price": 12.83,
+    "stock": 13,
+    "details": {
+      "brand": "Leuschke, Monahan and Brekke",
+      "origin": "Armenia"
+    }
+  }
+}

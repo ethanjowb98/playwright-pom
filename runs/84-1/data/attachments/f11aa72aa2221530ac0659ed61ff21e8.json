@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "edca8d61-2ac7-4a81-be96-e87a0b21f220",
+    "order_number": "O35998",
+    "status": "pending",
+    "total_amount": 147.77,
+    "created_at": "2026-12-25T09:46:28.401899+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-xsrjycaj Generic Gold Shirt",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 18.77,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-3uud3tt2 Oriental Wooden Shoes",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 43,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

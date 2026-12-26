@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y0htlk3z Modern Steel Table",
+    "category": "frozen",
+    "price": 45.56,
+    "stock": 11,
+    "details": {
+      "brand": "Ullrich and Sons",
+      "origin": "Sudan"
+    }
+  }
+}

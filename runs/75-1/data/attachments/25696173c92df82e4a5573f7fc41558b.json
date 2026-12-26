@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-aknzmfpi Handmade Rubber Soap",
+    "category": "household",
+    "price": 33.34,
+    "stock": 10,
+    "details": {
+      "brand": "Predovic - Berge",
+      "origin": "Guyana"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u1pr5c0f Modern Metal Salad",
+    "category": "pantry",
+    "price": 11.76,
+    "stock": 24,
+    "details": {
+      "brand": "Crooks - Bode",
+      "origin": "Christmas Island"
+    }
+  }
+}

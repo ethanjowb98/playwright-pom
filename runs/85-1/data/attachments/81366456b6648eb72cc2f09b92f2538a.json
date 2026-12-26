@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-rc51kkga sort Bravo",
+    "category": "snacks",
+    "price": 38.38,
+    "stock": 31,
+    "details": {
+      "brand": "Considine and Sons",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

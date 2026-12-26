@@ -1,0 +1,15 @@
+{
+  "id": "975beaae-4196-4ea2-8132-d043e8066246",
+  "product_name": "QA-1-4dw0guyk Electronic Silk Pizza",
+  "category": "fresh-produce",
+  "price": 38.04,
+  "stock": 42,
+  "details": {
+    "brand": "Ruecker - Rohan",
+    "origin": "Dominica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:43:34.457673+00:00"
+}

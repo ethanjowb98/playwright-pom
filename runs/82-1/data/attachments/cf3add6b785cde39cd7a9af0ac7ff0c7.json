@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-kl2gthfz Bespoke Wooden Gloves",
+    "category": "frozen",
+    "price": 38.47,
+    "stock": 13,
+    "details": {
+      "brand": "Padberg - Wehner",
+      "origin": "Uruguay"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

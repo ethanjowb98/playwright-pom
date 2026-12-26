@@ -1,0 +1,15 @@
+{
+  "id": "b91b3ca0-0d7d-44fb-a4d6-cf0e72c310f1",
+  "product_name": "QA-2-tr8elp4s sort Alpha",
+  "category": "pantry",
+  "price": 9.18,
+  "stock": 32,
+  "details": {
+    "brand": "Buckridge, Hoppe and Olson",
+    "origin": "Guernsey"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:32.944314+00:00"
+}

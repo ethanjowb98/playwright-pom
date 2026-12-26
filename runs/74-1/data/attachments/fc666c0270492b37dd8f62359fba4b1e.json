@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-pz2tb41j Oriental Marble Mouse",
+    "category": "beverages",
+    "price": 11.78,
+    "stock": 37,
+    "details": {
+      "brand": "McGlynn Inc",
+      "origin": "Chad"
+    },
+    "weighted": true
+  }
+}

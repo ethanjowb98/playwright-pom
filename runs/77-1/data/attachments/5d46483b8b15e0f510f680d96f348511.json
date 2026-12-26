@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "e6e956f9-3855-42c7-98a2-a3b91cd595d8",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "delivered",
+    "total_amount": 132.66,
+    "notes": null,
+    "created_at": "2026-12-18T09:02:09.211102+00:00",
+    "updated_at": "2026-12-18T09:02:09.211102+00:00",
+    "order_number": "O80306"
+  }
+}

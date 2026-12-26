@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ocetfrt4 Recycled Silk Chicken",
+    "category": "snacks",
+    "price": 28.24,
+    "stock": 45,
+    "details": {
+      "brand": "Jakubowski - Reynolds",
+      "origin": "Belarus"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-q2h4so42 Practical Cotton Chips",
+    "category": "frozen",
+    "price": 13.2,
+    "stock": 43,
+    "details": {
+      "brand": "McCullough, Pollich and Huel",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "209dc936-b229-4cc1-9f7a-239994e7904f",
+    "order_number": "O96887",
+    "status": "pending",
+    "total_amount": 38.62,
+    "created_at": "2026-12-20T08:54:50.427961+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-x43hd5sp Rustic Metal Chair",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 38.62,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

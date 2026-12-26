@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-anywrlt2 Awesome Wooden Cheese",
+    "category": "household",
+    "price": 41.88,
+    "stock": 30,
+    "details": {
+      "brand": "Legros and Sons",
+      "origin": "Myanmar"
+    }
+  }
+}

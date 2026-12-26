@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q4hz772v Bespoke Bamboo Keyboard",
+    "category": "fresh-produce",
+    "price": 39.76,
+    "stock": 14,
+    "details": {
+      "brand": "Block, Gerlach and Bernhard",
+      "origin": "Venezuela"
+    }
+  }
+}

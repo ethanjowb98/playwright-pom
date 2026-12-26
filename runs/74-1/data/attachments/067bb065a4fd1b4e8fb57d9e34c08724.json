@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zm3c07zc Bespoke Cotton Chair",
+    "category": "frozen",
+    "price": 9.07,
+    "stock": 34,
+    "details": {
+      "brand": "Streich - Hettinger",
+      "origin": "Macao"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

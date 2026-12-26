@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-doz2gtsu Gorgeous Cotton Chips",
+    "category": "other",
+    "price": 41.21,
+    "stock": 0,
+    "details": {
+      "brand": "Cummings - Kilback",
+      "origin": "Indonesia"
+    }
+  }
+}

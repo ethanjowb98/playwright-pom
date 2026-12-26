@@ -1,0 +1,15 @@
+{
+  "id": "e5cc42d5-82b4-4f49-9a43-41b993566810",
+  "product_name": "QA-8-yxbtgtlz sort Bravo",
+  "category": "snacks",
+  "price": 29.82,
+  "stock": 28,
+  "details": {
+    "brand": "Casper - Sporer",
+    "origin": "Falkland Islands (Malvinas)"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:39:00.482588+00:00"
+}

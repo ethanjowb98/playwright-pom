@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9xsugqv8 Soft Concrete Mouse",
+    "category": "frozen",
+    "price": 20.83,
+    "stock": 24,
+    "details": {
+      "brand": "D'Amore, Veum and Batz",
+      "origin": "Lesotho"
+    }
+  }
+}

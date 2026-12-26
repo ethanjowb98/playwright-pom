@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-b7bwb84k sort Charlie",
+    "category": "snacks",
+    "price": 35.5,
+    "stock": 41,
+    "details": {
+      "brand": "Moen, Herman and Haley",
+      "origin": "Åland Islands"
+    }
+  }
+}

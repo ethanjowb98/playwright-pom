@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l3sjv9gj Ergonomic Marble Car",
+    "category": "dairy-eggs",
+    "price": 16.43,
+    "stock": 17,
+    "details": {
+      "brand": "Cole, Hane and Kulas",
+      "origin": "Czechia"
+    }
+  }
+}

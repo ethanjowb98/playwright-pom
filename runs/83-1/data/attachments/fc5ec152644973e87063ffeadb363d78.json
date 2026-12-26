@@ -1,0 +1,15 @@
+{
+  "id": "61c1bf65-dd52-4fb5-aaa9-4b1ae8210e8b",
+  "product_name": "QA-1-anvp2toz Fresh Gold Pizza",
+  "category": "pantry",
+  "price": 26.44,
+  "stock": 44,
+  "details": {
+    "brand": "Prosacco Group",
+    "origin": "Congo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:39:24.46451+00:00"
+}

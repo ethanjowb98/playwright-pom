@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5pfouog8 Awesome Rubber Chicken",
+    "category": "beverages",
+    "price": 46.81,
+    "stock": 36,
+    "details": {
+      "brand": "Monahan LLC",
+      "origin": "Faroe Islands"
+    }
+  }
+}

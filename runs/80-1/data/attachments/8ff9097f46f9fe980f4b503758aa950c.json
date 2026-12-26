@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xgbxgqcx Fantastic Concrete Computer",
+    "category": "frozen",
+    "price": 14.02,
+    "stock": 49,
+    "details": {
+      "brand": "Goyette, Krajcik and Bosco",
+      "origin": "Belize"
+    }
+  }
+}

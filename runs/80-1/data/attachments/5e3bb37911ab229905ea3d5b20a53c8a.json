@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "8439a050-89c2-4584-9f47-c04114ed5cd6",
+    "order_number": "O23375",
+    "status": "pending",
+    "total_amount": 73.15,
+    "created_at": "2026-12-21T09:59:11.15517+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-bxrcjdbg Electronic Cotton Towels",
+        "category": "dairy-eggs",
+        "quantity": 2,
+        "price": 20.51,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-6xdq7w5q Gorgeous Ceramic Bacon",
+        "category": "frozen",
+        "quantity": 1,
+        "price": 32.13,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

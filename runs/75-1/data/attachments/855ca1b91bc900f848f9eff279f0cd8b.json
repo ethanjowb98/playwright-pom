@@ -1,0 +1,27 @@
+{
+  "id": "081ff3fe-d472-424e-a45b-6f098cdbd41f",
+  "order_number": "O14879",
+  "status": "pending",
+  "total_amount": 95.65,
+  "notes": null,
+  "created_at": "2026-12-16T13:53:02.838439+00:00",
+  "updated_at": "2026-12-16T13:53:02.838439+00:00",
+  "items": [
+    {
+      "product_id": "c72dca5f-8710-40b5-9bdc-44d3bbe2d30e",
+      "product_name": "QA-1-m4y4mtxs Luxurious Granite Ball",
+      "category": "fresh-produce",
+      "quantity": 3,
+      "price": 27.69,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "5669043b-2331-4861-b80c-bc4cb3e1aa09",
+      "product_name": "QA-1-drolqj5g Electronic Ceramic Gloves",
+      "category": "frozen",
+      "quantity": 2,
+      "price": 6.29,
+      "temperature_zone": null
+    }
+  ]
+}

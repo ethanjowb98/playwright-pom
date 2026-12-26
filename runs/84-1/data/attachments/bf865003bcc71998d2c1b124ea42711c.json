@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8ncn6j1o Practical Metal Pants",
+    "category": "beverages",
+    "price": 41.98,
+    "stock": 48,
+    "details": {
+      "brand": "Nienow and Sons",
+      "origin": "Zimbabwe"
+    }
+  }
+}

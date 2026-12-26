@@ -1,0 +1,529 @@
+[
+  {
+    "id": "e657d13e-8b5b-4a96-abe7-01da044f85c6",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "100% Florida Orange Juice",
+    "category": "beverages",
+    "price": 6.5,
+    "details": {
+      "pulp": "High",
+      "volume": "52oz",
+      "pasteurized": true,
+      "not_from_concentrate": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "749ff4f9-6429-4b42-b6d8-6cb982b03745",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Borsec Naturally Sparkling Mineral Water",
+    "category": "beverages",
+    "price": 2.49,
+    "details": {
+      "origin": "Romania",
+      "volume": "1.5L",
+      "container": "Plastic",
+      "carbonated": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "0e5aff95-9ba8-4da8-8cf6-906deae765d0",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Classic Cheesecake (Whole)",
+    "category": "bakery",
+    "price": 18.99,
+    "details": {
+      "size": "8 inch",
+      "crust": "Graham Cracker",
+      "flavor": "Vanilla Bean",
+      "servings": 8
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "b7c301f7-6295-4553-bdf4-668f53fe65c7",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Cola Cans 12-Pack",
+    "category": "beverages",
+    "price": 7.99,
+    "details": {
+      "brand": "PopCo",
+      "volume": "12x12oz",
+      "sugar_free": false,
+      "caffeinated": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "9a8cae7c-4edc-42b0-bcf2-34eb7ddef8ee",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Cozonac (Walnut Sweet Bread)",
+    "category": "bakery",
+    "price": 8.99,
+    "details": {
+      "origin": "Romania",
+      "filling": "Walnut and Cocoa",
+      "traditional": true,
+      "contains_nuts": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "11bb4d32-0830-4ef5-bb05-3bb562e0a2a9",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Deep Dish Pie Crusts (2-Pack)",
+    "category": "bakery",
+    "price": 4.5,
+    "details": {
+      "count": 2,
+      "diameter": "9 inch",
+      "butter_based": true,
+      "ready_to_bake": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "39fc5321-932c-414f-8eb0-0e1f79e706b5",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Everything Bagels (6-Pack)",
+    "category": "bakery",
+    "price": 5.49,
+    "details": {
+      "count": 6,
+      "toppings": [
+        "Sesame",
+        "Poppy",
+        "Onion",
+        "Garlic",
+        "Salt"
+      ],
+      "pre_sliced": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "109ba8e4-fc63-4a5d-8692-01f6c7d9d941",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Fresh French Baguette",
+    "category": "bakery",
+    "price": 2.99,
+    "details": {
+      "vegan": true,
+      "length": "22 inches",
+      "flour_type": "White",
+      "baked_fresh_daily": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "7bb9a0fc-be4d-4024-8c13-d79afa7bc9e8",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Frozen Margarita Concentrate",
+    "category": "beverages",
+    "price": 3.25,
+    "details": {
+      "makes": "1 pitcher",
+      "volume": "12oz",
+      "contains_alcohol": false
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "7a60e1ba-0e01-45c5-9855-3cd9f66dfcf7",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Frozen Tilapia Fillets",
+    "category": "meat-seafood",
+    "price": 10.5,
+    "details": {
+      "weight": "2lb",
+      "farm_raised": true,
+      "individually_wrapped": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "2c306521-74eb-47ed-aa85-764a3bfacfdc",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Gallon Whole Milk",
+    "category": "dairy-eggs",
+    "price": 3.49,
+    "details": {
+      "brand": "DairyPure",
+      "volume": "1 Gallon",
+      "organic": false,
+      "fat_content": "3.25%"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "b1c114e9-e98f-4f6b-b469-69e634998e5b",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Ground Beef 80/20 (1lb)",
+    "category": "meat-seafood",
+    "price": 5.49,
+    "details": {
+      "weight": "1lb",
+      "organic": false,
+      "fat_percentage": "20%"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "0174f8f3-ee67-4d31-b4d4-942562f8f624",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Hass Avocado",
+    "category": "fresh-produce",
+    "price": 1.5,
+    "details": {
+      "size": "Large",
+      "origin": "Mexico",
+      "ripeness": "Ready to Eat"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "9d629101-0d63-42dc-903c-e46267eee86b",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Jumbo Raw Shrimp (2lb)",
+    "category": "meat-seafood",
+    "price": 18.99,
+    "details": {
+      "size": "16-20 count",
+      "peeled": true,
+      "weight": "2lb",
+      "deveined": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "7ffac3c5-2230-4805-abb8-b6d43eb75442",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Large Brown Eggs (Dozen)",
+    "category": "dairy-eggs",
+    "price": 4.99,
+    "details": {
+      "size": "Large",
+      "color": "Brown",
+      "count": 12,
+      "free_range": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "fc5f448f-ce3d-4629-8233-57bca7b61a6b",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Nitro Cold Brew Coffee",
+    "category": "beverages",
+    "price": 4.99,
+    "details": {
+      "brand": "AwakeRoasters",
+      "roast": "Dark",
+      "volume": "16oz",
+      "dairy_free": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "093d0020-7c4f-40e0-8eb6-2b491d975cbe",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Pure Irish Butter",
+    "category": "dairy-eggs",
+    "price": 4.5,
+    "details": {
+      "brand": "Kerrygold",
+      "origin": "Ireland",
+      "salted": true,
+      "weight": "8oz"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "07006b89-2fa6-4958-81ee-4ed8576e1e4a",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-1-wmphjbmn Small Concrete Bacon",
+    "category": "pantry",
+    "price": 38.93,
+    "details": {
+      "brand": "Mitchell, Johnson and Hyatt",
+      "origin": "French Southern Territories"
+    },
+    "created_at": "2026-12-18T09:00:04.114708+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 25
+  },
+  {
+    "id": "2eb114e1-4d19-44a1-b4e7-bd7e1909505f",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-xku6zz6x Recycled Cotton Tuna",
+    "category": "snacks",
+    "price": 12.03,
+    "details": {
+      "brand": "Shanahan-Baumbach, Mayer and Padberg",
+      "origin": "Djibouti"
+    },
+    "created_at": "2026-12-18T09:00:05.35689+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 49
+  },
+  {
+    "id": "501d42b6-027b-49ec-a85a-39425d7c750b",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-ycezs43y Licensed Gold Cheese",
+    "category": "fresh-produce",
+    "price": 25.4,
+    "details": {
+      "brand": "Senger, Volkman and Schumm",
+      "origin": "Azerbaijan"
+    },
+    "created_at": "2026-12-18T09:00:06.445076+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 36
+  },
+  {
+    "id": "5f58c680-0098-4d32-a279-cc913d87e497",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-0948c4bh Awesome Rubber Ball",
+    "category": "beverages",
+    "price": 13.84,
+    "details": {
+      "brand": "Miller and Sons",
+      "origin": "Argentina"
+    },
+    "created_at": "2026-12-18T09:00:03.974097+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 41
+  },
+  {
+    "id": "6c0241ac-446a-4840-b510-152032ddd274",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-riodzwa4 Unbranded Concrete Gloves",
+    "category": "snacks",
+    "price": 47.21,
+    "details": {
+      "brand": "Toy LLC",
+      "origin": "Taiwan"
+    },
+    "created_at": "2026-12-18T09:00:06.969943+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 50
+  },
+  {
+    "id": "a85ffe45-a1fc-4a3b-8cc4-c8d61e0dbd60",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-4-f5vq5om8 Luxurious Steel Cheese",
+    "category": "household",
+    "price": 8.11,
+    "details": {
+      "brand": "Becker, Runte and Koepp",
+      "origin": "Thailand"
+    },
+    "created_at": "2026-12-18T09:00:07.636526+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 23
+  },
+  {
+    "id": "26169944-23c5-4b2c-a00c-24bd457d8c10",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-4-fxhr5cy9 Awesome Granite Computer",
+    "category": "snacks",
+    "price": 14.72,
+    "details": {
+      "brand": "Hickle, Cassin and Lang",
+      "origin": "Guatemala"
+    },
+    "created_at": "2026-12-18T09:00:07.695764+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 45
+  },
+  {
+    "id": "ad4b3f0a-b0a5-429f-9226-3356dc34c755",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-4-liyezw7p Handmade Gold Cheese",
+    "category": "bakery",
+    "price": 39.94,
+    "details": {
+      "brand": "Weimann - Larkin-Bosco",
+      "origin": "Tonga"
+    },
+    "created_at": "2026-12-18T09:00:07.678607+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 34
+  },
+  {
+    "id": "3c7f2075-e751-4c0e-acdc-a19265aba126",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Ready-to-Drink Oat Milk Latte",
+    "category": "beverages",
+    "price": 3.99,
+    "details": {
+      "brand": "PlantPower",
+      "vegan": true,
+      "volume": "12oz",
+      "sweetened": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "08b5239e-9c3e-4683-94dd-afdd738cf77a",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Russet Potatoes (5lb)",
+    "category": "fresh-produce",
+    "price": 5.5,
+    "details": {
+      "type": "Starchy",
+      "origin": "Idaho",
+      "bag_size": "5lb"
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Dry",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "ef875ef7-c388-48f4-b20f-69bcf9dc061b",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Sharp Cheddar Cheese",
+    "category": "dairy-eggs",
+    "price": 3.99,
+    "details": {
+      "type": "Block",
+      "brand": "Cabot",
+      "weight": "8oz",
+      "lactose_free": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "9aa7eae7-b0f7-4f65-bd15-d7a91d9d9cca",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Solid White Albacore Tuna",
+    "category": "meat-seafood",
+    "price": 2.25,
+    "details": {
+      "weight": "5oz",
+      "packed_in": "Water",
+      "dolphin_safe": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "ec0234fa-34c3-4404-80d2-ea5810da07af",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Strawberries",
+    "category": "fresh-produce",
+    "price": 4.99,
+    "details": {
+      "brand": "BerrySweet",
+      "weight": "1lb",
+      "organic": false
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "46c371ee-11cc-4d2a-a230-d266a476e4ff",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Unsweetened Almond Milk",
+    "category": "dairy-eggs",
+    "price": 2.99,
+    "details": {
+      "brand": "Silk",
+      "vegan": true,
+      "volume": "32oz",
+      "sweetened": false,
+      "dairy_free": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Room Temperature",
+    "weighted": false,
+    "stock": 10
+  },
+  {
+    "id": "1fb97d57-17d8-4851-80cc-a911c9ceca29",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "Vanilla Greek Yogurt",
+    "category": "dairy-eggs",
+    "price": 5.49,
+    "details": {
+      "brand": "Chobani",
+      "flavor": "Vanilla",
+      "weight": "32oz",
+      "fat_free": true
+    },
+    "created_at": "2026-11-05T02:25:55.340742+00:00",
+    "temperature_zone": "Chilled",
+    "weighted": false,
+    "stock": 10
+  }
+]

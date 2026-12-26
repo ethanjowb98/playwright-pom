@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-t5fagiut Fresh Bamboo Pants",
+    "category": "fresh-produce",
+    "price": 29.17,
+    "stock": 30,
+    "details": {
+      "brand": "Trantow and Sons",
+      "origin": "Nepal"
+    }
+  }
+}

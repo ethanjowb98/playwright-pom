@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-63hgj3v1 Unbranded Concrete Fish",
+    "category": "household",
+    "price": 29.89,
+    "stock": 37,
+    "details": {
+      "brand": "Ledner and Sons",
+      "origin": "Dominican Republic"
+    },
+    "temperature_zone": "Dry"
+  }
+}

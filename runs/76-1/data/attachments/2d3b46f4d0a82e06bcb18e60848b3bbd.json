@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q8n8axi3 Ergonomic Bamboo Chips",
+    "category": "pantry",
+    "stock": 39,
+    "details": {
+      "brand": "Emard Group",
+      "origin": "Oman"
+    }
+  }
+}

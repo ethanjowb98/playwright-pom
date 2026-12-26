@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-upyrd6ex Frozen Rubber Bike",
+    "category": "meat-seafood",
+    "price": 22.03,
+    "stock": 13,
+    "details": {
+      "brand": "Toy, McDermott and Mills",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

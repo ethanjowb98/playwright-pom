@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-2xjr9sg3 Intelligent Cotton Towels",
+    "category": "snacks",
+    "price": 18,
+    "stock": 30,
+    "details": {
+      "brand": "Mraz, Nolan and Marvin",
+      "origin": "Zambia"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "6defb1dc-c8ce-4c50-a7c0-911f23a0c146",
+      "product_id": "4473df8c-abac-44cc-883f-c991852bc0df",
+      "product_name": "QA-1-phd1opc8 Bespoke Bamboo Chicken",
+      "price": 2.84,
+      "category": "frozen",
+      "quantity": 3,
+      "created_at": "2026-12-24T09:42:38.759867+00:00",
+      "updated_at": "2026-12-24T09:42:38.759867+00:00"
+    },
+    {
+      "id": "a4b4910d-ac65-48a3-9038-0fda2e614409",
+      "product_id": "49d4201e-2157-4619-b060-f2a95bcae183",
+      "product_name": "QA-1-2n8e4bgu Frozen Bronze Cheese",
+      "price": 32.62,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-24T09:42:39.407209+00:00",
+      "updated_at": "2026-12-24T09:42:39.407209+00:00"
+    }
+  ]
+}

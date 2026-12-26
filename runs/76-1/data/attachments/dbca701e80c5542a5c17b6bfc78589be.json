@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hwr916ne Oriental Ceramic Chips",
+    "category": "beverages",
+    "price": 32.22,
+    "stock": 36,
+    "details": {
+      "brand": "Wilderman-Kemmer - Lakin",
+      "origin": "French Southern Territories"
+    }
+  }
+}

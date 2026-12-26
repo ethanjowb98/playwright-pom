@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-q9lp1eis Luxurious Gold Chair",
+    "category": "fresh-produce",
+    "price": 35.61,
+    "stock": 34,
+    "details": {
+      "brand": "Willms LLC",
+      "origin": "Macao"
+    }
+  }
+}

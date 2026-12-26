@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-elgr83jm Tasty Gold Chair",
+    "category": "fresh-produce",
+    "price": 17.38,
+    "stock": 22,
+    "details": {
+      "brand": "Kemmer Group",
+      "origin": "Afghanistan"
+    }
+  }
+}

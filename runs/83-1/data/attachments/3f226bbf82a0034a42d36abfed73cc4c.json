@@ -1,0 +1,15 @@
+{
+  "id": "310de3af-478a-454e-bdf7-543f41520205",
+  "product_name": "QA-2-49vvs4ar Intelligent Metal Shoes",
+  "category": "frozen",
+  "price": 10.5,
+  "stock": 21,
+  "details": {
+    "brand": "Barrows Group",
+    "origin": "Bermuda"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:33.093505+00:00"
+}

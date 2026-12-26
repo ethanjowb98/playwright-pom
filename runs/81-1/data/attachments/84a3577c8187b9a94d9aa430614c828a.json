@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yrothqgq Tasty Granite Bike",
+    "category": "other",
+    "price": 26.51,
+    "stock": 49,
+    "details": {
+      "brand": "Conn - Ferry",
+      "origin": "Malta"
+    }
+  }
+}

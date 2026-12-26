@@ -1,0 +1,15 @@
+{
+  "id": "34efebdc-74ad-4a41-a707-fa29d59340e8",
+  "product_name": "QA-1-res0vt5a Fresh Aluminum Ball",
+  "category": "meat-seafood",
+  "price": 13.31,
+  "stock": 14,
+  "details": {
+    "brand": "Bednar, Greenfelder and Hintz",
+    "origin": "Niger"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:50.639441+00:00"
+}

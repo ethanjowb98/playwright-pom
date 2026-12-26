@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l2dm8mqm Intelligent Concrete Mouse",
+    "category": "frozen",
+    "price": 10.28,
+    "stock": 26,
+    "details": {
+      "brand": "Nikolaus, Walker and Bashirian",
+      "origin": "Estonia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y42qdpxv Refined Wooden Chips",
+    "category": "household",
+    "price": 41.87,
+    "stock": 31,
+    "details": {
+      "brand": "Bernier - Lesch",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

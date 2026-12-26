@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-0kv6ifrs sort Bravo",
+    "category": "household",
+    "price": 8.93,
+    "stock": 19,
+    "details": {
+      "brand": "Miller, Waelchi and Lueilwitz",
+      "origin": "Tunisia"
+    }
+  }
+}

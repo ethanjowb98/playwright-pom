@@ -1,0 +1,15 @@
+{
+  "id": "da782aa8-09cf-4a79-af5f-ec9d6e0b12ec",
+  "product_name": "QA-1-v1gk601o Refined Metal Fish",
+  "category": "beverages",
+  "price": 38.18,
+  "stock": 35,
+  "details": {
+    "brand": "McDermott, O'Conner and Rosenbaum",
+    "origin": "Antarctica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:23:25.614648+00:00"
+}

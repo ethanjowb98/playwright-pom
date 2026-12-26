@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a232eq0l Practical Rubber Shoes",
+    "category": "household",
+    "price": 33.67,
+    "stock": 32,
+    "details": {
+      "brand": "Corwin and Sons",
+      "origin": "Tanzania"
+    }
+  }
+}

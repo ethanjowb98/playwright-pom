@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-z3adp17o Generic Gold Ball",
+    "category": "dairy-eggs",
+    "price": 20.44,
+    "stock": 47,
+    "details": {
+      "brand": "Jenkins - Feeney-Predovic",
+      "origin": "Slovakia"
+    }
+  }
+}

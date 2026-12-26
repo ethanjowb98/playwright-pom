@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-c2pd5srl Incredible Rubber Tuna",
+    "category": "bakery",
+    "price": 12.54,
+    "stock": 43,
+    "details": {
+      "brand": "Collins Group",
+      "origin": "Fiji"
+    }
+  }
+}

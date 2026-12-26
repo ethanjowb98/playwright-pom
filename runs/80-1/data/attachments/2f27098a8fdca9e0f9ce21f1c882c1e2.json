@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ldhykqjt Frozen Plastic Computer",
+    "category": "fresh-produce",
+    "price": 33.82,
+    "stock": 48,
+    "details": {
+      "brand": "Greenholt - Corkery",
+      "origin": "Burkina Faso"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

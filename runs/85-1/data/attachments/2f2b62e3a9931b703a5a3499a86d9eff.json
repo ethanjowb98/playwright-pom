@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "0272f4c2-47e3-48c1-9a41-b077d32e9a8e",
+      "product_id": "25feec3e-f9ab-41c4-b93e-3e869dcb2534",
+      "product_name": "QA-1-ewh6ypma Oriental Marble Salad",
+      "price": 34.72,
+      "category": "other",
+      "quantity": 1,
+      "created_at": "2026-12-26T09:16:56.405992+00:00",
+      "updated_at": "2026-12-26T09:16:56.405992+00:00"
+    },
+    {
+      "id": "20b22e05-9222-4144-98d5-9ef0ea03efbf",
+      "product_id": "3dfeefdd-e44e-4f0c-bae0-c8f38034a803",
+      "product_name": "QA-1-uc23lnli Modern Wooden Soap",
+      "price": 36.93,
+      "category": "household",
+      "quantity": 2,
+      "created_at": "2026-12-26T09:16:57.033459+00:00",
+      "updated_at": "2026-12-26T09:16:57.033459+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-47ufq649 Sleek Silk Pants",
+    "category": "fresh-produce",
+    "price": 1.28,
+    "stock": 42,
+    "details": {
+      "brand": "Koss Group",
+      "origin": "Namibia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dw197n50 Handmade Cotton Sausages",
+    "category": "household",
+    "price": 42.07,
+    "stock": 39,
+    "details": {
+      "brand": "Auer, VonRueden and Bartell",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

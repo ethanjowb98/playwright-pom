@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ug8zqz1t Generic Granite Chair",
+    "category": "frozen",
+    "price": 2.6,
+    "stock": 48,
+    "details": {
+      "brand": "Leannon, Adams and Kunze",
+      "origin": "Saint Helena"
+    }
+  }
+}

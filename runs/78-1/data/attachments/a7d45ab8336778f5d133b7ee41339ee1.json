@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-1xdivbqu Gorgeous Gold Shoes",
+    "category": "household",
+    "price": "abc",
+    "stock": 13,
+    "details": {
+      "brand": "Moore - Robel",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

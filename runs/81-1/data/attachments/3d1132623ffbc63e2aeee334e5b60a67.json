@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-sf8e78f2 Unbranded Bamboo Salad",
+    "category": "bakery",
+    "price": 17.93,
+    "stock": 14,
+    "details": {
+      "brand": "Klein LLC",
+      "origin": "Burkina Faso"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z4caj46y Awesome Silk Fish",
+    "category": "fresh-produce",
+    "price": 4.68,
+    "stock": 17,
+    "details": {
+      "brand": "Johnson Group",
+      "origin": "Gibraltar"
+    }
+  }
+}

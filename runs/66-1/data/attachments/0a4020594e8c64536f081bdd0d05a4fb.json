@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ymvkozib Modern Marble Keyboard",
+    "category": "meat-seafood",
+    "price": 8.36,
+    "stock": 28,
+    "details": {
+      "brand": "White, Langosh and Yundt",
+      "origin": "Nepal"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

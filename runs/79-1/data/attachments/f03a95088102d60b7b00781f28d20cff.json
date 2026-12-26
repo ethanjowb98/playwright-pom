@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-322olw2r Ergonomic Metal Ball",
+    "category": "pantry",
+    "price": 29.4,
+    "stock": 25,
+    "details": {
+      "brand": "Mills, Crist and Rippin",
+      "origin": "Somalia"
+    }
+  }
+}

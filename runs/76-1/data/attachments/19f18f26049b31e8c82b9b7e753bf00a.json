@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-dl7q1vdn Fantastic Concrete Gloves",
+    "category": "dairy-eggs",
+    "price": 35.6,
+    "stock": 50,
+    "details": {
+      "brand": "Frami, Will and Keebler",
+      "origin": "Guam"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "befe0db1-629c-4c1e-aede-b93fe2f4096e",
+  "product_name": "QA-1-t4gt8jwz Sleek Rubber Pants",
+  "category": "dairy-eggs",
+  "price": 20.45,
+  "stock": 27,
+  "details": {
+    "brand": "Lesch LLC",
+    "origin": "Slovenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:33:52.942712+00:00"
+}

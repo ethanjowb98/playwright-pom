@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-aate555f Frozen Bamboo Shoes",
+    "category": "bakery",
+    "price": 20.41,
+    "stock": 41,
+    "details": {
+      "brand": "Bradtke - Medhurst",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-o2cjl11j Bespoke Wooden Bacon",
+    "category": "pantry",
+    "price": 39.43,
+    "stock": 20,
+    "details": {
+      "brand": "Pfannerstill - Nienow",
+      "origin": "Russian Federation"
+    }
+  }
+}

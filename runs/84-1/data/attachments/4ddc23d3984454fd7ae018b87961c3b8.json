@@ -1,0 +1,15 @@
+{
+  "id": "ef3d59d2-76c6-4ecf-bcb7-01e3494d5663",
+  "product_name": "QA-1-2s7h51x1 Incredible Metal Salad",
+  "category": "frozen",
+  "price": 26.67,
+  "stock": 31,
+  "details": {
+    "brand": "Mills, Schuppe and Stracke",
+    "origin": "Saint Lucia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:45:25.038999+00:00"
+}

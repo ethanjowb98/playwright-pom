@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-36clzxdy Licensed Rubber Pizza",
+    "category": "other",
+    "price": 45.16,
+    "stock": 16,
+    "details": {
+      "brand": "Bartoletti, Adams and Stamm",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

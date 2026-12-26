@@ -1,0 +1,15 @@
+{
+  "id": "51eca958-6d10-4744-93f7-1824e79fd9b4",
+  "product_name": "QA-1-33oeahvl Bespoke Aluminum Bike",
+  "category": "meat-seafood",
+  "price": 3.64,
+  "stock": 49,
+  "details": {
+    "brand": "Kovacek - Bartoletti",
+    "origin": "Burundi"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:46:47.04343+00:00"
+}

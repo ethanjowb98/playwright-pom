@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vjjogrpc Luxurious Wooden Salad",
+    "category": "beverages",
+    "price": 29.94,
+    "stock": 50,
+    "details": {
+      "brand": "Mills - Sporer",
+      "origin": "Madagascar"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bb8b5c26-58a7-4be1-aa75-fd33f35e12df",
+  "order_number": "O82647",
+  "status": "processing",
+  "total_amount": 33.63,
+  "notes": null,
+  "created_at": "2026-12-22T09:44:29.949894+00:00",
+  "updated_at": "2026-12-22T09:44:29.949894+00:00",
+  "items": [
+    {
+      "product_id": "f4b7bfe3-3a6c-4a61-9289-6ad7dabb4aa7",
+      "product_name": "QA-1-ovq0wjrw Intelligent Aluminum Gloves",
+      "category": "meat-seafood",
+      "quantity": 3,
+      "price": 11.21,
+      "temperature_zone": null
+    }
+  ]
+}

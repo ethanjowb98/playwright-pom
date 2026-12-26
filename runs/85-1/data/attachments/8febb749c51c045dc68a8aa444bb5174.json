@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-nxcpl4mx Unbranded Bamboo Pants",
+    "category": "frozen",
+    "price": 9.79,
+    "stock": 15,
+    "details": {
+      "brand": "Schowalter - Hegmann-Zboncak",
+      "origin": "Croatia"
+    },
+    "weighted": true
+  }
+}

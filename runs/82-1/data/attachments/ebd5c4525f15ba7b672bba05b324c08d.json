@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-srxx2h5f Intelligent Silk Chicken",
+    "category": "meat-seafood",
+    "price": 17.01,
+    "stock": "x",
+    "details": {
+      "brand": "Weimann - Stamm",
+      "origin": "Morocco"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-5lgr8vob Fresh Gold Bike",
+    "category": "frozen",
+    "price": 47.79,
+    "stock": 26,
+    "details": {
+      "brand": "Cummerata Group",
+      "origin": "Christmas Island"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4dt0aold Soft Concrete Soap",
+    "category": "bakery",
+    "price": 40.06,
+    "stock": 48,
+    "details": {
+      "brand": "Dicki, Rodriguez and Conn",
+      "origin": "China"
+    }
+  }
+}

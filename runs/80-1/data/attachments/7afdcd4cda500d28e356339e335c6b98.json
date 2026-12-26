@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u8y4dj37 Incredible Wooden Bike",
+    "category": "beverages",
+    "price": 43.7,
+    "stock": 41,
+    "details": {
+      "brand": "Wiza, Bogan and Walker",
+      "origin": "Hong Kong"
+    }
+  }
+}

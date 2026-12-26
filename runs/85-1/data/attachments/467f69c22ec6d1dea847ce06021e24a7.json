@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a8wmxazt Soft Cotton Chair",
+    "category": "frozen",
+    "price": 19.58,
+    "stock": 34,
+    "details": {
+      "brand": "Wilkinson - Walker",
+      "origin": "Hungary"
+    }
+  }
+}

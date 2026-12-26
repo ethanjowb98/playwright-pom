@@ -1,0 +1,15 @@
+{
+  "id": "508ca18a-e07a-409c-9fe5-d7af5adc7de0",
+  "product_name": "QA-1-s9sdkuro Awesome Concrete Tuna",
+  "category": "pantry",
+  "price": 11.74,
+  "stock": 35,
+  "details": {
+    "brand": "Leannon - Streich",
+    "origin": "China"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:32:15.892997+00:00"
+}

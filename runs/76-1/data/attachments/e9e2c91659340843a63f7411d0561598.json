@@ -1,0 +1,15 @@
+{
+  "id": "d47b0d33-b3f7-4ee5-8d44-c0ffe8485b6c",
+  "product_name": "QA-1-fieuy2ug Intelligent Rubber Chicken",
+  "category": "bakery",
+  "price": 22.2,
+  "stock": 34,
+  "details": {
+    "brand": "Schaden - Friesen",
+    "origin": "Canada"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:10.752459+00:00"
+}

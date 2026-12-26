@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7zxu6ioo Recycled Bronze Shirt",
+    "category": "meat-seafood",
+    "price": 16.22,
+    "stock": 2,
+    "details": {
+      "brand": "Nicolas, Kutch-Wolff and McClure",
+      "origin": "Uzbekistan"
+    }
+  }
+}

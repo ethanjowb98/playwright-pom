@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kdtqj7m0 Electronic Metal Keyboard",
+    "category": "snacks",
+    "price": 41.43,
+    "stock": 38,
+    "details": {
+      "brand": "Willms LLC",
+      "origin": "Taiwan"
+    }
+  }
+}

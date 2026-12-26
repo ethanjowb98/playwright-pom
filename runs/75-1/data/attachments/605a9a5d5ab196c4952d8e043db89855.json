@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gkmxjgfg Practical Bamboo Cheese",
+    "category": "meat-seafood",
+    "price": 17.12,
+    "stock": 39,
+    "details": {
+      "brand": "Monahan, Denesik and Skiles",
+      "origin": "Mauritania"
+    }
+  }
+}

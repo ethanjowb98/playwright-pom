@@ -1,0 +1,15 @@
+{
+  "id": "93bc7507-dbf3-4e18-8414-dc0e51df952c",
+  "product_name": "QA-2-6o8b9q72 Fresh Wooden Shoes",
+  "category": "meat-seafood",
+  "price": 4.45,
+  "stock": 23,
+  "details": {
+    "brand": "Nader, Spencer and Simonis",
+    "origin": "Uruguay"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:15:58.410044+00:00"
+}

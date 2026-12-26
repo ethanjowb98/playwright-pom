@@ -1,0 +1,15 @@
+{
+  "id": "24544faa-667f-4f6d-a4c8-5d8f0a326a39",
+  "product_name": "QA-1-yypcxvau Fresh Plastic Pants",
+  "category": "household",
+  "price": 5.82,
+  "stock": 28,
+  "details": {
+    "brand": "Mueller Group",
+    "origin": "Ecuador"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:23:32.809421+00:00"
+}

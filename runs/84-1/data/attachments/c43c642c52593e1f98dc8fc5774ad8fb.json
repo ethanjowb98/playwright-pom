@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e3t98vsb Recycled Plastic Bike",
+    "category": "other",
+    "price": 11.21,
+    "stock": 14,
+    "details": {
+      "brand": "McKenzie, Kub and Lebsack",
+      "origin": "Gambia"
+    }
+  }
+}

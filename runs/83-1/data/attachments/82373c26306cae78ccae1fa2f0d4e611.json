@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-z09yavnm Electronic Rubber Towels",
+    "category": "pantry",
+    "price": 22.02,
+    "stock": "x",
+    "details": {
+      "brand": "Stehr-Schinner - Sporer",
+      "origin": "Cuba"
+    }
+  }
+}

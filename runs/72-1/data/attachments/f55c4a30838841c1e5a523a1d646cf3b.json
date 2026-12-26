@@ -1,0 +1,15 @@
+{
+  "id": "2db6f8c2-6866-4d19-be4e-4037e0a34612",
+  "product_name": "QA-1-z9k3w4ke Practical Cotton Chicken",
+  "category": "meat-seafood",
+  "price": 45.07,
+  "stock": 31,
+  "details": {
+    "brand": "Schultz LLC",
+    "origin": "Isle of Man"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:54:00.362414+00:00"
+}

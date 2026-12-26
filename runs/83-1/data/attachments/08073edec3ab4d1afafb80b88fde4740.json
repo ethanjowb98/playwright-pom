@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d88k14ni Incredible Plastic Bacon",
+    "category": "other",
+    "price": 5.88,
+    "stock": 29,
+    "details": {
+      "brand": "Monahan, O'Connell and Little",
+      "origin": "Mongolia"
+    }
+  }
+}

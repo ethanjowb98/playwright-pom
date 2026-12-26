@@ -1,0 +1,15 @@
+{
+  "id": "14da4481-b302-4977-a720-4cafc907155d",
+  "product_name": "QA-1-p4bcih15 Frozen Plastic Gloves",
+  "category": "snacks",
+  "price": 32.45,
+  "stock": 35,
+  "details": {
+    "brand": "Robel, Baumbach and Bogan",
+    "origin": "Falkland Islands (Malvinas)"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:34:23.199698+00:00"
+}

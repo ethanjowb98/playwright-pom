@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n9frujz6 Fantastic Plastic Gloves",
+    "category": "snacks",
+    "price": 1.01,
+    "stock": 14,
+    "details": {
+      "brand": "Pouros - West",
+      "origin": "Egypt"
+    }
+  }
+}

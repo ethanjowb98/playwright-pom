@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ra3dtu5a Gorgeous Gold Bacon",
+    "category": "household",
+    "price": "abc",
+    "stock": 31,
+    "details": {
+      "brand": "Anderson and Sons",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

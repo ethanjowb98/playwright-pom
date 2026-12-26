@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "3c60ec52-7fdf-4eda-ba75-9ac9e116cea6",
+    "order_number": "O10624",
+    "status": "pending",
+    "total_amount": 141.77,
+    "created_at": "2026-12-15T22:24:11.4373+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-3lxcie4g Incredible Marble Keyboard",
+        "category": "bakery",
+        "quantity": 2,
+        "price": 20.95,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-5w71tiwu Incredible Bamboo Tuna",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 33.29,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

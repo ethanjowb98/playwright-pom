@@ -1,0 +1,17 @@
+[
+  {
+    "id": "25d83c3a-10e9-413d-88c4-0465d7f97d76",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-d87eeg3q Awesome Silk Tuna",
+    "category": "frozen",
+    "price": 14.03,
+    "details": {
+      "brand": "Ryan Inc",
+      "origin": "Brunei Darussalam"
+    },
+    "created_at": "2026-12-21T09:54:39.312082+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": true,
+    "stock": 40
+  }
+]

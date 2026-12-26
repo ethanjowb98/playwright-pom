@@ -1,0 +1,15 @@
+{
+  "id": "95ffd526-b11e-41fb-b17a-44fe7eef1d08",
+  "product_name": "QA-3-9mbszqsb Tasty Ceramic Bacon",
+  "category": "dairy-eggs",
+  "price": 49.68,
+  "stock": 46,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:16.501177+00:00"
+}

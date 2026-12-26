@@ -1,0 +1,15 @@
+{
+  "id": "5c27f81c-9306-4573-a550-c3e1eaeba5c8",
+  "product_name": "QA-7-70guc5hc sort Alpha",
+  "category": "dairy-eggs",
+  "price": 37.93,
+  "stock": 40,
+  "details": {
+    "brand": "Runolfsdottir - Buckridge",
+    "origin": "Guinea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:28.988615+00:00"
+}

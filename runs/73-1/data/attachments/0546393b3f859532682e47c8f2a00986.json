@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "48fd9880-b5c9-4e20-9945-ba236fa60d06",
+      "product_id": "4f303d0c-45c1-43ce-8ca0-c9ebfffa2a1b",
+      "product_name": "QA-1-hdelep5j Soft Concrete Keyboard",
+      "price": 42.54,
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "created_at": "2026-12-14T18:13:30.904489+00:00",
+      "updated_at": "2026-12-14T18:13:30.904489+00:00"
+    },
+    {
+      "id": "9debacc4-da62-410d-873b-7273e5bc91ea",
+      "product_id": "30c2b0bf-4d83-49b3-8fb7-e821ae79ee7f",
+      "product_name": "QA-1-o6y3pnzg Unbranded Cotton Tuna",
+      "price": 4.52,
+      "category": "bakery",
+      "quantity": 3,
+      "created_at": "2026-12-14T18:13:31.550024+00:00",
+      "updated_at": "2026-12-14T18:13:31.550024+00:00"
+    }
+  ]
+}

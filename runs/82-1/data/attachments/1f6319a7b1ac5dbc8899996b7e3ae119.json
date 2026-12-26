@@ -1,0 +1,15 @@
+{
+  "id": "5bd5c476-a307-4327-a21a-f9f4e29b7576",
+  "product_name": "QA-1-vmhdjo31 Small Silk Chicken",
+  "category": "bakery",
+  "price": 3.09,
+  "stock": 40,
+  "details": {
+    "brand": "Kessler - McClure",
+    "origin": "Tuvalu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:25:55.811706+00:00"
+}

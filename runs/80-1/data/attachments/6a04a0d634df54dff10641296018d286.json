@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8m6g28ft Electronic Metal Keyboard",
+    "category": "household",
+    "price": 39.24,
+    "stock": 28,
+    "details": {
+      "brand": "Lemke LLC",
+      "origin": "Iceland"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "beverages",
+    "price": 9.34,
+    "stock": 10,
+    "details": {
+      "brand": "Kreiger-Parisian LLC",
+      "origin": "Cyprus"
+    }
+  }
+}

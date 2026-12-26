@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "4992191a-890b-496e-8663-fe9b9cabd95b",
+      "product_id": "da8f9ceb-8305-41d9-968f-1c79cf9ce7cf",
+      "product_name": "QA-1-1ilmco9l Frozen Bamboo Chicken",
+      "price": 9.89,
+      "category": "frozen",
+      "quantity": 1,
+      "created_at": "2026-12-26T09:17:08.945835+00:00",
+      "updated_at": "2026-12-26T09:17:08.945835+00:00"
+    },
+    {
+      "id": "c076eaa5-23b3-486d-98df-288c2a85f306",
+      "product_id": "59c93c9b-cb8e-40cf-950d-882fd1669486",
+      "product_name": "QA-1-932l6hi2 Rustic Wooden Computer",
+      "price": 41.81,
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "created_at": "2026-12-26T09:17:09.685715+00:00",
+      "updated_at": "2026-12-26T09:17:09.685715+00:00"
+    }
+  ]
+}

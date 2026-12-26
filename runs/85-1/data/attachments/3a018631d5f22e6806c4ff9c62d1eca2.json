@@ -1,0 +1,15 @@
+{
+  "id": "a370c8cf-153b-46d3-bcef-fcb139c01b41",
+  "product_name": "QA-1-hu8wiuyf Tasty Metal Shirt",
+  "category": "meat-seafood",
+  "price": 9.88,
+  "stock": 45,
+  "details": {
+    "brand": "Konopelski Group",
+    "origin": "Réunion"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:37.549213+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pdyxv81m Gorgeous Rubber Chicken",
+    "category": "other",
+    "price": 5.77,
+    "stock": 23,
+    "details": {
+      "brand": "Kunde LLC",
+      "origin": "Brazil"
+    },
+    "weighted": false
+  }
+}

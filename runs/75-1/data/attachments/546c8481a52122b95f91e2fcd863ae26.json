@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-fqeemh0r Fresh Ceramic Cheese",
+    "category": "frozen",
+    "price": 30.52,
+    "stock": 41,
+    "details": {
+      "brand": "Brakus, Fay and Howell",
+      "origin": "Argentina"
+    },
+    "weighted": false
+  }
+}

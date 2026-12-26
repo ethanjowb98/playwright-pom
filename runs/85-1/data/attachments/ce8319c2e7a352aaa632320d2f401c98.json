@@ -1,0 +1,15 @@
+{
+  "id": "52be937a-03ba-42cf-9fe5-698df598a7a6",
+  "product_name": "QA-1-lpkx51va Fantastic Bronze Hat",
+  "category": "bakery",
+  "price": 43.53,
+  "stock": 2,
+  "details": {
+    "brand": "Morar - Volkman",
+    "origin": "Guinea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:17.903579+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-hyhlodrl Incredible Concrete Ball",
+    "category": "snacks",
+    "price": 41.09,
+    "stock": 31,
+    "details": {
+      "brand": "Hyatt, Hahn and Mosciski",
+      "origin": "Haiti"
+    }
+  }
+}

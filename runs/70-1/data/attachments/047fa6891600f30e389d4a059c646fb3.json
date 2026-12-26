@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-3kqpxl9v sort Bravo",
+    "category": "household",
+    "price": 2.94,
+    "stock": 19,
+    "details": {
+      "brand": "Stanton - Goodwin",
+      "origin": "Panama"
+    }
+  }
+}

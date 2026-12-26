@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-u6f7pxuv sort Bravo",
+    "category": "bakery",
+    "price": 33.16,
+    "stock": 39,
+    "details": {
+      "brand": "Kreiger-Welch, Denesik and Lubowitz",
+      "origin": "Zambia"
+    }
+  }
+}

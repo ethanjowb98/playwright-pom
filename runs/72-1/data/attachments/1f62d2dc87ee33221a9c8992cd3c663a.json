@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-h56cf1zb Fresh Metal Gloves",
+    "category": "dairy-eggs",
+    "price": 3.41,
+    "stock": 24,
+    "details": {
+      "brand": "Reilly Group",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-ygwfwuin Ergonomic Cotton Chips",
+    "category": "other",
+    "price": 48.06,
+    "stock": 34,
+    "details": {
+      "brand": "Sporer and Sons",
+      "origin": "Belize"
+    },
+    "weighted": false
+  }
+}

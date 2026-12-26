@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r91r1faa Soft Gold Computer",
+    "category": "bakery",
+    "price": 25.24,
+    "stock": 50,
+    "details": {
+      "brand": "Herzog Inc",
+      "origin": "Croatia"
+    }
+  }
+}

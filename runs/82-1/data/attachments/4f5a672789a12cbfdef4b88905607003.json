@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c9qjv4wq Ergonomic Bamboo Hat",
+    "category": "meat-seafood",
+    "price": 43.23,
+    "stock": 32,
+    "details": {
+      "brand": "Borer - Glover",
+      "origin": "Lebanon"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "19aa0020-5fc1-445c-8ba8-a19ef1df39ba",
+  "product_name": "QA-1-81c42f7n Generic Bronze Table",
+  "category": "pantry",
+  "price": 28.21,
+  "stock": 16,
+  "details": {
+    "brand": "Shields, Romaguera and Ferry",
+    "origin": "Costa Rica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:57:06.277576+00:00"
+}

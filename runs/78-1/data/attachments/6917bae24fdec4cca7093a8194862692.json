@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yqogx3b7 Luxurious Silk Hat",
+    "category": "bakery",
+    "price": 31.78,
+    "stock": 15,
+    "details": {
+      "brand": "Brekke, Kuvalis-Hauck and Stokes",
+      "origin": "Congo"
+    }
+  }
+}

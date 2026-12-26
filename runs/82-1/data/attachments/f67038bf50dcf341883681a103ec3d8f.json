@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vdodphlq Fresh Plastic Bacon",
+    "category": "other",
+    "price": 32.25,
+    "stock": 2,
+    "details": {
+      "brand": "Skiles Inc",
+      "origin": "Barbados"
+    }
+  }
+}

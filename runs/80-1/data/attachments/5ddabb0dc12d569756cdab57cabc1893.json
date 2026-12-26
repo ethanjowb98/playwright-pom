@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-hxh3uwdp Handmade Cotton Hat",
+    "category": "beverages",
+    "price": "abc",
+    "stock": 30,
+    "details": {
+      "brand": "Cronin, Conn and Wehner",
+      "origin": "Hungary"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-hciapn77 Luxurious Gold Shoes",
+    "category": "other",
+    "stock": 37,
+    "details": {
+      "brand": "Franecki, Jaskolski and Ziemann",
+      "origin": "Suriname"
+    }
+  }
+}

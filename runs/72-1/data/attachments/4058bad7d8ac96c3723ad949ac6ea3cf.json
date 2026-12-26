@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "66adccca-4506-4d79-ba4f-39f637ba53ad",
+      "product_id": "5da6f61c-676e-4243-958d-48f05bbe8d60",
+      "product_name": "QA-1-xgnm1zhd Fresh Plastic Cheese",
+      "price": 24.9,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-13T16:54:41.143561+00:00",
+      "updated_at": "2026-12-13T16:54:41.143561+00:00"
+    },
+    {
+      "id": "21f7ec48-bd23-41d7-91a3-0bb6c6478f02",
+      "product_id": "65deaaee-35f7-40b1-96c9-6e179c595614",
+      "product_name": "QA-1-oyytygd1 Refined Bamboo Gloves",
+      "price": 17.06,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-13T16:54:41.683101+00:00",
+      "updated_at": "2026-12-13T16:54:41.683101+00:00"
+    }
+  ]
+}

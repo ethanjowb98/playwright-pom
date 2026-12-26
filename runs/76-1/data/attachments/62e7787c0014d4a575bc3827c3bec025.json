@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-gadti2te Unbranded Marble Mouse",
+    "category": "frozen",
+    "price": 42.73,
+    "stock": 44,
+    "details": {
+      "brand": "Mohr Inc",
+      "origin": "Russian Federation"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-576monbv sort Bravo",
+    "category": "dairy-eggs",
+    "price": 20.94,
+    "stock": 36,
+    "details": {
+      "brand": "Rogahn, Jones and Hyatt",
+      "origin": "Serbia"
+    }
+  }
+}

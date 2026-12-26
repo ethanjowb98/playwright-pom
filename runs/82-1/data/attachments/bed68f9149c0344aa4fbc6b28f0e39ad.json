@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yfomu8an Fresh Bamboo Car",
+    "category": "fresh-produce",
+    "price": 25.02,
+    "stock": 13,
+    "details": {
+      "brand": "Harber, Beer and Kemmer",
+      "origin": "El Salvador"
+    }
+  }
+}

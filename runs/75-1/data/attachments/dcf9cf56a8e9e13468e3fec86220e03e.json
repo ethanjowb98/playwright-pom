@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-jsmstwcl Fresh Wooden Hat",
+    "category": "dairy-eggs",
+    "price": 22.5,
+    "stock": 20,
+    "details": {
+      "brand": "Lueilwitz, Blick and Hyatt",
+      "origin": "Bermuda"
+    }
+  }
+}

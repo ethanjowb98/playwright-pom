@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zdjktlju Elegant Cotton Towels",
+    "category": "other",
+    "price": 35.9,
+    "stock": -5,
+    "details": {
+      "brand": "Bins, Anderson and Nienow",
+      "origin": "Venezuela"
+    }
+  }
+}

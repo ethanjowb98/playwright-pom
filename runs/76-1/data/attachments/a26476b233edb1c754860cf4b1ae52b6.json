@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-onmfvwmh Intelligent Ceramic Computer",
+    "category": "bakery",
+    "price": 20.2,
+    "stock": 26,
+    "details": {
+      "brand": "Hand LLC",
+      "origin": "Ecuador"
+    }
+  }
+}

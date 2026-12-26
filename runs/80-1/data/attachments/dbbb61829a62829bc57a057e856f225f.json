@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2avkoavo Handmade Aluminum Tuna",
+    "category": "frozen",
+    "price": 17.17,
+    "stock": 39,
+    "details": {
+      "brand": "Von Inc",
+      "origin": "Christmas Island"
+    }
+  }
+}

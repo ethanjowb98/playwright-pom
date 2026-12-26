@@ -1,0 +1,15 @@
+{
+  "id": "a58e62b2-8d65-4e02-b65e-1718bb329620",
+  "product_name": "QA-3-cjfkn395 Fantastic Wooden Car",
+  "category": "other",
+  "price": 5.8,
+  "stock": 35,
+  "details": {
+    "brand": "Wunsch - Kunze",
+    "origin": "New Zealand"
+  },
+  "temperature_zone": "Dry",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:04.358221+00:00"
+}

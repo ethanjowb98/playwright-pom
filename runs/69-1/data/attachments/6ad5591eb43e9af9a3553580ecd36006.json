@@ -1,0 +1,15 @@
+{
+  "id": "02de75a8-dc5a-40cb-b91e-c8ecbfe09e66",
+  "product_name": "QA-2-bsgol5ub Intelligent Silk Ball",
+  "category": "bakery",
+  "price": 25.26,
+  "stock": 25,
+  "details": {
+    "brand": "Rau LLC",
+    "origin": "Albania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:28:48.369382+00:00"
+}

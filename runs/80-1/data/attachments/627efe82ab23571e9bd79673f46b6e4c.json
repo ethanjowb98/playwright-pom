@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zr0k09ex Sleek Metal Computer",
+    "category": "snacks",
+    "price": 5.26,
+    "stock": 10,
+    "details": {
+      "brand": "Homenick Inc",
+      "origin": "Chad"
+    }
+  }
+}

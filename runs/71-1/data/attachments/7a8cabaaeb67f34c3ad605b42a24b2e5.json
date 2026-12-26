@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-43121z39 Sleek Ceramic Sausages",
+    "category": "fresh-produce",
+    "price": 29.48,
+    "stock": 37,
+    "details": {
+      "brand": "Gutkowski - Cole",
+      "origin": "Réunion"
+    }
+  }
+}

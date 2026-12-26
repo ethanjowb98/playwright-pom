@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kd334ykw Awesome Bronze Mouse",
+    "category": "household",
+    "price": 26.16,
+    "stock": 37,
+    "details": {
+      "brand": "Wisozk Group",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

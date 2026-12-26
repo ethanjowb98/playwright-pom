@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6r979yr2 Fresh Ceramic Towels",
+    "category": "pantry",
+    "price": 28.2,
+    "stock": 43,
+    "details": {
+      "brand": "Tillman - Hodkiewicz",
+      "origin": "Saint Helena"
+    }
+  }
+}

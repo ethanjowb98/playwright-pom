@@ -1,0 +1,15 @@
+{
+  "id": "72f5fcf2-ae75-424f-a3ea-70945eb947dc",
+  "product_name": "QA-3-93akmmhe Tasty Steel Computer",
+  "category": "household",
+  "price": 38.61,
+  "stock": 15,
+  "details": {
+    "brand": "Morar, Ritchie and Halvorson",
+    "origin": "Cuba"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:33.574413+00:00"
+}

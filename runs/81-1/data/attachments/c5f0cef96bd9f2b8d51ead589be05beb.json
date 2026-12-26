@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-nyjqn4ye Luxurious Rubber Table",
+    "category": "household",
+    "price": 45.19,
+    "stock": 47,
+    "details": {
+      "brand": "Hoeger - Mueller",
+      "origin": "Chad"
+    }
+  }
+}

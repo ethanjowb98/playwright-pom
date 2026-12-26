@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-y147xcn2 Handcrafted Cotton Towels",
+    "category": "fresh-produce",
+    "price": 48.92,
+    "stock": 28,
+    "details": {
+      "brand": "McCullough Group",
+      "origin": "Morocco"
+    }
+  }
+}

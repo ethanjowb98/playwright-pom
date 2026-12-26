@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-dd4ltxvl Unbranded Steel Car",
+    "category": "household",
+    "price": 1.62,
+    "stock": 46,
+    "details": {
+      "brand": "Gorczany Group",
+      "origin": "Palau"
+    },
+    "temperature_zone": "Hot"
+  }
+}

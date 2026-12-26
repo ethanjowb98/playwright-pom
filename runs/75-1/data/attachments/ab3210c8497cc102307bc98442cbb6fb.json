@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-swrz7ka3 Recycled Cotton Chips",
+    "category": "meat-seafood",
+    "price": 47.04,
+    "stock": 17,
+    "details": {
+      "brand": "Reynolds, Hettinger and Bartell",
+      "origin": "Kiribati"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-agim8vc9 Intelligent Bronze Chair",
+    "category": "beverages",
+    "price": 35.09,
+    "stock": 11,
+    "details": {
+      "brand": "Buckridge-Becker, Lehner and Predovic",
+      "origin": "North Macedonia"
+    }
+  }
+}

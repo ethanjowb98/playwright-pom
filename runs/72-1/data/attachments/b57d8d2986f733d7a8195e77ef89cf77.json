@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-r9rlqid6 sort Bravo",
+    "category": "other",
+    "price": 34.52,
+    "stock": 42,
+    "details": {
+      "brand": "Bergstrom Inc",
+      "origin": "Montserrat"
+    }
+  }
+}

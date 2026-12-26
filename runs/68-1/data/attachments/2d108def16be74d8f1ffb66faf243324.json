@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-y82yccm0 Handmade Plastic Chicken",
+    "category": "meat-seafood",
+    "price": 18.06,
+    "stock": 17,
+    "details": {
+      "brand": "Lakin and Sons",
+      "origin": "Aruba"
+    }
+  }
+}

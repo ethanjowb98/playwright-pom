@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lo06kaqd Frozen Bronze Cheese",
+    "category": "frozen",
+    "price": 15.01,
+    "stock": 37,
+    "details": {
+      "brand": "Jerde, Stokes and Okuneva",
+      "origin": "Macao"
+    }
+  }
+}

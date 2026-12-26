@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-a11wj1v1 Fresh Marble Shirt",
+    "category": "snacks",
+    "price": 32.87,
+    "stock": 35,
+    "details": {
+      "brand": "Stehr, Bashirian and Rowe",
+      "origin": "Monaco"
+    }
+  }
+}

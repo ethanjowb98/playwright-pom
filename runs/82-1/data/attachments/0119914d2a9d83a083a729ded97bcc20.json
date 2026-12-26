@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-puh7opkr Modern Plastic Gloves",
+    "category": "fresh-produce",
+    "price": 47.84,
+    "stock": 31,
+    "details": {
+      "brand": "Labadie, Collier and Lynch",
+      "origin": "Mauritania"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wzkkyn22 Electronic Silk Tuna",
+    "category": "household",
+    "price": 40.97,
+    "stock": 47,
+    "details": {
+      "brand": "Beatty, Blick and Zemlak",
+      "origin": "Lithuania"
+    }
+  }
+}

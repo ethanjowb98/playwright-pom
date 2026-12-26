@@ -1,0 +1,15 @@
+{
+  "id": "d56c3ec1-62f8-4ca6-95a3-2596c8072076",
+  "product_name": "QA-1-wcadiahg Elegant Ceramic Cheese",
+  "category": "other",
+  "price": 7.28,
+  "stock": 21,
+  "details": {
+    "brand": "Beer Group",
+    "origin": "Macao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:26:05.486116+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-9u2lvtlp Soft Metal Table",
+    "category": "fresh-produce",
+    "price": 15.89,
+    "stock": 38,
+    "details": {
+      "brand": "Hartmann, DuBuque and Marks",
+      "origin": "Somalia"
+    },
+    "weighted": true
+  }
+}

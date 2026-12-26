@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bj9fqbru Handmade Plastic Hat",
+    "category": "bakery",
+    "price": 39.54,
+    "stock": 24,
+    "details": {
+      "brand": "Bartoletti Inc",
+      "origin": "Micronesia"
+    }
+  }
+}

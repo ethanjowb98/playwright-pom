@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-obpglzat Unbranded Bronze Shoes",
+    "category": "pantry",
+    "price": 34.68,
+    "stock": 25,
+    "details": {
+      "brand": "Bartell, Wintheiser and Sawayn",
+      "origin": "Honduras"
+    }
+  }
+}

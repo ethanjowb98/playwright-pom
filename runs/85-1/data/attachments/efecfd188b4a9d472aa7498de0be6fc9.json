@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-cg0lc6wz Awesome Bronze Tuna",
+    "category": "fresh-produce",
+    "price": 1.98,
+    "stock": 48,
+    "details": {
+      "brand": "Blick, Johnston and Mayer",
+      "origin": "Burundi"
+    }
+  }
+}

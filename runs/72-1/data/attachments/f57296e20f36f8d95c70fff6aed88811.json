@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fdacu8r0 Awesome Bronze Chicken",
+    "category": "dairy-eggs",
+    "price": 13.77,
+    "stock": 2,
+    "details": {
+      "brand": "Schneider, Doyle and Kilback",
+      "origin": "Mali"
+    }
+  }
+}

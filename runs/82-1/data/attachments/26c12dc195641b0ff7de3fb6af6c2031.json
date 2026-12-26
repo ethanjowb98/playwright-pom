@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "4c6297d4-8779-4b9b-ae43-51684a78d480",
+    "order_number": "O84468",
+    "status": "pending",
+    "total_amount": 81.66,
+    "created_at": "2026-12-23T09:24:51.2205+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-j87h3i8x Recycled Wooden Salad",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 27.22,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

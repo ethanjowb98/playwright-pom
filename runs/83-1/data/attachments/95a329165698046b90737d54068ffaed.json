@@ -1,0 +1,15 @@
+{
+  "id": "7e7498e6-aed0-4b7e-86e4-24bd14c32d60",
+  "product_name": "QA-1-deij7of6 Modern Rubber Soap",
+  "category": "beverages",
+  "price": 34.53,
+  "stock": 13,
+  "details": {
+    "brand": "Yost, Upton and Ullrich",
+    "origin": "Guatemala"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:35.646314+00:00"
+}

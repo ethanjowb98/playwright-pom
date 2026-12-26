@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1a4azqjf Handcrafted Steel Bacon",
+    "category": "household",
+    "price": 1.97,
+    "stock": 48,
+    "details": {
+      "brand": "Turner, Stracke and Borer",
+      "origin": "Bulgaria"
+    }
+  }
+}

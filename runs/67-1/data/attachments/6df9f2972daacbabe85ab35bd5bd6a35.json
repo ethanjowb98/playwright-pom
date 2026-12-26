@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-hjkokqoc Fantastic Plastic Hat",
+    "category": "snacks",
+    "price": 7.71,
+    "stock": 33,
+    "details": {
+      "brand": "Quigley-Yundt - Donnelly",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

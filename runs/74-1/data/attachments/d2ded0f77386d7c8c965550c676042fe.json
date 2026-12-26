@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-4pg3jbtu Handcrafted Silk Shirt",
+    "category": "meat-seafood",
+    "price": 21.27,
+    "stock": 38,
+    "details": {
+      "brand": "Altenwerth Group",
+      "origin": "Wallis and Futuna"
+    },
+    "weighted": false
+  }
+}

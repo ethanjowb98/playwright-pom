@@ -1,0 +1,15 @@
+{
+  "id": "e85ee335-c213-4873-b6b1-91ee768f24f3",
+  "product_name": "QA-1-bh1it8a7 Awesome Metal Tuna",
+  "category": "meat-seafood",
+  "price": 9.74,
+  "stock": 20,
+  "details": {
+    "brand": "Erdman, Dickens and Ratke",
+    "origin": "Belgium"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:43.685915+00:00"
+}

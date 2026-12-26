@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-kfizkpra Small Aluminum Pizza",
+    "category": "household",
+    "price": 20.55,
+    "stock": 34,
+    "details": {
+      "brand": "Spencer, Hegmann and Wisozk",
+      "origin": "Barbados"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-y1oqcw63 Practical Metal Fish",
+    "category": "snacks",
+    "price": 44.94,
+    "stock": 39,
+    "details": {
+      "brand": "Mertz, Ortiz and Botsford",
+      "origin": "Taiwan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-llqktzyh Unbranded Cotton Pants",
+    "category": "pantry",
+    "price": 13.57,
+    "stock": 44,
+    "details": {
+      "brand": "Lesch and Sons",
+      "origin": "Macao"
+    }
+  }
+}

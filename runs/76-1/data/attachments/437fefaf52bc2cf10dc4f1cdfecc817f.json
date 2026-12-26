@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hoq10gl0 Recycled Metal Tuna",
+    "category": "pantry",
+    "price": 38.86,
+    "stock": 43,
+    "details": {
+      "brand": "Kreiger, Strosin and Luettgen",
+      "origin": "Isle of Man"
+    }
+  }
+}

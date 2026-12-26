@@ -1,0 +1,15 @@
+{
+  "id": "4473df8c-abac-44cc-883f-c991852bc0df",
+  "product_name": "QA-1-phd1opc8 Bespoke Bamboo Chicken",
+  "category": "frozen",
+  "price": 2.84,
+  "stock": 12,
+  "details": {
+    "brand": "Ferry, Windler and Shields",
+    "origin": "Uganda"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:42:38.053342+00:00"
+}

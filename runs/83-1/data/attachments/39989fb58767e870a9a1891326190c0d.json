@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8caifkbe Elegant Plastic Towels",
+    "category": "frozen",
+    "price": 20.5,
+    "stock": 2,
+    "details": {
+      "brand": "Kiehn, Wyman and Krajcik",
+      "origin": "Ecuador"
+    }
+  }
+}

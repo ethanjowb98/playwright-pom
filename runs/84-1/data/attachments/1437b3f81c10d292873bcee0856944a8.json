@@ -1,0 +1,15 @@
+{
+  "id": "a1088bd1-d7f8-45bc-8d36-01e1c5aa9e04",
+  "product_name": "QA-5-4j2tol9d sort Charlie",
+  "category": "fresh-produce",
+  "price": 41.79,
+  "stock": 34,
+  "details": {
+    "brand": "Kirlin-Simonis and Sons",
+    "origin": "American Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:21.929698+00:00"
+}

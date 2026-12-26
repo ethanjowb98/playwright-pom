@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c9o34dv0 Soft Marble Mouse",
+    "category": "snacks",
+    "price": 18.03,
+    "stock": 39,
+    "details": {
+      "brand": "Blick - Berge",
+      "origin": "Tanzania"
+    }
+  }
+}

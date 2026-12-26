@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "47171f2d-4813-41bf-bb51-68041e655625",
+    "order_number": "O27364",
+    "status": "pending",
+    "total_amount": 47.86,
+    "created_at": "2026-12-24T09:39:46.746875+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-gr9tzawf Elegant Gold Fish",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 47.86,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

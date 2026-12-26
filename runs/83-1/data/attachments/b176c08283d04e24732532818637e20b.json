@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "fresh-produce",
+    "price": 16.18,
+    "stock": 16,
+    "details": {
+      "brand": "Quitzon - Gusikowski-Prosacco",
+      "origin": "Israel"
+    }
+  }
+}

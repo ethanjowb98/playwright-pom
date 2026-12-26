@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-x8gbexu5 Modern Bamboo Chips",
+    "category": "fresh-produce",
+    "price": 31.91,
+    "stock": 0,
+    "details": {
+      "brand": "VonRueden, Sawayn and Metz",
+      "origin": "Timor-Leste"
+    }
+  }
+}

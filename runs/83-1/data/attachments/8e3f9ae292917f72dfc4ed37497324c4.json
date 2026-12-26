@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gr9tzawf Elegant Gold Fish",
+    "category": "bakery",
+    "price": 47.86,
+    "stock": 11,
+    "details": {
+      "brand": "Ziemann - Hoeger",
+      "origin": "Mali"
+    }
+  }
+}

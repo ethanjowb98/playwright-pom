@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1dhe3c5t Gorgeous Cotton Computer",
+    "category": "beverages",
+    "price": 15.06,
+    "stock": 44,
+    "details": {
+      "brand": "Mills, Legros and Trantow",
+      "origin": "Malaysia"
+    }
+  }
+}

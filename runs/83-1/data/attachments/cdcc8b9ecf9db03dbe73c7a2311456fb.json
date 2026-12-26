@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-u73qnc5l Fresh Steel Hat",
+    "category": "fresh-produce",
+    "price": 34.07,
+    "stock": 13,
+    "details": {
+      "brand": "Weissnat, Zieme and Dare",
+      "origin": "France"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

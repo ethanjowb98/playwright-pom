@@ -1,0 +1,15 @@
+{
+  "id": "18a224b1-5052-4847-a67e-58fe728809f4",
+  "product_name": "QA-3-as5m68f6 Unbranded Silk Pizza",
+  "category": "meat-seafood",
+  "price": 30.3,
+  "stock": 14,
+  "details": {
+    "brand": "Cartwright - Champlin",
+    "origin": "Northern Mariana Islands"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:01.870519+00:00"
+}

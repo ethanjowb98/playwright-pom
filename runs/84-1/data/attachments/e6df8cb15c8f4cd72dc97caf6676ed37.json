@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-cat4qwlh Bespoke Rubber Chicken",
+    "category": "beverages",
+    "price": 45.57,
+    "stock": 41,
+    "details": {
+      "brand": "Turcotte Inc",
+      "origin": "Falkland Islands (Malvinas)"
+    },
+    "weighted": false
+  }
+}

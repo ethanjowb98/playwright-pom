@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-6s6wtz02 Handcrafted Aluminum Bacon",
+    "category": "pantry",
+    "price": 18.3,
+    "stock": 17,
+    "details": {
+      "brand": "Hahn - Greenholt",
+      "origin": "Switzerland"
+    },
+    "weighted": false
+  }
+}

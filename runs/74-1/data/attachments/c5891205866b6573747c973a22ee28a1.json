@@ -1,0 +1,15 @@
+{
+  "id": "958ed6eb-d22e-44d5-9263-1de95ad33207",
+  "product_name": "QA-1-2xaquwlc Elegant Bronze Shoes",
+  "category": "meat-seafood",
+  "price": 18.5,
+  "stock": 23,
+  "details": {
+    "brand": "Monahan Inc",
+    "origin": "Lebanon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:26:26.90592+00:00"
+}

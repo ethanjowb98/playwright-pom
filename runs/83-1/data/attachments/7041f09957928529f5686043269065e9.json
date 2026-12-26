@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0j2w7bqz Fantastic Bronze Chair",
+    "category": "pantry",
+    "price": 42.6,
+    "stock": 40,
+    "details": {
+      "brand": "Reilly Inc",
+      "origin": "Burkina Faso"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ce0e1ci4 Tasty Gold Bike",
+    "price": 39.36,
+    "stock": 16,
+    "details": {
+      "brand": "Kreiger LLC",
+      "origin": "Morocco"
+    }
+  }
+}

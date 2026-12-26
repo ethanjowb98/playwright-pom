@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vgo2fde5 Fantastic Marble Shirt",
+    "category": "dairy-eggs",
+    "price": 15.16,
+    "stock": 16,
+    "details": {
+      "brand": "Ratke - Reilly",
+      "origin": "Guadeloupe"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

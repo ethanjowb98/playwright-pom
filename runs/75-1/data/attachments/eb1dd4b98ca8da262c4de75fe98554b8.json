@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0m3npl3s Sleek Steel Fish",
+    "category": "beverages",
+    "price": 45.42,
+    "stock": 22,
+    "details": {
+      "brand": "Hand, Kuvalis and Greenholt",
+      "origin": "Monaco"
+    }
+  }
+}

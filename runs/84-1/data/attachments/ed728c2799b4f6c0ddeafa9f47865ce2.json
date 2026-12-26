@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p79kypfu Intelligent Wooden Hat",
+    "category": "fresh-produce",
+    "price": 17.47,
+    "stock": 19,
+    "details": {
+      "brand": "Torp - West",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

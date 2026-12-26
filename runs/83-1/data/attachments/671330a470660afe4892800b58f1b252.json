@@ -1,0 +1,15 @@
+{
+  "id": "e61b1e85-4927-4be7-82c4-0509670c3b0e",
+  "product_name": "QA-1-3ub3s7yt Recycled Bronze Car",
+  "category": "frozen",
+  "price": 44.04,
+  "stock": 17,
+  "details": {
+    "brand": "Ernser - Stoltenberg",
+    "origin": "Netherlands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:40:54.370004+00:00"
+}

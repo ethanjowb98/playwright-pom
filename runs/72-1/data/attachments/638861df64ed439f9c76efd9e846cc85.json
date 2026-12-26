@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-iyn189iz Handcrafted Wooden Towels",
+    "category": "fresh-produce",
+    "price": 10.6,
+    "stock": 29,
+    "details": {
+      "brand": "Bahringer, Blanda and Jaskolski",
+      "origin": "United States of America"
+    }
+  }
+}

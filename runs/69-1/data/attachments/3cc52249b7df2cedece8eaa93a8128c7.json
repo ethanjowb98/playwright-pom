@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-divjfs9n Fantastic Gold Pizza",
+    "category": "frozen",
+    "price": 25.8,
+    "stock": 17,
+    "details": {
+      "batch": "QA-6-k8u1i1wo batch"
+    }
+  }
+}

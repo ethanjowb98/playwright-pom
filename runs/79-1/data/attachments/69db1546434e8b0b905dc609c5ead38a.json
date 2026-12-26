@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "04b214a2-3adb-4e05-9653-b99965ed6718",
+    "order_number": "O42794",
+    "status": "pending",
+    "total_amount": 79.26,
+    "created_at": "2026-12-20T08:55:39.093754+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-rds4720x Fantastic Silk Computer",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 26.42,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dvkb26uo Oriental Marble Chair",
+    "category": "household",
+    "price": 47.85,
+    "stock": 43,
+    "details": {
+      "brand": "Nienow - Frami",
+      "origin": "Iceland"
+    }
+  }
+}

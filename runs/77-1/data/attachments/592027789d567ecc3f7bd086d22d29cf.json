@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hx3ylckz Awesome Bamboo Shoes",
+    "category": "pantry",
+    "price": 20.3,
+    "stock": 28,
+    "details": {
+      "brand": "Stoltenberg LLC",
+      "origin": "Palestine"
+    }
+  }
+}

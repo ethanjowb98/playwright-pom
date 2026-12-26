@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wd2p1jqb Electronic Ceramic Pants",
+    "category": "other",
+    "price": 36.01,
+    "stock": 37,
+    "details": {
+      "brand": "Reichel and Sons",
+      "origin": "Macao"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5cx887lk Elegant Wooden Soap",
+    "category": "pantry",
+    "price": 21.2,
+    "stock": 43,
+    "details": {
+      "brand": "White - Leffler",
+      "origin": "Kenya"
+    }
+  }
+}

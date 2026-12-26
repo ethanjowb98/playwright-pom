@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tx5oqqje Gorgeous Metal Towels",
+    "category": "frozen",
+    "price": 28.89,
+    "stock": 47,
+    "details": {
+      "brand": "Pagac Group",
+      "origin": "Faroe Islands"
+    }
+  }
+}

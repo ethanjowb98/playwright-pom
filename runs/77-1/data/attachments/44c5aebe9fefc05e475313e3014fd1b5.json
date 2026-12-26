@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4yu0k2ne Bespoke Bronze Bacon",
+    "category": "beverages",
+    "price": 2.82,
+    "stock": 19,
+    "details": {
+      "brand": "Nitzsche Group",
+      "origin": "Macao"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-7di0f8ko Ergonomic Granite Pants",
+    "category": "bakery",
+    "price": 11.69,
+    "stock": 14,
+    "details": {
+      "brand": "Oberbrunner - Mante",
+      "origin": "Senegal"
+    }
+  }
+}

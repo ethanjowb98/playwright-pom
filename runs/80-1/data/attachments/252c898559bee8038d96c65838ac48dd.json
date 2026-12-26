@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fy45igt5 Handcrafted Wooden Car",
+    "category": "frozen",
+    "price": 12.39,
+    "stock": 19,
+    "details": {
+      "brand": "D'Amore Group",
+      "origin": "Mayotte"
+    }
+  }
+}

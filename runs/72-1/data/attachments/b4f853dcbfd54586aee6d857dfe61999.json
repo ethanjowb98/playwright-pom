@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-iamqz937 Luxurious Plastic Tuna",
+    "category": "bakery",
+    "price": 32.54,
+    "stock": 50,
+    "details": {
+      "brand": "Sauer, Waters and Keebler",
+      "origin": "Rwanda"
+    }
+  }
+}

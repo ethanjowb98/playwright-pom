@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "6f16df09-1ddc-4956-bea7-6091ffa35311",
+    "order_number": "O21587",
+    "status": "pending",
+    "total_amount": 62.33,
+    "created_at": "2026-12-13T16:55:01.621844+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-n816jcls Ergonomic Silk Mouse",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 41.47,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-n5cokly6 Unbranded Rubber Hat",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 20.86,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

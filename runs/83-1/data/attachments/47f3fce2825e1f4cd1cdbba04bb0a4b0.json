@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-cdabpeg6 Practical Aluminum Keyboard",
+    "category": "bakery",
+    "price": 34.89,
+    "stock": 30,
+    "details": {
+      "brand": "Schumm - Hudson",
+      "origin": "Philippines"
+    },
+    "weighted": false
+  }
+}

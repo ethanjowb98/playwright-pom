@@ -1,0 +1,15 @@
+{
+  "id": "03510196-93d0-48a5-9946-06b1625102d2",
+  "product_name": "QA-4-r6kdoml6 Practical Plastic Pants",
+  "category": "beverages",
+  "price": 30.46,
+  "stock": 25,
+  "details": {
+    "brand": "Pollich - O'Reilly",
+    "origin": "Antarctica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:37.278266+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "e0f53359-5764-46db-b6c0-b3e65c810ab8",
+      "product_id": "52be937a-03ba-42cf-9fe5-698df598a7a6",
+      "product_name": "QA-1-lpkx51va Fantastic Bronze Hat",
+      "price": 43.53,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-26T09:16:18.705852+00:00",
+      "updated_at": "2026-12-26T09:16:18.705852+00:00"
+    }
+  ]
+}

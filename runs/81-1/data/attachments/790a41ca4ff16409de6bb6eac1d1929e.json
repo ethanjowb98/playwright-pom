@@ -1,0 +1,15 @@
+{
+  "id": "d5ebe435-fd74-4abe-9b87-f3905537a836",
+  "product_name": "QA-1-vin41ph0 Modern Cotton Cheese",
+  "category": "beverages",
+  "price": 2.49,
+  "stock": 33,
+  "details": {
+    "brand": "Beier and Sons",
+    "origin": "Micronesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:45:11.754514+00:00"
+}

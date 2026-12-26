@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uvfcilcw Frozen Steel Gloves",
+    "category": "dairy-eggs",
+    "price": 11.62,
+    "stock": 18,
+    "details": {
+      "brand": "Mosciski - Kreiger",
+      "origin": "Mauritius"
+    }
+  }
+}

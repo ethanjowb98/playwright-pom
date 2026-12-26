@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5udar7o5 Licensed Wooden Salad",
+    "category": "dairy-eggs",
+    "price": 4.04,
+    "stock": 1.5,
+    "details": {
+      "brand": "Kessler - Denesik",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

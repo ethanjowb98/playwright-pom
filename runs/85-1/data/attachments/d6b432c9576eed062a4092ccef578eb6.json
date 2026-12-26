@@ -1,0 +1,15 @@
+{
+  "id": "9ba35829-93d7-4813-aa91-cc3ff68394c2",
+  "product_name": "QA-1-cg1cub32 Licensed Plastic Car",
+  "category": "bakery",
+  "price": 6.74,
+  "stock": 29,
+  "details": {
+    "brand": "Labadie, Torphy and Jones",
+    "origin": "Sao Tome and Principe"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:00.931029+00:00"
+}

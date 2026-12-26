@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a24txqus Modern Wooden Chips",
+    "category": "meat-seafood",
+    "price": 2.73,
+    "stock": 43,
+    "details": {
+      "brand": "Lockman Inc",
+      "origin": "Madagascar"
+    }
+  }
+}

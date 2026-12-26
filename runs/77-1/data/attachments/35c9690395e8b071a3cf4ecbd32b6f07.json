@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-yobgn135 Frozen Gold Cheese",
+    "category": "dairy-eggs",
+    "price": 46.17,
+    "stock": "x",
+    "details": {
+      "brand": "Lind - Berge",
+      "origin": "Nigeria"
+    }
+  }
+}

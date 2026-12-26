@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lm5l7k8v Licensed Ceramic Chips",
+    "category": "bakery",
+    "price": 14.31,
+    "stock": 33,
+    "details": {
+      "brand": "Mosciski and Sons",
+      "origin": "Puerto Rico"
+    }
+  }
+}

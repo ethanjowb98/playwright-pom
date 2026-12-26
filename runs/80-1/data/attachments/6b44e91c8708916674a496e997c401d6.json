@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6xdq7w5q Gorgeous Ceramic Bacon",
+    "category": "frozen",
+    "price": 32.13,
+    "stock": 30,
+    "details": {
+      "brand": "Towne, Fay and Olson-Cormier",
+      "origin": "Bhutan"
+    }
+  }
+}

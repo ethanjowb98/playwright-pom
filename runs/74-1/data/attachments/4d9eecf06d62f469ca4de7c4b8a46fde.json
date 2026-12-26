@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yr8ksmwu Modern Rubber Chair",
+    "category": "beverages",
+    "price": 11.2,
+    "stock": 1.5,
+    "details": {
+      "brand": "Crist - Greenfelder",
+      "origin": "Belize"
+    }
+  }
+}

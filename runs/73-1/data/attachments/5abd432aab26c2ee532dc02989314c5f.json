@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "2a6b837c-8ce3-4ff4-80ff-7c1a0bafdc4e",
+      "product_id": "7c38d070-41ef-40fc-b4d0-543730705823",
+      "product_name": "QA-2-uc6lhd84 Elegant Bamboo Ball",
+      "price": 45.9,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-14T18:15:09.718944+00:00",
+      "updated_at": "2026-12-14T18:15:09.718944+00:00"
+    },
+    {
+      "id": "b92850e1-7fe8-45e3-9c56-2a2dcb45696a",
+      "product_id": "d4a67c2a-11a7-43e8-ac2f-00bf2509b091",
+      "product_name": "QA-2-kpnjg53q Intelligent Metal Table",
+      "price": 39.69,
+      "category": "household",
+      "quantity": 3,
+      "created_at": "2026-12-14T18:15:08.455289+00:00",
+      "updated_at": "2026-12-14T18:15:08.455289+00:00"
+    }
+  ]
+}

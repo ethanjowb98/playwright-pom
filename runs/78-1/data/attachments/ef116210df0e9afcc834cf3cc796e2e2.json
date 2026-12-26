@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-uyypfg2n Awesome Plastic Hat",
+    "category": "pantry",
+    "price": 18.94,
+    "stock": 0,
+    "details": {
+      "brand": "Stokes - Hermiston",
+      "origin": "South Sudan"
+    }
+  }
+}

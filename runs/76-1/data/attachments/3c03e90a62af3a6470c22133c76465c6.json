@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-sel9ycwk Refined Gold Tuna",
+    "category": "household",
+    "price": 21.42,
+    "stock": 30,
+    "details": {
+      "brand": "Treutel, Gutmann and Willms-Herman",
+      "origin": "Papua New Guinea"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

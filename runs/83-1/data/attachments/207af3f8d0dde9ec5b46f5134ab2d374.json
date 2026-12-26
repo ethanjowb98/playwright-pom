@@ -1,0 +1,15 @@
+{
+  "id": "0fddb3c4-adf9-4bc9-9ae3-aca5d1f73281",
+  "product_name": "QA-7-7avyeku6 sort Charlie",
+  "category": "beverages",
+  "price": 45.25,
+  "stock": 48,
+  "details": {
+    "brand": "Hamill - Zboncak",
+    "origin": "Palau"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:39:00.153652+00:00"
+}

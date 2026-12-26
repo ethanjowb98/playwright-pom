@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "af163d3e-2f71-4c9c-80c1-71a014b748a4",
+    "order_number": "O70658",
+    "status": "pending",
+    "total_amount": 54.51,
+    "created_at": "2026-12-18T09:01:41.88067+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-4yu0k2ne Bespoke Bronze Bacon",
+        "category": "beverages",
+        "quantity": 3,
+        "price": 2.82,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-6kh6n5mu Rustic Plastic Soap",
+        "category": "other",
+        "quantity": 1,
+        "price": 46.05,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

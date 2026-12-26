@@ -1,0 +1,15 @@
+{
+  "id": "54ecb1ef-114a-46dc-ac98-850737f3bd4c",
+  "product_name": "QA-1-o8jk3xru Handcrafted Rubber Bike",
+  "category": "meat-seafood",
+  "price": 42.45,
+  "stock": 34,
+  "details": {
+    "brand": "Brekke, Hamill and Funk-Hammes",
+    "origin": "Antarctica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:52:39.252417+00:00"
+}

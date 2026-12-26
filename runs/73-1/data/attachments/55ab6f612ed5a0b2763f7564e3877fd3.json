@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-65pva9az sort Charlie",
+    "category": "frozen",
+    "price": 7.09,
+    "stock": 13,
+    "details": {
+      "brand": "Quitzon - Mitchell-Friesen",
+      "origin": "Niue"
+    }
+  }
+}

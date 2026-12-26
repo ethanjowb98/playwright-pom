@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2d6q7pi9 Electronic Metal Pizza",
+    "category": "household",
+    "price": 46.72,
+    "stock": 0,
+    "details": {
+      "brand": "Schultz - Cummings-Leuschke",
+      "origin": "Poland"
+    }
+  }
+}

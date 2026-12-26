@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y1xtlri2 Recycled Steel Pants",
+    "category": "fresh-produce",
+    "price": 5.86,
+    "stock": 38,
+    "details": {
+      "brand": "Jones Group",
+      "origin": "Ireland"
+    }
+  }
+}

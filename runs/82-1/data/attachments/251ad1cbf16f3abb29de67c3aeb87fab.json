@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gpg9qjen Elegant Plastic Shirt",
+    "category": "frozen",
+    "price": 38.22,
+    "stock": 39,
+    "details": {
+      "brand": "Padberg LLC",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

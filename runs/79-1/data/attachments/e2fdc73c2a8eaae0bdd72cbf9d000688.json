@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wpo8iid4 Luxurious Ceramic Soap",
+    "category": "household",
+    "price": 30.47,
+    "stock": 29,
+    "details": {
+      "brand": "Homenick-Hickle - Wisozk-Lesch",
+      "origin": "Bulgaria"
+    }
+  }
+}

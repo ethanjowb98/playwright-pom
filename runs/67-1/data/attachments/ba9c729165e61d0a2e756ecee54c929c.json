@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-an0o0cow Incredible Silk Chair",
+    "category": "frozen",
+    "price": 27.01,
+    "stock": 42,
+    "details": {
+      "brand": "Baumbach, Goldner and Raynor",
+      "origin": "Brazil"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

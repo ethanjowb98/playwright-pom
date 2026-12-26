@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kj6ne5xc Frozen Metal Chicken",
+    "category": "household",
+    "price": 8.24,
+    "stock": 34,
+    "details": {
+      "brand": "Kuvalis, Torp and Terry",
+      "origin": "French Southern Territories"
+    }
+  }
+}

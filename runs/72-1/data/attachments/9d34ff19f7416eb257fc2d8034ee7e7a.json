@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-58nmk120 Practical Silk Salad",
+    "category": "snacks",
+    "price": 3.45,
+    "stock": 25,
+    "details": {
+      "brand": "Will, Windler and Dietrich-Ritchie",
+      "origin": "Zambia"
+    }
+  }
+}

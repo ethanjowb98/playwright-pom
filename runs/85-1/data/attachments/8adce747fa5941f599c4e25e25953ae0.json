@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i2iiycac Intelligent Gold Bike",
+    "category": "pantry",
+    "price": 49.4,
+    "stock": 43,
+    "details": {
+      "brand": "Frami, Russel and Langosh",
+      "origin": "Yemen"
+    }
+  }
+}

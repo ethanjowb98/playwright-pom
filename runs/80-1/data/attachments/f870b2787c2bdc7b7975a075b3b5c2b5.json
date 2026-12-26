@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ulwebbcf Modern Cotton Chicken",
+    "category": "pantry",
+    "price": 27.15,
+    "stock": 41,
+    "details": {
+      "brand": "Jast, Farrell and Greenholt",
+      "origin": "Bangladesh"
+    }
+  }
+}

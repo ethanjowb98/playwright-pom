@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nvbk5hbq Small Plastic Towels",
+    "category": "dairy-eggs",
+    "price": 5.42,
+    "stock": 23,
+    "details": {
+      "brand": "Gulgowski and Sons",
+      "origin": "Bouvet Island"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

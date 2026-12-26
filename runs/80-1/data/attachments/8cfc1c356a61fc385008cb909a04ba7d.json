@@ -1,0 +1,15 @@
+{
+  "id": "8461ddc3-0bc1-4fae-99f6-2bb6fb0a2e00",
+  "product_name": "QA-8-h9ocs2yn sort Alpha",
+  "category": "pantry",
+  "price": 7.86,
+  "stock": 41,
+  "details": {
+    "brand": "Langworth - Bashirian",
+    "origin": "Micronesia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:36.42205+00:00"
+}

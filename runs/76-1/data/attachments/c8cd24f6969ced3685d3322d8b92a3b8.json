@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bw9wxvof sort Bravo",
+    "category": "frozen",
+    "price": 33.41,
+    "stock": 10,
+    "details": {
+      "brand": "West, Oberbrunner and Beer",
+      "origin": "China"
+    }
+  }
+}

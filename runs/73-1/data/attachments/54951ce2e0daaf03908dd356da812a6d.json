@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "9bb191b4-0d10-445f-a5fa-9b9a5e9b5ebb",
+      "product_id": "d11516c1-f625-4a05-bf4f-ac404bf81818",
+      "product_name": "QA-1-5dg044q8 Generic Bronze Computer",
+      "price": 4.33,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-12-14T18:13:17.014562+00:00",
+      "updated_at": "2026-12-14T18:13:17.014562+00:00"
+    }
+  ]
+}

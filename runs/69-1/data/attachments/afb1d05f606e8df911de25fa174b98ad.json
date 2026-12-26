@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dsk1pzjz Frozen Aluminum Tuna",
+    "category": "fresh-produce",
+    "price": 30.14,
+    "stock": 40,
+    "details": {
+      "brand": "White Group",
+      "origin": "Costa Rica"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "24eaad02-b358-4fa1-9de4-9253aea727df",
+  "product_name": "QA-2-4rz89uxd Sleek Concrete Sausages",
+  "category": "frozen",
+  "price": 48.07,
+  "stock": 31,
+  "details": {
+    "brand": "Balistreri, Little and Schaden",
+    "origin": "Senegal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:38:19.184484+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "41206bd8-7760-47b3-a47e-bb4dbfe563c4",
+  "product_name": "QA-1-42nuf9nk Fantastic Cotton Chips",
+  "category": "bakery",
+  "price": 8.58,
+  "stock": 37,
+  "details": {
+    "brand": "Cummerata - Dietrich",
+    "origin": "Virgin Islands, U.S."
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:44:53.403178+00:00"
+}

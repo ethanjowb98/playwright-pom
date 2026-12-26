@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-v546jn8z sort Charlie",
+    "category": "other",
+    "price": 15.34,
+    "stock": 42,
+    "details": {
+      "brand": "Tillman, Bode and Robel",
+      "origin": "Samoa"
+    }
+  }
+}

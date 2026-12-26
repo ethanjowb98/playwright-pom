@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-ll6rsgck sort Charlie",
+    "category": "dairy-eggs",
+    "price": 9.1,
+    "stock": 45,
+    "details": {
+      "brand": "Cremin and Sons",
+      "origin": "Algeria"
+    }
+  }
+}

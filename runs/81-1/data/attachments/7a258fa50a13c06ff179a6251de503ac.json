@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-b8zpw9yg Gorgeous Cotton Keyboard",
+    "category": "frozen",
+    "price": 36.05,
+    "stock": 37,
+    "details": {
+      "brand": "Simonis, Bruen and Grimes",
+      "origin": "Saint Kitts and Nevis"
+    },
+    "weighted": false
+  }
+}

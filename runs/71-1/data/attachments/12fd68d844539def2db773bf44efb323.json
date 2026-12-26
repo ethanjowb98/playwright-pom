@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-0m2sr61x Fantastic Bamboo Pants",
+    "category": "frozen",
+    "price": 45.41,
+    "stock": 32,
+    "details": {
+      "brand": "Volkman, Glover and Dare",
+      "origin": "Guadeloupe"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

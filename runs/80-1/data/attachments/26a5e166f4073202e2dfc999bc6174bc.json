@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fl7lwa4n Fresh Bamboo Cheese",
+    "category": "meat-seafood",
+    "price": 42.84,
+    "stock": 34,
+    "details": {
+      "brand": "Harvey, Bayer and Bernhard",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

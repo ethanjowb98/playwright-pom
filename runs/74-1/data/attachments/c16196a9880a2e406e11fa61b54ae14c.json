@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mqrzrcek Electronic Plastic Ball",
+    "category": "pantry",
+    "price": 11.09,
+    "stock": 41,
+    "details": {
+      "brand": "Kovacek-Hagenes Inc",
+      "origin": "Lebanon"
+    }
+  }
+}

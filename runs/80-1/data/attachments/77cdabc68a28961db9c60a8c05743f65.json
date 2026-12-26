@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-fwh0aoxj Sleek Steel Chair",
+    "category": "dairy-eggs",
+    "price": 33.7,
+    "stock": 43,
+    "details": {
+      "brand": "Rau - Auer",
+      "origin": "Greenland"
+    }
+  }
+}

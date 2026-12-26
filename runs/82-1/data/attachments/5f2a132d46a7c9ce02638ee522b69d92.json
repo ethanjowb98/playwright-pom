@@ -1,0 +1,15 @@
+{
+  "id": "2f94d089-4a81-4cd1-9d84-64602c130d22",
+  "product_name": "QA-1-0lox36rj Awesome Cotton Bacon",
+  "category": "other",
+  "price": 1.41,
+  "stock": 50,
+  "details": {
+    "brand": "Gottlieb - Pfeffer",
+    "origin": "Hungary"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:38.269114+00:00"
+}

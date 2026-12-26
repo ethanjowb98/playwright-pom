@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ymrqohj3 Intelligent Rubber Car",
+    "category": "pantry",
+    "price": 4.29,
+    "stock": 49,
+    "details": {
+      "brand": "Veum, Dare and Reilly",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

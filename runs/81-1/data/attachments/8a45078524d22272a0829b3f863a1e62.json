@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-llcig858 Frozen Bamboo Chair",
+    "category": "meat-seafood",
+    "price": 41.45,
+    "stock": 0,
+    "details": {
+      "brand": "Reynolds, Dibbert and Stoltenberg",
+      "origin": "Nigeria"
+    }
+  }
+}

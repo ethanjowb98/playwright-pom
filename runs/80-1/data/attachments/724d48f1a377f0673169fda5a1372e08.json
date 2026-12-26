@@ -1,0 +1,15 @@
+{
+  "id": "546b7b9c-3c0b-4995-af04-a85adcdd77f0",
+  "product_name": "QA-8-eg02zhr9 Gorgeous Granite Pizza",
+  "category": "beverages",
+  "price": 13.06,
+  "stock": 15,
+  "details": {
+    "brand": "Torphy Inc",
+    "origin": "Gabon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:39.714087+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n5ew6a72 Rustic Steel Sausages",
+    "category": "bakery",
+    "price": 8.06,
+    "stock": 36,
+    "details": {
+      "brand": "O'Reilly Group",
+      "origin": "Fiji"
+    }
+  }
+}

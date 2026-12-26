@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-oyomntli Ergonomic Rubber Chips",
+    "category": "other",
+    "price": 27.61,
+    "stock": 46,
+    "details": {
+      "brand": "Feest, Glover and Luettgen",
+      "origin": "Canada"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

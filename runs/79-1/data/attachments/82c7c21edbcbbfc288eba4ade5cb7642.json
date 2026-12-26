@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gx234c5a Incredible Concrete Hat",
+    "category": "meat-seafood",
+    "price": 7.23,
+    "stock": 50,
+    "details": {
+      "brand": "Rolfson - Schamberger",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

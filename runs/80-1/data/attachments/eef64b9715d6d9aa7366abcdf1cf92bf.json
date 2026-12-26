@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pz8hhiu0 Rustic Steel Gloves",
+    "category": "meat-seafood",
+    "price": 33.81,
+    "stock": 21,
+    "details": {
+      "brand": "Rice - Rippin",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

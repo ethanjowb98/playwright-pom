@@ -1,0 +1,27 @@
+{
+  "id": "276fa023-e2dd-4453-b644-a7fedbbf73f7",
+  "order_number": "O89356",
+  "status": "pending",
+  "total_amount": 68.64,
+  "notes": "Leave at the door",
+  "created_at": "2026-12-25T09:43:21.826441+00:00",
+  "updated_at": "2026-12-25T09:43:21.826441+00:00",
+  "items": [
+    {
+      "product_id": "b9353590-546d-44ca-8a0f-e890d2c10089",
+      "product_name": "QA-1-zkh6g8tq Licensed Granite Tuna",
+      "category": "bakery",
+      "quantity": 3,
+      "price": 16.85,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "17475e7a-754f-40a2-88a6-1beb60a0cb25",
+      "product_name": "QA-1-ctprzmsg Frozen Granite Shirt",
+      "category": "meat-seafood",
+      "quantity": 3,
+      "price": 6.03,
+      "temperature_zone": null
+    }
+  ]
+}

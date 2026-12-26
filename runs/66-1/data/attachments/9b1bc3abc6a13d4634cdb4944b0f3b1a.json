@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-l4lx781g sort Alpha",
+    "category": "other",
+    "price": 27.91,
+    "stock": 11,
+    "details": {
+      "brand": "Bins - Tromp",
+      "origin": "Norway"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-3vfmz35b Frozen Wooden Towels",
+    "category": "bakery",
+    "price": 48.2,
+    "stock": 43,
+    "details": {
+      "brand": "Gorczany - Okuneva",
+      "origin": "Taiwan"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

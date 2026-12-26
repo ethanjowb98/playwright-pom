@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c67dc51v Practical Concrete Ball",
+    "category": "household",
+    "price": 36.54,
+    "stock": 43,
+    "details": {
+      "brand": "Dooley Inc",
+      "origin": "Anguilla"
+    }
+  }
+}

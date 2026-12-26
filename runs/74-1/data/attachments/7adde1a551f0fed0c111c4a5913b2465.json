@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l2yxhstz Modern Concrete Gloves",
+    "category": "fresh-produce",
+    "price": 7.23,
+    "stock": 39,
+    "details": {
+      "brand": "Gulgowski, Prohaska and Kertzmann",
+      "origin": "Saint Helena"
+    }
+  }
+}

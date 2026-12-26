@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-4t17ek82 Handcrafted Silk Shoes",
+    "category": "pantry",
+    "price": 28.14,
+    "stock": 37,
+    "details": {
+      "batch": "QA-6-zkwftvo7 batch"
+    }
+  }
+}

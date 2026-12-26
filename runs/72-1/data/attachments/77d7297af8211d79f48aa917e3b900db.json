@@ -1,0 +1,15 @@
+{
+  "id": "3d40b38a-e414-4406-870e-5a569066934e",
+  "product_name": "QA-2-8ya97e95 Sleek Wooden Computer",
+  "category": "bakery",
+  "price": 43.14,
+  "stock": 30,
+  "details": {
+    "brand": "West - Collier",
+    "origin": "Antarctica"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:51:35.199126+00:00"
+}

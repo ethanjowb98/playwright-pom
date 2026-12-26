@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-k5rhvqsv Tasty Cotton Tuna",
+    "category": "other",
+    "price": 16.7,
+    "stock": 20,
+    "details": {
+      "brand": "Crooks and Sons",
+      "origin": "Bolivia"
+    },
+    "temperature_zone": "Hot"
+  }
+}

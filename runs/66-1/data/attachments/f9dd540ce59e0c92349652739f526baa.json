@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-udxx2cmq Intelligent Bamboo Gloves",
+    "category": "bakery",
+    "price": 32.14,
+    "stock": 1.5,
+    "details": {
+      "brand": "Boehm, Schoen and Larkin",
+      "origin": "Angola"
+    }
+  }
+}

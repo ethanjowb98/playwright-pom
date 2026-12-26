@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ur49zloi Intelligent Cotton Shirt",
+    "category": "other",
+    "price": 18.69,
+    "stock": -5,
+    "details": {
+      "brand": "Roob - Lesch",
+      "origin": "Tonga"
+    }
+  }
+}

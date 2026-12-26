@@ -1,0 +1,15 @@
+{
+  "id": "534ad6bf-9ffb-42ca-b7c8-d406475ba725",
+  "product_name": "QA-1-yc1c7y2k Generic Metal Ball",
+  "category": "fresh-produce",
+  "price": 34.37,
+  "stock": 25,
+  "details": {
+    "brand": "Parker-Willms, Legros and Auer",
+    "origin": "Malawi"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:31.460273+00:00"
+}

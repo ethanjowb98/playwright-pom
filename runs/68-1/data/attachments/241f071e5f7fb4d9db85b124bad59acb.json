@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-jkwozip5 Licensed Metal Chair",
+    "category": "pantry",
+    "price": 18.4,
+    "stock": 36,
+    "details": {
+      "brand": "Wisoky, Nolan and Haag",
+      "origin": "Saint Helena"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

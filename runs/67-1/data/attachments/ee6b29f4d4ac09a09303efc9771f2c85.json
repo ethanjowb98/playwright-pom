@@ -1,0 +1,15 @@
+{
+  "id": "262daa15-eea2-447a-b8ab-5e00e62c4243",
+  "product_name": "QA-7-1gt5na5f Modern Gold Bacon",
+  "category": "household",
+  "price": 25,
+  "stock": 10,
+  "details": {
+    "brand": "Schowalter, Kautzer and Rippin",
+    "origin": "Chad"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:51.424906+00:00"
+}

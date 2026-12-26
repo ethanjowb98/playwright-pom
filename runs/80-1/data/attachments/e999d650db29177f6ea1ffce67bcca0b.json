@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "other",
+    "price": 29.47,
+    "stock": 15,
+    "details": {
+      "brand": "Dickinson Inc",
+      "origin": "Hungary"
+    }
+  }
+}

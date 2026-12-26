@@ -1,0 +1,15 @@
+{
+  "id": "382c99dd-6be5-4547-91bc-a0017fba48bb",
+  "product_name": "QA-1-0q962lzn Tasty Marble Gloves",
+  "category": "meat-seafood",
+  "price": 39.72,
+  "stock": 13,
+  "details": {
+    "brand": "Torphy-Nienow, Reichert and Bahringer",
+    "origin": "Saint Barthélemy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:57:11.815125+00:00"
+}

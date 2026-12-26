@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4u704h67 Gorgeous Gold Shirt",
+    "category": "dairy-eggs",
+    "price": 15.69,
+    "stock": 17,
+    "details": {
+      "brand": "Cassin, Ferry and Weber",
+      "origin": "Nauru"
+    }
+  }
+}

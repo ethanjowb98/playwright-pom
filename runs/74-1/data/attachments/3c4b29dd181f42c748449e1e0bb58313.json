@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-m1ag7pft Recycled Concrete Chips",
+    "category": "beverages",
+    "price": 48.86,
+    "stock": 44,
+    "details": {
+      "brand": "Lueilwitz LLC",
+      "origin": "Sudan"
+    }
+  }
+}

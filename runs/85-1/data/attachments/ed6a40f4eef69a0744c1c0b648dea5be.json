@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "dairy-eggs",
+    "price": 1.38,
+    "stock": 49,
+    "details": {
+      "brand": "Willms, Osinski and Ledner",
+      "origin": "Bahamas"
+    }
+  }
+}

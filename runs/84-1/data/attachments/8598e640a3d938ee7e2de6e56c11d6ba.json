@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y9th9kac Small Concrete Pants",
+    "category": "other",
+    "price": 17.41,
+    "stock": 28,
+    "details": {
+      "brand": "VonRueden, Klocko and Lesch",
+      "origin": "Slovakia"
+    }
+  }
+}

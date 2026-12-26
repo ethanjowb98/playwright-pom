@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q34u049b Ergonomic Cotton Salad",
+    "category": "snacks",
+    "price": 33.06,
+    "stock": 45,
+    "details": {
+      "brand": "Hudson - Yundt",
+      "origin": "Norfolk Island"
+    }
+  }
+}

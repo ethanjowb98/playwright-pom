@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-56lamoor Rustic Gold Tuna",
+    "category": "snacks",
+    "price": 12.77,
+    "stock": 37,
+    "details": {
+      "brand": "Murray - Jaskolski",
+      "origin": "Azerbaijan"
+    }
+  }
+}

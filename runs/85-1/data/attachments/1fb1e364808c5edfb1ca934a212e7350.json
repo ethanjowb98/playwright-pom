@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nyjt9a4m Sleek Marble Pants",
+    "category": "snacks",
+    "price": 9.99,
+    "stock": 35,
+    "details": {
+      "brand": "Dickinson - Quitzon",
+      "origin": "Kenya"
+    }
+  }
+}

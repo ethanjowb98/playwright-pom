@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xin4pdh5 Bespoke Silk Chips",
+    "category": "bakery",
+    "price": 44.59,
+    "stock": 32,
+    "details": {
+      "brand": "Macejkovic - Hills",
+      "origin": "Senegal"
+    },
+    "temperature_zone": "Hot"
+  }
+}

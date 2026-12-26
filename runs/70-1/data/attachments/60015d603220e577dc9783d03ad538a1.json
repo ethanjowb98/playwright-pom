@@ -1,0 +1,15 @@
+{
+  "id": "f58380cf-c3ae-4b05-8102-1dd0ee44e4da",
+  "product_name": "QA-1-gt0zf2c2 Fantastic Marble Car",
+  "category": "snacks",
+  "price": 19.17,
+  "stock": 21,
+  "details": {
+    "brand": "Wiegand Inc",
+    "origin": "Mongolia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:55:35.219218+00:00"
+}

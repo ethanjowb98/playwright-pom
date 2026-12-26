@@ -1,0 +1,27 @@
+{
+  "id": "4c4c97b8-cc13-4416-aa7f-384c53343b2f",
+  "order_number": "O87768",
+  "status": "pending",
+  "total_amount": 119.61,
+  "notes": null,
+  "created_at": "2026-12-26T09:19:22.51417+00:00",
+  "updated_at": "2026-12-26T09:19:22.51417+00:00",
+  "items": [
+    {
+      "product_id": "e63794bc-8440-4d82-8f87-6349602fecd8",
+      "product_name": "QA-1-zm6vf9va Handcrafted Rubber Pizza",
+      "category": "pantry",
+      "quantity": 2,
+      "price": 37.98,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "97c15f4f-d653-4330-a388-089d4d556095",
+      "product_name": "QA-1-1uq1dq8r Rustic Ceramic Chair",
+      "category": "fresh-produce",
+      "quantity": 3,
+      "price": 14.55,
+      "temperature_zone": null
+    }
+  ]
+}

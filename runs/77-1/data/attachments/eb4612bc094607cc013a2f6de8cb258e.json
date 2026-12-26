@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-g0snvody Soft Bamboo Fish",
+    "category": "dairy-eggs",
+    "price": 9.85,
+    "stock": 32,
+    "details": {
+      "brand": "Wehner - Wolf",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

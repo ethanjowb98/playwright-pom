@@ -1,0 +1,15 @@
+{
+  "id": "33b0eb78-0c4e-416e-99d0-2c553e7d9cca",
+  "product_name": "QA-2-a11wj1v1 Fresh Marble Shirt",
+  "category": "snacks",
+  "price": 32.87,
+  "stock": 35,
+  "details": {
+    "brand": "Stehr, Bashirian and Rowe",
+    "origin": "Monaco"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:36.401006+00:00"
+}

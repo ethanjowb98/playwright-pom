@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wt1t627l Gorgeous Cotton Salad",
+    "category": "meat-seafood",
+    "price": 13.58,
+    "stock": 18,
+    "details": {
+      "brand": "Zboncak-Feeney - Grant",
+      "origin": "Togo"
+    }
+  }
+}

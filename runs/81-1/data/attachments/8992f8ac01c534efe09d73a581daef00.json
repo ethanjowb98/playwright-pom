@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ttugkr1d Ergonomic Bamboo Keyboard",
+    "category": "pantry",
+    "price": 27.49,
+    "stock": 2,
+    "details": {
+      "brand": "Ward, Labadie and Padberg-Steuber",
+      "origin": "Indonesia"
+    }
+  }
+}

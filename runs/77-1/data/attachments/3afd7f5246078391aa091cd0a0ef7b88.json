@@ -1,0 +1,15 @@
+{
+  "id": "c999c2c3-66ad-418d-b270-03ce50701812",
+  "product_name": "QA-2-xghdr2em Tasty Concrete Keyboard",
+  "category": "dairy-eggs",
+  "price": 14.75,
+  "stock": 28,
+  "details": {
+    "brand": "Rowe LLC",
+    "origin": "Cape Verde"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:06.25761+00:00"
+}

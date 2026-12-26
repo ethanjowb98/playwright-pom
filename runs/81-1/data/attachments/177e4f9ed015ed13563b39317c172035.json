@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ickygl1q Ergonomic Gold Salad",
+    "category": "snacks",
+    "price": 20.24,
+    "stock": 43,
+    "details": {
+      "brand": "Johnston, Pfeffer and Pollich",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

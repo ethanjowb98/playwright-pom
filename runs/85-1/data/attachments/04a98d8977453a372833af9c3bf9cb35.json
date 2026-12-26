@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-07s7antx Licensed Metal Shoes",
+    "category": "dairy-eggs",
+    "price": 31.89,
+    "stock": 20,
+    "details": {
+      "brand": "Medhurst - Waters",
+      "origin": "Democratic People's Republic of Korea"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

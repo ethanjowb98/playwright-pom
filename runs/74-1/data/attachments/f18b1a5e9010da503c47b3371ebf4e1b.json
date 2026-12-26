@@ -1,0 +1,15 @@
+{
+  "id": "85d88432-3653-44e5-8ba8-b012f556384e",
+  "product_name": "QA-1-8hnrspcb Awesome Metal Soap",
+  "category": "frozen",
+  "price": 23.18,
+  "stock": 40,
+  "details": {
+    "brand": "Thiel LLC",
+    "origin": "Cyprus"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:38.272292+00:00"
+}

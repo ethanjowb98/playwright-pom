@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-j0b5qxiq Generic Bronze Chair",
+    "category": "bakery",
+    "price": 39.47,
+    "stock": 16,
+    "details": {
+      "brand": "Thiel, Kuphal and Littel",
+      "origin": "Colombia"
+    }
+  }
+}

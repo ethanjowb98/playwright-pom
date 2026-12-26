@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6vwwncn6 Fresh Metal Chicken",
+    "category": "snacks",
+    "price": 11.94,
+    "stock": 21,
+    "details": {
+      "brand": "Parisian Group",
+      "origin": "Bolivia"
+    }
+  }
+}

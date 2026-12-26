@@ -1,0 +1,15 @@
+{
+  "id": "2e921c7a-4ee7-4d48-91b3-060f6c3f6757",
+  "product_name": "QA-1-7mqtbm17 Practical Gold Chicken",
+  "category": "beverages",
+  "price": 10.67,
+  "stock": 37,
+  "details": {
+    "brand": "Feeney and Sons",
+    "origin": "Bonaire, Sint Eustatius and Saba"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:34.27556+00:00"
+}

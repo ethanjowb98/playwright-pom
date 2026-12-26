@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-41fwer6x Bespoke Bronze Table",
+    "category": "meat-seafood",
+    "price": 34.68,
+    "stock": 28,
+    "details": {
+      "brand": "Cole, Turcotte and Stokes",
+      "origin": "Somalia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-srz75qyu sort Bravo",
+    "category": "snacks",
+    "price": 24.94,
+    "stock": 29,
+    "details": {
+      "brand": "Hagenes-Spencer LLC",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

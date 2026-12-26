@@ -1,0 +1,15 @@
+{
+  "id": "d44faaf4-d38f-46ab-9115-301a0efdf676",
+  "product_name": "QA-1-bgnhkiak Awesome Wooden Shirt",
+  "category": "meat-seafood",
+  "price": 46.94,
+  "stock": 46,
+  "details": {
+    "brand": "Wuckert - Russel",
+    "origin": "Tunisia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:06:08.037431+00:00"
+}

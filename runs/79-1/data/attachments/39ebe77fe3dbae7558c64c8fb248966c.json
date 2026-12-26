@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tv0tbj9n Modern Steel Chips",
+    "category": "bakery",
+    "price": 6.27,
+    "stock": 35,
+    "details": {
+      "brand": "Stamm - Stoltenberg",
+      "origin": "Jamaica"
+    }
+  }
+}

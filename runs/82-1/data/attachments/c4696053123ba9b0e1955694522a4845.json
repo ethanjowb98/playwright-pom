@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4c699mru Unbranded Bamboo Table",
+    "category": "snacks",
+    "price": 2.74,
+    "stock": 25,
+    "details": {
+      "brand": "Hammes - Hahn",
+      "origin": "El Salvador"
+    }
+  }
+}

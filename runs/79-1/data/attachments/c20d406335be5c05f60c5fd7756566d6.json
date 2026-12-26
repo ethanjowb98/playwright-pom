@@ -1,0 +1,15 @@
+{
+  "id": "e905b439-e910-45aa-b0ba-dde1ee02343b",
+  "product_name": "QA-1-u7awbvgu sort Charlie",
+  "category": "dairy-eggs",
+  "price": 15.48,
+  "stock": 30,
+  "details": {
+    "brand": "Swaniawski-Dickens - Lakin",
+    "origin": "Armenia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:52:58.20474+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2f26d051-7c46-457f-b8e2-da899f945775",
+  "product_name": "QA-1-cumrdg70 Intelligent Gold Fish",
+  "category": "frozen",
+  "price": 38.47,
+  "stock": 13,
+  "details": {
+    "brand": "Heaney, Ward and Larkin",
+    "origin": "Switzerland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:38.782328+00:00"
+}

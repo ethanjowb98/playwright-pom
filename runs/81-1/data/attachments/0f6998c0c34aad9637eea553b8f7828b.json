@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9mcrqs0r Fresh Granite Towels",
+    "category": "household",
+    "price": 18.17,
+    "stock": 38,
+    "details": {
+      "brand": "Streich, Jaskolski and Schroeder",
+      "origin": "Mauritania"
+    }
+  }
+}

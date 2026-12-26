@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kjh0rkez Gorgeous Aluminum Chips",
+    "category": "beverages",
+    "price": 8.91,
+    "stock": 16,
+    "details": {
+      "brand": "West Inc",
+      "origin": "Kenya"
+    }
+  }
+}

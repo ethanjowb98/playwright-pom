@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x88ulxju Incredible Cotton Chair",
+    "category": "beverages",
+    "price": 26.91,
+    "stock": 31,
+    "details": {
+      "brand": "Murphy, McLaughlin and Crona",
+      "origin": "Turkey"
+    }
+  }
+}

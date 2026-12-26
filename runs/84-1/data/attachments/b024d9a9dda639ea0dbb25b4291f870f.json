@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-dxhi0hcw Bespoke Granite Bike",
+    "category": "dairy-eggs",
+    "price": 7.32,
+    "stock": 14,
+    "details": {
+      "brand": "Marks - Gleichner",
+      "origin": "Guam"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

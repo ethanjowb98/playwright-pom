@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-4j2tol9d sort Bravo",
+    "category": "meat-seafood",
+    "price": 6.1,
+    "stock": 39,
+    "details": {
+      "brand": "Hilpert - Boyle",
+      "origin": "Aruba"
+    }
+  }
+}

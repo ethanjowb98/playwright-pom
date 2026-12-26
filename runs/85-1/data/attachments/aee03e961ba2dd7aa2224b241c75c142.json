@@ -1,0 +1,15 @@
+{
+  "id": "9b139689-a594-4298-bf90-1dc070158530",
+  "product_name": "QA-1-cla6430a Fantastic Bamboo Towels",
+  "category": "beverages",
+  "price": 2.3,
+  "stock": 27,
+  "details": {
+    "brand": "Goyette LLC",
+    "origin": "Sudan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:31.147581+00:00"
+}

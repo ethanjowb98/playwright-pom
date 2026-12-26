@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-pa37lsks Generic Concrete Pizza",
+    "category": "beverages",
+    "price": 13.11,
+    "stock": 35,
+    "details": {
+      "brand": "Turner, Prosacco and Towne",
+      "origin": "Uganda"
+    }
+  }
+}

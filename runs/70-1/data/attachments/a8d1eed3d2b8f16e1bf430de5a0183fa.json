@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "aa9c817f-7a0a-4baa-af22-cb69cbfc6fbe",
+      "product_id": "e60d1540-1446-4791-b85f-e617c8b4b39b",
+      "product_name": "QA-1-e79ud8qe Refined Steel Salad",
+      "price": 20.65,
+      "category": "frozen",
+      "quantity": 3,
+      "created_at": "2026-12-11T18:52:42.662408+00:00",
+      "updated_at": "2026-12-11T18:52:43.168044+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-lqms4tbm Generic Marble Table",
+    "category": "bakery",
+    "price": 16.94,
+    "stock": 22,
+    "details": {
+      "brand": "Kemmer, Zboncak and Mraz",
+      "origin": "Lithuania"
+    }
+  }
+}

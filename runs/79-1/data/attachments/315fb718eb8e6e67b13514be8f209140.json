@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-o8w0bwu6 Rustic Bronze Pizza",
+    "category": "dairy-eggs",
+    "price": 3.33,
+    "stock": 25,
+    "details": {
+      "brand": "Nitzsche Group",
+      "origin": "Dominican Republic"
+    },
+    "weighted": false
+  }
+}

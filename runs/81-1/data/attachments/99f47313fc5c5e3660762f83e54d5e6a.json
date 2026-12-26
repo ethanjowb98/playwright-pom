@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-tyx0m84w sort Bravo",
+    "category": "beverages",
+    "price": 11.43,
+    "stock": 27,
+    "details": {
+      "brand": "Schneider, Reynolds and Reichert",
+      "origin": "United Kingdom"
+    }
+  }
+}

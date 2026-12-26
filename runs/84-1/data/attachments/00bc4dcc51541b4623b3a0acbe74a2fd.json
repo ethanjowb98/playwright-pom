@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-07d45fid sort Alpha",
+    "category": "beverages",
+    "price": 32.13,
+    "stock": 19,
+    "details": {
+      "brand": "Bartell, Hammes and Halvorson",
+      "origin": "Bhutan"
+    }
+  }
+}

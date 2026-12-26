@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8b3lbbvh Licensed Concrete Keyboard",
+    "category": "household",
+    "price": 46.93,
+    "stock": 25,
+    "details": {
+      "brand": "Lowe, Cormier and Cronin",
+      "origin": "China"
+    }
+  }
+}

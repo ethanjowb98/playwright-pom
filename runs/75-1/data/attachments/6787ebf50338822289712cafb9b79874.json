@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ij1xg4wg Ergonomic Cotton Fish",
+    "category": "dairy-eggs",
+    "price": 37.88,
+    "stock": 32,
+    "details": {
+      "brand": "Quigley - Yost",
+      "origin": "San Marino"
+    }
+  }
+}

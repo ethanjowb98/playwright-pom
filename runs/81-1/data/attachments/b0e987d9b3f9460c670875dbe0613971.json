@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-qzm7d0yq Oriental Aluminum Cheese",
+    "category": "bakery",
+    "price": 30.2,
+    "stock": 26,
+    "details": {
+      "brand": "Ankunding LLC",
+      "origin": "Honduras"
+    }
+  }
+}

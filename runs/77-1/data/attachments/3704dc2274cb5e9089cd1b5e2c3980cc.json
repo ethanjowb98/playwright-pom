@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k99nz22a Tasty Metal Keyboard",
+    "category": "beverages",
+    "price": 29.68,
+    "stock": 16,
+    "details": {
+      "brand": "Langworth, Kuhic and Fisher-Weimann",
+      "origin": "French Southern Territories"
+    }
+  }
+}

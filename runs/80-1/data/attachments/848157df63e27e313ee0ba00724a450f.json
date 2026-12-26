@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-ejt39vjg Handcrafted Wooden Sausages",
+    "category": "pantry",
+    "price": 7.97,
+    "stock": 32,
+    "details": {
+      "batch": "QA-6-v7r6c3ak batch"
+    }
+  }
+}

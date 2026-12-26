@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gu7sq2vm Luxurious Wooden Chicken",
+    "category": "pantry",
+    "price": 6.93,
+    "stock": 41,
+    "details": {
+      "brand": "Turcotte Inc",
+      "origin": "Myanmar"
+    }
+  }
+}

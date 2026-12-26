@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bmqfrzgq Small Ceramic Cheese",
+    "category": "frozen",
+    "price": 33.55,
+    "stock": 46,
+    "details": {
+      "brand": "Mosciski - Pfannerstill",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

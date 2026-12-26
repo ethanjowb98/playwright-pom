@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wwbmb5bd Handcrafted Ceramic Table",
+    "category": "snacks",
+    "price": 4.71,
+    "stock": 41,
+    "details": {
+      "brand": "Hyatt, Anderson and Lueilwitz",
+      "origin": "India"
+    }
+  }
+}

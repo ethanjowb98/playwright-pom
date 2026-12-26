@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-e0vsotu3 Bespoke Granite Towels",
+    "category": "bakery",
+    "price": 8.51,
+    "stock": 42,
+    "details": {
+      "brand": "Boyer Inc",
+      "origin": "Jordan"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bfx3hd5w Fantastic Silk Mouse",
+    "category": "meat-seafood",
+    "price": 24.68,
+    "stock": 45,
+    "details": {
+      "brand": "Deckow - Reynolds",
+      "origin": "Niger"
+    }
+  }
+}

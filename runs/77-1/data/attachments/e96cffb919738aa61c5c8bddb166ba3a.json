@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "6abeeeca-4e98-4dac-9b8a-b329c0278640",
+      "product_id": "8ed3cbae-f28c-4928-b481-1ff103391dd3",
+      "product_name": "QA-2-po64gq73 Fantastic Silk Soap",
+      "price": 17.87,
+      "category": "other",
+      "quantity": 2,
+      "created_at": "2026-12-18T09:05:09.244002+00:00",
+      "updated_at": "2026-12-18T09:05:09.244002+00:00"
+    },
+    {
+      "id": "1e0299e3-4c32-4392-bf7f-be8c54762127",
+      "product_id": "047496f0-6a41-4c7f-a396-b16372423b81",
+      "product_name": "QA-2-723im30t Luxurious Gold Pants",
+      "price": 40.59,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-18T09:05:08.323545+00:00",
+      "updated_at": "2026-12-18T09:05:08.323545+00:00"
+    }
+  ]
+}

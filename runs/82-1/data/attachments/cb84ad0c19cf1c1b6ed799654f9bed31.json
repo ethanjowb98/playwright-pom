@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2fzrpzo1 Electronic Wooden Tuna",
+    "category": "frozen",
+    "price": 41.62,
+    "stock": 46,
+    "details": {
+      "brand": "Bosco - Erdman",
+      "origin": "Angola"
+    }
+  }
+}

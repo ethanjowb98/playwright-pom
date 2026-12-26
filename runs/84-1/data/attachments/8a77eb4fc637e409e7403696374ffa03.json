@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gh049n19 Practical Bamboo Mouse",
+    "category": "pantry",
+    "price": 16.63,
+    "stock": 12,
+    "details": {
+      "brand": "Cartwright - Rodriguez",
+      "origin": "Tokelau"
+    }
+  }
+}

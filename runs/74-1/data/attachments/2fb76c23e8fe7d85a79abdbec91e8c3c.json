@@ -1,0 +1,15 @@
+{
+  "id": "4c5e0394-68c3-4618-a502-98d69ca007a9",
+  "product_name": "QA-1-w9d827um Small Granite Pizza",
+  "category": "frozen",
+  "price": 49.13,
+  "stock": 37,
+  "details": {
+    "brand": "Ziemann - Zemlak",
+    "origin": "Peru"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:26:06.313855+00:00"
+}

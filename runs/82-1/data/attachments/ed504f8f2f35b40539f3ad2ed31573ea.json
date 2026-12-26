@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vx3bg7rh Ergonomic Ceramic Mouse",
+    "category": "snacks",
+    "price": 28.73,
+    "stock": 12,
+    "details": {
+      "brand": "Bahringer - Schimmel",
+      "origin": "Chile"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "ec8cd421-1c78-46e5-9556-6a259809f44c",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "cancelled",
+    "total_amount": 38.4,
+    "notes": null,
+    "created_at": "2026-12-20T08:55:03.117982+00:00",
+    "updated_at": "2026-12-20T08:55:03.117982+00:00",
+    "order_number": "O90033"
+  }
+}

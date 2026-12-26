@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-5q1u8o4k sort Charlie",
+    "category": "pantry",
+    "price": 37.71,
+    "stock": 14,
+    "details": {
+      "brand": "Heidenreich LLC",
+      "origin": "Tunisia"
+    }
+  }
+}

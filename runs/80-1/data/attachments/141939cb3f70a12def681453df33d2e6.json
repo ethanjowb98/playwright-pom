@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bjyfry1l Tasty Silk Bike",
+    "category": "pantry",
+    "price": 49.72,
+    "stock": 22,
+    "details": {
+      "brand": "Wolff, Lockman and Bernhard",
+      "origin": "Hong Kong"
+    }
+  }
+}

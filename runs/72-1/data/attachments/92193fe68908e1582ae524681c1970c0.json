@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n5cokly6 Unbranded Rubber Hat",
+    "category": "dairy-eggs",
+    "price": 20.86,
+    "stock": 50,
+    "details": {
+      "brand": "Shields - Orn",
+      "origin": "Eswatini"
+    }
+  }
+}

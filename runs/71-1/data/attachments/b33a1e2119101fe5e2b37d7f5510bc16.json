@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-jubveqem Intelligent Bronze Bacon",
+    "category": "frozen",
+    "price": 27.14,
+    "stock": 0,
+    "details": {
+      "brand": "Wilkinson Inc",
+      "origin": "Luxembourg"
+    }
+  }
+}

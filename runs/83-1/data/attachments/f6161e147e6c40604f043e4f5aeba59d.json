@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jeocg965 Oriental Marble Chicken",
+    "category": "household",
+    "price": 23.98,
+    "stock": 16,
+    "details": {
+      "brand": "Wolff - Lockman",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

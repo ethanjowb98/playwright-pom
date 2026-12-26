@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "91586b1c-69ac-4553-8c4d-cb377e20bf36",
+    "order_number": "O96129",
+    "status": "pending",
+    "total_amount": 279.9,
+    "created_at": "2026-12-20T08:54:33.219651+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-gb3esim8 Refined Plastic Gloves",
+        "category": "other",
+        "quantity": 3,
+        "price": 46.47,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-f9prp33a Gorgeous Concrete Fish",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 46.83,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

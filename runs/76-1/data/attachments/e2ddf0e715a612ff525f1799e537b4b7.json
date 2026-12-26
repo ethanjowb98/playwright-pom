@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7s0jsnr8 Gorgeous Concrete Mouse",
+    "category": "dairy-eggs",
+    "price": 44.49,
+    "stock": 17,
+    "details": {
+      "brand": "Mohr - Cole-Kuhic",
+      "origin": "Samoa"
+    }
+  }
+}

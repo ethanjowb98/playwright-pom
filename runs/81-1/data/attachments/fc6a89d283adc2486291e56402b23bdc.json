@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vbsxup6l Handcrafted Bronze Ball",
+    "category": "dairy-eggs",
+    "price": 14.09,
+    "stock": 31,
+    "details": {
+      "brand": "Lesch LLC",
+      "origin": "Ghana"
+    }
+  }
+}

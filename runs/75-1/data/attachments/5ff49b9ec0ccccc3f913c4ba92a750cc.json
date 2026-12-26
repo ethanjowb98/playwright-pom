@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-em1vtaae Recycled Wooden Shoes",
+    "category": "household",
+    "price": 1.26,
+    "stock": 39,
+    "details": {
+      "brand": "Kertzmann LLC",
+      "origin": "India"
+    }
+  }
+}

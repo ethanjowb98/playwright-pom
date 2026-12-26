@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-97k8u5oa sort Alpha",
+    "category": "bakery",
+    "price": 17.72,
+    "stock": 15,
+    "details": {
+      "brand": "Schoen - Pollich",
+      "origin": "Moldova"
+    }
+  }
+}

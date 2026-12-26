@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-z91vgex9 Handmade Steel Salad",
+    "category": "bakery",
+    "price": 21.04,
+    "stock": 12,
+    "details": {
+      "brand": "Bayer - Schulist",
+      "origin": "Tunisia"
+    }
+  }
+}

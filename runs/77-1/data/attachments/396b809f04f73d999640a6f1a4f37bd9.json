@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-krdv0yiq Modern Gold Cheese",
+    "category": "snacks",
+    "price": 1.46,
+    "stock": 41,
+    "details": {
+      "brand": "Rolfson - Homenick",
+      "origin": "Zambia"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

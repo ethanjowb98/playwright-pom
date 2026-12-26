@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6ja3gvb7 Small Concrete Salad",
+    "category": "beverages",
+    "price": 12.35,
+    "stock": 48,
+    "details": {
+      "brand": "Doyle - Rogahn",
+      "origin": "Norfolk Island"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

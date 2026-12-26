@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-0mfqb7ck Soft Concrete Pizza",
+    "category": "dairy-eggs",
+    "price": 46.15,
+    "stock": 18,
+    "details": {
+      "brand": "Grimes - Bergnaum",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

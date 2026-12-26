@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9li3jsqu sort Bravo",
+    "category": "dairy-eggs",
+    "price": 20.94,
+    "stock": 22,
+    "details": {
+      "brand": "Grimes - Hodkiewicz",
+      "origin": "Turkey"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3f836048-fc05-4778-b843-cb969c7545f9",
+  "product_name": "QA-1-a0443ra5 Elegant Rubber Table",
+  "category": "bakery",
+  "price": 16.75,
+  "stock": 14,
+  "details": {
+    "brand": "Gutkowski, Padberg and Dietrich",
+    "origin": "Bhutan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:54:58.05737+00:00"
+}

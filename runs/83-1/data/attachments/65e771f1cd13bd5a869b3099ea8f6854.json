@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-6ikhjgz8 Generic Bronze Ball",
+    "category": "fresh-produce",
+    "price": 44.67,
+    "stock": 1.5,
+    "details": {
+      "brand": "Gerlach Inc",
+      "origin": "Iran"
+    }
+  }
+}

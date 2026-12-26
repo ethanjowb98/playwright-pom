@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dnb87ze4 Gorgeous Granite Shirt",
+    "category": "snacks",
+    "price": 37.62,
+    "stock": 46,
+    "details": {
+      "brand": "Runolfsson Inc",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

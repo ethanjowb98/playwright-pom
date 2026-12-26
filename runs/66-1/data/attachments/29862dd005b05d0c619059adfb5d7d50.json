@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-w1y9r3gy Licensed Ceramic Computer",
+    "category": "snacks",
+    "price": 37.21,
+    "stock": 11,
+    "details": {
+      "brand": "Schmidt LLC",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

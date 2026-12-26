@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0lox36rj Awesome Cotton Bacon",
+    "category": "other",
+    "price": 1.41,
+    "stock": 50,
+    "details": {
+      "brand": "Gottlieb - Pfeffer",
+      "origin": "Hungary"
+    }
+  }
+}

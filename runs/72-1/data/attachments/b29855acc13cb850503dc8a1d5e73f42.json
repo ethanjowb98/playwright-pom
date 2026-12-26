@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oheqvvaa Small Concrete Bike",
+    "category": "frozen",
+    "price": 6.97,
+    "stock": 36,
+    "details": {
+      "brand": "Crist - Upton",
+      "origin": "Bangladesh"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "07da0951-9ce4-4c61-9c1c-7bdd5cf01244",
+  "product_name": "QA-3-6s1ovhh2 sort Bravo",
+  "category": "frozen",
+  "price": 30.55,
+  "stock": 20,
+  "details": {
+    "brand": "Wilderman Group",
+    "origin": "Peru"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:29.590953+00:00"
+}

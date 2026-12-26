@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5hcy2bn2 Small Ceramic Table",
+    "category": "household",
+    "price": 44.09,
+    "stock": 15,
+    "details": {
+      "brand": "Connelly, McKenzie and Jacobi",
+      "origin": "Åland Islands"
+    }
+  }
+}

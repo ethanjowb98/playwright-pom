@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l7j3ukls Licensed Plastic Towels",
+    "category": "bakery",
+    "price": 9.47,
+    "stock": 40,
+    "details": {
+      "brand": "Hilpert - Schaefer-Rolfson",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

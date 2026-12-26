@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "id": "0827f717-e233-4f0e-9d15-7d6e836d3876",
+      "order_number": "O48540",
+      "status": "pending",
+      "total_amount": 144.95,
+      "notes": null,
+      "created_at": "2026-12-22T09:46:21.400384+00:00",
+      "updated_at": "2026-12-22T09:46:21.400384+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-nprq86jo Intelligent Granite Salad",
+          "category": "other",
+          "quantity": 3,
+          "price": 38.95,
+          "temperature_zone": null
+        },
+        {
+          "product_name": "QA-1-6hc2qje5 Awesome Marble Shoes",
+          "category": "fresh-produce",
+          "quantity": 1,
+          "price": 28.1,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

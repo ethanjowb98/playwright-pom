@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-9m0rndkc Gorgeous Cotton Bike",
+    "category": "frozen",
+    "price": 19.48,
+    "stock": 23,
+    "details": {
+      "brand": "Corkery - Kshlerin",
+      "origin": "Belize"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

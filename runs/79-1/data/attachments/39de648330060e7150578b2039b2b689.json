@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "935f1c0d-cd51-4780-b326-c71b293f31dd",
+      "order_number": "O57244",
+      "status": "pending",
+      "total_amount": 35.2,
+      "notes": null,
+      "created_at": "2026-12-20T08:56:46.907937+00:00",
+      "updated_at": "2026-12-20T08:56:46.907937+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-0hy4onu1 Practical Aluminum Soap",
+          "category": "bakery",
+          "quantity": 1,
+          "price": 35.2,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

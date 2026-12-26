@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-piec66ig Handmade Wooden Ball",
+    "category": "meat-seafood",
+    "price": 33.03,
+    "stock": 11,
+    "details": {
+      "brand": "White LLC",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

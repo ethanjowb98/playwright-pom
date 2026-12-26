@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tyb45a4c Practical Wooden Keyboard",
+    "category": "fresh-produce",
+    "price": 10.44,
+    "stock": 12,
+    "details": {
+      "brand": "Hermann, Roberts and Okuneva",
+      "origin": "Mayotte"
+    }
+  }
+}

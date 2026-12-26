@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ux21272g Fantastic Ceramic Salad",
+    "category": "snacks",
+    "price": 27.15,
+    "stock": 49,
+    "details": {
+      "brand": "Erdman and Sons",
+      "origin": "Mozambique"
+    }
+  }
+}

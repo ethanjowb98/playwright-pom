@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bxgn8tyx Handmade Concrete Chicken",
+    "category": "frozen",
+    "price": 36.21,
+    "stock": 36,
+    "details": {
+      "brand": "Fadel - Fisher",
+      "origin": "Belize"
+    }
+  }
+}

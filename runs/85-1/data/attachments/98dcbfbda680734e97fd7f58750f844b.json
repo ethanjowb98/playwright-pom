@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-ejei4gej Tasty Ceramic Mouse",
+    "category": "pantry",
+    "price": 3.57,
+    "stock": 25,
+    "details": {
+      "brand": "Franecki, Waelchi and Wiegand",
+      "origin": "Mayotte"
+    },
+    "weighted": false
+  }
+}

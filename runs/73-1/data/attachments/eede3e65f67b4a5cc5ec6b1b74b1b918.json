@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zd89f6vs Gorgeous Bronze Keyboard",
+    "category": "household",
+    "price": 3.54,
+    "stock": 11,
+    "details": {
+      "brand": "Bahringer - Von",
+      "origin": "Argentina"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

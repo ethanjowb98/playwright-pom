@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2vsd95sm Frozen Cotton Soap",
+    "category": "other",
+    "price": 12.85,
+    "stock": 17,
+    "details": {
+      "brand": "Hilll, Adams and Roberts",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lyyz4tpo Fresh Silk Computer",
+    "category": "meat-seafood",
+    "price": 35.48,
+    "stock": 43,
+    "details": {
+      "brand": "Green, Rogahn-Cummings and Hermiston",
+      "origin": "Macao"
+    }
+  }
+}

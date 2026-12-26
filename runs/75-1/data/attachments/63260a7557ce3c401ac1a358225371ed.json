@@ -1,0 +1,15 @@
+{
+  "id": "430235b2-50d1-4f18-b5e6-92593b502fb7",
+  "product_name": "QA-1-qorrfgwc Recycled Gold Chips",
+  "category": "beverages",
+  "price": 15.03,
+  "stock": 2,
+  "details": {
+    "brand": "Kreiger-Reilly, Emmerich and Herman",
+    "origin": "Guatemala"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:54:42.888501+00:00"
+}

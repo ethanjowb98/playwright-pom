@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2focc0fy Recycled Cotton Cheese",
+    "category": "fresh-produce",
+    "price": 15.02,
+    "stock": 28,
+    "details": {
+      "brand": "Fay - Zemlak",
+      "origin": "Timor-Leste"
+    }
+  }
+}

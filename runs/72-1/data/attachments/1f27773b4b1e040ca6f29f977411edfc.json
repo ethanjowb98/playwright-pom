@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5qltf6ym Unbranded Steel Pizza",
+    "category": "dairy-eggs",
+    "price": 17.26,
+    "stock": 43,
+    "details": {
+      "brand": "Rohan - Flatley",
+      "origin": "Jersey"
+    }
+  }
+}

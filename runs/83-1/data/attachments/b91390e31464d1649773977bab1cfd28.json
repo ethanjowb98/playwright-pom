@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jclpg32b Refined Cotton Car",
+    "category": "other",
+    "price": 12.24,
+    "stock": 46,
+    "details": {
+      "brand": "Beier, Farrell-Ziemann and Monahan-Douglas",
+      "origin": "Malawi"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "e5ae9ff7-bbbf-49a3-8084-31292f9107ab",
+  "product_name": "QA-2-rc51kkga sort Bravo",
+  "category": "snacks",
+  "price": 38.38,
+  "stock": 31,
+  "details": {
+    "brand": "Considine and Sons",
+    "origin": "Trinidad and Tobago"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:15:36.419171+00:00"
+}

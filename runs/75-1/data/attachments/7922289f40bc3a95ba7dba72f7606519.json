@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5q1gn9sd Intelligent Bronze Table",
+    "category": "bakery",
+    "price": 34.78,
+    "stock": 24,
+    "details": {
+      "brand": "Macejkovic-Tromp - Ebert",
+      "origin": "Hungary"
+    }
+  }
+}

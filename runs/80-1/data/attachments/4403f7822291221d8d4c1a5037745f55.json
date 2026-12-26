@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-dxrvt81g Modern Silk Fish",
+    "category": "beverages",
+    "price": 40.37,
+    "stock": 0,
+    "details": {
+      "brand": "Hammes Group",
+      "origin": "Vietnam"
+    }
+  }
+}

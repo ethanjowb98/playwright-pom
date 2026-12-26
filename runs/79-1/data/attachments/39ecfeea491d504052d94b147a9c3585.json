@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rjmodb72 Gorgeous Concrete Pizza",
+    "category": "bakery",
+    "price": 30.41,
+    "stock": 50,
+    "details": {
+      "brand": "O'Reilly LLC",
+      "origin": "France"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c7zx4g5w Electronic Gold Salad",
+    "category": "bakery",
+    "price": 46.73,
+    "stock": 15,
+    "details": {
+      "brand": "Legros - Lang-Bauch",
+      "origin": "North Macedonia"
+    }
+  }
+}

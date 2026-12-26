@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-24n0hrle Recycled Silk Pizza",
+    "category": "bakery",
+    "price": 28.13,
+    "stock": 46,
+    "details": {
+      "brand": "Veum and Sons",
+      "origin": "Greenland"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j3s3zff1 Bespoke Wooden Tuna",
+    "category": "snacks",
+    "price": 5.89,
+    "stock": 24,
+    "details": {
+      "brand": "Nolan, Thompson and Thompson",
+      "origin": "Sierra Leone"
+    }
+  }
+}

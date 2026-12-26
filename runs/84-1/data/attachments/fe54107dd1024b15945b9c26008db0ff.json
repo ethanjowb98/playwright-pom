@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-eaeoq7cg Luxurious Marble Table",
+    "category": "bakery",
+    "price": 43.96,
+    "stock": 47,
+    "details": {
+      "brand": "Ledner and Sons",
+      "origin": "Czechia"
+    }
+  }
+}

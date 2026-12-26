@@ -1,0 +1,15 @@
+{
+  "id": "6b26afe3-9a60-4e2c-8d4c-0d498c6a1bde",
+  "product_name": "QA-1-5xyezfe0 Intelligent Steel Hat",
+  "category": "snacks",
+  "price": 3.56,
+  "stock": 12,
+  "details": {
+    "brand": "Murphy Inc",
+    "origin": "French Southern Territories"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:11:34.584248+00:00"
+}

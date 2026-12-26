@@ -1,0 +1,15 @@
+{
+  "id": "78f833e7-4c18-446a-9e5c-22b4201f994f",
+  "product_name": "QA-1-20gz6fp4 Tasty Cotton Hat",
+  "category": "bakery",
+  "price": 7.44,
+  "stock": 2,
+  "details": {
+    "brand": "Crist, Leuschke and Murphy",
+    "origin": "Vanuatu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:05:53.577546+00:00"
+}

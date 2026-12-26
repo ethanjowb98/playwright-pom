@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g8kjdi4n Handcrafted Metal Pizza",
+    "category": "meat-seafood",
+    "price": 18.05,
+    "stock": 12,
+    "details": {
+      "brand": "Hirthe, Nitzsche and Sauer",
+      "origin": "Bahrain"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "a6c5fe59-1a22-4d29-9587-b5c00646f13d",
+  "product_name": "QA-1-poh6bv1a Bespoke Metal Sausages",
+  "category": "bakery",
+  "price": 35.97,
+  "stock": 2,
+  "details": {
+    "brand": "Johnston Group",
+    "origin": "Serbia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:55:22.663921+00:00"
+}

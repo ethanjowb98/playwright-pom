@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-y54n20v5 Ergonomic Metal Tuna",
+    "category": "snacks",
+    "price": 20.62,
+    "stock": 48,
+    "details": {
+      "brand": "Zieme-Koelpin LLC",
+      "origin": "Morocco"
+    }
+  }
+}

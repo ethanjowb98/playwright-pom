@@ -1,0 +1,15 @@
+{
+  "id": "feaeaba4-32e7-4a81-84f5-f9d6dcd81acf",
+  "product_name": "QA-1-4cgpd65y Fresh Wooden Car",
+  "category": "fresh-produce",
+  "price": 6.84,
+  "stock": 22,
+  "details": {
+    "brand": "Carter - Bednar",
+    "origin": "Heard Island and McDonald Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:52:07.110681+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xywaq6z3 Incredible Ceramic Computer",
+    "category": "meat-seafood",
+    "price": 39.03,
+    "stock": 23,
+    "details": {
+      "brand": "Langosh Group",
+      "origin": "Guadeloupe"
+    }
+  }
+}

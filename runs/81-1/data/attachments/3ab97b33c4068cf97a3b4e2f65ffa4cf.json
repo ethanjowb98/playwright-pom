@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8o32vr8a Recycled Concrete Fish",
+    "category": "beverages",
+    "price": 43.63,
+    "stock": 15,
+    "details": {
+      "brand": "Stroman and Sons",
+      "origin": "Saint Pierre and Miquelon"
+    }
+  }
+}

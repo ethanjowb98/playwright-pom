@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-362c16ym Awesome Concrete Cheese",
+    "category": "dairy-eggs",
+    "price": 9.59,
+    "stock": 16,
+    "details": {
+      "brand": "Collier - Lind",
+      "origin": "Grenada"
+    }
+  }
+}

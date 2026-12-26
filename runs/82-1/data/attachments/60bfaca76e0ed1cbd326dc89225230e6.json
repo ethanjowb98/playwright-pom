@@ -1,0 +1,15 @@
+{
+  "id": "8b07609c-0721-4bac-89dc-b0d8f9db8948",
+  "product_name": "QA-1-uem0e02u Frozen Silk Hat",
+  "category": "other",
+  "price": 1.66,
+  "stock": 43,
+  "details": {
+    "brand": "Bahringer Group",
+    "origin": "Curaçao"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:24:37.435922+00:00"
+}

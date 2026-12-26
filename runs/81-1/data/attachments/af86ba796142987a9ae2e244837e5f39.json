@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-utcr16li sort Charlie",
+    "category": "frozen",
+    "price": 27.83,
+    "stock": 42,
+    "details": {
+      "brand": "Schneider - Mills",
+      "origin": "Puerto Rico"
+    }
+  }
+}

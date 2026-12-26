@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-uy85z17r Sleek Bamboo Chips",
+    "category": "snacks",
+    "price": 49.73,
+    "stock": 38,
+    "details": {
+      "brand": "Bode - Rutherford",
+      "origin": "Japan"
+    },
+    "temperature_zone": "Dry"
+  }
+}

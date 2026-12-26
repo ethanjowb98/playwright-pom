@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-4j2tol9d sort Alpha",
+    "category": "fresh-produce",
+    "price": 49.88,
+    "stock": 33,
+    "details": {
+      "brand": "Cole Inc",
+      "origin": "French Guiana"
+    }
+  }
+}

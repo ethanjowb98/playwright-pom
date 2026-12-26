@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-2mrwf632 sort Charlie",
+    "category": "other",
+    "price": 27.17,
+    "stock": 18,
+    "details": {
+      "brand": "Nolan, Rowe and Schinner",
+      "origin": "Malaysia"
+    }
+  }
+}

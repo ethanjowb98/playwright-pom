@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g1jelcke Intelligent Aluminum Soap",
+    "category": "snacks",
+    "price": 8.28,
+    "stock": 45,
+    "details": {
+      "brand": "Kshlerin and Sons",
+      "origin": "Sierra Leone"
+    }
+  }
+}

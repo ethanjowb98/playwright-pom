@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zmra5qcw Licensed Marble Towels",
+    "category": "beverages",
+    "price": 24.04,
+    "stock": 22,
+    "details": {
+      "brand": "Bahringer, Turner and Schinner",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

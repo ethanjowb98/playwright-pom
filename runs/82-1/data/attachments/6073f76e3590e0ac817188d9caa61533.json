@@ -1,0 +1,15 @@
+{
+  "id": "aa0ac43b-8ed0-45af-a926-4e10dfe6253e",
+  "product_name": "QA-1-5zy7akvm Fresh Granite Pizza",
+  "category": "fresh-produce",
+  "price": 24.31,
+  "stock": 24,
+  "details": {
+    "brand": "Hoppe - Predovic",
+    "origin": "Pitcairn Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:25:30.458675+00:00"
+}

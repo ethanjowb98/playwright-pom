@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-psu2352m Gorgeous Wooden Chicken",
+    "category": "bakery",
+    "price": 7.29,
+    "stock": 11,
+    "details": {
+      "brand": "Grady LLC",
+      "origin": "Central African Republic"
+    }
+  }
+}

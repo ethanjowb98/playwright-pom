@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-z981n3bv Incredible Metal Hat",
+    "category": "bakery",
+    "price": 5.33,
+    "stock": 25,
+    "details": {
+      "brand": "O'Kon - Torphy",
+      "origin": "Austria"
+    },
+    "temperature_zone": "Hot"
+  }
+}

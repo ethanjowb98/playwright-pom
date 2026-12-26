@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k113rwac Frozen Cotton Ball",
+    "category": "snacks",
+    "price": 17.94,
+    "stock": 41,
+    "details": {
+      "brand": "Dare, Hilpert and Robel",
+      "origin": "Mozambique"
+    }
+  }
+}

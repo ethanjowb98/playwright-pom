@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f4h5a4gd Fantastic Metal Pants",
+    "category": "frozen",
+    "price": 41.63,
+    "stock": 41,
+    "details": {
+      "brand": "Howell, Senger and Stoltenberg",
+      "origin": "Eritrea"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rds4720x Fantastic Silk Computer",
+    "category": "pantry",
+    "price": 26.42,
+    "stock": 38,
+    "details": {
+      "brand": "Franey, Labadie and Medhurst",
+      "origin": "Belize"
+    }
+  }
+}

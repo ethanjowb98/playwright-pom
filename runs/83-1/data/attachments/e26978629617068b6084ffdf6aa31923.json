@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9q0j4fox Gorgeous Concrete Chair",
+    "category": "household",
+    "price": 32.09,
+    "stock": 12,
+    "details": {
+      "brand": "Upton LLC",
+      "origin": "Lithuania"
+    }
+  }
+}

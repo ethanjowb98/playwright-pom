@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-8r61rffs Fresh Concrete Chicken",
+    "category": "household",
+    "price": 4.69,
+    "stock": 43,
+    "details": {
+      "brand": "Lebsack LLC",
+      "origin": "Wallis and Futuna"
+    },
+    "temperature_zone": "Hot"
+  }
+}

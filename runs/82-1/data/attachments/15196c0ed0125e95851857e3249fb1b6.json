@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1bnftuia Handcrafted Concrete Chicken",
+    "category": "snacks",
+    "price": 14.41,
+    "stock": 44,
+    "details": {
+      "brand": "Dach - Heller",
+      "origin": "Kuwait"
+    }
+  }
+}

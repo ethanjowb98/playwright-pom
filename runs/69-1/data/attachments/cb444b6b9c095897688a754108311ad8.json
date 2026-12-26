@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "50ec56ea-a300-4e0a-b93e-9ccceb517509",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "cancelled",
+    "total_amount": 127.71,
+    "notes": null,
+    "created_at": "2026-12-10T17:29:56.529034+00:00",
+    "updated_at": "2026-12-10T17:29:56.529034+00:00",
+    "order_number": "O63340"
+  }
+}

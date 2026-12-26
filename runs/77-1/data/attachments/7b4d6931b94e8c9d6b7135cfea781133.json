@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ws3cxv1y Tasty Steel Computer",
+    "category": "household",
+    "price": 25.29,
+    "stock": 12,
+    "details": {
+      "brand": "Powlowski, Bahringer and Cummings-Schmidt",
+      "origin": "Bulgaria"
+    }
+  }
+}

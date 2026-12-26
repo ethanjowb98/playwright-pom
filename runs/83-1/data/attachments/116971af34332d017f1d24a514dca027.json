@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-rdots9tk Ergonomic Metal Table",
+    "category": "household",
+    "price": 2.65,
+    "stock": 23,
+    "details": {
+      "brand": "Brekke, Wiegand-Rolfson and Mante",
+      "origin": "Belarus"
+    }
+  }
+}

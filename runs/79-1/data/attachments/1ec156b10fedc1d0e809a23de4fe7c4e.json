@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "c88fd201-43ea-46bd-8ee4-b87459d7599f",
+      "product_id": "c28f00cc-7835-46ea-b721-59ee2e9ac6c1",
+      "product_name": "QA-1-5ua4ede0 Tasty Gold Salad",
+      "price": 18.59,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-20T08:54:53.287751+00:00",
+      "updated_at": "2026-12-20T08:54:53.287751+00:00"
+    }
+  ]
+}

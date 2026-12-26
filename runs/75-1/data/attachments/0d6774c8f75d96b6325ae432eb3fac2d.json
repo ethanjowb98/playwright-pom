@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-p5ti7a0i Gorgeous Cotton Towels",
+    "category": "frozen",
+    "price": 48.01,
+    "stock": 35,
+    "details": {
+      "brand": "Pollich, Dickens and O'Keefe",
+      "origin": "Saint Helena"
+    },
+    "weighted": true
+  }
+}

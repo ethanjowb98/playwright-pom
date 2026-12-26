@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-53zffk50 Frozen Cotton Cheese",
+    "category": "bakery",
+    "price": 1.97,
+    "stock": 34,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

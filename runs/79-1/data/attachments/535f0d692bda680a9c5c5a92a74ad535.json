@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9pwypybw Small Granite Tuna",
+    "category": "frozen",
+    "price": 21.08,
+    "stock": 38,
+    "details": {
+      "brand": "Funk - West",
+      "origin": "Bulgaria"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "aa0adb17-940b-4453-ad5c-ad82a1b42daf",
+  "product_name": "QA-1-o6awm8xo Ergonomic Ceramic Shirt",
+  "category": "meat-seafood",
+  "price": 12.6,
+  "stock": 42,
+  "details": {
+    "brand": "Runolfsson, Grady and Hessel",
+    "origin": "Mongolia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:25:31.340382+00:00"
+}

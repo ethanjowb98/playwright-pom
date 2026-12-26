@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-qu02khjr Practical Plastic Chair",
+    "category": "frozen",
+    "price": 49.04,
+    "stock": 23,
+    "details": {
+      "brand": "Strosin and Sons",
+      "origin": "Chile"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

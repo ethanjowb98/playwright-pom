@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a28e6wft Unbranded Steel Soap",
+    "category": "meat-seafood",
+    "price": 11.83,
+    "stock": 37,
+    "details": {
+      "brand": "Kerluke, Gottlieb and Hahn",
+      "origin": "Lesotho"
+    }
+  }
+}

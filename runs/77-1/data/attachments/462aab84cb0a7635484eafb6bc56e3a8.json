@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "50cff745-e9a4-4bf6-8e8b-1cf0f1d6082d",
+    "order_number": "O20675",
+    "status": "pending",
+    "total_amount": 75.15,
+    "created_at": "2026-12-18T09:02:38.365763+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-jsze5l1t Practical Steel Towels",
+        "category": "beverages",
+        "quantity": 3,
+        "price": 25.05,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

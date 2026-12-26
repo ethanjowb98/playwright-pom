@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vxt1dbpz Electronic Bronze Chair",
+    "category": "household",
+    "price": 22.81,
+    "stock": 1.5,
+    "details": {
+      "brand": "Dickinson, Denesik and Johnson",
+      "origin": "Mauritania"
+    }
+  }
+}

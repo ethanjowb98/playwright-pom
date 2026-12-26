@@ -1,0 +1,19 @@
+{
+  "id": "5d8ed50c-829a-4d97-affe-a2b1c33d4025",
+  "order_number": "O87722",
+  "status": "delivered",
+  "total_amount": 22.52,
+  "notes": null,
+  "created_at": "2026-12-22T09:46:50.617237+00:00",
+  "updated_at": "2026-12-22T09:46:50.617237+00:00",
+  "items": [
+    {
+      "product_id": "70b33300-f662-400a-bac2-c24120a8c371",
+      "product_name": "QA-1-u7odr9w9 Generic Aluminum Keyboard",
+      "category": "snacks",
+      "quantity": 2,
+      "price": 11.26,
+      "temperature_zone": null
+    }
+  ]
+}

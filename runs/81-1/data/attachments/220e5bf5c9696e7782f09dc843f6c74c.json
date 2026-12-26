@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-hvpzp5uf Oriental Plastic Tuna",
+    "category": "household",
+    "price": 46.33,
+    "stock": 36,
+    "details": {
+      "brand": "Champlin, Pacocha and Welch",
+      "origin": "Sint Maarten"
+    }
+  }
+}

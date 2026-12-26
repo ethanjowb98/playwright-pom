@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-n2ob2d49 Incredible Bronze Table",
+    "category": "meat-seafood",
+    "price": 13.67,
+    "stock": 23,
+    "details": {
+      "brand": "Collier, Wiza and Hirthe",
+      "origin": "Botswana"
+    }
+  }
+}

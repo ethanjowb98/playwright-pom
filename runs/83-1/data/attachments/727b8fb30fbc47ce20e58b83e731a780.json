@@ -1,0 +1,27 @@
+{
+  "id": "374e0728-333e-46a1-8d26-349cea11ddbc",
+  "order_number": "O67688",
+  "status": "pending",
+  "total_amount": 158.24,
+  "notes": null,
+  "created_at": "2026-12-24T09:39:42.753212+00:00",
+  "updated_at": "2026-12-24T09:39:42.753212+00:00",
+  "items": [
+    {
+      "product_id": "8a390a72-0e70-4cf9-94b2-31d1b92a7330",
+      "product_name": "QA-1-nwyj8z9j Frozen Plastic Soap",
+      "category": "pantry",
+      "quantity": 3,
+      "price": 49.25,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "de44e86b-5848-4e71-900a-fbbc0d3388de",
+      "product_name": "QA-1-1q6v8auh Electronic Bronze Hat",
+      "category": "household",
+      "quantity": 1,
+      "price": 10.49,
+      "temperature_zone": null
+    }
+  ]
+}

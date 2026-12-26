@@ -1,0 +1,15 @@
+{
+  "id": "a6961cdb-15ec-48ef-ab58-fbdcb81d44f2",
+  "product_name": "QA-1-mr0hvrhs Rustic Metal Pants",
+  "category": "beverages",
+  "price": 20.7,
+  "stock": 35,
+  "details": {
+    "brand": "Satterfield Inc",
+    "origin": "Bonaire, Sint Eustatius and Saba"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:09.357948+00:00"
+}

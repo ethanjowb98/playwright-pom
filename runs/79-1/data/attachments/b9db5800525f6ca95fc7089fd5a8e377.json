@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-is6rahta Fresh Granite Bike",
+    "category": "meat-seafood",
+    "stock": 17,
+    "details": {
+      "brand": "Wyman - Flatley",
+      "origin": "Lebanon"
+    }
+  }
+}

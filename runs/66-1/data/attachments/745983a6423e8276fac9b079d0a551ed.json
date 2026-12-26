@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-uswelia3 Incredible Gold Sausages",
+    "category": "bakery",
+    "price": 36.31,
+    "stock": 39,
+    "details": {
+      "brand": "Torphy Inc",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

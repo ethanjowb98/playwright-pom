@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rq714859 Refined Bronze Shoes",
+    "category": "snacks",
+    "price": 22.73,
+    "stock": 49,
+    "details": {
+      "brand": "MacGyver, Balistreri and McGlynn",
+      "origin": "Singapore"
+    }
+  }
+}

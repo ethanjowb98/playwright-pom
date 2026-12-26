@@ -1,0 +1,15 @@
+{
+  "id": "acffcad6-5b5b-4310-a16d-27b8dae08ca2",
+  "product_name": "QA-1-8cu7eijk Handmade Concrete Salad",
+  "category": "fresh-produce",
+  "price": 32.37,
+  "stock": 31,
+  "details": {
+    "brand": "Gulgowski - Koelpin",
+    "origin": "Singapore"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:19:07.687442+00:00"
+}

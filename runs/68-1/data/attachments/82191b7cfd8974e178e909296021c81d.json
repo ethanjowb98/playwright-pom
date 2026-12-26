@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k8j8q528 Refined Granite Chips",
+    "category": "pantry",
+    "price": 22.46,
+    "stock": 31,
+    "details": {
+      "brand": "Rowe and Sons",
+      "origin": "Gabon"
+    }
+  }
+}

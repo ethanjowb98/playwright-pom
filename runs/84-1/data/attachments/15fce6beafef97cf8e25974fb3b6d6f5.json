@@ -1,0 +1,19 @@
+{
+  "id": "15370996-201f-419e-a228-1ef11791fc92",
+  "order_number": "O91909",
+  "status": "delivered",
+  "total_amount": 2.87,
+  "notes": null,
+  "created_at": "2026-12-25T09:46:13.472703+00:00",
+  "updated_at": "2026-12-25T09:46:13.472703+00:00",
+  "items": [
+    {
+      "product_id": "458f2e1e-dd78-4646-9ebe-1979af8d0f04",
+      "product_name": "QA-1-g95oa6mo Licensed Granite Ball",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 2.87,
+      "temperature_zone": null
+    }
+  ]
+}

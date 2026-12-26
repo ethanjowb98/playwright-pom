@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-su1owosi Rustic Bamboo Hat",
+    "category": "bakery",
+    "price": 22.52,
+    "stock": 35,
+    "details": {
+      "brand": "Harber Group",
+      "origin": "Palau"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ot1xqzfw Refined Granite Keyboard",
+    "category": "fresh-produce",
+    "price": 3.61,
+    "stock": 26,
+    "details": {
+      "brand": "Graham, Wisoky and Kemmer",
+      "origin": "Ecuador"
+    }
+  }
+}

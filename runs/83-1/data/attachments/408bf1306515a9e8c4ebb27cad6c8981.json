@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3x0rckhj Soft Wooden Pizza",
+    "category": "other",
+    "price": 22.34,
+    "stock": 44,
+    "details": {
+      "brand": "Robel LLC",
+      "origin": "Myanmar"
+    }
+  }
+}

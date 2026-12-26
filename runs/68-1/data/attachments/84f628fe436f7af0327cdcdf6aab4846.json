@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sj95fq97 sort Charlie",
+    "category": "fresh-produce",
+    "price": 21.23,
+    "stock": 32,
+    "details": {
+      "brand": "Kessler and Sons",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "b24ef286-c914-4df8-a7c7-bd16f5794f86",
+    "order_number": "O37005",
+    "status": "pending",
+    "total_amount": 118.2,
+    "created_at": "2026-12-21T09:57:00.251985+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-pz37hgap Luxurious Ceramic Hat",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 39.4,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

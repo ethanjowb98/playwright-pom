@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-5i5bccs0 Refined Gold Chips",
+    "category": "bakery",
+    "price": 36.5,
+    "stock": 14,
+    "details": {
+      "brand": "Considine - Doyle",
+      "origin": "Iceland"
+    }
+  }
+}

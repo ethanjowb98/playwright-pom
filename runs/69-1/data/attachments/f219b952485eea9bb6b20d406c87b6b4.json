@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vn30kvk1 Handcrafted Steel Bacon",
+    "category": "other",
+    "price": 47.98,
+    "stock": 0,
+    "details": {
+      "brand": "Rohan, Grimes and Bauch",
+      "origin": "Pakistan"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "fa891162-cfe5-4a76-922f-e0f7ab6df30c",
+    "order_number": "O79413",
+    "status": "pending",
+    "total_amount": 64.8,
+    "created_at": "2026-12-20T08:55:25.405082+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-5r6br24p Electronic Bamboo Fish",
+        "category": "household",
+        "quantity": 3,
+        "price": 21.6,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

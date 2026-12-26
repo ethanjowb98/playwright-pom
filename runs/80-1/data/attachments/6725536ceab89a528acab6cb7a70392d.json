@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mj0exrx7 Awesome Gold Shoes",
+    "category": "meat-seafood",
+    "price": 37.02,
+    "stock": 49,
+    "details": {
+      "brand": "Farrell - Bechtelar",
+      "origin": "Curaçao"
+    }
+  }
+}

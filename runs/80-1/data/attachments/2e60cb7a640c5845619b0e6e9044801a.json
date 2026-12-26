@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-eg02zhr9 Gorgeous Granite Pizza",
+    "category": "beverages",
+    "price": 13.06,
+    "stock": 15,
+    "details": {
+      "brand": "Torphy Inc",
+      "origin": "Gabon"
+    },
+    "weighted": false
+  }
+}

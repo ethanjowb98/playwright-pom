@@ -1,0 +1,27 @@
+{
+  "id": "0ace9fef-f75c-4837-b48d-430adcc64082",
+  "order_number": "O26941",
+  "status": "pending",
+  "total_amount": 114.45,
+  "notes": null,
+  "created_at": "2026-12-20T08:54:43.706928+00:00",
+  "updated_at": "2026-12-20T08:54:43.706928+00:00",
+  "items": [
+    {
+      "product_id": "086ce4c8-d8b3-46a7-99ed-23bfe7daec6f",
+      "product_name": "QA-1-48excz03 Luxurious Steel Chips",
+      "category": "dairy-eggs",
+      "quantity": 1,
+      "price": 9.24,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "fe3565ca-38d3-4b39-89e0-fcf3f9863fdf",
+      "product_name": "QA-1-cr40xuss Unbranded Bamboo Shirt",
+      "category": "other",
+      "quantity": 3,
+      "price": 35.07,
+      "temperature_zone": null
+    }
+  ]
+}

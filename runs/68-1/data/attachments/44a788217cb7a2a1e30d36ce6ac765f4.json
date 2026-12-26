@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-mvh0nn8v Oriental Aluminum Salad",
+    "category": "snacks",
+    "price": 10.66,
+    "stock": 10,
+    "details": {
+      "brand": "Little Inc",
+      "origin": "Kiribati"
+    }
+  }
+}

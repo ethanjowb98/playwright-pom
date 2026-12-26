@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-69q0vxcc Rustic Metal Shirt",
+    "category": "meat-seafood",
+    "price": 16.77,
+    "stock": "x",
+    "details": {
+      "brand": "Cronin, Toy and Cormier",
+      "origin": "Malaysia"
+    }
+  }
+}

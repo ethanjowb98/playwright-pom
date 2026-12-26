@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-zi0ozdje Practical Steel Mouse",
+    "category": "snacks",
+    "price": 47.92,
+    "stock": 28,
+    "details": {
+      "brand": "Koelpin - Botsford-Larson",
+      "origin": "French Guiana"
+    },
+    "weighted": false
+  }
+}

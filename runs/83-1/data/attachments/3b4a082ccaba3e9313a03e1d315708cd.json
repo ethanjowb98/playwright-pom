@@ -1,0 +1,15 @@
+{
+  "id": "790323c9-cb97-4e18-ba31-725fbcab4feb",
+  "product_name": "QA-3-0iv8hoe7 Incredible Bamboo Bike",
+  "category": "frozen",
+  "price": 7.37,
+  "stock": 22,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:53.401953+00:00"
+}

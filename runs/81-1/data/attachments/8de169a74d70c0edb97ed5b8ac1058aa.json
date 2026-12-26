@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-irebwubm Intelligent Gold Gloves",
+    "category": "dairy-eggs",
+    "price": 6.61,
+    "stock": 37,
+    "details": {
+      "brand": "Schoen - Fritsch",
+      "origin": "India"
+    }
+  }
+}

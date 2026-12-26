@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6p670c8c Handcrafted Steel Shoes",
+    "category": "household",
+    "price": 46.85,
+    "stock": 39,
+    "details": {
+      "brand": "Hettinger Inc",
+      "origin": "Congo"
+    }
+  }
+}

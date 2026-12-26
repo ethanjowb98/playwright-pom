@@ -1,0 +1,15 @@
+{
+  "id": "e4e5cd2f-7921-4cc7-9c41-7e4ee4f77593",
+  "product_name": "QA-1-46p64iml Sleek Metal Pants",
+  "category": "snacks",
+  "price": 13.1,
+  "stock": 39,
+  "details": {
+    "brand": "Hudson - Hayes",
+    "origin": "Brunei Darussalam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:36:43.587061+00:00"
+}

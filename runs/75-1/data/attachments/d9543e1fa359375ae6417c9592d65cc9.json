@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l79clv3o Bespoke Aluminum Chips",
+    "category": "fresh-produce",
+    "price": 49.33,
+    "stock": 10,
+    "details": {
+      "brand": "Hayes - Rath",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

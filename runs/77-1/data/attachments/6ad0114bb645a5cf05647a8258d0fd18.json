@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-f5vq5om8 Luxurious Steel Cheese",
+    "category": "household",
+    "price": 8.11,
+    "stock": 23,
+    "details": {
+      "brand": "Becker, Runte and Koepp",
+      "origin": "Thailand"
+    }
+  }
+}

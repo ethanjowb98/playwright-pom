@@ -1,0 +1,15 @@
+{
+  "id": "1d260be9-fc34-4390-ba3d-b20e5a3fa1fc",
+  "product_name": "QA-1-00ksy5pd Electronic Plastic Pizza",
+  "category": "bakery",
+  "price": 3.34,
+  "stock": 17,
+  "details": {
+    "brand": "Metz Group",
+    "origin": "Dominican Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:52:03.994484+00:00"
+}

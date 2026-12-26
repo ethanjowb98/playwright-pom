@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-ys72hb4l sort Alpha",
+    "category": "pantry",
+    "price": 28.77,
+    "stock": 27,
+    "details": {
+      "brand": "Legros - Beer",
+      "origin": "United Kingdom"
+    }
+  }
+}

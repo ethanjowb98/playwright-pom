@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "2dc2bd6f-be25-4b78-a8b4-f08feab48192",
+    "order_number": "O89119",
+    "status": "pending",
+    "total_amount": 48.3,
+    "created_at": "2026-12-25T09:43:52.137563+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ve9lf8wn Awesome Steel Table",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 48.3,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-73nvh6ne Frozen Silk Sausages",
+    "category": "dairy-eggs",
+    "price": 21.78,
+    "stock": 43,
+    "details": {
+      "brand": "Kunde, Stiedemann and Runolfsdottir",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4d1c3092-ae55-4a9a-9dd1-a17c8a210084",
+  "product_name": "QA-1-hhfscbq8 Luxurious Steel Chair",
+  "category": "beverages",
+  "price": 43.76,
+  "stock": 2,
+  "details": {
+    "brand": "Gulgowski and Sons",
+    "origin": "Djibouti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:44:23.221679+00:00"
+}

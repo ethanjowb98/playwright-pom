@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-7avyeku6 sort Charlie",
+    "category": "beverages",
+    "price": 45.25,
+    "stock": 48,
+    "details": {
+      "brand": "Hamill - Zboncak",
+      "origin": "Palau"
+    }
+  }
+}

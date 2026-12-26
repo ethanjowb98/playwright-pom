@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jwce7gvs Luxurious Metal Ball",
+    "category": "dairy-eggs",
+    "price": 11.36,
+    "stock": 14,
+    "details": {
+      "brand": "Denesik - Thiel",
+      "origin": "Jamaica"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d1e36b06-fde1-4fdb-8e98-3f0eeee0a6a2",
+  "product_name": "QA-3-576monbv sort Charlie",
+  "category": "household",
+  "price": 30.41,
+  "stock": 32,
+  "details": {
+    "brand": "Morissette, Dickinson and Bednar",
+    "origin": "Central African Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:01.323672+00:00"
+}

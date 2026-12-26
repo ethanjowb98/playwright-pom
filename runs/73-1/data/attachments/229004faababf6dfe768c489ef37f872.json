@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m97zw4sc Practical Cotton Tuna",
+    "category": "frozen",
+    "price": 14.09,
+    "stock": 47,
+    "details": {
+      "brand": "Braun - Homenick-D'Amore",
+      "origin": "Martinique"
+    }
+  }
+}

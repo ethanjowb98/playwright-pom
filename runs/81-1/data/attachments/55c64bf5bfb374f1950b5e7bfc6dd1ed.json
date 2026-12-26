@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-vxpmyhwe sort Alpha",
+    "category": "fresh-produce",
+    "price": 17.49,
+    "stock": 20,
+    "details": {
+      "brand": "Fisher - Stamm",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

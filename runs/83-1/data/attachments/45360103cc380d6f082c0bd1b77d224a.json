@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-46bfn4s0 Electronic Aluminum Bacon",
+    "category": "frozen",
+    "price": 8.22,
+    "stock": 44,
+    "details": {
+      "brand": "Wunsch, Schmidt and Turner",
+      "origin": "Botswana"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

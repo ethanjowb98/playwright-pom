@@ -1,0 +1,15 @@
+{
+  "id": "5907c4f8-4e25-40e6-8bb1-24ef40a78eef",
+  "product_name": "QA-2-6slrbo9z sort Bravo",
+  "category": "meat-seafood",
+  "price": 37.9,
+  "stock": 47,
+  "details": {
+    "brand": "Boyer, West and King",
+    "origin": "Kyrgyz Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:02.861616+00:00"
+}

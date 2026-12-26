@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-02mdiqo8 Modern Steel Fish",
+    "category": "meat-seafood",
+    "price": 16.87,
+    "stock": 39,
+    "details": {
+      "brand": "Schneider Group",
+      "origin": "United Kingdom"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

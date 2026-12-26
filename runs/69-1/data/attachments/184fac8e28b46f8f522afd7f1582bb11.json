@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-emwubwc6 Modern Bamboo Shirt",
+    "category": "fresh-produce",
+    "price": 1.91,
+    "stock": 25,
+    "details": {
+      "brand": "Rowe, Batz and Doyle",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

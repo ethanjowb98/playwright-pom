@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nyxheuuq Licensed Cotton Table",
+    "category": "household",
+    "price": 4.73,
+    "stock": 28,
+    "details": {
+      "brand": "Reilly - Green",
+      "origin": "Ecuador"
+    }
+  }
+}

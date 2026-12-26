@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-6s1ovhh2 sort Charlie",
+    "category": "fresh-produce",
+    "price": 3.63,
+    "stock": 46,
+    "details": {
+      "brand": "Hickle Group",
+      "origin": "Ethiopia"
+    }
+  }
+}

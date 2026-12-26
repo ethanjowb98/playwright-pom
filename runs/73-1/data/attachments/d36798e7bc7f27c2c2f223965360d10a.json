@@ -1,0 +1,15 @@
+{
+  "id": "b2e5f74a-f563-4019-b598-65b13a9202c3",
+  "product_name": "QA-1-iv0uu013 Elegant Cotton Cheese",
+  "category": "snacks",
+  "price": 45.56,
+  "stock": 25,
+  "details": {
+    "brand": "Lockman, Bins and Koss",
+    "origin": "Madagascar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:12:46.044227+00:00"
+}

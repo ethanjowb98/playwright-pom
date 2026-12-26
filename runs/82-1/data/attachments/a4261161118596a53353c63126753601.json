@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-6z5btbtk Handcrafted Steel Table",
+    "category": "bakery",
+    "price": 42.43,
+    "stock": 35,
+    "details": {
+      "brand": "Crooks Inc",
+      "origin": "Rwanda"
+    },
+    "temperature_zone": "Hot"
+  }
+}

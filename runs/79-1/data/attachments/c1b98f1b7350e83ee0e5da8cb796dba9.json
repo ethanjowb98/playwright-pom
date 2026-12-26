@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5ua4ede0 Tasty Gold Salad",
+    "category": "meat-seafood",
+    "price": 18.59,
+    "stock": 45,
+    "details": {
+      "brand": "Hansen Group",
+      "origin": "Saudi Arabia"
+    }
+  }
+}

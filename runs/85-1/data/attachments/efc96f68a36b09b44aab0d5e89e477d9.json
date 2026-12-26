@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dqlkmn37 Incredible Bamboo Computer",
+    "category": "pantry",
+    "price": 29.33,
+    "stock": 37,
+    "details": {
+      "brand": "Jacobi - Greenholt",
+      "origin": "Curaçao"
+    }
+  }
+}

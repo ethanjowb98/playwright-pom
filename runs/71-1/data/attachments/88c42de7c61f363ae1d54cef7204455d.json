@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-0zxx0ihc Soft Plastic Pizza",
+    "category": "bakery",
+    "price": 27.25,
+    "stock": 25,
+    "details": {
+      "brand": "Bogan, Bernhard and Spencer",
+      "origin": "Guinea"
+    }
+  }
+}

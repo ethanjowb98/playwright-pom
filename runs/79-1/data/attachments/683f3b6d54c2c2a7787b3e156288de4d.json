@@ -1,0 +1,15 @@
+{
+  "id": "2a2fc276-1f32-4599-bc20-8e64417b2466",
+  "product_name": "QA-1-9w9q7hd9 Incredible Wooden Pizza",
+  "category": "beverages",
+  "price": 27.86,
+  "stock": 45,
+  "details": {
+    "brand": "Muller, Durgan and Ward",
+    "origin": "Iceland"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:00.144343+00:00"
+}

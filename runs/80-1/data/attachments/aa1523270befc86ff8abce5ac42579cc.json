@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-on40mqwc Small Aluminum Soap",
+    "category": "fresh-produce",
+    "price": 6.73,
+    "stock": 27,
+    "details": {
+      "brand": "Huels - Mante-Rolfson",
+      "origin": "Taiwan"
+    }
+  }
+}

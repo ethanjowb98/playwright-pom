@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sfawrj8r Rustic Steel Chair",
+    "category": "snacks",
+    "price": 5.39,
+    "stock": 50,
+    "details": {
+      "brand": "Haley - Bashirian",
+      "origin": "Jordan"
+    }
+  }
+}

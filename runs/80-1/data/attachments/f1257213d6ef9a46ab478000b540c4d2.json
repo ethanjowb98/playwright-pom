@@ -1,0 +1,15 @@
+{
+  "id": "56bd740d-db6b-4656-9363-62b261cedfae",
+  "product_name": "QA-2-zjte24sl Oriental Ceramic Pants",
+  "category": "meat-seafood",
+  "price": 2.9,
+  "stock": 33,
+  "details": {
+    "brand": "Braun-Thiel LLC",
+    "origin": "Kyrgyz Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:45.877636+00:00"
+}

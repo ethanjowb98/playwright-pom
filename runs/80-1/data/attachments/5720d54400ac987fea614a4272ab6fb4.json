@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-poh6bv1a Bespoke Metal Sausages",
+    "category": "bakery",
+    "price": 35.97,
+    "stock": 2,
+    "details": {
+      "brand": "Johnston Group",
+      "origin": "Serbia"
+    }
+  }
+}

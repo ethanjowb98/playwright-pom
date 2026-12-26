@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-xsy58mqv Small Plastic Mouse",
+    "category": "beverages",
+    "price": 18.07,
+    "stock": 13,
+    "details": {
+      "brand": "Schoen, Marvin and Nienow",
+      "origin": "Comoros"
+    }
+  }
+}

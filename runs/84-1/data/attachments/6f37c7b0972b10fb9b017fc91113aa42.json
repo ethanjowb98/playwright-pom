@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qj55wnhx Licensed Plastic Ball",
+    "category": "bakery",
+    "price": 2.11,
+    "stock": "x",
+    "details": {
+      "brand": "Kutch - Thompson",
+      "origin": "Turkmenistan"
+    }
+  }
+}

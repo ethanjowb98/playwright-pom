@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vzy2tvk4 Elegant Silk Bacon",
+    "category": "household",
+    "price": 37.45,
+    "stock": 25,
+    "details": {
+      "brand": "Sipes, Renner and Cormier",
+      "origin": "Marshall Islands"
+    }
+  }
+}

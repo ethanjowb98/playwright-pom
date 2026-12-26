@@ -1,0 +1,15 @@
+{
+  "id": "54a29856-ebbe-447c-8f18-23e2004354a0",
+  "product_name": "QA-1-qyfgttus Sleek Bronze Cheese",
+  "category": "bakery",
+  "price": 27.11,
+  "stock": 38,
+  "details": {
+    "brand": "Jerde-Lowe LLC",
+    "origin": "Cape Verde"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:57:06.088303+00:00"
+}

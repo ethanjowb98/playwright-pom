@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5kdp7a7j Incredible Ceramic Sausages",
+    "category": "dairy-eggs",
+    "price": 11.41,
+    "stock": 40,
+    "details": {
+      "brand": "Mayer-Willms LLC",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

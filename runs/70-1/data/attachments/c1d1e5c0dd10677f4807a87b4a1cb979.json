@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-52oswo0i Ergonomic Bamboo Fish",
+    "category": "dairy-eggs",
+    "price": 26.9,
+    "stock": 34,
+    "details": {
+      "brand": "Reinger Group",
+      "origin": "Tajikistan"
+    }
+  }
+}

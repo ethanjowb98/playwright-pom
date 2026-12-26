@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-7ubkmds6 Fresh Aluminum Mouse",
+    "category": "dairy-eggs",
+    "price": 47.56,
+    "stock": 46,
+    "details": {
+      "brand": "Altenwerth - Ledner",
+      "origin": "Samoa"
+    }
+  }
+}

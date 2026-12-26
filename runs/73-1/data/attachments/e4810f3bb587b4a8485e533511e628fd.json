@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ny8ffvmt Modern Gold Chicken",
+    "category": "household",
+    "price": 15.78,
+    "stock": 21,
+    "details": {
+      "brand": "Rohan Group",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

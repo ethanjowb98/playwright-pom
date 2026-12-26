@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lwc7btu3 Gorgeous Rubber Chair",
+    "category": "beverages",
+    "price": 32.69,
+    "stock": 31,
+    "details": {
+      "brand": "Feeney, Maggio and Batz",
+      "origin": "Vietnam"
+    },
+    "temperature_zone": "Dry"
+  }
+}

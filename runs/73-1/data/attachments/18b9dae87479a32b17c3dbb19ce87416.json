@@ -1,0 +1,15 @@
+{
+  "id": "92293d97-5c6b-4ec2-85a2-0dfb5e8ade2b",
+  "product_name": "QA-8-b9qo96w4 sort Charlie",
+  "category": "meat-seafood",
+  "price": 23.19,
+  "stock": 37,
+  "details": {
+    "brand": "Hahn - Mueller",
+    "origin": "Tuvalu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:11:01.610994+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7bfia3ec Soft Steel Cheese",
+    "category": "meat-seafood",
+    "price": 41.81,
+    "stock": 20,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

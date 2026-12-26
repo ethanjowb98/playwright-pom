@@ -1,0 +1,15 @@
+{
+  "id": "876c131a-cb5d-4de2-a960-03fdeea7bee1",
+  "product_name": "QA-3-r0i15ejb Practical Steel Chair",
+  "category": "frozen",
+  "price": 48.03,
+  "stock": 23,
+  "details": {
+    "brand": "Wuckert, Schmitt-Thiel and Ankunding",
+    "origin": "Panama"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:39.184662+00:00"
+}

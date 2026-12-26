@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sbpj9fww Refined Plastic Bike",
+    "category": "dairy-eggs",
+    "price": 8.87,
+    "stock": 34,
+    "details": {
+      "brand": "Metz LLC",
+      "origin": "Japan"
+    }
+  }
+}

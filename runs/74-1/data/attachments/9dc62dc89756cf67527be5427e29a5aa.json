@@ -1,0 +1,15 @@
+{
+  "id": "c9743188-fcfd-4bcb-a359-c6ae6a51fadf",
+  "product_name": "QA-8-0kv6ifrs sort Bravo",
+  "category": "household",
+  "price": 8.93,
+  "stock": 19,
+  "details": {
+    "brand": "Miller, Waelchi and Lueilwitz",
+    "origin": "Tunisia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:33.902242+00:00"
+}

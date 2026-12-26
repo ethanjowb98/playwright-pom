@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-f03knxz8 sort Alpha",
+    "category": "meat-seafood",
+    "price": 30.69,
+    "stock": 43,
+    "details": {
+      "brand": "Murphy, Lindgren and Kautzer",
+      "origin": "Turks and Caicos Islands"
+    }
+  }
+}

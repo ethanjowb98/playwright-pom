@@ -1,0 +1,15 @@
+{
+  "id": "74fc3f23-49cf-42a7-a76f-ecf673b28034",
+  "product_name": "QA-1-rb35o17p Elegant Metal Computer",
+  "category": "frozen",
+  "price": 34.51,
+  "stock": 20,
+  "details": {
+    "brand": "Towne, Walsh and Kassulke-Walter",
+    "origin": "Cyprus"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:43.879058+00:00"
+}

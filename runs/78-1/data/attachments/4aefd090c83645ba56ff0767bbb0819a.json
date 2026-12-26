@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ahwrcd1k Refined Steel Fish",
+    "category": "beverages",
+    "price": 42.94,
+    "stock": 39,
+    "details": {
+      "brand": "Kiehn - Wilderman",
+      "origin": "Mauritius"
+    }
+  }
+}

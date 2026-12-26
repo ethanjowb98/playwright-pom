@@ -1,0 +1,15 @@
+{
+  "id": "7b079ab7-d83c-47b8-8087-832a257d0446",
+  "product_name": "QA-2-c26ho63f sort Alpha",
+  "category": "fresh-produce",
+  "price": 32.65,
+  "stock": 37,
+  "details": {
+    "brand": "Blanda - Pfannerstill",
+    "origin": "Mongolia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:28.435916+00:00"
+}

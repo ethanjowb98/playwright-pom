@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mykuazwn Awesome Rubber Chair",
+    "category": "fresh-produce",
+    "price": 7.18,
+    "stock": 43,
+    "details": {
+      "brand": "Mosciski LLC",
+      "origin": "Papua New Guinea"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

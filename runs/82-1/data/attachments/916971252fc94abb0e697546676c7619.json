@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zw1lostg Soft Bronze Cheese",
+    "category": "bakery",
+    "price": "abc",
+    "stock": 39,
+    "details": {
+      "brand": "Kuhlman - Fahey",
+      "origin": "Eritrea"
+    }
+  }
+}

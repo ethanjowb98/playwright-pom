@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ouurjcmc Generic Metal Computer",
+    "category": "bakery",
+    "price": 44.07,
+    "stock": 14,
+    "details": {
+      "brand": "Hammes, Kris and Weissnat",
+      "origin": "Uzbekistan"
+    }
+  }
+}

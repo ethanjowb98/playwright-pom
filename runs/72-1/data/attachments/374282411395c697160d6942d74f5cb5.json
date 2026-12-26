@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-53uckqqk Licensed Rubber Ball",
+    "category": "bakery",
+    "price": 35.64,
+    "stock": 22,
+    "details": {
+      "brand": "Lueilwitz, Veum and Hoppe",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

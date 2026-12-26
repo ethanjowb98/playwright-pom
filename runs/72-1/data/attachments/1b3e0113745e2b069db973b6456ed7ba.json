@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9ltvmnc4 Modern Cotton Hat",
+    "category": "dairy-eggs",
+    "price": 1.4,
+    "stock": 12,
+    "details": {
+      "brand": "Cormier, Ledner and Emmerich",
+      "origin": "Romania"
+    }
+  }
+}

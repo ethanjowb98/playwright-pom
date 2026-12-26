@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-sxm9ro8a Licensed Cotton Gloves",
+    "category": "other",
+    "price": 35.02,
+    "stock": 32,
+    "details": {
+      "brand": "Walker and Sons",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

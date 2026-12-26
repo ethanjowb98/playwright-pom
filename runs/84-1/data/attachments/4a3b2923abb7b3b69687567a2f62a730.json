@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wmbu34s6 Soft Aluminum Chips",
+    "category": "fresh-produce",
+    "price": 20.79,
+    "stock": 14,
+    "details": {
+      "brand": "Tillman, Romaguera-Klocko and Leuschke",
+      "origin": "Cuba"
+    }
+  }
+}

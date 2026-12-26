@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sd9wnpnp Ergonomic Metal Bike",
+    "category": "snacks",
+    "price": 8.33,
+    "stock": 44,
+    "details": {
+      "brand": "Balistreri, Walter and Gottlieb",
+      "origin": "Réunion"
+    }
+  }
+}

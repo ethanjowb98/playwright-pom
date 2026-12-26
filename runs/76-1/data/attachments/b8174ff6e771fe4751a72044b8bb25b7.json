@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5pau2bgp Intelligent Plastic Keyboard",
+    "category": "beverages",
+    "price": 12.57,
+    "stock": 19,
+    "details": {
+      "brand": "Cole Group",
+      "origin": "Netherlands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-ojlamh0n Small Wooden Table",
+    "category": "snacks",
+    "price": 16.29,
+    "stock": 27,
+    "details": {
+      "brand": "Pagac Inc",
+      "origin": "Qatar"
+    }
+  }
+}

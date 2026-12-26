@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2whb6a0b Small Bronze Towels",
+    "category": "other",
+    "price": 1.43,
+    "stock": 42,
+    "details": {
+      "brand": "Tromp, Predovic and Rippin",
+      "origin": "Nepal"
+    }
+  }
+}

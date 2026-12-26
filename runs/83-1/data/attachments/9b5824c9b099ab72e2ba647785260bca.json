@@ -1,0 +1,15 @@
+{
+  "id": "8f1095c5-708b-49c2-bf05-09b52812562e",
+  "product_name": "QA-3-6s1ovhh2 sort Alpha",
+  "category": "household",
+  "price": 11.31,
+  "stock": 24,
+  "details": {
+    "brand": "Lynch, Marks and Wolff",
+    "origin": "Saint Kitts and Nevis"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:29.099496+00:00"
+}

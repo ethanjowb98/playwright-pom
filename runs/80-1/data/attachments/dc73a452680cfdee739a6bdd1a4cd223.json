@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-7c27ixue Practical Ceramic Sausages",
+    "category": "household",
+    "price": 35.18,
+    "stock": 24,
+    "details": {
+      "brand": "Mayert - Braun",
+      "origin": "Algeria"
+    }
+  }
+}

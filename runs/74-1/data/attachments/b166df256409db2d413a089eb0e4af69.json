@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-h6zq0yz6 Luxurious Metal Soap",
+    "category": "household",
+    "price": 48.41,
+    "stock": 35,
+    "details": {
+      "brand": "Howe LLC",
+      "origin": "Austria"
+    }
+  }
+}

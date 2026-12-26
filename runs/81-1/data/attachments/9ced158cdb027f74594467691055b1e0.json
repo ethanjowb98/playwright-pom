@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pwvojsp8 Refined Gold Mouse",
+    "category": "meat-seafood",
+    "price": 2.94,
+    "stock": 27,
+    "details": {
+      "brand": "Miller Inc",
+      "origin": "Cayman Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-r91nrdi6 sort Bravo",
+    "category": "bakery",
+    "price": 36.4,
+    "stock": 40,
+    "details": {
+      "brand": "Hudson, Durgan and Oberbrunner",
+      "origin": "Liberia"
+    }
+  }
+}

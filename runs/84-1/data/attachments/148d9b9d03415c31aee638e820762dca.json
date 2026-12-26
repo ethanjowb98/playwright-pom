@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-pxlne82w Licensed Steel Pizza",
+    "category": "dairy-eggs",
+    "price": 42.9,
+    "stock": 10,
+    "details": {
+      "brand": "Lesch-Wunsch LLC",
+      "origin": "Israel"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

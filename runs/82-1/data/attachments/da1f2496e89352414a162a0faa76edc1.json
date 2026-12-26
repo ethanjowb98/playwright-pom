@@ -1,0 +1,15 @@
+{
+  "id": "6997531b-11ab-4b49-bdd3-bb976a6074cc",
+  "product_name": "QA-1-sxamlojj Intelligent Cotton Bacon",
+  "category": "meat-seafood",
+  "price": 30.75,
+  "stock": 32,
+  "details": {
+    "brand": "Koelpin, Fritsch and Considine",
+    "origin": "Tuvalu"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:25:34.9665+00:00"
+}

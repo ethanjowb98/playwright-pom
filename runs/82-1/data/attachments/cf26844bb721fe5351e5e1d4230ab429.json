@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z71e0m46 Oriental Aluminum Sausages",
+    "category": "bakery",
+    "price": 15.48,
+    "stock": 36,
+    "details": {
+      "brand": "VonRueden, Koch and Shanahan",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

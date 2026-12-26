@@ -1,0 +1,15 @@
+{
+  "id": "4dda69e2-f17f-445d-9432-370380a6a9d1",
+  "product_name": "QA-1-s3lpokse Small Bronze Soap",
+  "category": "beverages",
+  "price": 49.99,
+  "stock": 17,
+  "details": {
+    "brand": "Boyer LLC",
+    "origin": "United Arab Emirates"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:04:37.37231+00:00"
+}

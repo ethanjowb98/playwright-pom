@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4lww5qo2 Recycled Granite Mouse",
+    "category": "dairy-eggs",
+    "price": 40.24,
+    "stock": 27,
+    "details": {
+      "brand": "Schmidt - Jones-Lang",
+      "origin": "Mozambique"
+    }
+  }
+}

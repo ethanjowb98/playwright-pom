@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jukw602h Unbranded Bamboo Salad",
+    "category": "beverages",
+    "price": 44.05,
+    "stock": 2,
+    "details": {
+      "brand": "Ferry LLC",
+      "origin": "Ghana"
+    }
+  }
+}

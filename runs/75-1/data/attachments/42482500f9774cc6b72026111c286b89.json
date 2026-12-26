@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-xend0qpf Recycled Ceramic Soap",
+    "category": "household",
+    "price": 30.4,
+    "stock": 33,
+    "details": {
+      "brand": "Reynolds, Little and Bernhard",
+      "origin": "Montenegro"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

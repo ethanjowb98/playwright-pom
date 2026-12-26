@@ -1,0 +1,15 @@
+{
+  "id": "25feec3e-f9ab-41c4-b93e-3e869dcb2534",
+  "product_name": "QA-1-ewh6ypma Oriental Marble Salad",
+  "category": "other",
+  "price": 34.72,
+  "stock": 38,
+  "details": {
+    "brand": "Erdman Inc",
+    "origin": "Latvia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:55.594425+00:00"
+}

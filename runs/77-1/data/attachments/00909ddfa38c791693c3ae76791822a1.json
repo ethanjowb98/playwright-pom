@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "2dc2199b-d360-4bd3-9f68-67483c2f1959",
+    "order_number": "O99340",
+    "status": "pending",
+    "total_amount": 29.68,
+    "created_at": "2026-12-18T09:01:58.358753+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-k99nz22a Tasty Metal Keyboard",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 29.68,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

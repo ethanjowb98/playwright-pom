@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-94mic9gc Unbranded Bamboo Fish",
+    "category": "dairy-eggs",
+    "price": 45.35,
+    "stock": 20,
+    "details": {
+      "brand": "Swaniawski and Sons",
+      "origin": "Ukraine"
+    }
+  }
+}

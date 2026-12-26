@@ -1,0 +1,15 @@
+{
+  "id": "df61a061-8dc9-4794-b2f6-5a9b5be85113",
+  "product_name": "QA-1-orem63z5 Luxurious Metal Mouse",
+  "category": "dairy-eggs",
+  "price": 9.35,
+  "stock": 34,
+  "details": {
+    "brand": "Waelchi-Kilback and Sons",
+    "origin": "Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:17:42.374028+00:00"
+}

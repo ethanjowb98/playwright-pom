@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5blpybjj Rustic Marble Car",
+    "category": "pantry",
+    "price": 28.95,
+    "stock": 30,
+    "details": {
+      "brand": "Breitenberg LLC",
+      "origin": "Latvia"
+    }
+  }
+}

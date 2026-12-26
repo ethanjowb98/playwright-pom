@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wcadiahg Elegant Ceramic Cheese",
+    "category": "other",
+    "price": 7.28,
+    "stock": 21,
+    "details": {
+      "brand": "Beer Group",
+      "origin": "Macao"
+    }
+  }
+}

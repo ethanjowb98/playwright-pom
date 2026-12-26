@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g1oy5hf9 Fantastic Plastic Pants",
+    "category": "frozen",
+    "price": 14.12,
+    "stock": 50,
+    "details": {
+      "brand": "Walter LLC",
+      "origin": "Denmark"
+    }
+  }
+}

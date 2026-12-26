@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-9louyva9 Rustic Cotton Table",
+    "category": "snacks",
+    "price": 37.1,
+    "stock": 10,
+    "details": {
+      "brand": "Jenkins - Kuhic",
+      "origin": "Paraguay"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1a451e70-bd87-46c8-9f6a-39bcbe5a303f",
+  "product_name": "QA-1-07d45fid sort Bravo",
+  "category": "meat-seafood",
+  "price": 35.99,
+  "stock": 44,
+  "details": {
+    "brand": "Bode Inc",
+    "origin": "Lebanon"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:41:59.664992+00:00"
+}

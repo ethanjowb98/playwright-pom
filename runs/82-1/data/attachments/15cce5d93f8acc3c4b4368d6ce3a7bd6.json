@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-jgyq5i87 Electronic Concrete Shoes",
+    "category": "pantry",
+    "price": 48.91,
+    "stock": 33,
+    "details": {
+      "brand": "Lakin, Huels and Quitzon",
+      "origin": "Hungary"
+    }
+  }
+}

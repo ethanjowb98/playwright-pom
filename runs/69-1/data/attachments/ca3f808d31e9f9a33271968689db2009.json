@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l6tmmhgl Recycled Metal Mouse",
+    "category": "bakery",
+    "price": 20.73,
+    "stock": 28,
+    "details": {
+      "brand": "Bernier-Smith - Johnston",
+      "origin": "Slovakia"
+    }
+  }
+}

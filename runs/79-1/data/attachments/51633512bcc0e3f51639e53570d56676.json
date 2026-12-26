@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-scaw4a8t Oriental Bronze Computer",
+    "category": "snacks",
+    "price": 41.01,
+    "stock": 50,
+    "details": {
+      "brand": "Fay - Rolfson",
+      "origin": "Mayotte"
+    }
+  }
+}

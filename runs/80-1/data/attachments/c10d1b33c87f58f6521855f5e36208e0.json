@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "b8da6f0f-193e-487b-9c9a-fb0c8658ce30",
+      "product_id": "11d904b3-6a78-41e6-8371-1cdbdcfaae06",
+      "product_name": "QA-1-of1ikr1b Gorgeous Wooden Chips",
+      "price": 33.81,
+      "category": "frozen",
+      "quantity": 3,
+      "created_at": "2026-12-21T09:57:25.837658+00:00",
+      "updated_at": "2026-12-21T09:57:25.837658+00:00"
+    },
+    {
+      "id": "538565c3-b5a5-4652-8636-c247c41a50c2",
+      "product_id": "213353fd-3afb-4646-84aa-33c721c735bc",
+      "product_name": "QA-1-z16gj34h Ergonomic Concrete Table",
+      "price": 4.37,
+      "category": "snacks",
+      "quantity": 3,
+      "created_at": "2026-12-21T09:57:25.216415+00:00",
+      "updated_at": "2026-12-21T09:57:25.216415+00:00"
+    }
+  ]
+}

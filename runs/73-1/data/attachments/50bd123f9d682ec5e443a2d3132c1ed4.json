@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8szejczg Intelligent Granite Towels",
+    "category": "other",
+    "price": 14.23,
+    "stock": 38,
+    "details": {
+      "brand": "Cruickshank-Schmidt, Macejkovic and Schoen",
+      "origin": "Nicaragua"
+    }
+  }
+}

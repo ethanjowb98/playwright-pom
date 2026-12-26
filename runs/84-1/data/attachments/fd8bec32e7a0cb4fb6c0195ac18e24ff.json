@@ -1,0 +1,19 @@
+{
+  "id": "9db7c18f-843a-4341-a945-f4061d0505a9",
+  "order_number": "O57896",
+  "status": "processing",
+  "total_amount": 16.13,
+  "notes": null,
+  "created_at": "2026-12-25T09:43:40.483078+00:00",
+  "updated_at": "2026-12-25T09:43:40.483078+00:00",
+  "items": [
+    {
+      "product_id": "5473b28b-45b7-47b3-9ac7-75130a876007",
+      "product_name": "QA-1-9nm3cjy8 Generic Plastic Pizza",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 16.13,
+      "temperature_zone": null
+    }
+  ]
+}

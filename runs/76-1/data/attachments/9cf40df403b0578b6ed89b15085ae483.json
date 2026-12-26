@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-1h57zxkh sort Bravo",
+    "category": "snacks",
+    "price": 9.74,
+    "stock": 26,
+    "details": {
+      "brand": "Schneider-Carroll Inc",
+      "origin": "Saint Helena"
+    }
+  }
+}

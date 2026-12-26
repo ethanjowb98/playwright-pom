@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ln63hzj0 Intelligent Bronze Keyboard",
+    "category": "beverages",
+    "price": 39.67,
+    "stock": 18,
+    "details": {
+      "brand": "Mueller Group",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

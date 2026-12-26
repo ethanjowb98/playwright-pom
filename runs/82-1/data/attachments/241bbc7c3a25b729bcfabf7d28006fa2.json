@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-dmgrycmf Handcrafted Granite Chips",
+    "category": "household",
+    "price": 43.49,
+    "stock": 46,
+    "details": {
+      "brand": "Murazik, Dibbert and Powlowski",
+      "origin": "South Africa"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-65pva9az sort Bravo",
+    "category": "fresh-produce",
+    "price": 14.16,
+    "stock": 35,
+    "details": {
+      "brand": "Cummings - Corwin",
+      "origin": "Congo"
+    }
+  }
+}

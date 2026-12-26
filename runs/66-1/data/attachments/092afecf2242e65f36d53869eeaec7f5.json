@@ -1,0 +1,15 @@
+{
+  "id": "5f9a2701-e0f7-4e9b-9c92-d54de35d0867",
+  "product_name": "QA-3-fdzq6mec Ergonomic Ceramic Chicken",
+  "category": "bakery",
+  "price": 20.84,
+  "stock": 46,
+  "details": {
+    "brand": "Schaefer, Schuster and Larson",
+    "origin": "Morocco"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:21:52.89409+00:00"
+}

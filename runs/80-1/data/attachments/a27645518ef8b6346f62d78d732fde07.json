@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "60c14638-3b97-4b7a-a0c2-7621cadc6df7",
+      "order_number": "O89375",
+      "status": "pending",
+      "total_amount": 67.62,
+      "notes": null,
+      "created_at": "2026-12-21T09:58:38.284271+00:00",
+      "updated_at": "2026-12-21T09:58:38.284271+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-pz8hhiu0 Rustic Steel Gloves",
+          "category": "meat-seafood",
+          "quantity": 2,
+          "price": 33.81,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d856e4be-7189-40a4-ab72-55f65cd611a1",
+  "product_name": "QA-1-tddn756a Incredible Ceramic Table",
+  "category": "pantry",
+  "price": 16.46,
+  "stock": 12,
+  "details": {
+    "brand": "Ritchie and Sons",
+    "origin": "Cocos (Keeling) Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:06:28.305014+00:00"
+}

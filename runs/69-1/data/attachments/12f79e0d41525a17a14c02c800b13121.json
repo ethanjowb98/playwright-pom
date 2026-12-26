@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "8ba52f01-82a7-42eb-92fa-b0df905903a2",
+      "product_id": "0f5aabdf-03a7-4f0a-8a40-1586915009ed",
+      "product_name": "QA-1-49g25fs0 Handmade Aluminum Sausages",
+      "price": 20.73,
+      "category": "pantry",
+      "quantity": 2,
+      "created_at": "2026-12-10T17:30:14.167569+00:00",
+      "updated_at": "2026-12-10T17:30:14.167569+00:00"
+    },
+    {
+      "id": "b5a3d6c3-e62d-4525-8f05-34a920fb2863",
+      "product_id": "44821f83-bb0a-4f95-ab53-8ccfac259753",
+      "product_name": "QA-1-te2c13wt Generic Bamboo Tuna",
+      "price": 17.06,
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "created_at": "2026-12-10T17:30:14.930134+00:00",
+      "updated_at": "2026-12-10T17:30:14.930134+00:00"
+    }
+  ]
+}

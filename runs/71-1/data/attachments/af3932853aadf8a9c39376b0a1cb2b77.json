@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1a99b6a9-058a-43a6-8f8f-f9c7b42b5044",
+    "order_number": "O70932",
+    "status": "pending",
+    "total_amount": 16.12,
+    "created_at": "2026-12-12T17:35:02.113711+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-n5ew6a72 Rustic Steel Sausages",
+        "category": "bakery",
+        "quantity": 2,
+        "price": 8.06,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

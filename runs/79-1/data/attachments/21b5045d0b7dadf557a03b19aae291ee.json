@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-80h4o160 Incredible Ceramic Table",
+    "category": "bakery",
+    "price": 35.4,
+    "stock": 11,
+    "details": {
+      "brand": "Price - Padberg",
+      "origin": "Moldova"
+    }
+  }
+}

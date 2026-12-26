@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "dc1de8a5-344c-46d4-acdc-6d868a7773b9",
+    "order_number": "O93685",
+    "status": "pending",
+    "total_amount": 76.98,
+    "created_at": "2026-12-24T09:40:17.948253+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-losz4zdz Fantastic Wooden Cheese",
+        "category": "household",
+        "quantity": 3,
+        "price": 25.66,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

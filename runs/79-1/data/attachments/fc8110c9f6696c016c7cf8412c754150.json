@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dwrthai4 Intelligent Rubber Cheese",
+    "category": "beverages",
+    "price": 34.66,
+    "stock": 23,
+    "details": {
+      "brand": "Kuhlman LLC",
+      "origin": "Mali"
+    }
+  }
+}

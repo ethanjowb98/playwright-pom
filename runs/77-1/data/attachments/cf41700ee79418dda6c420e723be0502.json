@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5j3tytg6 Awesome Ceramic Bacon",
+    "category": "household",
+    "price": 17.93,
+    "stock": 20,
+    "details": {
+      "brand": "Hammes, Herzog and Kshlerin",
+      "origin": "Monaco"
+    }
+  }
+}

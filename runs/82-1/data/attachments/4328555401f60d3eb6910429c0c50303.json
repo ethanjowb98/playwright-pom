@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8623duo0 Unbranded Plastic Chair",
+    "category": "household",
+    "price": 26.13,
+    "stock": 10,
+    "details": {
+      "brand": "Turcotte - Romaguera",
+      "origin": "Estonia"
+    }
+  }
+}

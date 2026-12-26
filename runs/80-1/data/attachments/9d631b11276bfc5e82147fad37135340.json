@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-vxzbxcfn Incredible Steel Pants",
+    "category": "pantry",
+    "price": 17.76,
+    "stock": 32,
+    "details": {
+      "brand": "Tromp, Weber and Kilback",
+      "origin": "Niger"
+    }
+  }
+}

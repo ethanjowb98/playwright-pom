@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4ve4xmhb Sleek Wooden Pants",
+    "category": "beverages",
+    "price": 17.66,
+    "stock": 22,
+    "details": {
+      "brand": "Bernhard, Hintz and Crona-Smitham",
+      "origin": "Malaysia"
+    }
+  }
+}

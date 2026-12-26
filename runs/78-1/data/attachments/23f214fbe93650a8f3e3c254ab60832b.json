@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s206vqhm Tasty Bronze Cheese",
+    "category": "household",
+    "price": 21.47,
+    "stock": 12,
+    "details": {
+      "brand": "Morissette, VonRueden and Lesch",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e13n36lm Practical Gold Computer",
+    "category": "dairy-eggs",
+    "price": 32.97,
+    "stock": 38,
+    "details": {
+      "brand": "Yundt - Koch",
+      "origin": "Peru"
+    }
+  }
+}

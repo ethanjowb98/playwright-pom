@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fj7d2g79 Ergonomic Wooden Table",
+    "category": "beverages",
+    "price": 49.28,
+    "stock": 40,
+    "details": {
+      "brand": "Schowalter - Altenwerth",
+      "origin": "French Southern Territories"
+    }
+  }
+}

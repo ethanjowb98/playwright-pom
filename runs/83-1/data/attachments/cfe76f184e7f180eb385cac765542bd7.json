@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-anvp2toz Fresh Gold Pizza",
+    "category": "pantry",
+    "price": 26.44,
+    "stock": 44,
+    "details": {
+      "brand": "Prosacco Group",
+      "origin": "Congo"
+    }
+  }
+}

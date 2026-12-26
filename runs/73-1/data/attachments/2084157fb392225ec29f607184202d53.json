@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-6ua5vcko sort Bravo",
+    "category": "snacks",
+    "price": 43.73,
+    "stock": 15,
+    "details": {
+      "brand": "Baumbach - Stamm",
+      "origin": "Singapore"
+    }
+  }
+}

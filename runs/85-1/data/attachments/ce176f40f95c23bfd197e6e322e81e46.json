@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-lnwm4nng Fantastic Bronze Mouse",
+    "category": "pantry",
+    "price": 16.91,
+    "stock": 37,
+    "details": {
+      "brand": "Ferry, Larkin and Weissnat",
+      "origin": "Senegal"
+    },
+    "weighted": true
+  }
+}

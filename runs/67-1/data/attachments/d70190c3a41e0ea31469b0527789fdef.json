@@ -1,0 +1,15 @@
+{
+  "id": "4a8f4639-eed2-4a3a-b359-4a92f54ba203",
+  "product_name": "QA-1-gqwkcxrw Frozen Bamboo Shoes",
+  "category": "fresh-produce",
+  "price": 39.89,
+  "stock": 45,
+  "details": {
+    "brand": "Marvin, Dickinson and Nicolas",
+    "origin": "France"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:50:49.693019+00:00"
+}

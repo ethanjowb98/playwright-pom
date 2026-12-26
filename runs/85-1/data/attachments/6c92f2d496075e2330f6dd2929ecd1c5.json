@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8sybmiv2 Recycled Marble Towels",
+    "category": "other",
+    "price": 48.2,
+    "stock": 42,
+    "details": {
+      "brand": "Kshlerin - Schoen",
+      "origin": "Marshall Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-n98yqkav Unbranded Rubber Towels",
+    "category": "household",
+    "price": 32.39,
+    "stock": 48,
+    "details": {
+      "brand": "Hills LLC",
+      "origin": "Argentina"
+    }
+  }
+}

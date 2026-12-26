@@ -1,0 +1,15 @@
+{
+  "id": "697fd85c-4007-4ccb-a29c-6eee355a6e81",
+  "product_name": "QA-1-ufxpompg Sleek Steel Computer",
+  "category": "fresh-produce",
+  "price": 11.35,
+  "stock": 25,
+  "details": {
+    "brand": "Schiller, Flatley and Bailey-Kozey",
+    "origin": "Tanzania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:42:10.832423+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-srz75qyu sort Charlie",
+    "category": "meat-seafood",
+    "price": 25.35,
+    "stock": 19,
+    "details": {
+      "brand": "Reichel, Mante and Cremin",
+      "origin": "Aruba"
+    }
+  }
+}

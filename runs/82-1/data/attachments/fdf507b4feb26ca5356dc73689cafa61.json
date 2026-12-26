@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vmhdjo31 Small Silk Chicken",
+    "category": "bakery",
+    "price": 3.09,
+    "stock": 40,
+    "details": {
+      "brand": "Kessler - McClure",
+      "origin": "Tuvalu"
+    }
+  }
+}

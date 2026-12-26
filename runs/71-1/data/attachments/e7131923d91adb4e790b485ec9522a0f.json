@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fa5zx3ev Modern Aluminum Soap",
+    "category": "bakery",
+    "price": 12.92,
+    "stock": 43,
+    "details": {
+      "brand": "White, Brekke and Harber",
+      "origin": "Albania"
+    }
+  }
+}

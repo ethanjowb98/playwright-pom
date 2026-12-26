@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-05qbpu6e Rustic Wooden Shoes",
+    "category": "beverages",
+    "price": 2.08,
+    "stock": 21,
+    "details": {
+      "brand": "Schultz and Sons",
+      "origin": "Republic of Korea"
+    }
+  }
+}

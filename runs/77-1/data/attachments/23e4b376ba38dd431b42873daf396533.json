@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-odwr4pdd Intelligent Concrete Tuna",
+    "category": "snacks",
+    "price": 23.13,
+    "stock": 13,
+    "details": {
+      "brand": "Hintz and Sons",
+      "origin": "Marshall Islands"
+    }
+  }
+}

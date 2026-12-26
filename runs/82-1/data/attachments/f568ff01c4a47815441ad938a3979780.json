@@ -1,0 +1,7 @@
+{
+  "method": "PUT",
+  "path": "/api/orders/2bac5458-9698-47c2-8964-2a55db4a7316",
+  "body": {
+    "status": "cancelled"
+  }
+}

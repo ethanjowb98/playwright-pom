@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gym8pahn Soft Metal Bike",
+    "category": "frozen",
+    "price": 12.91,
+    "stock": 29,
+    "details": {
+      "brand": "Mohr-Schamberger, Moore and Lang",
+      "origin": "Saint Martin"
+    }
+  }
+}

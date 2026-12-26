@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ldbib502 Soft Silk Salad",
+    "category": "snacks",
+    "price": 44.55,
+    "stock": 44,
+    "details": {
+      "brand": "Emmerich - Tremblay",
+      "origin": "Syrian Arab Republic"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b34qexdo Recycled Bamboo Shoes",
+    "category": "pantry",
+    "price": 28.52,
+    "stock": 47,
+    "details": {
+      "brand": "Okuneva LLC",
+      "origin": "Cape Verde"
+    }
+  }
+}

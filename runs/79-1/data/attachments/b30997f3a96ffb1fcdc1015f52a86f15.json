@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "7a266e73-d9fd-4d89-b193-2afb5b1c5dac",
+    "order_number": "O68191",
+    "status": "pending",
+    "total_amount": 81.33,
+    "created_at": "2026-12-20T08:57:07.550501+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-qyfgttus Sleek Bronze Cheese",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 27.11,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

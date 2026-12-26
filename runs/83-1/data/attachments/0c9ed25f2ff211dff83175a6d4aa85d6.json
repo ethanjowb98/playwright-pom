@@ -1,0 +1,15 @@
+{
+  "id": "2af913c2-7cac-44a0-bf22-23aefa01dcf1",
+  "product_name": "QA-1-8jj6xkkn Ergonomic Wooden Chicken",
+  "category": "snacks",
+  "price": 3.29,
+  "stock": 22,
+  "details": {
+    "brand": "Lynch Inc",
+    "origin": "Turkmenistan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:44.817699+00:00"
+}

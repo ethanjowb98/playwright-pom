@@ -1,0 +1,15 @@
+{
+  "id": "ab1cc015-a172-4743-8f4c-17bbc8cbf9a5",
+  "product_name": "QA-1-fpdzzfjk Refined Rubber Pizza",
+  "category": "pantry",
+  "price": 22.84,
+  "stock": 18,
+  "details": {
+    "brand": "Schulist - Zboncak",
+    "origin": "Greece"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:52:38.924989+00:00"
+}

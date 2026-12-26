@@ -1,0 +1,19 @@
+{
+  "id": "cf89b3f0-c25f-4df6-b65f-707a88c24809",
+  "order_number": "O89074",
+  "status": "pending",
+  "total_amount": 98.73,
+  "notes": null,
+  "created_at": "2026-12-24T09:42:47.914352+00:00",
+  "updated_at": "2026-12-24T09:42:47.914352+00:00",
+  "items": [
+    {
+      "product_id": "fceb6148-64e0-46b4-ac86-c5aaff396d81",
+      "product_name": "QA-1-o2f76y2w Ergonomic Gold Fish",
+      "category": "frozen",
+      "quantity": 3,
+      "price": 32.91,
+      "temperature_zone": null
+    }
+  ]
+}

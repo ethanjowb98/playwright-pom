@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-itmzhd8z Recycled Ceramic Sausages",
+    "category": "dairy-eggs",
+    "price": 11.84,
+    "stock": 37,
+    "details": {
+      "brand": "Keebler Group",
+      "origin": "Suriname"
+    }
+  }
+}

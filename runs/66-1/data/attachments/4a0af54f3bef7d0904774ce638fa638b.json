@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-j94z6rg4 Bespoke Aluminum Chicken",
+    "category": "dairy-eggs",
+    "price": 16.51,
+    "stock": 39,
+    "details": {
+      "brand": "Rowe Group",
+      "origin": "Iraq"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "13ac6538-1d6c-489e-928c-ab4ab69c2406",
+  "product_name": "QA-1-ab4i12i3 Frozen Gold Cheese",
+  "category": "frozen",
+  "price": 45.29,
+  "stock": 50,
+  "details": {
+    "brand": "Becker, Gerlach and Treutel",
+    "origin": "Aruba"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:41.382142+00:00"
+}

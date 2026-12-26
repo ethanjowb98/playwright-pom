@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3iu335k4 Generic Metal Chair",
+    "category": "frozen",
+    "price": 4.1,
+    "stock": 22,
+    "details": {
+      "brand": "Kling and Sons",
+      "origin": "Antarctica"
+    }
+  }
+}

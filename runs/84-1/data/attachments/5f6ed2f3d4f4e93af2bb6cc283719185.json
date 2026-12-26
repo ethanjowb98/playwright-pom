@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u9mz219h Gorgeous Plastic Chair",
+    "category": "snacks",
+    "price": 13.86,
+    "stock": 49,
+    "details": {
+      "brand": "Medhurst - Wisoky",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

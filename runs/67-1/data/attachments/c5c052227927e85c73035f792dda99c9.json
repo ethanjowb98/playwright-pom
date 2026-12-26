@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ubd214yz Incredible Aluminum Fish",
+    "category": "frozen",
+    "price": 39.52,
+    "stock": 11,
+    "details": {
+      "brand": "Dickens Inc",
+      "origin": "Kenya"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

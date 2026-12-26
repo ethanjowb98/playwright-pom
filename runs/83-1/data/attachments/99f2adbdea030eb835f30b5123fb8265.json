@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8jj6xkkn Ergonomic Wooden Chicken",
+    "category": "snacks",
+    "price": 3.29,
+    "stock": 22,
+    "details": {
+      "brand": "Lynch Inc",
+      "origin": "Turkmenistan"
+    }
+  }
+}

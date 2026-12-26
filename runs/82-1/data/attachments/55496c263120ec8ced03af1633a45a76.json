@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-c26ho63f sort Charlie",
+    "category": "other",
+    "price": 4.17,
+    "stock": 41,
+    "details": {
+      "brand": "Streich - Smitham",
+      "origin": "Maldives"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xg7ez0ry Generic Bamboo Hat",
+    "category": "meat-seafood",
+    "price": 27.26,
+    "stock": 45,
+    "details": {
+      "brand": "Buckridge, Deckow and Jacobs",
+      "origin": "Bangladesh"
+    }
+  }
+}

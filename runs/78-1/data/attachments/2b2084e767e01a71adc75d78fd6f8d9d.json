@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b17fm4nc Handcrafted Aluminum Shoes",
+    "category": "bakery",
+    "price": 18.04,
+    "stock": 30,
+    "details": {
+      "brand": "Crooks - Rau",
+      "origin": "Malta"
+    }
+  }
+}

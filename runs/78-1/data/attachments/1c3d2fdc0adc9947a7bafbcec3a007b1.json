@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5wunv0t9 Tasty Rubber Towels",
+    "category": "pantry",
+    "price": 35.11,
+    "stock": 35,
+    "details": {
+      "brand": "Barrows, Fadel and Walsh",
+      "origin": "Afghanistan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ca4b28vi Intelligent Metal Towels",
+    "category": "beverages",
+    "price": 38.91,
+    "stock": 10,
+    "details": {
+      "brand": "Zulauf - Green",
+      "origin": "Iran"
+    }
+  }
+}

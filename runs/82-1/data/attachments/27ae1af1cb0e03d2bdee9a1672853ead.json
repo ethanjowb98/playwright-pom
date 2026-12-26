@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jzqn6foc Unbranded Metal Towels",
+    "category": "other",
+    "price": 13.15,
+    "stock": 29,
+    "details": {
+      "brand": "Marquardt - Turcotte",
+      "origin": "Jamaica"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yg2eyzkz Recycled Aluminum Chicken",
+    "category": "frozen",
+    "price": 1.1,
+    "stock": 36,
+    "details": {
+      "brand": "Strosin, Nienow and Anderson",
+      "origin": "Eritrea"
+    }
+  }
+}

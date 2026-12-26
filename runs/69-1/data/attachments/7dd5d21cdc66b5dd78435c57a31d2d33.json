@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-49g25fs0 Handmade Aluminum Sausages",
+    "category": "pantry",
+    "price": 20.73,
+    "stock": 47,
+    "details": {
+      "brand": "Predovic LLC",
+      "origin": "New Caledonia"
+    }
+  }
+}

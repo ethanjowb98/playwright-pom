@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-yvt0rgo8 Gorgeous Marble Gloves",
+    "category": "bakery",
+    "price": 36.25,
+    "stock": 39,
+    "details": {
+      "brand": "Zboncak, Gislason and O'Hara",
+      "origin": "Colombia"
+    }
+  }
+}

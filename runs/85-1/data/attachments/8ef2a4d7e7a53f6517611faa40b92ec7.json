@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-t501ii49 Modern Gold Sausages",
+    "category": "frozen",
+    "stock": 36,
+    "details": {
+      "brand": "Tillman - Hettinger",
+      "origin": "Republic of Korea"
+    }
+  }
+}

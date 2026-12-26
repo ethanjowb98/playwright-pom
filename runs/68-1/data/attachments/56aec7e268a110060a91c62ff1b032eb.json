@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fjgdp0yc Awesome Granite Shoes",
+    "category": "other",
+    "price": 32.74,
+    "stock": 31,
+    "details": {
+      "brand": "Morissette, Kozey and Nicolas",
+      "origin": "Israel"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "595c32a1-f957-42d4-af14-090685f44655",
+    "order_number": "O56750",
+    "status": "pending",
+    "total_amount": 41.53,
+    "created_at": "2026-12-11T18:54:33.738939+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-uhnb4525 Fresh Plastic Ball",
+        "category": "household",
+        "quantity": 1,
+        "price": 41.53,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

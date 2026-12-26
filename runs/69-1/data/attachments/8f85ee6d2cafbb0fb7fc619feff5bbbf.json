@@ -1,0 +1,15 @@
+{
+  "id": "05b8084d-e7f6-4dba-bd11-90cb36669e68",
+  "product_name": "QA-7-ll6rsgck sort Charlie",
+  "category": "dairy-eggs",
+  "price": 9.1,
+  "stock": 45,
+  "details": {
+    "brand": "Cremin and Sons",
+    "origin": "Algeria"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:29:14.624074+00:00"
+}

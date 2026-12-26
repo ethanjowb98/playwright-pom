@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6v55km1r Bespoke Metal Chips",
+    "category": "beverages",
+    "price": 50,
+    "stock": 31,
+    "details": {
+      "brand": "Corkery Group",
+      "origin": "Bangladesh"
+    }
+  }
+}

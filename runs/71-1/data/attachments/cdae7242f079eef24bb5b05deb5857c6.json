@@ -1,0 +1,15 @@
+{
+  "id": "ec1b961c-ddef-40cb-906b-c40884330c39",
+  "product_name": "QA-5-5iwceemm Frozen Bamboo Gloves",
+  "category": "household",
+  "price": 39.82,
+  "stock": 48,
+  "details": {
+    "brand": "Lindgren - Schamberger",
+    "origin": "Mongolia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:32.950778+00:00"
+}

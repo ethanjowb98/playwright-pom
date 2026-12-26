@@ -1,0 +1,15 @@
+{
+  "id": "c0516292-f00a-4750-b781-841e4eee6127",
+  "product_name": "QA-1-1c0n3mrf Electronic Gold Car",
+  "category": "pantry",
+  "price": 28.03,
+  "stock": 18,
+  "details": {
+    "brand": "Osinski - Breitenberg",
+    "origin": "China"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:49:02.315436+00:00"
+}

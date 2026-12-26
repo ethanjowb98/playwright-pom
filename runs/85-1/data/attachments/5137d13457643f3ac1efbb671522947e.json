@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ukofjb7f Unbranded Silk Table",
+    "category": "household",
+    "price": 19.48,
+    "stock": 25,
+    "details": {
+      "brand": "Marvin, Stark and Gutkowski",
+      "origin": "American Samoa"
+    }
+  }
+}

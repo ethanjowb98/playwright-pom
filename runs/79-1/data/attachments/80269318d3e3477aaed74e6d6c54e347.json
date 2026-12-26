@@ -1,0 +1,15 @@
+{
+  "id": "f51f2e01-7dcb-4e80-80af-b3975c84ca35",
+  "product_name": "QA-7-hbr5376n sort Bravo",
+  "category": "household",
+  "price": 24.06,
+  "stock": 44,
+  "details": {
+    "brand": "Skiles-O'Connell Inc",
+    "origin": "Argentina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:11.936085+00:00"
+}

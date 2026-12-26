@@ -1,0 +1,19 @@
+{
+  "id": "209dc936-b229-4cc1-9f7a-239994e7904f",
+  "order_number": "O96887",
+  "status": "processing",
+  "total_amount": 38.62,
+  "notes": null,
+  "created_at": "2026-12-20T08:54:50.427961+00:00",
+  "updated_at": "2026-12-20T08:54:50.427961+00:00",
+  "items": [
+    {
+      "product_id": "27f1dd48-c06e-45b6-b7cc-1a0dc74e4f19",
+      "product_name": "QA-1-x43hd5sp Rustic Metal Chair",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 38.62,
+      "temperature_zone": null
+    }
+  ]
+}

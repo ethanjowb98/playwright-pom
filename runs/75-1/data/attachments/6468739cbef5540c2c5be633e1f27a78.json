@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hm5lec6e Recycled Granite Sausages",
+    "category": "pantry",
+    "price": 47.34,
+    "stock": 23,
+    "details": {
+      "brand": "Runolfsson - Gerlach",
+      "origin": "Russian Federation"
+    }
+  }
+}

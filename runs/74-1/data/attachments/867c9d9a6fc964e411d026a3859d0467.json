@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "6e6505b0-2912-40b1-b677-ae944f098a27",
+      "product_id": "0a7b8618-2956-43e7-a126-5cc604c5cc1a",
+      "product_name": "QA-1-z7g2rhtb Electronic Steel Hat",
+      "price": 48.41,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-15T22:26:28.210003+00:00",
+      "updated_at": "2026-12-15T22:26:28.210003+00:00"
+    },
+    {
+      "id": "fe1883b1-5ce4-4ffb-a2f5-54b05c2be00d",
+      "product_id": "958ed6eb-d22e-44d5-9263-1de95ad33207",
+      "product_name": "QA-1-2xaquwlc Elegant Bronze Shoes",
+      "price": 18.5,
+      "category": "meat-seafood",
+      "quantity": 3,
+      "created_at": "2026-12-15T22:26:27.53963+00:00",
+      "updated_at": "2026-12-15T22:26:27.53963+00:00"
+    }
+  ]
+}

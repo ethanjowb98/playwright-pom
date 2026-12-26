@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-4fwuoezu Unbranded Gold Shirt",
+    "category": "fresh-produce",
+    "price": 3.83,
+    "stock": 36,
+    "details": {
+      "batch": "QA-6-kqxmwjn3 batch"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "801ad5af-9e89-41c0-bf85-6ce2cbf2f2ab",
+    "order_number": "O65809",
+    "status": "pending",
+    "total_amount": 149.06,
+    "created_at": "2026-12-24T09:39:20.269226+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-3x0rckhj Soft Wooden Pizza",
+        "category": "other",
+        "quantity": 1,
+        "price": 22.34,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-k02wl3uj Incredible Plastic Sausages",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 4.62,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-dnb87ze4 Gorgeous Granite Shirt",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 37.62,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

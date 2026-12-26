@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-da8tahm6 Oriental Bronze Gloves",
+    "category": "other",
+    "price": 43.64,
+    "stock": 45,
+    "details": {
+      "brand": "Hintz - Hackett",
+      "origin": "Israel"
+    }
+  }
+}

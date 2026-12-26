@@ -1,0 +1,15 @@
+{
+  "id": "8c9a821f-b24c-4c63-be5a-9f437833861e",
+  "product_name": "QA-1-um1ujazz Oriental Cotton Sausages",
+  "category": "fresh-produce",
+  "price": 24.74,
+  "stock": 27,
+  "details": {
+    "brand": "Morissette Inc",
+    "origin": "Denmark"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:44:49.041418+00:00"
+}

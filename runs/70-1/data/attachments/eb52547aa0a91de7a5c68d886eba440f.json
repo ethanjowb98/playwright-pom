@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a0upc9x6 Practical Concrete Shoes",
+    "category": "dairy-eggs",
+    "price": 29.33,
+    "stock": 13,
+    "details": {
+      "brand": "Gibson Inc",
+      "origin": "Republic of Korea"
+    }
+  }
+}

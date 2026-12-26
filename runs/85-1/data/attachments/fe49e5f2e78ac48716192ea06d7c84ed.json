@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-f3d4awga Elegant Cotton Bacon",
+    "category": "household",
+    "price": 10.28,
+    "stock": 30,
+    "details": {
+      "brand": "Witting - Osinski",
+      "origin": "Macao"
+    }
+  }
+}

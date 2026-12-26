@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-363xubzz Modern Rubber Soap",
+    "category": "snacks",
+    "price": 33.53,
+    "stock": 47,
+    "details": {
+      "brand": "Hilpert - Medhurst",
+      "origin": "Cambodia"
+    }
+  }
+}

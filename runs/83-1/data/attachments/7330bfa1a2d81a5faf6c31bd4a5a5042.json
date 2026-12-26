@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i1svqdnd Small Silk Mouse",
+    "category": "bakery",
+    "price": 26.36,
+    "stock": 33,
+    "details": {
+      "brand": "Konopelski, Robel and Wolf",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

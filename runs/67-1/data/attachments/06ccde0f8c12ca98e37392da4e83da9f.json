@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-b236lqkk Tasty Rubber Car",
+    "category": "bakery",
+    "price": 34.31,
+    "stock": 39,
+    "details": {
+      "brand": "Weimann Inc",
+      "origin": "Cyprus"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nzoc58q2 Practical Metal Fish",
+    "category": "snacks",
+    "price": 48.41,
+    "stock": 49,
+    "details": {
+      "brand": "Ebert - Collier",
+      "origin": "Ecuador"
+    }
+  }
+}

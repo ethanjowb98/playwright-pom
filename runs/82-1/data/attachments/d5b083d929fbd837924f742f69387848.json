@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-fbnq8m4s Fantastic Plastic Computer",
+    "category": "snacks",
+    "price": 3.08,
+    "stock": 18,
+    "details": {
+      "brand": "Bayer - Lemke",
+      "origin": "San Marino"
+    }
+  }
+}

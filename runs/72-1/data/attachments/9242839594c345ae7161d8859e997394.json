@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-tbj3ry9o Gorgeous Cotton Table",
+    "category": "dairy-eggs",
+    "price": 1.64,
+    "stock": 13,
+    "details": {
+      "brand": "Prosacco, Yost and Ritchie",
+      "origin": "American Samoa"
+    },
+    "weighted": true
+  }
+}

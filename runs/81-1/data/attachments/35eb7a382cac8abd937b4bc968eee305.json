@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-te2egarq Generic Ceramic Computer",
+    "category": "meat-seafood",
+    "price": 28.02,
+    "stock": 30,
+    "details": {
+      "brand": "Hackett - Wisoky",
+      "origin": "Réunion"
+    }
+  }
+}

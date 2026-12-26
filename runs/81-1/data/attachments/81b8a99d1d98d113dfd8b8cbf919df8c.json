@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-d85b0cpu Tasty Marble Gloves",
+    "category": "frozen",
+    "price": 29.94,
+    "stock": 30,
+    "details": {
+      "brand": "Abbott, Treutel and Ziemann",
+      "origin": "Madagascar"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

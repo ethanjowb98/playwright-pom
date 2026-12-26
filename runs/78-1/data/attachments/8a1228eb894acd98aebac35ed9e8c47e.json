@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zfr5yxbl Licensed Bronze Mouse",
+    "category": "fresh-produce",
+    "price": 44.2,
+    "stock": 16,
+    "details": {
+      "brand": "Ratke Inc",
+      "origin": "Uruguay"
+    },
+    "temperature_zone": "Dry"
+  }
+}

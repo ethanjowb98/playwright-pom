@@ -1,0 +1,27 @@
+{
+  "id": "d1f47131-47c1-45c1-986a-c70fb271159b",
+  "order_number": "O71800",
+  "status": "pending",
+  "total_amount": 103.21,
+  "notes": null,
+  "created_at": "2026-12-12T17:35:08.883468+00:00",
+  "updated_at": "2026-12-12T17:35:08.883468+00:00",
+  "items": [
+    {
+      "product_id": "700ec16e-5f92-4f93-9763-14e3435dadb1",
+      "product_name": "QA-1-ud7mio51 Refined Bamboo Table",
+      "category": "fresh-produce",
+      "quantity": 3,
+      "price": 27.35,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "afc55fe0-de68-4639-9d54-1dfdbba78d24",
+      "product_name": "QA-1-eukcczlc Frozen Steel Salad",
+      "category": "pantry",
+      "quantity": 1,
+      "price": 21.16,
+      "temperature_zone": null
+    }
+  ]
+}

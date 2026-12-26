@@ -1,0 +1,15 @@
+{
+  "id": "7c06b065-345e-4ac5-8f5a-10bbf0838854",
+  "product_name": "QA-1-8jtx0ojn Tasty Plastic Bike",
+  "category": "dairy-eggs",
+  "price": 20.49,
+  "stock": 14,
+  "details": {
+    "brand": "Goodwin LLC",
+    "origin": "Lithuania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:23:07.292323+00:00"
+}

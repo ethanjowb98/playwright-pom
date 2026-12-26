@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qh44x2g4 sort Alpha",
+    "category": "fresh-produce",
+    "price": 26.79,
+    "stock": 34,
+    "details": {
+      "brand": "Nolan, Paucek and O'Conner",
+      "origin": "Malaysia"
+    }
+  }
+}

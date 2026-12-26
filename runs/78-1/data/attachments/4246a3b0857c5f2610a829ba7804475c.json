@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rp9eybx4 Fantastic Bronze Sausages",
+    "category": "meat-seafood",
+    "price": 46.98,
+    "stock": 14,
+    "details": {
+      "brand": "Carter - Wiza-Klein",
+      "origin": "Indonesia"
+    }
+  }
+}

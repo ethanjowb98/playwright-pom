@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1znlkhyf Incredible Gold Shirt",
+    "category": "household",
+    "price": 23.23,
+    "stock": 29,
+    "details": {
+      "brand": "Ratke, Greenfelder and Reynolds",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

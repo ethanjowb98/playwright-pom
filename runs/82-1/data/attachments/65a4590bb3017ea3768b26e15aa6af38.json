@@ -1,0 +1,17 @@
+[
+  {
+    "id": "9778434e-ccde-461c-b0eb-b37f2e895e1e",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-3-kl2gthfz Bespoke Wooden Gloves",
+    "category": "frozen",
+    "price": 38.47,
+    "details": {
+      "brand": "Padberg - Wehner",
+      "origin": "Uruguay"
+    },
+    "created_at": "2026-12-23T09:22:31.451237+00:00",
+    "temperature_zone": "Frozen",
+    "weighted": true,
+    "stock": 13
+  }
+]

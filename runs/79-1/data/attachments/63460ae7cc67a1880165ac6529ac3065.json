@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gb3esim8 Refined Plastic Gloves",
+    "category": "other",
+    "price": 46.47,
+    "stock": 44,
+    "details": {
+      "brand": "Bosco - Osinski",
+      "origin": "Belarus"
+    }
+  }
+}

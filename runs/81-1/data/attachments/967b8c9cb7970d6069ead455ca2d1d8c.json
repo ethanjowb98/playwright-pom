@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0nhcoeoh Modern Silk Computer",
+    "category": "bakery",
+    "price": 10.58,
+    "stock": 39,
+    "details": {
+      "brand": "Schmeler Inc",
+      "origin": "Yemen"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-sl0nx7hs Handmade Bronze Bike",
+    "category": "snacks",
+    "price": 30.39,
+    "stock": 41,
+    "details": {
+      "brand": "Fay, Marvin and Schultz",
+      "origin": "Gabon"
+    }
+  }
+}

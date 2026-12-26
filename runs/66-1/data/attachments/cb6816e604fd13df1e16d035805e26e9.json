@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-e8rmm7wp Oriental Steel Soap",
+    "category": "bakery",
+    "price": 18.47,
+    "stock": 32,
+    "details": {
+      "brand": "Spinka, Pagac and Cronin",
+      "origin": "Tanzania"
+    }
+  }
+}

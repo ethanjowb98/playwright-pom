@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1irm1xtc Refined Plastic Hat",
+    "category": "frozen",
+    "price": 33.14,
+    "stock": 37,
+    "details": {
+      "brand": "O'Hara, Kutch and Gorczany",
+      "origin": "Martinique"
+    }
+  }
+}

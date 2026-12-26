@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "e601b73d-f89d-4c5b-abad-1aa3a3dd5de9",
+    "order_number": "O39693",
+    "status": "pending",
+    "total_amount": 17.55,
+    "created_at": "2026-12-25T09:44:26.844919+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-mrsj271e Oriental Marble Chicken",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 5.85,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

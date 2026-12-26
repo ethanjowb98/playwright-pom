@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "eecb9308-aa2a-483e-b177-cd568f8689ff",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "processing",
+    "total_amount": 25.14,
+    "notes": null,
+    "created_at": "2026-12-17T09:04:34.735217+00:00",
+    "updated_at": "2026-12-17T09:04:34.735217+00:00",
+    "order_number": "O18772"
+  }
+}

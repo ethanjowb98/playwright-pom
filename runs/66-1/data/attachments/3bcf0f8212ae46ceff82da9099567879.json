@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "a47582d2-6fc9-4754-8243-80008ee6557f",
+      "product_id": "2f60dc07-625f-4aea-b9ff-9e0fe141e4b9",
+      "product_name": "QA-1-cj7zrha3 Rustic Bronze Mouse",
+      "price": 32.46,
+      "category": "household",
+      "quantity": 1,
+      "created_at": "2026-12-07T12:24:51.553227+00:00",
+      "updated_at": "2026-12-07T12:24:51.553227+00:00"
+    },
+    {
+      "id": "322eaf9f-d8c8-4331-adcd-fd1adb150465",
+      "product_id": "abc5715f-15fd-4faa-bb35-8eb937b66fbf",
+      "product_name": "QA-1-9tuiyd4s Intelligent Metal Towels",
+      "price": 45.25,
+      "category": "meat-seafood",
+      "quantity": 3,
+      "created_at": "2026-12-07T12:24:52.114985+00:00",
+      "updated_at": "2026-12-07T12:24:52.114985+00:00"
+    }
+  ]
+}

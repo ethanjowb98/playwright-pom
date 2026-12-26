@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gnpc76px Tasty Granite Shirt",
+    "price": 20.03,
+    "stock": 20,
+    "details": {
+      "brand": "Ondricka, Dare and Wisoky",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

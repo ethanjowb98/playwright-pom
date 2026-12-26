@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ppy1ze6o Handmade Steel Chips",
+    "category": "household",
+    "price": 43.93,
+    "stock": 28,
+    "details": {
+      "brand": "Heidenreich - O'Keefe",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

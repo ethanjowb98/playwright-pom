@@ -1,0 +1,15 @@
+{
+  "id": "a4d8b620-acce-45a9-8baa-3626f8405e06",
+  "product_name": "QA-1-x8r2fyym Electronic Bronze Shoes",
+  "category": "household",
+  "price": 33.61,
+  "stock": 49,
+  "details": {
+    "brand": "Hauck Inc",
+    "origin": "Suriname"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:55:10.441462+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "9d27c35e-b947-4241-9779-af8b430aa1ec",
+  "order_number": "O23157",
+  "status": "cancelled",
+  "total_amount": 45.67,
+  "notes": null,
+  "created_at": "2026-12-17T09:07:02.047593+00:00",
+  "updated_at": "2026-12-17T09:07:02.047593+00:00",
+  "items": [
+    {
+      "product_id": "fc5c0f30-62c1-4757-a428-f0e4899908b9",
+      "product_name": "QA-1-0fulbo32 Recycled Plastic Tuna",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 45.67,
+      "temperature_zone": null
+    }
+  ]
+}

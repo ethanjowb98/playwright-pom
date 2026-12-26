@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4chy1bid Luxurious Granite Chips",
+    "category": "snacks",
+    "price": 28.44,
+    "stock": 49,
+    "details": {
+      "brand": "Kerluke, MacGyver and Rodriguez",
+      "origin": "Azerbaijan"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-d87eeg3q Awesome Silk Tuna",
+    "category": "frozen",
+    "price": 14.03,
+    "stock": 40,
+    "details": {
+      "brand": "Ryan Inc",
+      "origin": "Brunei Darussalam"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

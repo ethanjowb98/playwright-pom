@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2yqqpf0o Bespoke Wooden Chips",
+    "category": "pantry",
+    "price": 21.54,
+    "stock": 2,
+    "details": {
+      "brand": "Glover - Kunze",
+      "origin": "Isle of Man"
+    }
+  }
+}

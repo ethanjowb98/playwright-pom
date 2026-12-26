@@ -1,0 +1,15 @@
+{
+  "id": "5e6d7a35-b0a8-48de-ab9f-3409eaf9fae7",
+  "product_name": "QA-3-y0kljs9i Fresh Steel Gloves",
+  "category": "fresh-produce",
+  "price": 17.29,
+  "stock": 38,
+  "details": {
+    "brand": "Dooley - Douglas",
+    "origin": "Barbados"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:54.375446+00:00"
+}

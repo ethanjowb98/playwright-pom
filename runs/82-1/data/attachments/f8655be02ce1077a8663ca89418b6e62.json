@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zc65bg5l Recycled Bronze Pizza",
+    "category": "beverages",
+    "price": 5.62,
+    "stock": 41,
+    "details": {
+      "brand": "Keeling Inc",
+      "origin": "Belarus"
+    }
+  }
+}

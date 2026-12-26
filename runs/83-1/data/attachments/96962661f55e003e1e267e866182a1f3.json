@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-7azg3bpd Handmade Cotton Soap",
+    "category": "dairy-eggs",
+    "price": 33.25,
+    "stock": 33,
+    "details": {
+      "brand": "Leffler LLC",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "message": "Basket item updated",
+  "data": {
+    "id": "9a38b4f7-76da-481d-bd6c-1a3058165c6d",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "product_id": "a170b4ef-e939-4964-b40b-f18d02e11af6",
+    "quantity": 3,
+    "created_at": "2026-12-22T09:42:42.498244+00:00",
+    "updated_at": "2026-12-22T09:42:43.206319+00:00"
+  }
+}

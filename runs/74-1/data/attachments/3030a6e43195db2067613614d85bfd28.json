@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vtddmv24 Recycled Aluminum Computer",
+    "category": "dairy-eggs",
+    "price": 11.13,
+    "stock": 26,
+    "details": {
+      "brand": "Denesik, Barton and Koepp",
+      "origin": "Netherlands"
+    }
+  }
+}

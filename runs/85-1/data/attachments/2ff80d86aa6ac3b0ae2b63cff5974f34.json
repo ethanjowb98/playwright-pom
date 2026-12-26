@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pqqmngy0 Gorgeous Metal Cheese",
+    "category": "bakery",
+    "price": 49.42,
+    "stock": 33,
+    "details": {
+      "brand": "White and Sons",
+      "origin": "Portugal"
+    }
+  }
+}

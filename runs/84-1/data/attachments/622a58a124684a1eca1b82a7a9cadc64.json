@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-y0xhkzxx Luxurious Silk Ball",
+    "category": "household",
+    "price": 7.75,
+    "stock": 32,
+    "details": {
+      "brand": "Ryan and Sons",
+      "origin": "Lesotho"
+    }
+  }
+}

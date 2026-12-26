@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-litk6iq8 Small Silk Table",
+    "category": "other",
+    "price": 46.94,
+    "stock": 21,
+    "details": {
+      "brand": "Homenick, Zemlak and Senger",
+      "origin": "Cook Islands"
+    }
+  }
+}

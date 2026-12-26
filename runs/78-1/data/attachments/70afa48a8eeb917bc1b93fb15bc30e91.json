@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "312e6211-2871-4e1e-b351-273736a51572",
+    "order_number": "O47798",
+    "status": "pending",
+    "total_amount": 121.35,
+    "created_at": "2026-12-19T08:51:38.955208+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-l7x944i2 Gorgeous Silk Tuna",
+        "category": "other",
+        "quantity": 3,
+        "price": 40.45,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

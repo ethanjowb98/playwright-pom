@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oezdtjtv Oriental Steel Salad",
+    "category": "frozen",
+    "price": 29.41,
+    "stock": 50,
+    "details": {
+      "brand": "Sporer, Leannon and O'Connell",
+      "origin": "Jersey"
+    }
+  }
+}

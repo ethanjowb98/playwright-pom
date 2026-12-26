@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xhdrisk0 Awesome Gold Chips",
+    "category": "frozen",
+    "price": 48.66,
+    "stock": 20,
+    "details": {
+      "brand": "Runolfsson - Bartoletti",
+      "origin": "Tunisia"
+    }
+  }
+}

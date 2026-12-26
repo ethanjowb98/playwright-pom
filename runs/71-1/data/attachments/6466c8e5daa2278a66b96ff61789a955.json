@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-otj22vgm Awesome Bamboo Bacon",
+    "category": "bakery",
+    "price": 32.51,
+    "stock": 26,
+    "details": {
+      "brand": "Spinka, Ward and Wolf",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

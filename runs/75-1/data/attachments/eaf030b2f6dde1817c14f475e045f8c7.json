@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-60iujcut Handmade Cotton Computer",
+    "category": "meat-seafood",
+    "price": 47,
+    "stock": 14,
+    "details": {
+      "brand": "Rempel - Balistreri",
+      "origin": "Hungary"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r73vxlb3 Elegant Cotton Shoes",
+    "category": "bakery",
+    "price": 38.14,
+    "stock": 30,
+    "details": {
+      "brand": "Boyer - Dickens",
+      "origin": "Micronesia"
+    }
+  }
+}

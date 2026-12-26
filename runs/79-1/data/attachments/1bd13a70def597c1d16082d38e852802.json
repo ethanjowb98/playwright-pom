@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "id": "228b9b0e-3abc-4503-b4cd-77cf1a898616",
+      "order_number": "O99235",
+      "status": "pending",
+      "total_amount": 91,
+      "notes": null,
+      "created_at": "2026-12-20T08:56:38.857139+00:00",
+      "updated_at": "2026-12-20T08:56:38.857139+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-gnnkxkz6 Tasty Plastic Chicken",
+          "category": "dairy-eggs",
+          "quantity": 2,
+          "price": 12.83,
+          "temperature_zone": null
+        },
+        {
+          "product_name": "QA-1-73nvh6ne Frozen Silk Sausages",
+          "category": "dairy-eggs",
+          "quantity": 3,
+          "price": 21.78,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

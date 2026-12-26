@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gi45lzq2 sort Charlie",
+    "category": "snacks",
+    "price": 19.84,
+    "stock": 42,
+    "details": {
+      "brand": "Kub Group",
+      "origin": "Luxembourg"
+    }
+  }
+}

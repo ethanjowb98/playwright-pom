@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "7b5ce82f-accd-4ee8-a723-1e4be5c135d8",
+    "order_number": "O89847",
+    "status": "pending",
+    "total_amount": 138.69,
+    "created_at": "2026-12-25T09:43:16.66235+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-4wwkls8q Generic Plastic Car",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 23.63,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-j9w0tdn2 Handcrafted Silk Cheese",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 22.6,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

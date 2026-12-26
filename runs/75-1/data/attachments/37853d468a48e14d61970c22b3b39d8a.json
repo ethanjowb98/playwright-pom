@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-at4kusr9 Small Gold Sausages",
+    "category": "snacks",
+    "price": 23.65,
+    "stock": 25,
+    "details": {
+      "brand": "Reilly - Quitzon",
+      "origin": "Solomon Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1sso1gl3 Soft Bamboo Mouse",
+    "category": "bakery",
+    "price": 43.92,
+    "stock": 37,
+    "details": {
+      "brand": "Adams - Stehr",
+      "origin": "Hungary"
+    }
+  }
+}

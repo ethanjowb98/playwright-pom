@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-91spfgpc Electronic Cotton Car",
+    "category": "pantry",
+    "price": 41.63,
+    "stock": 24,
+    "details": {
+      "brand": "Hudson and Sons",
+      "origin": "Maldives"
+    }
+  }
+}

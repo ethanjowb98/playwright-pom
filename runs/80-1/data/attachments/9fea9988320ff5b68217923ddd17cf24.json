@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-u59ncxm5 Recycled Bamboo Keyboard",
+    "category": "beverages",
+    "price": 17.24,
+    "stock": "x",
+    "details": {
+      "brand": "Dooley - Dooley",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

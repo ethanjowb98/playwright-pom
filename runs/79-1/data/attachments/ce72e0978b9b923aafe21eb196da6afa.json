@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-70iq35ae Handmade Ceramic Table",
+    "category": "dairy-eggs",
+    "price": 4.29,
+    "stock": 35,
+    "details": {
+      "brand": "Cruickshank - Klein-Littel",
+      "origin": "Afghanistan"
+    }
+  }
+}

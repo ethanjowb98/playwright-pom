@@ -1,0 +1,15 @@
+{
+  "id": "3533610e-b5d5-49fb-978a-39b630269c21",
+  "product_name": "QA-3-pf7o2uxg sort Alpha",
+  "category": "snacks",
+  "price": 29.03,
+  "stock": 33,
+  "details": {
+    "brand": "Weimann - Legros",
+    "origin": "Jamaica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:07.030323+00:00"
+}

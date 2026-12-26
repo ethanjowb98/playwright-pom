@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cspzp6rl Elegant Ceramic Keyboard",
+    "category": "frozen",
+    "price": 31.22,
+    "stock": 2,
+    "details": {
+      "brand": "Frami - Stehr",
+      "origin": "Monaco"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "7cbe5e0f-7a2a-4f79-8abc-0416c171517d",
+  "product_name": "QA-1-i5ybr113 Elegant Bamboo Chair",
+  "category": "dairy-eggs",
+  "price": 12.83,
+  "stock": 33,
+  "details": {
+    "brand": "Ryan, Sipes and Mueller",
+    "origin": "New Zealand"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:03:50.445083+00:00"
+}

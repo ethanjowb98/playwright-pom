@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xceczzx9 Awesome Steel Ball",
+    "category": "meat-seafood",
+    "price": 37.22,
+    "stock": 15,
+    "details": {
+      "brand": "Dach - Dooley",
+      "origin": "Greece"
+    }
+  }
+}

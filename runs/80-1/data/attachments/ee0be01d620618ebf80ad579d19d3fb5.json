@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-aqqeb8g9 Gorgeous Bamboo Keyboard",
+    "category": "bakery",
+    "price": 11.66,
+    "stock": 39,
+    "details": {
+      "brand": "Wyman LLC",
+      "origin": "Georgia"
+    }
+  }
+}

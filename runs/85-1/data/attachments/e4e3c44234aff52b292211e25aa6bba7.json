@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8fnvzqom Handmade Bamboo Computer",
+    "category": "dairy-eggs",
+    "price": 38.37,
+    "stock": 10,
+    "details": {
+      "brand": "Keebler, Stroman and Kerluke",
+      "origin": "Netherlands"
+    }
+  }
+}

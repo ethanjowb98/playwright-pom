@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fg311pfw Recycled Aluminum Computer",
+    "category": "meat-seafood",
+    "price": 32.09,
+    "stock": 10,
+    "details": {
+      "brand": "Welch, Swift and Bashirian",
+      "origin": "Moldova"
+    }
+  }
+}

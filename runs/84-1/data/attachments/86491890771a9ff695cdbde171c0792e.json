@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x9y88n6k Fresh Ceramic Bike",
+    "category": "pantry",
+    "price": 8.13,
+    "stock": 44,
+    "details": {
+      "brand": "Beier - Boyer",
+      "origin": "Sierra Leone"
+    }
+  }
+}

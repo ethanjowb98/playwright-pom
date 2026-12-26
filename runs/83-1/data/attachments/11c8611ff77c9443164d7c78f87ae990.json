@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ijvjckw3 Soft Wooden Keyboard",
+    "category": "pantry",
+    "price": 36.14,
+    "stock": 34,
+    "details": {
+      "brand": "Hahn LLC",
+      "origin": "Marshall Islands"
+    }
+  }
+}

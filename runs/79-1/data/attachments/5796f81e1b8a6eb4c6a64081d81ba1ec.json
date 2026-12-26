@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "6c8145a5-2190-4138-9f24-d59343c4936f",
+      "product_id": "255e1c2f-4603-4795-ae76-d102217f2289",
+      "product_name": "QA-1-ouurjcmc Generic Metal Computer",
+      "price": 44.07,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-20T08:55:30.548218+00:00",
+      "updated_at": "2026-12-20T08:55:30.548218+00:00"
+    }
+  ]
+}

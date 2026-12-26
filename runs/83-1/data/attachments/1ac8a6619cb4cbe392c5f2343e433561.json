@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9748p254 Generic Wooden Chair",
+    "category": "beverages",
+    "price": 7.79,
+    "stock": 29,
+    "details": {
+      "brand": "Weber LLC",
+      "origin": "Macao"
+    }
+  }
+}

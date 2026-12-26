@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-i6v1q8qa Ergonomic Aluminum Tuna",
+    "category": "pantry",
+    "price": 49.61,
+    "stock": 33,
+    "details": {
+      "brand": "Miller and Sons",
+      "origin": "Netherlands"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

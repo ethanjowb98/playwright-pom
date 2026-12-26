@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3lxcie4g Incredible Marble Keyboard",
+    "category": "bakery",
+    "price": 20.95,
+    "stock": 38,
+    "details": {
+      "brand": "Bahringer Inc",
+      "origin": "Seychelles"
+    }
+  }
+}

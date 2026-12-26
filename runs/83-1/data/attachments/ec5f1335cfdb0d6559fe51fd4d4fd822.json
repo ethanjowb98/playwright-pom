@@ -1,0 +1,19 @@
+{
+  "id": "36056ec1-a71a-41d2-82c5-33f1741e7834",
+  "order_number": "O53284",
+  "status": "cancelled",
+  "total_amount": 79.08,
+  "notes": null,
+  "created_at": "2026-12-24T09:40:10.77214+00:00",
+  "updated_at": "2026-12-24T09:40:10.77214+00:00",
+  "items": [
+    {
+      "product_id": "d3a531a5-e93a-4fe0-8f1b-e70933e1c7b4",
+      "product_name": "QA-1-i1svqdnd Small Silk Mouse",
+      "category": "bakery",
+      "quantity": 3,
+      "price": 26.36,
+      "temperature_zone": null
+    }
+  ]
+}

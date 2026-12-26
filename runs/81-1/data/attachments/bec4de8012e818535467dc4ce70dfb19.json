@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-kyj7r7zx Electronic Ceramic Keyboard",
+    "category": "beverages",
+    "price": 10.39,
+    "stock": 28,
+    "details": {
+      "brand": "Schimmel, Schoen and Schoen",
+      "origin": "North Macedonia"
+    }
+  }
+}

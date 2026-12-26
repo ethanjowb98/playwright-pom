@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uph1fgz3 Incredible Silk Car",
+    "category": "meat-seafood",
+    "price": 26.83,
+    "stock": 30,
+    "details": {
+      "brand": "Wintheiser - Zieme",
+      "origin": "El Salvador"
+    }
+  }
+}

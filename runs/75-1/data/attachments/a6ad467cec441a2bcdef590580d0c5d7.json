@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5ac09391-9f1a-483e-95cb-9346b3deee70",
+    "order_number": "O45017",
+    "status": "pending",
+    "total_amount": 15.99,
+    "created_at": "2026-12-16T13:53:54.051309+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-gt7xmi3g Recycled Aluminum Chair",
+        "category": "meat-seafood",
+        "quantity": 3,
+        "price": 5.33,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

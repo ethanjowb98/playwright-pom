@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-vq0sz9zv Frozen Ceramic Table",
+    "category": "snacks",
+    "price": 8.16,
+    "stock": 38,
+    "details": {
+      "brand": "Lockman, Torp-Dicki and Hirthe",
+      "origin": "Latvia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "141ad03c-dee1-4c39-8f01-38ebdc79f7ab",
+  "product_name": "QA-1-f8ju0k2a Oriental Granite Hat",
+  "category": "other",
+  "price": 9.99,
+  "stock": 40,
+  "details": {
+    "brand": "White, Ullrich and Quigley",
+    "origin": "United States of America"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:39:28.763995+00:00"
+}

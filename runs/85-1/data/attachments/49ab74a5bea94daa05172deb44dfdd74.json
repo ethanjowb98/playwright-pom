@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ejfvi8a9 Tasty Marble Table",
+    "category": "other",
+    "price": 7.93,
+    "stock": 47,
+    "details": {
+      "brand": "Hauck, Heathcote and Upton",
+      "origin": "Haiti"
+    }
+  }
+}

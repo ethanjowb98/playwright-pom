@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-mecgxx8f Bespoke Silk Salad",
+    "category": "household",
+    "price": 40.21,
+    "stock": 27,
+    "details": {
+      "brand": "Pfeffer - Senger",
+      "origin": "Bhutan"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "81f3d0af-e931-43af-a942-782a408ab65a",
+    "order_number": "O87403",
+    "status": "pending",
+    "total_amount": 81.94,
+    "created_at": "2026-12-21T09:56:47.090257+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-wzkkyn22 Electronic Silk Tuna",
+        "category": "household",
+        "quantity": 2,
+        "price": 40.97,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

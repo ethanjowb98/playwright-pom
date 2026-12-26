@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m9zz4wn2 Gorgeous Aluminum Salad",
+    "category": "meat-seafood",
+    "price": 48.67,
+    "stock": 40,
+    "details": {
+      "brand": "Cole - Hodkiewicz",
+      "origin": "Luxembourg"
+    }
+  }
+}

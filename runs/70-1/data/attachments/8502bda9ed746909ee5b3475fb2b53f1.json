@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-efu0dfw4 Practical Metal Pizza",
+    "category": "pantry",
+    "price": 15.87,
+    "stock": 36,
+    "details": {
+      "brand": "Corwin, Braun and Halvorson",
+      "origin": "Greenland"
+    }
+  }
+}

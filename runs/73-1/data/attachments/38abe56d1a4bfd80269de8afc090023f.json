@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-kqeh9fra Ergonomic Bamboo Soap",
+    "category": "frozen",
+    "price": 47.38,
+    "stock": 16,
+    "details": {
+      "brand": "Goyette - Dibbert",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

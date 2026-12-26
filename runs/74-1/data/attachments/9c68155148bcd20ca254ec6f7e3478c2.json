@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "pantry",
+    "price": 25.56,
+    "stock": 34,
+    "details": {
+      "brand": "Orn Inc",
+      "origin": "Bhutan"
+    }
+  }
+}

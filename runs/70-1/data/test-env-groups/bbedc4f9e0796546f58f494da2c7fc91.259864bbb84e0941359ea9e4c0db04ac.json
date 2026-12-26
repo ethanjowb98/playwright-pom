@@ -1,0 +1,1 @@
+{"id":"bbedc4f9e0796546f58f494da2c7fc91.259864bbb84e0941359ea9e4c0db04ac","fullName":"api/products.api.spec.ts › Products API › Create › should reject the product with 400 when price is negative","name":"should reject the product with 400 when price is negative","status":"skipped","testResultsByEnv":{"default":"1bcf23eff6cd4a0e40e0389c2ae9492d"}}

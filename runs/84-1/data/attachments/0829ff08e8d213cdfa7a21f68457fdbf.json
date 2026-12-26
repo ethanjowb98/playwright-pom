@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-e5sbz6sj Practical Granite Bike",
+    "category": "meat-seafood",
+    "price": 32.49,
+    "stock": 27,
+    "details": {
+      "brand": "Lebsack Inc",
+      "origin": "Marshall Islands"
+    }
+  }
+}

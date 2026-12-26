@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-hars5tbh Generic Silk Keyboard",
+    "category": "snacks",
+    "price": 7.85,
+    "stock": -5,
+    "details": {
+      "brand": "Emard Inc",
+      "origin": "Iraq"
+    }
+  }
+}

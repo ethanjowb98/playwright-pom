@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ab4i12i3 Frozen Gold Cheese",
+    "category": "frozen",
+    "price": 45.29,
+    "stock": 50,
+    "details": {
+      "brand": "Becker, Gerlach and Treutel",
+      "origin": "Aruba"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "770a1aa2-883c-4492-b9b7-6a898ce06eac",
+  "order_number": "O98480",
+  "status": "pending",
+  "total_amount": 97.34,
+  "notes": null,
+  "created_at": "2026-12-20T08:57:30.406677+00:00",
+  "updated_at": "2026-12-20T08:57:30.406677+00:00",
+  "items": [
+    {
+      "product_id": "3fab9095-951d-426a-a25b-8162e677d281",
+      "product_name": "QA-1-m9zz4wn2 Gorgeous Aluminum Salad",
+      "category": "meat-seafood",
+      "quantity": 2,
+      "price": 48.67,
+      "temperature_zone": null
+    }
+  ]
+}

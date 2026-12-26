@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "3c19d82e-9894-4c09-a5b5-b22042fbde80",
+    "order_number": "O28352",
+    "status": "pending",
+    "total_amount": 130.92,
+    "created_at": "2026-12-23T09:25:00.297831+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-bmab2b4n Luxurious Granite Salad",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 2.9,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-gfu6n683 Handcrafted Marble Table",
+        "category": "beverages",
+        "quantity": 3,
+        "price": 40.74,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

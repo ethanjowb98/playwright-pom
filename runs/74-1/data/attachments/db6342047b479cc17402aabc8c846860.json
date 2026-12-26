@@ -1,0 +1,15 @@
+{
+  "id": "27374cb8-7d55-4f05-b02a-68940e1d3886",
+  "product_name": "QA-1-qu44e4nx Small Granite Salad",
+  "category": "beverages",
+  "price": 38.67,
+  "stock": 47,
+  "details": {
+    "brand": "Reichert, Romaguera and Schamberger",
+    "origin": "Guatemala"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:26:55.617891+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ec7471e7-4aa6-4e0b-8b80-ebcab3dd8726",
+  "product_name": "QA-3-9bxy10i4 Fantastic Steel Pizza",
+  "category": "snacks",
+  "price": 41.96,
+  "stock": 25,
+  "details": {
+    "brand": "Jenkins - Gibson",
+    "origin": "Angola"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:52:37.789363+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-exmt0jdw Gorgeous Granite Pizza",
+    "category": "other",
+    "price": 11.17,
+    "stock": 12,
+    "details": {
+      "batch": "QA-6-cl7si81b batch"
+    }
+  }
+}

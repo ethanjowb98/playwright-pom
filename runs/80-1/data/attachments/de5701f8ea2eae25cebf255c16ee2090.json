@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nsfh3p9f Electronic Plastic Towels",
+    "category": "other",
+    "price": 13.37,
+    "stock": 26,
+    "details": {
+      "brand": "Lowe and Sons",
+      "origin": "Bouvet Island"
+    },
+    "weighted": false
+  }
+}

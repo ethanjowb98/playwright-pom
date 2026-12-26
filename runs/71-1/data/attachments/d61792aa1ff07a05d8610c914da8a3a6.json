@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "b9ac52f9-88e9-4dbb-83a8-379d73dfd840",
+      "product_id": "b60b0323-f02e-4109-9cb3-61fe1cab0800",
+      "product_name": "QA-1-m3q075kv Small Steel Bacon",
+      "price": 29.63,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-12-12T17:35:51.366122+00:00",
+      "updated_at": "2026-12-12T17:35:51.366122+00:00"
+    }
+  ]
+}

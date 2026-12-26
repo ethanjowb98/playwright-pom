@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-07y8p1na Electronic Bamboo Salad",
+    "category": "frozen",
+    "price": 5.36,
+    "stock": 28,
+    "details": {
+      "brand": "Russel, O'Conner and Bins",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

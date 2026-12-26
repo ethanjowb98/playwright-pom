@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qtxh2xpi Handcrafted Plastic Computer",
+    "category": "frozen",
+    "price": 32.84,
+    "stock": 25,
+    "details": {
+      "brand": "Bayer, O'Reilly and Grady",
+      "origin": "Cameroon"
+    }
+  }
+}

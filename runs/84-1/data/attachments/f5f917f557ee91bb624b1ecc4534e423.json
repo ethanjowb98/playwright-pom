@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ctprzmsg Frozen Granite Shirt",
+    "category": "meat-seafood",
+    "price": 6.03,
+    "stock": 33,
+    "details": {
+      "brand": "Hilpert Group",
+      "origin": "Iraq"
+    }
+  }
+}

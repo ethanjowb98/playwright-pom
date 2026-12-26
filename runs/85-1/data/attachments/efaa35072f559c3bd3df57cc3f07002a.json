@@ -1,0 +1,19 @@
+{
+  "id": "77e40c51-b096-4f69-bf7b-90a898522728",
+  "order_number": "O55248",
+  "status": "cancelled",
+  "total_amount": 24.42,
+  "notes": null,
+  "created_at": "2026-12-26T09:20:12.402698+00:00",
+  "updated_at": "2026-12-26T09:20:12.402698+00:00",
+  "items": [
+    {
+      "product_id": "3d4530ad-3c58-4c7a-9510-5c5513d95c6f",
+      "product_name": "QA-2-q9x92gsj Handmade Granite Mouse",
+      "category": "frozen",
+      "quantity": 1,
+      "price": 24.42,
+      "temperature_zone": null
+    }
+  ]
+}

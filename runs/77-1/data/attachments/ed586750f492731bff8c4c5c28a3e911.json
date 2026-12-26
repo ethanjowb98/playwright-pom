@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "25e5bf43-016d-4995-8b53-bbfdc97c9bdc",
+    "order_number": "O25765",
+    "status": "pending",
+    "total_amount": 50,
+    "created_at": "2026-12-18T09:02:19.802825+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-6v55km1r Bespoke Metal Chips",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 50,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

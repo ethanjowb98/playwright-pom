@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "f0f8b37e-3bc2-4c27-b0df-b704e8787364",
+      "product_id": "dbaee211-c75c-4753-be6c-d139b619cdf5",
+      "product_name": "QA-1-lu80i1ms Sleek Plastic Soap",
+      "price": 22.5,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-25T09:45:30.536698+00:00",
+      "updated_at": "2026-12-25T09:45:30.536698+00:00"
+    },
+    {
+      "id": "54dd7705-8de8-422d-bc59-57e4d010ce08",
+      "product_id": "b9a98bd3-1646-4255-8083-ae71ad7f10ae",
+      "product_name": "QA-1-vgklyk60 Elegant Aluminum Chips",
+      "price": 15.81,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-12-25T09:45:31.118101+00:00",
+      "updated_at": "2026-12-25T09:45:31.118101+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-yxbtgtlz sort Alpha",
+    "category": "other",
+    "price": 24.76,
+    "stock": 46,
+    "details": {
+      "brand": "Bruen LLC",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-hc2qp5wh Ergonomic Ceramic Salad",
+    "category": "pantry",
+    "price": 11.41,
+    "stock": 10,
+    "details": {
+      "brand": "Kunde Inc",
+      "origin": "Cook Islands"
+    }
+  }
+}

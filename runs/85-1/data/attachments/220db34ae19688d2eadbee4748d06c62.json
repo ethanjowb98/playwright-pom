@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-qdv4nhzm Oriental Cotton Shoes",
+    "category": "bakery",
+    "price": 26.07,
+    "stock": "x",
+    "details": {
+      "brand": "Haley, Sipes and King",
+      "origin": "Fiji"
+    }
+  }
+}

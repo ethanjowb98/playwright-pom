@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4dw0guyk Electronic Silk Pizza",
+    "category": "fresh-produce",
+    "price": 38.04,
+    "stock": 42,
+    "details": {
+      "brand": "Ruecker - Rohan",
+      "origin": "Dominica"
+    }
+  }
+}

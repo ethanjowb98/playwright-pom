@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "33ee011d-8488-4625-b29a-b6345f03f2ae",
+    "order_number": "O11008",
+    "status": "pending",
+    "total_amount": 42.69,
+    "created_at": "2026-12-14T18:15:53.881557+00:00",
+    "items": [
+      {
+        "product_name": "QA-2-x4gjtuhs Unbranded Bamboo Cheese",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 42.69,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

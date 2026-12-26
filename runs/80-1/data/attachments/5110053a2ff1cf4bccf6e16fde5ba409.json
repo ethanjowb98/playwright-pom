@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "f2296893-31e3-4ce6-8dbb-9e5d9b3c219b",
+    "order_number": "O54731",
+    "status": "pending",
+    "total_amount": 144.75,
+    "created_at": "2026-12-21T09:57:20.650752+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-60uavwmi Rustic Bronze Chips",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 48.25,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y28je48m Intelligent Concrete Gloves",
+    "category": "other",
+    "price": 11.64,
+    "stock": 13,
+    "details": {
+      "brand": "O'Hara - Kovacek",
+      "origin": "North Macedonia"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xuvu4psh Ergonomic Metal Mouse",
+    "category": "beverages",
+    "price": 31.57,
+    "stock": 10,
+    "details": {
+      "brand": "Windler Inc",
+      "origin": "Israel"
+    }
+  }
+}

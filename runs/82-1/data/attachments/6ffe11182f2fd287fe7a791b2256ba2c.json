@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s6m4ob7o Handcrafted Granite Fish",
+    "category": "frozen",
+    "price": 2.3,
+    "stock": 44,
+    "details": {
+      "brand": "Hettinger, O'Connell and Walter-Purdy",
+      "origin": "San Marino"
+    }
+  }
+}

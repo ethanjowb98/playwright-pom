@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-kicvu8xc Luxurious Granite Car",
+    "category": "fresh-produce",
+    "price": 47.1,
+    "stock": 37,
+    "details": {
+      "batch": "QA-6-4a9pxwpc batch"
+    }
+  }
+}

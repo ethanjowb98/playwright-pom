@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-i4tonqz8 Elegant Concrete Computer",
+    "category": "snacks",
+    "price": 4.91,
+    "stock": 30,
+    "details": {
+      "brand": "Koepp, Orn and Lesch",
+      "origin": "Guernsey"
+    }
+  }
+}

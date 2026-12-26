@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-v546jn8z sort Bravo",
+    "category": "household",
+    "price": 37.59,
+    "stock": 19,
+    "details": {
+      "brand": "Hauck - Bradtke",
+      "origin": "Azerbaijan"
+    }
+  }
+}

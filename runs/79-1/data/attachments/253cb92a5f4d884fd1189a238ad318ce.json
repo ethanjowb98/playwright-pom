@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-h04so66l Sleek Granite Chair",
+    "category": "snacks",
+    "price": 19.93,
+    "stock": 16,
+    "details": {
+      "brand": "Erdman and Sons",
+      "origin": "New Caledonia"
+    },
+    "weighted": true
+  }
+}

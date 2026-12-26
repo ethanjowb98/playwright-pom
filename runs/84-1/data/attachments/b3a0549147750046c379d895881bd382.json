@@ -1,0 +1,15 @@
+{
+  "id": "06e06017-c21f-47c6-af77-429ac3eea54d",
+  "product_name": "QA-1-47veul49 Fantastic Gold Tuna",
+  "category": "meat-seafood",
+  "price": 28.12,
+  "stock": 35,
+  "details": {
+    "brand": "Bashirian - Cole",
+    "origin": "Tajikistan"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:43:55.633763+00:00"
+}

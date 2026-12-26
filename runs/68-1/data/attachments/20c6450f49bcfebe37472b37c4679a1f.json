@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l22xebsu Handmade Cotton Mouse",
+    "category": "frozen",
+    "price": 9.51,
+    "stock": 42,
+    "details": {
+      "brand": "Yost, Kohler and Wolff",
+      "origin": "Italy"
+    }
+  }
+}

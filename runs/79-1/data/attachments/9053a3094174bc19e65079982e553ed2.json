@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tgpub9ix Elegant Silk Soap",
+    "category": "snacks",
+    "price": 24.01,
+    "stock": 24,
+    "details": {
+      "brand": "Bashirian - Hyatt-Dibbert",
+      "origin": "Comoros"
+    }
+  }
+}

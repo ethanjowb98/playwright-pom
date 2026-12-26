@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ghbx2dsi Tasty Ceramic Chair",
+    "category": "household",
+    "price": 12.41,
+    "stock": 40,
+    "details": {
+      "brand": "Lang - Gleichner",
+      "origin": "Samoa"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3baa7052-7873-4303-9035-ffb39d8bab38",
+  "product_name": "QA-2-utcr16li sort Alpha",
+  "category": "dairy-eggs",
+  "price": 34.56,
+  "stock": 25,
+  "details": {
+    "brand": "Osinski, Padberg-Daniel and Windler",
+    "origin": "Djibouti"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:42:26.32696+00:00"
+}

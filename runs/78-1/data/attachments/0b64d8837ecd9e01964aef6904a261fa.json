@@ -1,0 +1,15 @@
+{
+  "id": "38b5baab-cd42-418d-8b53-7654cb4c2189",
+  "product_name": "QA-2-vgo2fde5 Fantastic Marble Shirt",
+  "category": "dairy-eggs",
+  "price": 15.16,
+  "stock": 16,
+  "details": {
+    "brand": "Ratke - Reilly",
+    "origin": "Guadeloupe"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:11.525214+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-01776zk9 Awesome Silk Bacon",
+    "price": 9.24,
+    "stock": 38,
+    "details": {
+      "brand": "Gutmann and Sons",
+      "origin": "Peru"
+    }
+  }
+}

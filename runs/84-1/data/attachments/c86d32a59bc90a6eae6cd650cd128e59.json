@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0xnfknd0 Refined Plastic Mouse",
+    "category": "meat-seafood",
+    "price": 39.02,
+    "stock": 41,
+    "details": {
+      "brand": "Walker, Reichert and Stokes",
+      "origin": "Czechia"
+    }
+  }
+}

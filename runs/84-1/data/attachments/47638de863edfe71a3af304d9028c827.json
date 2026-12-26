@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jo3tx1mn Oriental Concrete Table",
+    "category": "meat-seafood",
+    "price": 29.55,
+    "stock": 22,
+    "details": {
+      "brand": "Gibson, Russel and Metz",
+      "origin": "Moldova"
+    }
+  }
+}

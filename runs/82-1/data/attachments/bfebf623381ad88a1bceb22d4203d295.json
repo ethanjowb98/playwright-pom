@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rjicml2h Licensed Concrete Soap",
+    "category": "frozen",
+    "price": 16.84,
+    "stock": 18,
+    "details": {
+      "brand": "Willms, Tillman and Trantow",
+      "origin": "Bouvet Island"
+    }
+  }
+}

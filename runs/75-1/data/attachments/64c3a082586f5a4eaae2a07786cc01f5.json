@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-tdxrjybi Modern Bronze Tuna",
+    "category": "beverages",
+    "price": 34.49,
+    "stock": 49,
+    "details": {
+      "brand": "Rempel and Sons",
+      "origin": "Christmas Island"
+    },
+    "weighted": false
+  }
+}

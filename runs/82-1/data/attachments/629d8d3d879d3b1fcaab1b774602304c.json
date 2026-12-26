@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uqd9681e Handcrafted Bronze Pizza",
+    "category": "meat-seafood",
+    "price": 31.2,
+    "stock": 27,
+    "details": {
+      "brand": "Shields, Casper and Shanahan",
+      "origin": "Kuwait"
+    },
+    "temperature_zone": "Dry"
+  }
+}

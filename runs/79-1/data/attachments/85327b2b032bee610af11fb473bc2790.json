@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8ut4yb4q Frozen Silk Towels",
+    "category": "household",
+    "price": 49.18,
+    "stock": 49,
+    "details": {
+      "brand": "Hane, Grady and King",
+      "origin": "French Guiana"
+    }
+  }
+}

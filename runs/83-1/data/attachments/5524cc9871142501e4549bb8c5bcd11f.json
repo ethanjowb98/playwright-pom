@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1q6v8auh Electronic Bronze Hat",
+    "category": "household",
+    "price": 10.49,
+    "stock": 49,
+    "details": {
+      "brand": "Mosciski-Bechtelar, Pollich and Paucek",
+      "origin": "Australia"
+    }
+  }
+}

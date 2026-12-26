@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sw310jak Unbranded Silk Cheese",
+    "category": "snacks",
+    "price": 20.27,
+    "stock": 19,
+    "details": {
+      "brand": "Morissette Inc",
+      "origin": "Cayman Islands"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

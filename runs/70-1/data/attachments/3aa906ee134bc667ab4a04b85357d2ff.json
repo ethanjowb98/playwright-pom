@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-45bx1hvm Intelligent Steel Ball",
+    "category": "meat-seafood",
+    "price": 28.36,
+    "stock": 10,
+    "details": {
+      "batch": "QA-6-6tedhxmk batch"
+    }
+  }
+}

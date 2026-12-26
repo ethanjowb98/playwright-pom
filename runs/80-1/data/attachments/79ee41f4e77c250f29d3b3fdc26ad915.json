@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-s22yvmxb Intelligent Marble Bike",
+    "category": "fresh-produce",
+    "price": 24.07,
+    "stock": 27,
+    "details": {
+      "brand": "Langosh - Leannon",
+      "origin": "Guam"
+    },
+    "weighted": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-yijgf2sy Practical Bamboo Table",
+    "category": "snacks",
+    "price": 5.27,
+    "stock": 46,
+    "details": {
+      "brand": "Kiehn Group",
+      "origin": "Timor-Leste"
+    }
+  }
+}

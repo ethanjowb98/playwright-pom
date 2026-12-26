@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1rh98vjz Rustic Silk Chicken",
+    "category": "pantry",
+    "price": 46.8,
+    "stock": -5,
+    "details": {
+      "brand": "Hamill, Dibbert and Blick",
+      "origin": "Oman"
+    }
+  }
+}

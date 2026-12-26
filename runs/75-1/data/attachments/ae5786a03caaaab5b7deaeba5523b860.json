@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ijxghgw7 Sleek Bamboo Shoes",
+    "category": "frozen",
+    "price": 39.62,
+    "stock": 33,
+    "details": {
+      "brand": "Deckow, Boehm and Aufderhar",
+      "origin": "Chile"
+    }
+  }
+}

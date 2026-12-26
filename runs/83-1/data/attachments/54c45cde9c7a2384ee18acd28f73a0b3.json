@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-51g72poz Electronic Wooden Pants",
+    "category": "household",
+    "price": "abc",
+    "stock": 42,
+    "details": {
+      "brand": "Greenfelder Inc",
+      "origin": "Maldives"
+    }
+  }
+}

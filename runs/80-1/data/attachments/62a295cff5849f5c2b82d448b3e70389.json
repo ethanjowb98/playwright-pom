@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "69bc51ff-de12-4422-87e0-521b68bb4cc9",
+    "order_number": "O95035",
+    "status": "pending",
+    "total_amount": 25.38,
+    "created_at": "2026-12-21T09:57:16.968044+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-2ta5e1cf Generic Concrete Chips",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 25.38,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

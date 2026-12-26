@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-f9phgezm Licensed Concrete Bike",
+    "category": "snacks",
+    "price": 3.63,
+    "stock": 22,
+    "details": {
+      "brand": "Stoltenberg Group",
+      "origin": "Zimbabwe"
+    }
+  }
+}

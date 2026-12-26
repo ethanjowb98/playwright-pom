@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "2efff8a2-db20-4b3a-a61f-8922186d6e60",
+      "product_id": "b97a93f3-cdc0-40f0-b24e-19d5e138aecb",
+      "product_name": "QA-1-a5y9w8hc Handcrafted Steel Sausages",
+      "price": 12.24,
+      "category": "beverages",
+      "quantity": 2,
+      "created_at": "2026-12-24T09:41:50.915401+00:00",
+      "updated_at": "2026-12-24T09:41:50.915401+00:00"
+    },
+    {
+      "id": "975518d9-6350-493b-91ac-5ee8b9f1c5d4",
+      "product_id": "5d2c6c1d-029a-4d6e-9a6f-b2602b6570b9",
+      "product_name": "QA-1-tgzto4ia Practical Bamboo Chair",
+      "price": 27.06,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-24T09:41:51.746785+00:00",
+      "updated_at": "2026-12-24T09:41:51.746785+00:00"
+    }
+  ]
+}

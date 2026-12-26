@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "976c0c35-a747-46ae-9a7b-5ac28be4dc6f",
+      "product_id": "7e10f80f-bd3d-44b5-a7d4-b7e6ebb5e997",
+      "product_name": "QA-1-ppy1ze6o Handmade Steel Chips",
+      "price": 43.93,
+      "category": "household",
+      "quantity": 1,
+      "created_at": "2026-12-20T08:56:28.287334+00:00",
+      "updated_at": "2026-12-20T08:56:28.287334+00:00"
+    },
+    {
+      "id": "b3487f09-2715-49ed-be97-9958c5fd592a",
+      "product_id": "00798485-4563-4ebd-bb6c-e50050058043",
+      "product_name": "QA-1-n3nc82ew Luxurious Steel Cheese",
+      "price": 5.91,
+      "category": "household",
+      "quantity": 2,
+      "created_at": "2026-12-20T08:56:27.772966+00:00",
+      "updated_at": "2026-12-20T08:56:27.772966+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-ch3ri4q9 sort Alpha",
+    "category": "frozen",
+    "price": 15.7,
+    "stock": 19,
+    "details": {
+      "brand": "Terry, Ryan and Bahringer",
+      "origin": "Solomon Islands"
+    }
+  }
+}

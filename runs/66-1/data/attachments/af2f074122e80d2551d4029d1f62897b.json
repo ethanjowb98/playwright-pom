@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3zxlcm0p Small Steel Soap",
+    "category": "dairy-eggs",
+    "price": 41.26,
+    "stock": 21,
+    "details": {
+      "brand": "Kiehn-Murazik, Barton and Medhurst-Schamberger",
+      "origin": "Cape Verde"
+    }
+  }
+}

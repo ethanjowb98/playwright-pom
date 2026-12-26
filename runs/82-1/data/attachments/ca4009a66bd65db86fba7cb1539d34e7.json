@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-c26ho63f sort Bravo",
+    "category": "frozen",
+    "price": 11.52,
+    "stock": 27,
+    "details": {
+      "brand": "Langosh - Howe",
+      "origin": "Chile"
+    }
+  }
+}

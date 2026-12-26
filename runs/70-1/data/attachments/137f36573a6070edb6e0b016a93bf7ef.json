@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "other",
+    "price": 6.41,
+    "stock": 32,
+    "details": {
+      "brand": "Franecki - Lockman",
+      "origin": "United States of America"
+    }
+  }
+}

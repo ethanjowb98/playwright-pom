@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "fcecfb54-64e1-469d-b7bb-e283b544a08c",
+    "order_number": "O24299",
+    "status": "pending",
+    "total_amount": 1.66,
+    "created_at": "2026-12-23T09:24:43.708608+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-uem0e02u Frozen Silk Hat",
+        "category": "other",
+        "quantity": 1,
+        "price": 1.66,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

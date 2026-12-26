@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-8718joks Ergonomic Granite Tuna",
+    "category": "snacks",
+    "price": 34.03,
+    "stock": 24,
+    "details": {
+      "brand": "Hayes Group",
+      "origin": "Indonesia"
+    }
+  }
+}

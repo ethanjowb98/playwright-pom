@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-tyx0m84w sort Charlie",
+    "category": "snacks",
+    "price": 6.63,
+    "stock": 46,
+    "details": {
+      "brand": "Volkman, Shields-Herzog and Ondricka",
+      "origin": "Kiribati"
+    }
+  }
+}

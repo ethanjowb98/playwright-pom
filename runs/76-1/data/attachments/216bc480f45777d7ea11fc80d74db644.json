@@ -1,0 +1,15 @@
+{
+  "id": "fb05d98e-49ec-4e2f-8cc3-bafabfae6209",
+  "product_name": "QA-8-u6f7pxuv sort Charlie",
+  "category": "meat-seafood",
+  "price": 6.49,
+  "stock": 50,
+  "details": {
+    "brand": "Beahan - Stiedemann",
+    "origin": "Palestine"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:22.145791+00:00"
+}

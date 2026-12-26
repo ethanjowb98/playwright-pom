@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6ebazt93 Intelligent Bronze Mouse",
+    "category": "other",
+    "price": 11.65,
+    "stock": 36,
+    "details": {
+      "brand": "Kulas, Weimann and Heaney",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

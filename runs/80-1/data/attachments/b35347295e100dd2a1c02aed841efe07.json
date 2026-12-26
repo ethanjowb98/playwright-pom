@@ -1,0 +1,15 @@
+{
+  "id": "ddcc9a6e-b0dc-4b32-92c0-95e95a0a65ae",
+  "product_name": "QA-1-q34u049b Ergonomic Cotton Salad",
+  "category": "snacks",
+  "price": 33.06,
+  "stock": 45,
+  "details": {
+    "brand": "Hudson - Yundt",
+    "origin": "Norfolk Island"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:55:43.056328+00:00"
+}

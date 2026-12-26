@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-xymmuyiv Awesome Bronze Keyboard",
+    "category": "frozen",
+    "price": 39.22,
+    "stock": 10,
+    "details": {
+      "brand": "Thompson, Herzog and Jenkins",
+      "origin": "Brazil"
+    },
+    "weighted": true
+  }
+}

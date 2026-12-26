@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pz37hgap Luxurious Ceramic Hat",
+    "category": "bakery",
+    "price": 39.4,
+    "stock": 49,
+    "details": {
+      "brand": "White - Lockman",
+      "origin": "Central African Republic"
+    }
+  }
+}

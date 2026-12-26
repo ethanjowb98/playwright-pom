@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u7awbvgu sort Charlie",
+    "category": "dairy-eggs",
+    "price": 15.48,
+    "stock": 30,
+    "details": {
+      "brand": "Swaniawski-Dickens - Lakin",
+      "origin": "Armenia"
+    }
+  }
+}

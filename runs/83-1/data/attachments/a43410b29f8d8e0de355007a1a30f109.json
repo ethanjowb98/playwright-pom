@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "efd35da8-ae51-4282-9eb5-3d18cac6f394",
+      "product_id": "51c238d0-6821-42f0-be4d-4dff4faebd33",
+      "product_name": "QA-1-85iomkck Awesome Bronze Cheese",
+      "price": 18.72,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-24T09:41:06.46995+00:00",
+      "updated_at": "2026-12-24T09:41:08.272692+00:00"
+    }
+  ]
+}

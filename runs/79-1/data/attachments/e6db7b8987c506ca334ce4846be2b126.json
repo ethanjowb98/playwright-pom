@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-1ikiowfd sort Charlie",
+    "category": "pantry",
+    "price": 24.12,
+    "stock": 30,
+    "details": {
+      "brand": "Tromp Inc",
+      "origin": "Sint Maarten"
+    }
+  }
+}

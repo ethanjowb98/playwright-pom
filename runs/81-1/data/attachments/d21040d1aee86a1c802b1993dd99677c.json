@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fwvbxbcf Refined Rubber Hat",
+    "category": "fresh-produce",
+    "price": 5.94,
+    "stock": 10,
+    "details": {
+      "brand": "Franey, Larkin and Cruickshank",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

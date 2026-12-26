@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-l3ohhxvn Gorgeous Steel Soap",
+    "category": "frozen",
+    "price": 28.96,
+    "stock": 27,
+    "details": {
+      "brand": "Klein and Sons",
+      "origin": "Italy"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

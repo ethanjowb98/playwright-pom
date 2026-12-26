@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-amp6oxf7 Fantastic Cotton Keyboard",
+    "category": "pantry",
+    "price": 18.93,
+    "stock": 39,
+    "details": {
+      "brand": "Crist, Steuber and Haag",
+      "origin": "Bahrain"
+    }
+  }
+}

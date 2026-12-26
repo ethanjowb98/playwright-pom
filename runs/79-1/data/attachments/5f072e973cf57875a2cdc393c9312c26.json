@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-dn9qpmhj Handcrafted Aluminum Shoes",
+    "category": "meat-seafood",
+    "price": 41.64,
+    "stock": 27,
+    "details": {
+      "brand": "Pouros Inc",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

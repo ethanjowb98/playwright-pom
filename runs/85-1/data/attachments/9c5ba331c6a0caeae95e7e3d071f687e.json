@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ve2vrgzl Incredible Plastic Bacon",
+    "category": "snacks",
+    "price": 30.94,
+    "stock": 40,
+    "details": {
+      "brand": "Kemmer - Watsica",
+      "origin": "Ecuador"
+    }
+  }
+}

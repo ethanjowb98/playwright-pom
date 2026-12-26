@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5xyezfe0 Intelligent Steel Hat",
+    "category": "snacks",
+    "price": 3.56,
+    "stock": 12,
+    "details": {
+      "brand": "Murphy Inc",
+      "origin": "French Southern Territories"
+    }
+  }
+}

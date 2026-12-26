@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p8tvoqsl Tasty Rubber Sausages",
+    "category": "fresh-produce",
+    "price": 32.29,
+    "stock": 38,
+    "details": {
+      "brand": "Kilback Inc",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

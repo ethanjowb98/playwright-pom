@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zpxyrbhx Luxurious Bamboo Towels",
+    "category": "pantry",
+    "price": 35.52,
+    "stock": 37,
+    "details": {
+      "brand": "Stehr - Senger",
+      "origin": "Vietnam"
+    }
+  }
+}

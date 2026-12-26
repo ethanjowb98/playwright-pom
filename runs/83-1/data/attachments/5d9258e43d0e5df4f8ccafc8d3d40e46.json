@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-s5ua28h7 Gorgeous Bronze Gloves",
+    "category": "bakery",
+    "price": 17.1,
+    "stock": 26,
+    "details": {
+      "brand": "Larson, Hoppe and Vandervort",
+      "origin": "Jamaica"
+    }
+  }
+}

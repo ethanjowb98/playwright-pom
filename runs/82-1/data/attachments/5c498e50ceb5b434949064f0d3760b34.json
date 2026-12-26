@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gfu6n683 Handcrafted Marble Table",
+    "category": "beverages",
+    "price": 40.74,
+    "stock": 28,
+    "details": {
+      "brand": "Beahan - Vandervort",
+      "origin": "Montserrat"
+    }
+  }
+}

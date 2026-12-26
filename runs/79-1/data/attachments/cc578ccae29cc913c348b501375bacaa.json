@@ -1,0 +1,15 @@
+{
+  "id": "19c9a743-8ea1-4724-84d3-fe76a0bac2bc",
+  "product_name": "QA-1-wiv3v52d Sleek Metal Table",
+  "category": "beverages",
+  "price": 41.18,
+  "stock": 2,
+  "details": {
+    "brand": "Bogisich Group",
+    "origin": "Mexico"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:59.761954+00:00"
+}

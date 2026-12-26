@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-bfbkolgz Ergonomic Gold Ball",
+    "category": "frozen",
+    "price": 35.14,
+    "stock": 45,
+    "details": {
+      "brand": "Schroeder, Oberbrunner and VonRueden",
+      "origin": "Gabon"
+    },
+    "weighted": false
+  }
+}

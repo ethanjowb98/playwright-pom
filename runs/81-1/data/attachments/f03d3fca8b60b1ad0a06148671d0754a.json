@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-w8hp4zqa Handcrafted Ceramic Sausages",
+    "category": "bakery",
+    "price": 22.2,
+    "stock": 25,
+    "details": {
+      "brand": "Wisozk, Rowe and Kuhlman",
+      "origin": "Andorra"
+    }
+  }
+}

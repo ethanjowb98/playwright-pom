@@ -1,0 +1,15 @@
+{
+  "id": "430ab527-2581-47b7-a1b1-37b40595f248",
+  "product_name": "QA-1-k3wkumio Frozen Cotton Salad",
+  "category": "frozen",
+  "price": 38.94,
+  "stock": 33,
+  "details": {
+    "brand": "Ledner, Goyette and Volkman",
+    "origin": "Serbia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:42:10.689135+00:00"
+}

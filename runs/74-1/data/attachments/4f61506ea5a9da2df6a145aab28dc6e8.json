@@ -1,0 +1,15 @@
+{
+  "id": "d2135f02-a9f2-4e29-a2f4-4f1151278733",
+  "product_name": "QA-1-n37plvw8 Bespoke Bamboo Chicken",
+  "category": "meat-seafood",
+  "price": 2.91,
+  "stock": 15,
+  "details": {
+    "brand": "Quigley, Treutel and Nikolaus",
+    "origin": "Georgia"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:03.981405+00:00"
+}

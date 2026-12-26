@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hrsjox19 Unbranded Bamboo Towels",
+    "category": "pantry",
+    "price": 49.73,
+    "stock": 33,
+    "details": {
+      "brand": "Douglas, Legros and O'Hara",
+      "origin": "Montenegro"
+    },
+    "weighted": true
+  }
+}

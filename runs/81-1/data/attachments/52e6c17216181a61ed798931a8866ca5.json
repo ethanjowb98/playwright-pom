@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tfgh081z Bespoke Rubber Cheese",
+    "category": "frozen",
+    "price": 16.82,
+    "stock": 11,
+    "details": {
+      "brand": "Yundt and Sons",
+      "origin": "Iran"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

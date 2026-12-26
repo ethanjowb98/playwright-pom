@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r5atdkqt Handmade Gold Soap",
+    "category": "snacks",
+    "price": 48.06,
+    "stock": 41,
+    "details": {
+      "brand": "Metz-Schamberger, Zulauf and Leffler",
+      "origin": "Niger"
+    }
+  }
+}

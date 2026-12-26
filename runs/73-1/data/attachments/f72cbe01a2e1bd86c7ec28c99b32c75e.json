@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-u5om1xl1 Awesome Ceramic Ball",
+    "category": "pantry",
+    "price": 27.45,
+    "stock": 13,
+    "details": {
+      "brand": "Williamson, Lesch and Jerde",
+      "origin": "Turkey"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

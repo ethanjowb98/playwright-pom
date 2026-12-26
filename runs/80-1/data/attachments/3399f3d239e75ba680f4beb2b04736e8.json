@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a5v0bjyr Licensed Bamboo Fish",
+    "category": "dairy-eggs",
+    "price": 47.8,
+    "stock": 2,
+    "details": {
+      "brand": "Tromp - Hodkiewicz",
+      "origin": "Côte d'Ivoire"
+    }
+  }
+}

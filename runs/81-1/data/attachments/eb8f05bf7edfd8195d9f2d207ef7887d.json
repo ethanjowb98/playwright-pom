@@ -1,0 +1,15 @@
+{
+  "id": "48737ca3-9a2a-47b3-b282-4420ede9ef41",
+  "product_name": "QA-1-ss3vf3eo Tasty Aluminum Pants",
+  "category": "meat-seafood",
+  "price": 28.59,
+  "stock": 2,
+  "details": {
+    "brand": "Frami and Sons",
+    "origin": "Maldives"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:43:11.037041+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "message": "Order updated",
+  "order": {
+    "id": "87b7e8c7-1bd8-4793-a470-186ee847aee9",
+    "user_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "status": "processing",
+    "total_amount": 102.39,
+    "notes": null,
+    "created_at": "2026-12-24T09:39:50.395159+00:00",
+    "updated_at": "2026-12-24T09:39:50.395159+00:00",
+    "order_number": "O25146"
+  }
+}

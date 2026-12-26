@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-skhypx5r Gorgeous Marble Tuna",
+    "category": "meat-seafood",
+    "price": 5.55,
+    "stock": 0,
+    "details": {
+      "brand": "Upton Group",
+      "origin": "Turkey"
+    }
+  }
+}

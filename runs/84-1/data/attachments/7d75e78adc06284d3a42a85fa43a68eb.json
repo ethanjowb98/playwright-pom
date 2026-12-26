@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-41u3g5r6 Gorgeous Cotton Gloves",
+    "category": "frozen",
+    "price": 37.12,
+    "stock": 30,
+    "details": {
+      "brand": "Stroman, Dooley and Dach",
+      "origin": "Indonesia"
+    }
+  }
+}

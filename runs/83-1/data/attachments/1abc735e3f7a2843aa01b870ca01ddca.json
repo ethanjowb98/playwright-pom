@@ -1,0 +1,15 @@
+{
+  "id": "f672c2e5-7089-425b-9ce9-046e70765010",
+  "product_name": "QA-5-uuvwd9ai Tasty Bamboo Mouse",
+  "category": "bakery",
+  "price": 19.47,
+  "stock": 40,
+  "details": {
+    "brand": "Hettinger, Roob and Kessler",
+    "origin": "Tanzania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:39:05.30568+00:00"
+}

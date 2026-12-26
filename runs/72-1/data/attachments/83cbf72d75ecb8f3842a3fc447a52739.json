@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-815rtkc2 Elegant Bronze Shoes",
+    "price": 28.11,
+    "stock": 22,
+    "details": {
+      "brand": "Larkin and Sons",
+      "origin": "Latvia"
+    }
+  }
+}

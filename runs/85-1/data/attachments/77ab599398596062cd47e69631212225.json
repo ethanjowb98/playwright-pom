@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "8bb71ba9-9eb1-41ff-811d-22f02e32dcff",
+    "order_number": "O70093",
+    "status": "pending",
+    "total_amount": 19.48,
+    "created_at": "2026-12-26T09:17:38.441736+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-ukofjb7f Unbranded Silk Table",
+        "category": "household",
+        "quantity": 1,
+        "price": 19.48,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

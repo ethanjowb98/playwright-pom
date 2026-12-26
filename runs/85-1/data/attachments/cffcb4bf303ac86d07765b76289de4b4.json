@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-htwu78ql Fresh Rubber Table",
+    "category": "bakery",
+    "price": 23.08,
+    "stock": 27,
+    "details": {
+      "brand": "Altenwerth Inc",
+      "origin": "Singapore"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

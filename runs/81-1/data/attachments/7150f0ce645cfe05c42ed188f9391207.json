@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-76bs3aus Refined Metal Hat",
+    "category": "snacks",
+    "price": 32.66,
+    "stock": 16,
+    "details": {
+      "brand": "Jones, Koepp and Herman",
+      "origin": "Botswana"
+    }
+  }
+}

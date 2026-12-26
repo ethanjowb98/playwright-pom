@@ -1,0 +1,15 @@
+{
+  "id": "8ac34197-96dd-43c2-9116-4bffd792fc05",
+  "product_name": "QA-5-er8nn07g Gorgeous Steel Chair",
+  "category": "bakery",
+  "price": 49.95,
+  "stock": 49,
+  "details": {
+    "brand": "Heaney LLC",
+    "origin": "Bahamas"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:19.250874+00:00"
+}

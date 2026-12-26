@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z57fr90n Generic Gold Keyboard",
+    "category": "frozen",
+    "price": 24.1,
+    "stock": 27,
+    "details": {
+      "brand": "Torphy, McDermott and Schulist",
+      "origin": "Saint Helena"
+    }
+  }
+}

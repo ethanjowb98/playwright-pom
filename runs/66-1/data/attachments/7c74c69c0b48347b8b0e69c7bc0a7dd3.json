@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "a93e39f7-2c63-44b4-b062-b778329ae7da",
+    "order_number": "O86657",
+    "status": "pending",
+    "total_amount": 53.25,
+    "created_at": "2026-12-07T12:23:53.027718+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-dgjtol22 Handcrafted Bronze Salad",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 17.75,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

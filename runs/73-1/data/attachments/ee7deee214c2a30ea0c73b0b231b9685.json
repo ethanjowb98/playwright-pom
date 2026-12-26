@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-tcgpigzi Frozen Ceramic Mouse",
+    "category": "bakery",
+    "price": 2.41,
+    "stock": 2,
+    "details": {
+      "brand": "Spinka LLC",
+      "origin": "Wallis and Futuna"
+    }
+  }
+}

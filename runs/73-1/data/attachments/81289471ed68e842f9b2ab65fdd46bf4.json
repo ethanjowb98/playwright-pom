@@ -1,0 +1,15 @@
+{
+  "id": "813c0146-02cd-489a-9dab-e9ae986df912",
+  "product_name": "QA-3-z873pscd Intelligent Plastic Chair",
+  "category": "fresh-produce",
+  "price": 7.74,
+  "stock": 36,
+  "details": {
+    "brand": "Daniel Group",
+    "origin": "Bermuda"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:35.560705+00:00"
+}

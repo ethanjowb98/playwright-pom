@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-yedfnm1x Handcrafted Granite Ball",
+    "category": "frozen",
+    "price": 15.15,
+    "stock": 0,
+    "details": {
+      "brand": "Greenfelder - Simonis",
+      "origin": "Central African Republic"
+    }
+  }
+}

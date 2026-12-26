@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-maw0r1t8 Fantastic Rubber Ball",
+    "category": "other",
+    "price": 44.02,
+    "stock": 35,
+    "details": {
+      "brand": "Carter and Sons",
+      "origin": "China"
+    }
+  }
+}

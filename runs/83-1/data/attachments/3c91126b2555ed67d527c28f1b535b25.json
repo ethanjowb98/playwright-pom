@@ -1,0 +1,15 @@
+{
+  "id": "d0b677c7-e01a-480d-9f26-555af08c9b70",
+  "product_name": "QA-1-vdb2xsv3 Oriental Aluminum Cheese",
+  "category": "other",
+  "price": 47.64,
+  "stock": 47,
+  "details": {
+    "brand": "Johnston, Zulauf and Little",
+    "origin": "Slovakia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:40:54.420188+00:00"
+}

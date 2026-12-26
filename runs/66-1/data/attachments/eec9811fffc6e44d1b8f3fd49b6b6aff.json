@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-8f1rumpm Awesome Gold Mouse",
+    "category": "pantry",
+    "price": 32.02,
+    "stock": "x",
+    "details": {
+      "brand": "Beer, Smith and Pacocha",
+      "origin": "Antarctica"
+    }
+  }
+}

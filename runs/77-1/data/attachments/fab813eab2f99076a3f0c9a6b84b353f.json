@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-jhqgd1oh Luxurious Silk Pizza",
+    "category": "beverages",
+    "price": 13.92,
+    "stock": 46,
+    "details": {
+      "brand": "O'Reilly Group",
+      "origin": "Moldova"
+    }
+  }
+}

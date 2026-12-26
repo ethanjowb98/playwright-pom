@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dkvex4n2 Small Gold Pizza",
+    "category": "other",
+    "price": 24.12,
+    "stock": 46,
+    "details": {
+      "brand": "Fisher-Ernser LLC",
+      "origin": "Saint Vincent and the Grenadines"
+    }
+  }
+}

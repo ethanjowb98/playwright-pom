@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-z43zjwrj Elegant Rubber Soap",
+    "category": "household",
+    "price": 45.38,
+    "stock": 49,
+    "details": {
+      "brand": "Schmidt Inc",
+      "origin": "Saint Martin"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

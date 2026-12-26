@@ -1,0 +1,15 @@
+{
+  "id": "9337f011-ba73-404b-a326-8e79b1952c0a",
+  "product_name": "QA-8-g29jt453 sort Alpha",
+  "category": "beverages",
+  "price": 26.69,
+  "stock": 18,
+  "details": {
+    "brand": "Ruecker and Sons",
+    "origin": "Bahamas"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:28.6346+00:00"
+}

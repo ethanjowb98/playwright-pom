@@ -1,0 +1,19 @@
+{
+  "id": "f701661b-45af-4c24-9aa9-8e8bad2fcfc8",
+  "order_number": "O35086",
+  "status": "cancelled",
+  "total_amount": 53.74,
+  "notes": null,
+  "created_at": "2026-12-17T09:04:53.049841+00:00",
+  "updated_at": "2026-12-17T09:04:53.049841+00:00",
+  "items": [
+    {
+      "product_id": "4d55dfb0-cfa7-4d97-a507-85c7452923f7",
+      "product_name": "QA-1-kiiom500 Soft Steel Bike",
+      "category": "fresh-produce",
+      "quantity": 2,
+      "price": 26.87,
+      "temperature_zone": null
+    }
+  ]
+}

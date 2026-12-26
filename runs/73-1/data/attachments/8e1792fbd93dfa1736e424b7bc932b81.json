@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0dmxdss6 Sleek Steel Ball",
+    "category": "pantry",
+    "price": 12.41,
+    "stock": 49,
+    "details": {
+      "brand": "Osinski, Braun and Tremblay",
+      "origin": "Samoa"
+    }
+  }
+}

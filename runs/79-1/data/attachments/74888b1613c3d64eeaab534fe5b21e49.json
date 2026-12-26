@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-hbr5376n sort Charlie",
+    "category": "household",
+    "price": 40.96,
+    "stock": 32,
+    "details": {
+      "brand": "Macejkovic, Weber and Lindgren",
+      "origin": "United States of America"
+    }
+  }
+}

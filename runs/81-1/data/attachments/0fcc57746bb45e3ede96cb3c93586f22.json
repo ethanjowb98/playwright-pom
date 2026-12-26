@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-lk6lsfl2 Ergonomic Rubber Table",
+    "category": "frozen",
+    "price": 8.25,
+    "stock": 24,
+    "details": {
+      "brand": "Homenick - Simonis-Witting",
+      "origin": "Hong Kong"
+    }
+  }
+}

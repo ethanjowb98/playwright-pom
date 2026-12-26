@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-l1wcur6q Luxurious Silk Pants",
+    "category": "bakery",
+    "price": 9.44,
+    "stock": 36,
+    "details": {
+      "brand": "Bauch - Steuber",
+      "origin": "Egypt"
+    }
+  }
+}

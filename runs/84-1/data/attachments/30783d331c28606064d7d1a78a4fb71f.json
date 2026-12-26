@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ytswvrwt Awesome Silk Chair",
+    "category": "meat-seafood",
+    "price": 8.25,
+    "stock": 50,
+    "details": {
+      "brand": "Schaden - Altenwerth",
+      "origin": "Uganda"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "013fd7d5-23fb-44f9-81b2-e988ea7afb36",
+  "product_name": "QA-1-ax7t66h5 Rustic Marble Pizza",
+  "category": "other",
+  "price": 38.45,
+  "stock": 47,
+  "details": {
+    "brand": "Beier, Harber and Kemmer",
+    "origin": "United Arab Emirates"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:24:05.494033+00:00"
+}

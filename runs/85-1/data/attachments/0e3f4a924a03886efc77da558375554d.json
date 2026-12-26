@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-jhdppyns Oriental Granite Shirt",
+    "category": "household",
+    "price": 8.96,
+    "stock": 12,
+    "details": {
+      "brand": "Cronin, Quigley and Jast",
+      "origin": "Guam"
+    }
+  }
+}

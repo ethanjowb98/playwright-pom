@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c69ec232-37d7-4bcf-889b-0cfaf20d44a9",
+    "order_number": "O85175",
+    "status": "pending",
+    "total_amount": 164.14,
+    "created_at": "2026-12-21T09:56:13.200301+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-c7zx4g5w Electronic Gold Salad",
+        "category": "bakery",
+        "quantity": 3,
+        "price": 46.73,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-wpnunbqd Sleek Granite Shirt",
+        "category": "beverages",
+        "quantity": 1,
+        "price": 23.95,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-mbfap2a7 sort Bravo",
+    "category": "beverages",
+    "price": 34.14,
+    "stock": 23,
+    "details": {
+      "brand": "Mante, Olson and Haley",
+      "origin": "Tokelau"
+    }
+  }
+}

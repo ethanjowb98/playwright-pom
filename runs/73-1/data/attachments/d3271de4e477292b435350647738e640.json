@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-5t58w6sq Electronic Ceramic Chips",
+    "category": "fresh-produce",
+    "price": 4.34,
+    "stock": 0,
+    "details": {
+      "brand": "Feil - Feeney-Davis",
+      "origin": "Cameroon"
+    }
+  }
+}

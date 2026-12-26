@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nttzmi72 Generic Silk Computer",
+    "category": "dairy-eggs",
+    "price": 10.97,
+    "stock": 49,
+    "details": {
+      "brand": "Haley - Krajcik",
+      "origin": "Moldova"
+    }
+  }
+}

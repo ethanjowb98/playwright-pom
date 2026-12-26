@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l44silbo Handcrafted Gold Fish",
+    "category": "beverages",
+    "price": 49.11,
+    "stock": 40,
+    "details": {
+      "brand": "Ankunding and Sons",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f1bgzobs Tasty Rubber Table",
+    "category": "beverages",
+    "price": 49.73,
+    "stock": 19,
+    "details": {
+      "brand": "Casper, Considine and Dach",
+      "origin": "Sweden"
+    }
+  }
+}

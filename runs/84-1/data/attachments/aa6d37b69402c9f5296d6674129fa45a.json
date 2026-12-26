@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "32c309e2-6bda-4550-b772-83a4b7151071",
+      "product_id": "6a755ad2-3781-4e9e-8023-53bd9eb9c715",
+      "product_name": "QA-1-41u3g5r6 Gorgeous Cotton Gloves",
+      "price": 37.12,
+      "category": "frozen",
+      "quantity": 3,
+      "created_at": "2026-12-25T09:45:59.026976+00:00",
+      "updated_at": "2026-12-25T09:45:59.026976+00:00"
+    },
+    {
+      "id": "1ab7e6b9-e4e4-4d00-9b17-6e413d20110b",
+      "product_id": "a6554434-225b-4050-8643-a9c011e73933",
+      "product_name": "QA-1-oia9oqrw Sleek Metal Car",
+      "price": 48.36,
+      "category": "other",
+      "quantity": 1,
+      "created_at": "2026-12-25T09:45:59.59753+00:00",
+      "updated_at": "2026-12-25T09:45:59.59753+00:00"
+    }
+  ]
+}

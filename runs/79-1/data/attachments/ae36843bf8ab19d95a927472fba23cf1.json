@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ca891b56-53a4-46cf-8d68-6b2fdab0a76a",
+    "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+    "name": "QA-2-r0fjiru8 Licensed Ceramic Fish",
+    "category": "snacks",
+    "price": 37.35,
+    "details": {
+      "brand": "Renner - Wintheiser",
+      "origin": "Spain"
+    },
+    "created_at": "2026-12-20T08:52:58.488157+00:00",
+    "temperature_zone": null,
+    "weighted": false,
+    "stock": 30
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kitttru9 Handmade Wooden Chair",
+    "category": "other",
+    "price": 39.47,
+    "stock": 18,
+    "details": {
+      "brand": "Dickens Group",
+      "origin": "United States of America"
+    }
+  }
+}

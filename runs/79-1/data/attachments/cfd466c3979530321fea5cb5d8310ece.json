@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "769fa2ca-e089-4db1-a8bb-37333ae67c4e",
+      "product_id": "543fa4c9-634d-4084-8f99-e87255755907",
+      "product_name": "QA-1-2nk5p0al Generic Steel Shoes",
+      "price": 23.06,
+      "category": "beverages",
+      "quantity": 1,
+      "created_at": "2026-12-20T08:57:12.629662+00:00",
+      "updated_at": "2026-12-20T08:57:12.629662+00:00"
+    },
+    {
+      "id": "a69163e9-0725-4f38-a0e3-b6f1cbf50314",
+      "product_id": "382c99dd-6be5-4547-91bc-a0017fba48bb",
+      "product_name": "QA-1-0q962lzn Tasty Marble Gloves",
+      "price": 39.72,
+      "category": "meat-seafood",
+      "quantity": 2,
+      "created_at": "2026-12-20T08:57:13.209657+00:00",
+      "updated_at": "2026-12-20T08:57:13.209657+00:00"
+    }
+  ]
+}

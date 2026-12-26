@@ -1,0 +1,15 @@
+{
+  "id": "4a08a538-63c6-469f-bb28-baafa9cfda3c",
+  "product_name": "QA-3-3nwzu8ar Frozen Bronze Fish",
+  "category": "pantry",
+  "price": 30.58,
+  "stock": 46,
+  "details": {
+    "brand": "Jaskolski-Green, Legros and Hoeger",
+    "origin": "Trinidad and Tobago"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:42.45239+00:00"
+}

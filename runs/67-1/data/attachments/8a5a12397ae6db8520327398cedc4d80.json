@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ufssy8xw Elegant Gold Ball",
+    "category": "beverages",
+    "price": 38.04,
+    "stock": 19,
+    "details": {
+      "brand": "West Group",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

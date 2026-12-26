@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hgyt77xg Fantastic Marble Shirt",
+    "category": "fresh-produce",
+    "price": 37.2,
+    "stock": 37,
+    "details": {
+      "brand": "Ernser - Jaskolski",
+      "origin": "Saint Martin"
+    }
+  }
+}

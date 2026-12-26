@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-r8p8uvhg Luxurious Cotton Chicken",
+    "category": "fresh-produce",
+    "price": 46.52,
+    "stock": 17,
+    "details": {
+      "brand": "Johnson and Sons",
+      "origin": "Benin"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

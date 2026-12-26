@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2egc0szx Modern Wooden Chips",
+    "category": "other",
+    "price": 19.52,
+    "stock": 25,
+    "details": {
+      "brand": "Roob - Cassin",
+      "origin": "Grenada"
+    }
+  }
+}

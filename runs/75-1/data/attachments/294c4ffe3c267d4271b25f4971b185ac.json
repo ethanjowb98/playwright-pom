@@ -1,0 +1,15 @@
+{
+  "id": "0bf8bafe-08cb-40e3-aad5-1a8926dd9e5d",
+  "product_name": "QA-1-ej01t2v5 Generic Bamboo Pizza",
+  "category": "pantry",
+  "price": 16.35,
+  "stock": 32,
+  "details": {
+    "brand": "Corkery Group",
+    "origin": "New Caledonia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:55:40.141793+00:00"
+}

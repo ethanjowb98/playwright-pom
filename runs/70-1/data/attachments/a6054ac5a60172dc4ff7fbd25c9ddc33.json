@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-almvzuu0 Bespoke Cotton Bike",
+    "category": "frozen",
+    "price": 11.2,
+    "stock": 45,
+    "details": {
+      "brand": "Rippin-O'Kon LLC",
+      "origin": "Luxembourg"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

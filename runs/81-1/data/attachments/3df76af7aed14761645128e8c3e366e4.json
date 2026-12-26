@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0miekk6e Luxurious Metal Hat",
+    "category": "dairy-eggs",
+    "price": 24.67,
+    "stock": 38,
+    "details": {
+      "brand": "Gibson - Altenwerth",
+      "origin": "Panama"
+    }
+  }
+}

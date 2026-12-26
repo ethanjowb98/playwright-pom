@@ -1,0 +1,15 @@
+{
+  "id": "22efc445-fdae-4085-aebb-6d4fbb23b408",
+  "product_name": "QA-1-g0uh3kjd Modern Plastic Hat",
+  "category": "bakery",
+  "price": 14.17,
+  "stock": 17,
+  "details": {
+    "brand": "Nitzsche and Sons",
+    "origin": "Italy"
+  },
+  "temperature_zone": "Room Temperature",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:37.733453+00:00"
+}

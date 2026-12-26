@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "25feef3f-c917-41c9-b222-1711a01d0220",
+      "product_id": "b4edd957-3a8f-4ee4-a9d6-30f3b7d12c3f",
+      "product_name": "QA-1-9748p254 Generic Wooden Chair",
+      "price": 7.79,
+      "category": "beverages",
+      "quantity": 1,
+      "created_at": "2026-12-24T09:39:29.391968+00:00",
+      "updated_at": "2026-12-24T09:39:29.391968+00:00"
+    },
+    {
+      "id": "4e15a9fc-489a-4b9a-becc-b745748ef624",
+      "product_id": "141ad03c-dee1-4c39-8f01-38ebdc79f7ab",
+      "product_name": "QA-1-f8ju0k2a Oriental Granite Hat",
+      "price": 9.99,
+      "category": "other",
+      "quantity": 3,
+      "created_at": "2026-12-24T09:39:30.021945+00:00",
+      "updated_at": "2026-12-24T09:39:30.021945+00:00"
+    }
+  ]
+}

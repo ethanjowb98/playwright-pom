@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-or2ppyjl Incredible Metal Sausages",
+    "category": "frozen",
+    "price": 18.27,
+    "stock": 14,
+    "details": {
+      "brand": "Davis Group",
+      "origin": "Mali"
+    }
+  }
+}

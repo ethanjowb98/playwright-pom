@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cr40xuss Unbranded Bamboo Shirt",
+    "category": "other",
+    "price": 35.07,
+    "stock": 29,
+    "details": {
+      "brand": "Green and Sons",
+      "origin": "Brazil"
+    }
+  }
+}

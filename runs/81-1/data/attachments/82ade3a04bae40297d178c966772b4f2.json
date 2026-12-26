@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-utcr16li sort Bravo",
+    "category": "other",
+    "price": 22.06,
+    "stock": 33,
+    "details": {
+      "brand": "Kassulke LLC",
+      "origin": "Gabon"
+    }
+  }
+}

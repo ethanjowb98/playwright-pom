@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-pddwwyhd Recycled Silk Keyboard",
+    "category": "meat-seafood",
+    "price": 11.58,
+    "stock": 34,
+    "details": {
+      "brand": "Crooks, Nolan and Runte",
+      "origin": "Equatorial Guinea"
+    },
+    "weighted": false
+  }
+}

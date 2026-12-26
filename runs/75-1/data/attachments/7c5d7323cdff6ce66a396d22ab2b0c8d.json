@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-bztdzzb6 sort Bravo",
+    "category": "other",
+    "price": 30.9,
+    "stock": 26,
+    "details": {
+      "brand": "McClure, Schimmel and Durgan",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z1jdco1z Licensed Cotton Tuna",
+    "category": "household",
+    "price": 28.71,
+    "stock": 25,
+    "details": {
+      "brand": "Nikolaus - Hackett-Ruecker",
+      "origin": "Cape Verde"
+    }
+  }
+}

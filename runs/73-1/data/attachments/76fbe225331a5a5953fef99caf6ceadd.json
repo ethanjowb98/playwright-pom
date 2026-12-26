@@ -1,0 +1,15 @@
+{
+  "id": "08e7bfd7-40b9-4430-8795-c4e40bc4eb28",
+  "product_name": "QA-1-wawikb6l Tasty Cotton Hat",
+  "category": "dairy-eggs",
+  "price": 41.78,
+  "stock": 15,
+  "details": {
+    "brand": "Conroy - Mayer",
+    "origin": "Argentina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:13:46.481942+00:00"
+}

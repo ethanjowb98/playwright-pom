@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-jkzqnjpl Frozen Ceramic Salad",
+    "category": "snacks",
+    "price": 24.08,
+    "stock": 17,
+    "details": {
+      "brand": "Runolfsson Inc",
+      "origin": "Tokelau"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-wkpb5jfa Elegant Steel Fish",
+    "category": "snacks",
+    "price": 39.83,
+    "stock": 38,
+    "details": {
+      "brand": "Daniel and Sons",
+      "origin": "Argentina"
+    }
+  }
+}

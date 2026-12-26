@@ -1,0 +1,15 @@
+{
+  "id": "5473b28b-45b7-47b3-9ac7-75130a876007",
+  "product_name": "QA-1-9nm3cjy8 Generic Plastic Pizza",
+  "category": "bakery",
+  "price": 16.13,
+  "stock": 11,
+  "details": {
+    "brand": "Kuhlman - Gislason",
+    "origin": "Moldova"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:43:38.833513+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-03w8igu6 Handmade Marble Tuna",
+    "category": "bakery",
+    "price": 8.58,
+    "stock": 43,
+    "details": {
+      "brand": "Ledner - Stanton",
+      "origin": "Faroe Islands"
+    }
+  }
+}

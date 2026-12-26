@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "c18532dd-36c6-40f9-9747-91c9768b5b5f",
+      "product_id": "cd2a0863-19dd-4c30-adad-59acd0f0a6af",
+      "product_name": "QA-1-jmtrz02a Electronic Marble Chair",
+      "price": 27.66,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-16T13:56:06.894027+00:00",
+      "updated_at": "2026-12-16T13:56:06.894027+00:00"
+    },
+    {
+      "id": "fef81f6a-c89d-46b9-8dbd-3df2aab6bc49",
+      "product_id": "62a529fb-5017-4577-a13c-107fee0e7aa5",
+      "product_name": "QA-1-pa5g2gqa Rustic Metal Towels",
+      "price": 22.1,
+      "category": "bakery",
+      "quantity": 2,
+      "created_at": "2026-12-16T13:56:07.59631+00:00",
+      "updated_at": "2026-12-16T13:56:07.59631+00:00"
+    }
+  ]
+}

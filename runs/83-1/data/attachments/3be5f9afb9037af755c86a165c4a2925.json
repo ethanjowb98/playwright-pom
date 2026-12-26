@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-yi11p8mr Small Silk Sausages",
+    "category": "frozen",
+    "price": 10.59,
+    "stock": 40,
+    "details": {
+      "brand": "Frami Group",
+      "origin": "Armenia"
+    }
+  }
+}

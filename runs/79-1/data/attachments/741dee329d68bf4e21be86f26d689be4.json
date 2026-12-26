@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-h4bsew3d Electronic Plastic Chips",
+    "category": "pantry",
+    "price": 28.47,
+    "stock": 25,
+    "details": {
+      "brand": "Schmeler - Beahan",
+      "origin": "Sri Lanka"
+    }
+  }
+}

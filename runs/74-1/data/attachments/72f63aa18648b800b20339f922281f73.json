@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6oa4dvrd Bespoke Granite Ball",
+    "category": "other",
+    "price": 19.08,
+    "stock": 39,
+    "details": {
+      "brand": "Lynch and Sons",
+      "origin": "Venezuela"
+    }
+  }
+}

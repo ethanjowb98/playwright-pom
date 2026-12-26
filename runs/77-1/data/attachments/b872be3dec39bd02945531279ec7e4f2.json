@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "f5c7e95e-7960-4a77-9d81-27ce934c08c0",
+      "product_id": "d7a25e88-22d0-4449-a3d4-ab468260a0fd",
+      "product_name": "QA-1-80fhw4m9 Fresh Bamboo Car",
+      "price": 6.34,
+      "category": "bakery",
+      "quantity": 3,
+      "created_at": "2026-12-18T09:00:17.763282+00:00",
+      "updated_at": "2026-12-18T09:00:18.418968+00:00"
+    }
+  ]
+}

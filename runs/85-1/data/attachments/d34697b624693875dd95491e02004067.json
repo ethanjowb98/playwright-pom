@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0jrklxx0 Modern Silk Salad",
+    "category": "other",
+    "price": 39.63,
+    "stock": 25,
+    "details": {
+      "brand": "Champlin Inc",
+      "origin": "Marshall Islands"
+    }
+  }
+}

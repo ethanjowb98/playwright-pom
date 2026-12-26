@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9l4j13nw Frozen Steel Salad",
+    "category": "pantry",
+    "price": 17.11,
+    "stock": 45,
+    "details": {
+      "brand": "Zieme - Ward",
+      "origin": "Sweden"
+    }
+  }
+}

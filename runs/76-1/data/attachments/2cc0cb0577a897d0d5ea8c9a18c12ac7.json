@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-m2zy6qph Bespoke Concrete Chicken",
+    "category": "frozen",
+    "price": 29.9,
+    "stock": 46,
+    "details": {
+      "brand": "Goodwin - Abernathy",
+      "origin": "Malta"
+    }
+  }
+}

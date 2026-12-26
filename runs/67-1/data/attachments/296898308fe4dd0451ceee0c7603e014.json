@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-209vfmkz Practical Gold Soap",
+    "category": "pantry",
+    "price": 26.44,
+    "stock": 33,
+    "details": {
+      "brand": "Frami, Shields-D'Amore and Parisian",
+      "origin": "Botswana"
+    }
+  }
+}

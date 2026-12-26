@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-u87vfw59 Refined Silk Sausages",
+    "category": "pantry",
+    "price": 16.11,
+    "stock": 11,
+    "details": {
+      "brand": "Roberts - McLaughlin-Langworth",
+      "origin": "Sierra Leone"
+    }
+  }
+}

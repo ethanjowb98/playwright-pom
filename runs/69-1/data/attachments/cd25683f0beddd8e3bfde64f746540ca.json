@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b4mh3v3y Recycled Aluminum Tuna",
+    "category": "frozen",
+    "price": 41.73,
+    "stock": 42,
+    "details": {
+      "brand": "Cummerata Inc",
+      "origin": "Kiribati"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

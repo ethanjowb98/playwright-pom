@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2hkfhyh5 Refined Cotton Bike",
+    "category": "bakery",
+    "price": 42.13,
+    "stock": 49,
+    "details": {
+      "brand": "Shanahan - Windler-Bode",
+      "origin": "Gibraltar"
+    }
+  }
+}

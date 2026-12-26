@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hmhz2m4o Small Metal Salad",
+    "category": "fresh-produce",
+    "price": 27.37,
+    "stock": 37,
+    "details": {
+      "brand": "Schmidt Group",
+      "origin": "Solomon Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4ur9evp2 Oriental Concrete Pants",
+    "category": "beverages",
+    "price": 39.4,
+    "stock": 38,
+    "details": {
+      "brand": "Larson LLC",
+      "origin": "Cambodia"
+    }
+  }
+}

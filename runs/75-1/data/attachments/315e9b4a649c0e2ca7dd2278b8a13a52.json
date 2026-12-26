@@ -1,0 +1,15 @@
+{
+  "id": "68c60d2f-2515-4b2f-9e45-af33f76eb911",
+  "product_name": "QA-3-fuo3qs1w sort Charlie",
+  "category": "fresh-produce",
+  "price": 42.62,
+  "stock": 25,
+  "details": {
+    "brand": "Prosacco, Schiller and Gislason",
+    "origin": "Mauritania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:33.382282+00:00"
+}

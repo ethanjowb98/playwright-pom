@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "9d3adfd1-6165-4c09-ad51-a4b28db8907e",
+      "product_id": "d5ebe435-fd74-4abe-9b87-f3905537a836",
+      "product_name": "QA-1-vin41ph0 Modern Cotton Cheese",
+      "price": 2.49,
+      "category": "beverages",
+      "quantity": 3,
+      "created_at": "2026-12-22T09:45:12.732411+00:00",
+      "updated_at": "2026-12-22T09:45:12.732411+00:00"
+    },
+    {
+      "id": "62cd6c0b-c8fb-4de3-8e60-71fb99510858",
+      "product_id": "338531af-5bb3-439e-ad7e-cb52660f049e",
+      "product_name": "QA-1-r4dn0lnh Rustic Wooden Table",
+      "price": 2.84,
+      "category": "household",
+      "quantity": 1,
+      "created_at": "2026-12-22T09:45:14.065728+00:00",
+      "updated_at": "2026-12-22T09:45:14.065728+00:00"
+    }
+  ]
+}

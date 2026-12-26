@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xsl2ggpz Fantastic Cotton Sausages",
+    "category": "dairy-eggs",
+    "price": 46.1,
+    "stock": 17,
+    "details": {
+      "brand": "Becker Inc",
+      "origin": "Germany"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i50g1mub Licensed Bamboo Computer",
+    "category": "bakery",
+    "price": 45.97,
+    "stock": 28,
+    "details": {
+      "brand": "Howe and Sons",
+      "origin": "Argentina"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-6s1ovhh2 sort Alpha",
+    "category": "household",
+    "price": 11.31,
+    "stock": 24,
+    "details": {
+      "brand": "Lynch, Marks and Wolff",
+      "origin": "Saint Kitts and Nevis"
+    }
+  }
+}

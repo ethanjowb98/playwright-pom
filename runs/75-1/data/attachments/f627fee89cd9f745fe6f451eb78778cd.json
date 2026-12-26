@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "129c15a4-0cbd-4c0c-9a5a-6ed200a6aadd",
+    "order_number": "O36937",
+    "status": "pending",
+    "total_amount": 36.44,
+    "created_at": "2026-12-16T13:52:57.517302+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-afka7xhc Fantastic Marble Bike",
+        "category": "meat-seafood",
+        "quantity": 1,
+        "price": 36.44,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

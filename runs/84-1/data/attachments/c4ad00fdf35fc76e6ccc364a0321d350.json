@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ullonbp9 Recycled Rubber Car",
+    "category": "other",
+    "stock": 50,
+    "details": {
+      "brand": "Medhurst LLC",
+      "origin": "Ireland"
+    }
+  }
+}

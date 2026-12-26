@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ail9h780 Awesome Wooden Pizza",
+    "category": "other",
+    "price": 14.94,
+    "stock": 24,
+    "details": {
+      "brand": "Fisher, Homenick and Gleason",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

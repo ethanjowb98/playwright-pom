@@ -1,0 +1,27 @@
+{
+  "id": "d434928e-ce87-4acf-bdc3-28d42334aacd",
+  "order_number": "O61338",
+  "status": "pending",
+  "total_amount": 16.77,
+  "notes": null,
+  "created_at": "2026-12-25T09:43:28.574992+00:00",
+  "updated_at": "2026-12-25T09:43:28.574992+00:00",
+  "items": [
+    {
+      "product_id": "f74fc7d9-4129-4dfa-9f9c-dbe737a21649",
+      "product_name": "QA-1-b6u0w83g Generic Granite Chips",
+      "category": "fresh-produce",
+      "quantity": 1,
+      "price": 8.64,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "06d12f85-0aa9-49fc-893c-1fcbdf9cf61d",
+      "product_name": "QA-1-x9y88n6k Fresh Ceramic Bike",
+      "category": "pantry",
+      "quantity": 1,
+      "price": 8.13,
+      "temperature_zone": null
+    }
+  ]
+}

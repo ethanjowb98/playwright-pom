@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "frozen",
+    "price": 11.71,
+    "stock": 24,
+    "details": {
+      "brand": "Lynch - Armstrong",
+      "origin": "Turks and Caicos Islands"
+    }
+  }
+}

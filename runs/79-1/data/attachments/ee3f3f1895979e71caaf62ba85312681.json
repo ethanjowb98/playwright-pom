@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-cjfkn395 Fantastic Wooden Car",
+    "category": "other",
+    "price": 5.8,
+    "stock": 35,
+    "details": {
+      "brand": "Wunsch - Kunze",
+      "origin": "New Zealand"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

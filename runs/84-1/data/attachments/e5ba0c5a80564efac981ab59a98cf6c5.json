@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-y5piwi5f Fantastic Wooden Fish",
+    "category": "snacks",
+    "price": 27.43,
+    "stock": 2,
+    "details": {
+      "brand": "Pacocha, Weimann and Zemlak",
+      "origin": "Sri Lanka"
+    }
+  }
+}

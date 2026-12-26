@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4exo0uc8 Practical Bronze Car",
+    "category": "beverages",
+    "price": 14.93,
+    "stock": 40,
+    "details": {
+      "brand": "Mohr, Bins and Durgan",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gab1pxvl Ergonomic Cotton Hat",
+    "category": "pantry",
+    "price": 31.21,
+    "stock": 33,
+    "details": {
+      "brand": "Hirthe - Lueilwitz",
+      "origin": "Cuba"
+    }
+  }
+}

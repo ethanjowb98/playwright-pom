@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-qkvo7q6p Sleek Silk Towels",
+    "category": "frozen",
+    "price": 46.44,
+    "stock": 50,
+    "details": {
+      "brand": "Connelly - Kutch",
+      "origin": "Solomon Islands"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

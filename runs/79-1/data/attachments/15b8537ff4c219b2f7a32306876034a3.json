@@ -1,0 +1,15 @@
+{
+  "id": "27f1dd48-c06e-45b6-b7cc-1a0dc74e4f19",
+  "product_name": "QA-1-x43hd5sp Rustic Metal Chair",
+  "category": "bakery",
+  "price": 38.62,
+  "stock": 19,
+  "details": {
+    "brand": "Schmidt Inc",
+    "origin": "Eritrea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:54:49.080284+00:00"
+}

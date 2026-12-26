@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-001r6u6p Small Ceramic Sausages",
+    "category": "pantry",
+    "price": 37.94,
+    "stock": 50,
+    "details": {
+      "brand": "Franecki, Mraz and Jenkins",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

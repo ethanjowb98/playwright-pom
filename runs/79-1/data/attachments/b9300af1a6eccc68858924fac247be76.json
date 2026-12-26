@@ -1,0 +1,19 @@
+{
+  "id": "b0e444e6-8d5e-4e69-886b-313fac4605b9",
+  "order_number": "O12107",
+  "status": "delivered",
+  "total_amount": 42.07,
+  "notes": null,
+  "created_at": "2026-12-20T08:57:01.861622+00:00",
+  "updated_at": "2026-12-20T08:57:01.861622+00:00",
+  "items": [
+    {
+      "product_id": "515012d5-5fa3-48cd-85bb-462bf4ca909f",
+      "product_name": "QA-1-dw197n50 Handmade Cotton Sausages",
+      "category": "household",
+      "quantity": 1,
+      "price": 42.07,
+      "temperature_zone": null
+    }
+  ]
+}

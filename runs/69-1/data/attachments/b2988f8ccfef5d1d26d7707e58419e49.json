@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-uwo8zgs2 Sleek Granite Chair",
+    "category": "bakery",
+    "price": 47.15,
+    "stock": 38,
+    "details": {
+      "brand": "Nader Inc",
+      "origin": "Cameroon"
+    }
+  }
+}

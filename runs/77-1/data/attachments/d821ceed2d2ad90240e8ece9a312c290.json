@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xdrec8e6 Fantastic Granite Towels",
+    "category": "snacks",
+    "price": 10.7,
+    "stock": 10,
+    "details": {
+      "brand": "Kutch, Abbott and Hamill",
+      "origin": "Åland Islands"
+    }
+  }
+}

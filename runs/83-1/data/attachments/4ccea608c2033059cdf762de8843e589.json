@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "5a174721-70ac-4ada-a247-b241611c02aa",
+    "order_number": "O56369",
+    "status": "pending",
+    "total_amount": 144.36,
+    "created_at": "2026-12-24T09:42:32.407778+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-743ew12e Fantastic Bamboo Towels",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 48.12,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

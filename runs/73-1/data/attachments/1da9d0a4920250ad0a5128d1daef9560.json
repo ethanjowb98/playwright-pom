@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lko5k994 Refined Gold Mouse",
+    "category": "beverages",
+    "price": 19.81,
+    "stock": 31,
+    "details": {
+      "brand": "Ortiz Group",
+      "origin": "French Guiana"
+    }
+  }
+}

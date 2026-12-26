@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-f2w2s7lx Luxurious Concrete Shoes",
+    "category": "frozen",
+    "price": 45.03,
+    "stock": 28,
+    "details": {
+      "brand": "Hartmann - Hermiston",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

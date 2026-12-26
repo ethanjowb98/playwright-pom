@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kbwcsoiy Incredible Granite Bike",
+    "category": "bakery",
+    "price": 7.06,
+    "stock": 2,
+    "details": {
+      "brand": "Goldner Group",
+      "origin": "New Caledonia"
+    }
+  }
+}

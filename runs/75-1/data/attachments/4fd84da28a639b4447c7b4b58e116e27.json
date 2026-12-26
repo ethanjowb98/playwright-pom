@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-fuo3qs1w sort Bravo",
+    "category": "pantry",
+    "price": 38.33,
+    "stock": 37,
+    "details": {
+      "brand": "Auer LLC",
+      "origin": "Jordan"
+    }
+  }
+}

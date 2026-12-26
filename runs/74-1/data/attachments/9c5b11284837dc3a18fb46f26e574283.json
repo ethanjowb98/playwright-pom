@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oe81hpzr Tasty Bamboo Pizza",
+    "category": "snacks",
+    "price": 13.8,
+    "stock": 47,
+    "details": {
+      "brand": "Pfeffer - Zemlak",
+      "origin": "Mongolia"
+    }
+  }
+}

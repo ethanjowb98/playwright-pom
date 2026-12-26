@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bw9wxvof sort Alpha",
+    "category": "frozen",
+    "price": 46.21,
+    "stock": 39,
+    "details": {
+      "brand": "Klocko, Farrell and Anderson",
+      "origin": "Jersey"
+    }
+  }
+}

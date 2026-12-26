@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-scswiukq Small Bronze Shoes",
+    "category": "snacks",
+    "price": 22.64,
+    "stock": 44,
+    "details": {
+      "brand": "Powlowski - Roob",
+      "origin": "Congo"
+    }
+  }
+}

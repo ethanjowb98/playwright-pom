@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-6s1ovhh2 sort Bravo",
+    "category": "frozen",
+    "price": 30.55,
+    "stock": 20,
+    "details": {
+      "brand": "Wilderman Group",
+      "origin": "Peru"
+    }
+  }
+}

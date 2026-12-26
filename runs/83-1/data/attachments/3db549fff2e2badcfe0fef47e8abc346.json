@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0942hfns Gorgeous Steel Pants",
+    "category": "bakery",
+    "price": 29.13,
+    "stock": 31,
+    "details": {
+      "brand": "Huels, D'Amore and Legros",
+      "origin": "Uzbekistan"
+    }
+  }
+}

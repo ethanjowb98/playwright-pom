@@ -1,0 +1,15 @@
+{
+  "id": "f3d22c8f-3a99-4f5c-8625-f5b7618eeef3",
+  "product_name": "QA-8-ti18a3kx Soft Wooden Table",
+  "category": "dairy-eggs",
+  "price": 22.65,
+  "stock": 50,
+  "details": {
+    "brand": "Feeney, Heaney and Greenfelder",
+    "origin": "Kazakhstan"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:25.259951+00:00"
+}

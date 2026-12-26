@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-1lyqf0c7 Generic Plastic Computer",
+    "price": 8.86,
+    "stock": 42,
+    "details": {
+      "brand": "Connelly and Sons",
+      "origin": "Isle of Man"
+    }
+  }
+}

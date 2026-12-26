@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "da6ba7f5-0da6-4c80-a940-8435af2d98cb",
+    "order_number": "O20880",
+    "status": "pending",
+    "total_amount": 41.04,
+    "created_at": "2026-12-26T09:17:49.447861+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-27hlsa1p Intelligent Aluminum Car",
+        "category": "pantry",
+        "quantity": 1,
+        "price": 41.04,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3yi5tkip Generic Wooden Mouse",
+    "category": "snacks",
+    "price": 46.41,
+    "stock": 31,
+    "details": {
+      "brand": "Abernathy - Ritchie",
+      "origin": "Namibia"
+    }
+  }
+}

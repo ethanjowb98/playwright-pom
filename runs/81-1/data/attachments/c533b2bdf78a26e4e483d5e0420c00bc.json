@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6h8p2333 Handcrafted Granite Tuna",
+    "category": "snacks",
+    "price": 39.87,
+    "stock": 20,
+    "details": {
+      "brand": "Murazik - Bernhard",
+      "origin": "Bouvet Island"
+    }
+  }
+}

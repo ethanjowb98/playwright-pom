@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "a51b9616-6ca5-4c0e-82b1-2933e5312e0d",
+      "product_id": "ffcac1ac-dab4-4c07-becb-3b7212e33235",
+      "product_name": "QA-1-e84e0g4k Small Silk Computer",
+      "price": 13.87,
+      "category": "fresh-produce",
+      "quantity": 3,
+      "created_at": "2026-12-22T09:44:13.970361+00:00",
+      "updated_at": "2026-12-22T09:44:13.970361+00:00"
+    }
+  ]
+}

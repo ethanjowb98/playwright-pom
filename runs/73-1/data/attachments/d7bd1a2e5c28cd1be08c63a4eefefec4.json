@@ -1,0 +1,15 @@
+{
+  "id": "4c52c75a-b0fc-4f1d-9ed2-d545d1f60890",
+  "product_name": "QA-4-aiek9ve9 Intelligent Gold Bike",
+  "category": "fresh-produce",
+  "price": 40.41,
+  "stock": 10,
+  "details": {
+    "brand": "O'Kon - Ruecker",
+    "origin": "Estonia"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:37.735014+00:00"
+}

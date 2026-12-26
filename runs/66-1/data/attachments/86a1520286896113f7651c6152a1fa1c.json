@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wr0vjmlm Intelligent Silk Ball",
+    "category": "other",
+    "price": 13.67,
+    "stock": 35,
+    "details": {
+      "brand": "Moore and Sons",
+      "origin": "Lesotho"
+    }
+  }
+}

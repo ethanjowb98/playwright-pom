@@ -1,0 +1,15 @@
+{
+  "id": "a2ee6867-a5cc-4d33-ba1e-fda3eb43dfef",
+  "product_name": "QA-1-9ltvmnc4 Modern Cotton Hat",
+  "category": "dairy-eggs",
+  "price": 1.4,
+  "stock": 12,
+  "details": {
+    "brand": "Cormier, Ledner and Emmerich",
+    "origin": "Romania"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-13T16:53:32.166034+00:00"
+}

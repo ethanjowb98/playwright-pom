@@ -1,0 +1,15 @@
+{
+  "id": "3a15c4b6-a90b-4458-8c1e-2bbdab69a0ec",
+  "product_name": "QA-2-c4l49ipn Awesome Granite Shirt",
+  "category": "bakery",
+  "price": 43.94,
+  "stock": 18,
+  "details": {
+    "brand": "King Inc",
+    "origin": "Germany"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:43:31.921672+00:00"
+}

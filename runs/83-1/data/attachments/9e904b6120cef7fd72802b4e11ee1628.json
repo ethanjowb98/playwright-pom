@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3ub3s7yt Recycled Bronze Car",
+    "category": "frozen",
+    "price": 44.04,
+    "stock": 17,
+    "details": {
+      "brand": "Ernser - Stoltenberg",
+      "origin": "Netherlands"
+    }
+  }
+}

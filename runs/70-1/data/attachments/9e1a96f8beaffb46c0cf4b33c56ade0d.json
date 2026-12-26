@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-dgl9cjnv Ergonomic Bamboo Table",
+    "category": "bakery",
+    "price": 36.82,
+    "stock": 24,
+    "details": {
+      "brand": "Heller - Gutmann",
+      "origin": "Pakistan"
+    }
+  }
+}

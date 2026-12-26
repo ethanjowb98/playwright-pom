@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-u61qtce7 Ergonomic Granite Cheese",
+    "category": "beverages",
+    "price": 44.84,
+    "stock": -5,
+    "details": {
+      "brand": "Cronin, Baumbach and Dickens-Balistreri",
+      "origin": "Brazil"
+    }
+  }
+}

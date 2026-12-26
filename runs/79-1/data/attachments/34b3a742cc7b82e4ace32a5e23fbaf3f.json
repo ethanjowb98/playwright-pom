@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fkk5b23d Handcrafted Bamboo Fish",
+    "category": "pantry",
+    "price": 30.27,
+    "stock": 41,
+    "details": {
+      "brand": "Mitchell, Schultz and Padberg",
+      "origin": "Democratic People's Republic of Korea"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

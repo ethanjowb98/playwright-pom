@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-mx4p9bfi Fantastic Silk Fish",
+    "category": "beverages",
+    "price": 47.32,
+    "stock": 24,
+    "details": {
+      "brand": "Satterfield and Sons",
+      "origin": "Maldives"
+    },
+    "weighted": true
+  }
+}

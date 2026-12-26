@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mc27zfhn Intelligent Bamboo Fish",
+    "category": "bakery",
+    "price": 16.92,
+    "stock": 18,
+    "details": {
+      "brand": "Leffler, Mosciski and Howe",
+      "origin": "Cambodia"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

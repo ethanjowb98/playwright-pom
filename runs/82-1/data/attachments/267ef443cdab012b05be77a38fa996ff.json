@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-5l0fjaf3 Handmade Cotton Hat",
+    "category": "dairy-eggs",
+    "price": 27.69,
+    "stock": 1.5,
+    "details": {
+      "brand": "Dach, Fahey and Schiller",
+      "origin": "Switzerland"
+    }
+  }
+}

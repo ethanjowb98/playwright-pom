@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-ezdeu3j8 Luxurious Bronze Towels",
+    "category": "dairy-eggs",
+    "price": 13.27,
+    "stock": 38,
+    "details": {
+      "brand": "Kub - Kautzer",
+      "origin": "Guinea"
+    }
+  }
+}

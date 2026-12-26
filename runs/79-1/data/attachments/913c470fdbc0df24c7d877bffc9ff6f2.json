@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5ma5v44t Bespoke Granite Chicken",
+    "category": "household",
+    "price": 32.18,
+    "stock": 36,
+    "details": {
+      "brand": "Glover - Grady",
+      "origin": "Antarctica"
+    }
+  }
+}

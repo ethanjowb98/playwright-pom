@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zsbkdwjs Awesome Bamboo Cheese",
+    "category": "frozen",
+    "price": 10.94,
+    "stock": 42,
+    "details": {
+      "brand": "Gleason, Erdman and Swift",
+      "origin": "Bouvet Island"
+    }
+  }
+}

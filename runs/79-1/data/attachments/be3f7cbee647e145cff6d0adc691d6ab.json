@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8cttduzi Frozen Marble Sausages",
+    "category": "bakery",
+    "price": 34.59,
+    "stock": 41,
+    "details": {
+      "brand": "Robel - Denesik",
+      "origin": "Ethiopia"
+    }
+  }
+}

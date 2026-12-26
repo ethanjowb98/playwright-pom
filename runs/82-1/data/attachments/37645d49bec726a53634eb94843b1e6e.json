@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-2mrwf632 sort Bravo",
+    "category": "meat-seafood",
+    "price": 2.21,
+    "stock": 23,
+    "details": {
+      "brand": "Gutmann, Schuster and Hammes",
+      "origin": "Dominican Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-gpletohj Frozen Granite Keyboard",
+    "category": "fresh-produce",
+    "price": 48.93,
+    "stock": 10,
+    "details": {
+      "brand": "Ruecker and Sons",
+      "origin": "Botswana"
+    }
+  }
+}

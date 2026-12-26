@@ -1,0 +1,15 @@
+{
+  "id": "74eaa1c0-61f8-4ee9-bcca-43f4cde1fac8",
+  "product_name": "QA-3-pf7o2uxg sort Bravo",
+  "category": "household",
+  "price": 42.09,
+  "stock": 15,
+  "details": {
+    "brand": "Effertz, Wehner and Lockman",
+    "origin": "Saint Helena"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:06.955312+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c4a4a5d5-1d7e-40f0-a0a6-24e1ac94938b",
+    "order_number": "O70097",
+    "status": "pending",
+    "total_amount": 38.81,
+    "created_at": "2026-12-21T09:56:00.563115+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-aqqeb8g9 Gorgeous Bamboo Keyboard",
+        "category": "bakery",
+        "quantity": 1,
+        "price": 11.66,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-ulwebbcf Modern Cotton Chicken",
+        "category": "pantry",
+        "quantity": 1,
+        "price": 27.15,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

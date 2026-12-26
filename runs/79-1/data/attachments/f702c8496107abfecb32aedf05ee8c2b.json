@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nh08127p Licensed Plastic Car",
+    "category": "fresh-produce",
+    "price": 28.11,
+    "stock": 2,
+    "details": {
+      "brand": "Morar, McLaughlin and Aufderhar",
+      "origin": "Palau"
+    }
+  }
+}

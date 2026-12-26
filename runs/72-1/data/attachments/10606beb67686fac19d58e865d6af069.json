@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-dzxjg8yc Ergonomic Aluminum Ball",
+    "category": "beverages",
+    "price": 2.96,
+    "stock": 1.5,
+    "details": {
+      "brand": "Kutch Group",
+      "origin": "Burkina Faso"
+    }
+  }
+}

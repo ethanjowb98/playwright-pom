@@ -1,0 +1,15 @@
+{
+  "id": "40f0fed6-8da0-4118-bb4d-e63adde0e904",
+  "product_name": "QA-2-louha1ui Tasty Steel Table",
+  "category": "snacks",
+  "price": 8.33,
+  "stock": 13,
+  "details": {
+    "brand": "Mills - Waters",
+    "origin": "Somalia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:19:42.702863+00:00"
+}

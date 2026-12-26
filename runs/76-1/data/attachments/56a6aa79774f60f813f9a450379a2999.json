@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m65q6w9c Incredible Wooden Hat",
+    "category": "household",
+    "price": 28.4,
+    "stock": 29,
+    "details": {
+      "brand": "O'Kon, Wolf-Corkery and Ferry",
+      "origin": "India"
+    }
+  }
+}

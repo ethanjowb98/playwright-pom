@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-07d45fid sort Bravo",
+    "category": "meat-seafood",
+    "price": 35.99,
+    "stock": 44,
+    "details": {
+      "brand": "Bode Inc",
+      "origin": "Lebanon"
+    }
+  }
+}

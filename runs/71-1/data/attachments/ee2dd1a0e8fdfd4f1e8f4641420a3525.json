@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-eukcczlc Frozen Steel Salad",
+    "category": "pantry",
+    "price": 21.16,
+    "stock": 42,
+    "details": {
+      "brand": "Thiel, Bartoletti-Zieme and Nolan",
+      "origin": "Tonga"
+    }
+  }
+}

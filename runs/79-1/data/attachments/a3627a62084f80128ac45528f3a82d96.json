@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5kkpiqzx Ergonomic Silk Computer",
+    "category": "household",
+    "price": 45.49,
+    "stock": 34,
+    "details": {
+      "brand": "Koss Inc",
+      "origin": "Zambia"
+    }
+  }
+}

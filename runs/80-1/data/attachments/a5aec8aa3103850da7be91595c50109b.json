@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-81jdp36d Luxurious Marble Soap",
+    "category": "beverages",
+    "price": 45.14,
+    "stock": 13,
+    "details": {
+      "brand": "Leffler-Raynor - Predovic",
+      "origin": "Poland"
+    }
+  }
+}

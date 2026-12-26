@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-95e6p8xy Handcrafted Plastic Bike",
+    "category": "fresh-produce",
+    "price": 36.55,
+    "stock": 19,
+    "details": {
+      "brand": "Renner-Smitham - Goyette",
+      "origin": "Chile"
+    }
+  }
+}

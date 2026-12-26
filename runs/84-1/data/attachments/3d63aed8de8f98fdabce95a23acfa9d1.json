@@ -1,0 +1,15 @@
+{
+  "id": "65bde2cd-89a0-4390-af5a-67fe3e0ab8db",
+  "product_name": "QA-5-kisaqqlv Handcrafted Silk Pants",
+  "category": "pantry",
+  "price": 28.17,
+  "stock": 29,
+  "details": {
+    "brand": "Lehner - Mertz",
+    "origin": "Uruguay"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:24.514741+00:00"
+}

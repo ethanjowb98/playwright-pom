@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7j58jz8a Small Steel Fish",
+    "category": "snacks",
+    "price": 21.39,
+    "stock": 29,
+    "details": {
+      "brand": "West, Towne and Abernathy",
+      "origin": "Iran"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "meat-seafood",
+    "price": 43.86,
+    "stock": 38,
+    "details": {
+      "brand": "Heidenreich, Swift and Littel",
+      "origin": "Italy"
+    }
+  }
+}

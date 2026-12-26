@@ -1,0 +1,15 @@
+{
+  "id": "fa213c2f-7076-406c-9e53-698316fd94c1",
+  "product_name": "QA-1-ng5wo0df Refined Silk Computer",
+  "category": "beverages",
+  "price": 18.8,
+  "stock": 14,
+  "details": {
+    "brand": "Reynolds - Ledner",
+    "origin": "Eswatini"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:26:53.918856+00:00"
+}

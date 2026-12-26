@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qnwsss35 Awesome Steel Hat",
+    "category": "household",
+    "price": 16.8,
+    "stock": 34,
+    "details": {
+      "brand": "Mohr LLC",
+      "origin": "Eritrea"
+    }
+  }
+}

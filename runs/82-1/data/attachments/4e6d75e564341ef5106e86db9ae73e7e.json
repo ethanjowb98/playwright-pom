@@ -1,0 +1,15 @@
+{
+  "id": "0c430e1e-2185-4727-a1a7-6b935d810131",
+  "product_name": "QA-1-vkdpyezf Recycled Bamboo Car",
+  "category": "fresh-produce",
+  "price": 41.31,
+  "stock": 21,
+  "details": {
+    "brand": "Romaguera - Turcotte-Ankunding",
+    "origin": "New Zealand"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:43.082782+00:00"
+}

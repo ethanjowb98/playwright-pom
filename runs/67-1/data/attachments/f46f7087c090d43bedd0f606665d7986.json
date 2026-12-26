@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-g438dy55 Recycled Steel Fish",
+    "category": "snacks",
+    "price": 25.82,
+    "stock": 34,
+    "details": {
+      "brand": "Barrows-D'Amore Inc",
+      "origin": "Russian Federation"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

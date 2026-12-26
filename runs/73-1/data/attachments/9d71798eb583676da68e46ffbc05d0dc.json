@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qwjo5dsr Handcrafted Metal Bacon",
+    "category": "household",
+    "price": 40.26,
+    "stock": 2,
+    "details": {
+      "brand": "Homenick - Stark",
+      "origin": "Honduras"
+    }
+  }
+}

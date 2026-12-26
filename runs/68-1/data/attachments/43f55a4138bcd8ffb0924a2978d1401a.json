@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jr18fl1p Handmade Silk Tuna",
+    "category": "snacks",
+    "price": 16.86,
+    "stock": 39,
+    "details": {
+      "brand": "Muller, Mante and Zemlak",
+      "origin": "Dominica"
+    }
+  }
+}

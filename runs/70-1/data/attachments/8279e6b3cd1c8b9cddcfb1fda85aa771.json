@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-jf8owym8 Handcrafted Gold Bike",
+    "category": "other",
+    "price": 22.11,
+    "stock": 37,
+    "details": {
+      "brand": "Rosenbaum and Sons",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xmet9tf5 Recycled Rubber Towels",
+    "category": "frozen",
+    "price": 38.48,
+    "stock": 31,
+    "details": {
+      "brand": "Veum Group",
+      "origin": "Chad"
+    }
+  }
+}

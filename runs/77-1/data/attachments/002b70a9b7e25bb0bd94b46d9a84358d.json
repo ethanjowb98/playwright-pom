@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-78dp0sol Practical Plastic Chicken",
+    "category": "household",
+    "price": 16.36,
+    "stock": 33,
+    "details": {
+      "brand": "Hirthe, Luettgen and Satterfield",
+      "origin": "New Caledonia"
+    }
+  }
+}

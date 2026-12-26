@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-kkq77o0i Practical Granite Shirt",
+    "category": "bakery",
+    "price": 12.28,
+    "stock": 13,
+    "details": {
+      "brand": "Senger and Sons",
+      "origin": "Iceland"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "26d98aaa-7fe6-4dca-b934-c7c23eedae5b",
+  "product_name": "QA-3-bb1kw59a Tasty Marble Car",
+  "category": "snacks",
+  "price": 35.76,
+  "stock": 46,
+  "details": {
+    "brand": "Ferry, Spencer and Christiansen",
+    "origin": "Togo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:48:49.034563+00:00"
+}

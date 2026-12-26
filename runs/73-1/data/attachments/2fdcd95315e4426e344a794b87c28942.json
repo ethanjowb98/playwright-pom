@@ -1,0 +1,15 @@
+{
+  "id": "04168d06-fe39-46ae-9566-cef3fb662be2",
+  "product_name": "QA-3-65pva9az sort Bravo",
+  "category": "fresh-produce",
+  "price": 14.16,
+  "stock": 35,
+  "details": {
+    "brand": "Cummings - Corwin",
+    "origin": "Congo"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:10:32.832242+00:00"
+}

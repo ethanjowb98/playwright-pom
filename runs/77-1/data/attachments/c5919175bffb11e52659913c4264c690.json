@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-q78q59u5 Soft Wooden Bike",
+    "category": "dairy-eggs",
+    "price": 22.59,
+    "stock": 26,
+    "details": {
+      "brand": "Franey and Sons",
+      "origin": "British Indian Ocean Territory (Chagos Archipelago)"
+    }
+  }
+}

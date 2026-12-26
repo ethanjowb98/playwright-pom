@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7arcl7qd Luxurious Steel Towels",
+    "category": "fresh-produce",
+    "price": 33.51,
+    "stock": 28,
+    "details": {
+      "brand": "Huel and Sons",
+      "origin": "Togo"
+    }
+  }
+}

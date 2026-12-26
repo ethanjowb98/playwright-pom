@@ -1,0 +1,15 @@
+{
+  "id": "4572896f-8361-4a05-8f13-6bc0d066f0db",
+  "product_name": "QA-3-i2rptdu2 Frozen Gold Shoes",
+  "category": "bakery",
+  "price": 7.02,
+  "stock": 13,
+  "details": {
+    "brand": "Pacocha and Sons",
+    "origin": "Benin"
+  },
+  "temperature_zone": "Dry",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:09.62215+00:00"
+}

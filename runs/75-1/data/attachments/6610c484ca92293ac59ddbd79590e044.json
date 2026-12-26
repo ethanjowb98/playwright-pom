@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-ukh0p1ut Frozen Cotton Ball",
+    "category": "pantry",
+    "price": 19.86,
+    "stock": 17,
+    "details": {
+      "brand": "Mills - Balistreri",
+      "origin": "Ukraine"
+    },
+    "weighted": true
+  }
+}

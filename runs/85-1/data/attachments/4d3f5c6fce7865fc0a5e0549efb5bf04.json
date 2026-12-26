@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ecn834q1 Elegant Aluminum Shirt",
+    "category": "dairy-eggs",
+    "price": 21.87,
+    "stock": 47,
+    "details": {
+      "brand": "Zulauf, Stroman and Wolf",
+      "origin": "Iceland"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

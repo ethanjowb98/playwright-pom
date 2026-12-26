@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6cn11ug0 Rustic Steel Shoes",
+    "category": "pantry",
+    "price": 3.06,
+    "stock": 21,
+    "details": {
+      "brand": "Douglas - Spencer",
+      "origin": "Netherlands"
+    }
+  }
+}

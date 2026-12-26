@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-m3a6ee35 Gorgeous Granite Shirt",
+    "category": "snacks",
+    "price": 19.89,
+    "stock": 50,
+    "details": {
+      "brand": "Ondricka and Sons",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

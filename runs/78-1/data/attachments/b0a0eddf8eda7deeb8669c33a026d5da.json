@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "da271069-f6b2-4357-aa32-a6da0a66f6fa",
+      "product_id": "3c746943-e15e-4970-b9b2-451988f9ccf3",
+      "product_name": "QA-1-sutmiyfb Unbranded Rubber Chair",
+      "price": 36.38,
+      "category": "frozen",
+      "quantity": 2,
+      "created_at": "2026-12-19T08:51:55.615086+00:00",
+      "updated_at": "2026-12-19T08:51:55.615086+00:00"
+    },
+    {
+      "id": "f82f845c-bc92-4971-9145-05216cb01aad",
+      "product_id": "53018bac-5407-4b4c-9458-53824f47a4d5",
+      "product_name": "QA-1-upyrd6ex Frozen Rubber Bike",
+      "price": 22.03,
+      "category": "meat-seafood",
+      "quantity": 1,
+      "created_at": "2026-12-19T08:51:56.218094+00:00",
+      "updated_at": "2026-12-19T08:51:56.218094+00:00"
+    }
+  ]
+}

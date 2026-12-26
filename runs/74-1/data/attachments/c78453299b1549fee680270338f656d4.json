@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-udxhg5qq Electronic Aluminum Bacon",
+    "category": "frozen",
+    "price": 24,
+    "stock": 34,
+    "details": {
+      "brand": "Smith LLC",
+      "origin": "Montserrat"
+    }
+  }
+}

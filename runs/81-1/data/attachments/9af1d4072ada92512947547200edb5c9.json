@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g2drt0e8 Practical Marble Chips",
+    "category": "bakery",
+    "price": 39.58,
+    "stock": 20,
+    "details": {
+      "brand": "Lynch, Konopelski and Heathcote",
+      "origin": "French Southern Territories"
+    }
+  }
+}

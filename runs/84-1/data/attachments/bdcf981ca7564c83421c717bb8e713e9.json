@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kufeife4 Recycled Cotton Computer",
+    "category": "frozen",
+    "price": 9.92,
+    "stock": 15,
+    "details": {
+      "brand": "Carroll-Feil - Simonis",
+      "origin": "India"
+    }
+  }
+}

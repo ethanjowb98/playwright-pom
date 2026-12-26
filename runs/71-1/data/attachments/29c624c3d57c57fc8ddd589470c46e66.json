@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wvma9x7n Incredible Ceramic Pants",
+    "category": "other",
+    "price": 8.56,
+    "stock": 45,
+    "details": {
+      "brand": "Bogan Inc",
+      "origin": "Lithuania"
+    }
+  }
+}

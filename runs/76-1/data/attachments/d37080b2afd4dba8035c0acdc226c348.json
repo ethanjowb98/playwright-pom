@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gpituc8r Licensed Bamboo Computer",
+    "category": "bakery",
+    "price": 2.31,
+    "stock": 12,
+    "details": {
+      "brand": "Hackett Group",
+      "origin": "Kuwait"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4f1e5739-3c0e-4634-861b-8960ac4fb6ff",
+  "product_name": "QA-7-ofprfta8 Unbranded Bamboo Bike",
+  "category": "snacks",
+  "price": 14.2,
+  "stock": 22,
+  "details": {
+    "brand": "Barton - Sanford",
+    "origin": "Niue"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:42:46.007606+00:00"
+}

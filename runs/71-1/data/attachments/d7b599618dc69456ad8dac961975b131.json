@@ -1,0 +1,15 @@
+{
+  "id": "d457949d-3b94-4f2a-92ab-ad11f661ae97",
+  "product_name": "QA-7-24n0hrle Recycled Silk Pizza",
+  "category": "bakery",
+  "price": 28.13,
+  "stock": 46,
+  "details": {
+    "brand": "Veum and Sons",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:29.71119+00:00"
+}

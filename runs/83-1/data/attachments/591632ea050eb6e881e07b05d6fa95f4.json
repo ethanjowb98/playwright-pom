@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-85iomkck Awesome Bronze Cheese",
+    "category": "snacks",
+    "price": 18.72,
+    "stock": 27,
+    "details": {
+      "brand": "Hilpert, VonRueden-Kertzmann and Beahan",
+      "origin": "Bonaire, Sint Eustatius and Saba"
+    }
+  }
+}

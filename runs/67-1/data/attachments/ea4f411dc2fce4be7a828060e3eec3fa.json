@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-sk1ntnou Fresh Metal Table",
+    "category": "beverages",
+    "price": 46.01,
+    "stock": 46,
+    "details": {
+      "brand": "Dickens, Langosh and Crooks-Wolf",
+      "origin": "Congo"
+    }
+  }
+}

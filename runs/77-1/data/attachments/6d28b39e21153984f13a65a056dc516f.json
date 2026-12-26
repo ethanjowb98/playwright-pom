@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z69f6izp Fresh Plastic Sausages",
+    "category": "beverages",
+    "price": 28.34,
+    "stock": 2,
+    "details": {
+      "brand": "Dare - Okuneva",
+      "origin": "Spain"
+    }
+  }
+}

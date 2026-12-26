@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cod85sdu Awesome Bronze Chair",
+    "category": "household",
+    "price": 48.17,
+    "stock": 30,
+    "details": {
+      "brand": "Kessler - Wyman",
+      "origin": "San Marino"
+    }
+  }
+}

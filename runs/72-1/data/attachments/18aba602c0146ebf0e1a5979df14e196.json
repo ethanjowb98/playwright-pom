@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n816jcls Ergonomic Silk Mouse",
+    "category": "beverages",
+    "price": 41.47,
+    "stock": 24,
+    "details": {
+      "brand": "Kiehn - Quitzon",
+      "origin": "New Zealand"
+    }
+  }
+}

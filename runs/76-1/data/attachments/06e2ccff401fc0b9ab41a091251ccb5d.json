@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bh1it8a7 Awesome Metal Tuna",
+    "category": "meat-seafood",
+    "price": 9.74,
+    "stock": 20,
+    "details": {
+      "brand": "Erdman, Dickens and Ratke",
+      "origin": "Belgium"
+    }
+  }
+}

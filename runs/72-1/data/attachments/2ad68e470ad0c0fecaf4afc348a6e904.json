@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g06uifzd Intelligent Plastic Chair",
+    "category": "snacks",
+    "price": 25.29,
+    "stock": 39,
+    "details": {
+      "brand": "Lynch LLC",
+      "origin": "Republic of Korea"
+    }
+  }
+}

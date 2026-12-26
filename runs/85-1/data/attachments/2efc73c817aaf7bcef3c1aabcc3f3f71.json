@@ -1,0 +1,15 @@
+{
+  "id": "bf5f7eb3-1ef9-4b49-bdd0-3c063e3a0822",
+  "product_name": "QA-1-pqqmngy0 Gorgeous Metal Cheese",
+  "category": "bakery",
+  "price": 50.42,
+  "stock": 34,
+  "details": {
+    "brand": "White and Sons",
+    "origin": "Portugal"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:05.171273+00:00"
+}

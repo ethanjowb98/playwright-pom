@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u7odr9w9 Generic Aluminum Keyboard",
+    "category": "snacks",
+    "price": 11.26,
+    "stock": 22,
+    "details": {
+      "brand": "Boyle Group",
+      "origin": "Andorra"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "",
+    "category": "pantry",
+    "price": 26.75,
+    "stock": 49,
+    "details": {
+      "brand": "Schiller Inc",
+      "origin": "Liberia"
+    }
+  }
+}

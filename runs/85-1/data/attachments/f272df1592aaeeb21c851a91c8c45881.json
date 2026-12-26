@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1e6fd900-7a06-4990-9ff3-2b261ea52bbf",
+    "order_number": "O44892",
+    "status": "pending",
+    "total_amount": 8.58,
+    "created_at": "2026-12-26T09:20:45.183756+00:00",
+    "items": [
+      {
+        "product_name": "QA-2-qu7obbxx Handcrafted Granite Chips",
+        "category": "dairy-eggs",
+        "quantity": 3,
+        "price": 2.86,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

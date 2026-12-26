@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3qmm0wdu Generic Ceramic Ball",
+    "category": "frozen",
+    "price": 4.5,
+    "stock": 49,
+    "details": {
+      "brand": "Metz-Hettinger Group",
+      "origin": "United States of America"
+    }
+  }
+}

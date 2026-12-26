@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-lxggbp9c Tasty Cotton Bike",
+    "category": "household",
+    "price": 3.39,
+    "stock": 40,
+    "details": {
+      "brand": "Schultz, Nikolaus and Gleichner",
+      "origin": "Serbia"
+    }
+  }
+}

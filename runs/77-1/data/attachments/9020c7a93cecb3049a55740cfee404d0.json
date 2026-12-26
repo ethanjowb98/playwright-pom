@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hxqvew71 Recycled Rubber Pants",
+    "category": "snacks",
+    "price": 2.38,
+    "stock": 43,
+    "details": {
+      "brand": "Schuppe, Hilll and Roberts",
+      "origin": "Mayotte"
+    }
+  }
+}

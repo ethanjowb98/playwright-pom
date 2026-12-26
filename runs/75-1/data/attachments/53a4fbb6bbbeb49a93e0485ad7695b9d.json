@@ -1,0 +1,15 @@
+{
+  "id": "3c00b0dd-fee0-4e0a-a3ac-fd9356510321",
+  "product_name": "QA-1-bf2ujydr Practical Bamboo Towels",
+  "category": "frozen",
+  "price": 48.11,
+  "stock": 2,
+  "details": {
+    "brand": "Mayert and Sons",
+    "origin": "Paraguay"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:52:20.283127+00:00"
+}

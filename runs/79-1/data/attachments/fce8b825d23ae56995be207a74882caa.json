@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g0vhdol6 Rustic Wooden Soap",
+    "category": "meat-seafood",
+    "price": 15.99,
+    "stock": 35,
+    "details": {
+      "brand": "Rempel Inc",
+      "origin": "Marshall Islands"
+    }
+  }
+}

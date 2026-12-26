@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wmphjbmn Small Concrete Bacon",
+    "category": "pantry",
+    "price": 38.93,
+    "stock": 25,
+    "details": {
+      "brand": "Mitchell, Johnson and Hyatt",
+      "origin": "French Southern Territories"
+    }
+  }
+}

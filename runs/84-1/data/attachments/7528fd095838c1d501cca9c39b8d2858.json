@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g3b28n7z Refined Bronze Chips",
+    "category": "bakery",
+    "price": 10.77,
+    "stock": 46,
+    "details": {
+      "brand": "Muller-Robel - Paucek",
+      "origin": "Curaçao"
+    }
+  }
+}

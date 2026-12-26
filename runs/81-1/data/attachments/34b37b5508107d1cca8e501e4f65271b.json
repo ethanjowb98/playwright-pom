@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k4z5mig1 Rustic Plastic Shoes",
+    "category": "frozen",
+    "price": 33.79,
+    "stock": 14,
+    "details": {
+      "brand": "Graham - Rolfson",
+      "origin": "Tunisia"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

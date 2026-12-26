@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ec7xc29y Small Marble Fish",
+    "category": "fresh-produce",
+    "price": 41.24,
+    "stock": 49,
+    "details": {
+      "brand": "Blanda - Cormier",
+      "origin": "Democratic People's Republic of Korea"
+    }
+  }
+}

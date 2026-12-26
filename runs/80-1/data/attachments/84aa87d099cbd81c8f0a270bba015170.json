@@ -1,0 +1,15 @@
+{
+  "id": "d0162301-666a-465d-8e52-10af4a33e811",
+  "product_name": "QA-2-qgisdrxj Rustic Concrete Salad",
+  "category": "bakery",
+  "price": 14.32,
+  "stock": 45,
+  "details": {
+    "brand": "McCullough, Wunsch and Schamberger",
+    "origin": "Luxembourg"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:54:36.43835+00:00"
+}

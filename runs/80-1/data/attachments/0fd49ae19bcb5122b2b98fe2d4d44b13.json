@@ -1,0 +1,15 @@
+{
+  "id": "bfd13f1a-c756-42bf-8c1c-05691e465f4e",
+  "product_name": "QA-1-xceczzx9 Awesome Steel Ball",
+  "category": "meat-seafood",
+  "price": 37.22,
+  "stock": 15,
+  "details": {
+    "brand": "Dach - Dooley",
+    "origin": "Greece"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:56:24.117699+00:00"
+}

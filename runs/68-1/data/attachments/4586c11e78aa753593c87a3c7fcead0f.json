@@ -1,0 +1,15 @@
+{
+  "id": "495bac7b-d10c-48d2-bc4a-0703ca04a964",
+  "product_name": "QA-1-zudyq2l7 Frozen Steel Bacon",
+  "category": "beverages",
+  "price": 17.48,
+  "stock": 33,
+  "details": {
+    "brand": "Dibbert, Dickinson and Wisoky",
+    "origin": "Greenland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-09T15:47:17.992787+00:00"
+}

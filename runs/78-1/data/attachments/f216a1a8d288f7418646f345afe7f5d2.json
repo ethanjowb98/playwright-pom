@@ -1,0 +1,15 @@
+{
+  "id": "9bcb3a42-de1f-48eb-9d84-a909543f4923",
+  "product_name": "QA-1-eyrwtr1r Recycled Cotton Sausages",
+  "category": "dairy-eggs",
+  "price": 24.07,
+  "stock": 47,
+  "details": {
+    "brand": "Grady, Reilly and Wilderman",
+    "origin": "Vietnam"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:50:02.117388+00:00"
+}

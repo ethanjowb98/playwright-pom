@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-tcbw1rrf Tasty Wooden Mouse",
+    "category": "fresh-produce",
+    "price": 29.51,
+    "stock": "x",
+    "details": {
+      "brand": "Witting - Mayert",
+      "origin": "Belgium"
+    }
+  }
+}

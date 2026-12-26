@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-5fx1d1hh Unbranded Plastic Shoes",
+    "category": "bakery",
+    "price": 2.59,
+    "stock": 16,
+    "details": {
+      "brand": "Daugherty, Kuphal and Bayer",
+      "origin": "Argentina"
+    }
+  }
+}

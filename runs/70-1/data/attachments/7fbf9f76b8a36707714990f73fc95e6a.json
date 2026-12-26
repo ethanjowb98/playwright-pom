@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-j3fpwci8 Awesome Steel Salad",
+    "category": "frozen",
+    "price": 9.52,
+    "stock": 14,
+    "details": {
+      "brand": "Wolf and Sons",
+      "origin": "Anguilla"
+    }
+  }
+}

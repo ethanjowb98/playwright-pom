@@ -1,0 +1,15 @@
+{
+  "id": "6d322164-92bb-4eca-a6a0-d927700912ac",
+  "product_name": "QA-8-yxbtgtlz sort Charlie",
+  "category": "pantry",
+  "price": 24.44,
+  "stock": 50,
+  "details": {
+    "brand": "Mertz Inc",
+    "origin": "Virgin Islands, U.S."
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:39:00.146124+00:00"
+}

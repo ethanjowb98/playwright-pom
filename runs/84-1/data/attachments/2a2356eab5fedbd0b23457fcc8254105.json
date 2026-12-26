@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vgklyk60 Elegant Aluminum Chips",
+    "category": "dairy-eggs",
+    "price": 15.81,
+    "stock": 28,
+    "details": {
+      "brand": "Weimann LLC",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

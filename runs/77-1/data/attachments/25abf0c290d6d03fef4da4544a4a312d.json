@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fhe5u0g1 Unbranded Bronze Pants",
+    "category": "household",
+    "price": 4.43,
+    "stock": 14,
+    "details": {
+      "brand": "Friesen Group",
+      "origin": "Botswana"
+    }
+  }
+}

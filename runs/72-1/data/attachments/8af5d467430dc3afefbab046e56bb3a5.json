@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "bc44369a-5b10-42e5-ae8b-a5ab9b9bf56c",
+      "product_id": "ab88e766-5b9c-47a6-b9d3-7592f97d0da2",
+      "product_name": "QA-1-ot5556gx Gorgeous Granite Bike",
+      "price": 24.9,
+      "category": "snacks",
+      "quantity": 2,
+      "created_at": "2026-12-13T16:53:55.656354+00:00",
+      "updated_at": "2026-12-13T16:53:55.656354+00:00"
+    },
+    {
+      "id": "4258bc2b-09f5-49a9-a689-ccd3d4c69f40",
+      "product_id": "5f030c80-e051-4f38-9d41-bee5fe969cef",
+      "product_name": "QA-1-ces4qc2b Bespoke Concrete Chicken",
+      "price": 10.66,
+      "category": "bakery",
+      "quantity": 1,
+      "created_at": "2026-12-13T16:53:55.084049+00:00",
+      "updated_at": "2026-12-13T16:53:55.084049+00:00"
+    }
+  ]
+}

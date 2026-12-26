@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-30n0zldc Incredible Bamboo Pizza",
+    "category": "meat-seafood",
+    "price": 45.34,
+    "stock": 24,
+    "details": {
+      "brand": "Cremin, Dibbert and Monahan",
+      "origin": "Ukraine"
+    }
+  }
+}

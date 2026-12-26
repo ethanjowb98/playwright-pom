@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-sym2v504 Frozen Gold Fish",
+    "category": "snacks",
+    "price": 15.26,
+    "stock": 13,
+    "details": {
+      "brand": "Sanford - Cassin",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

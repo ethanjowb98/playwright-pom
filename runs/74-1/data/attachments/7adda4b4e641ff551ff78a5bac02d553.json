@@ -1,0 +1,15 @@
+{
+  "id": "cd20e7ca-fd86-4719-9611-39c7f22fb073",
+  "product_name": "QA-1-2hjhklo4 Modern Ceramic Shirt",
+  "category": "bakery",
+  "price": 24.03,
+  "stock": 27,
+  "details": {
+    "brand": "Farrell, Bartell and Denesik",
+    "origin": "Chad"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:01.487604+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kn91sdl1 Fantastic Silk Sausages",
+    "category": "bakery",
+    "price": 23.54,
+    "stock": 46,
+    "details": {
+      "brand": "Sauer and Sons",
+      "origin": "Niue"
+    }
+  }
+}

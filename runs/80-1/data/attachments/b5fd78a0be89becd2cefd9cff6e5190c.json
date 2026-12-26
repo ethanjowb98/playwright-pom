@@ -1,0 +1,15 @@
+{
+  "id": "60b417ae-73f1-4bad-998f-ac103b6e8f99",
+  "product_name": "QA-1-bxrcjdbg Electronic Cotton Towels",
+  "category": "dairy-eggs",
+  "price": 20.51,
+  "stock": 32,
+  "details": {
+    "brand": "Jenkins, Schroeder and Heidenreich",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:59:08.993428+00:00"
+}

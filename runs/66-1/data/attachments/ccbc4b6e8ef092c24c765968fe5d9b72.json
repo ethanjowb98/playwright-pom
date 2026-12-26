@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-eu5mmn70 Ergonomic Plastic Mouse",
+    "category": "meat-seafood",
+    "price": 47.07,
+    "stock": 42,
+    "details": {
+      "brand": "Hayes, Wyman and Sawayn",
+      "origin": "Western Sahara"
+    }
+  }
+}

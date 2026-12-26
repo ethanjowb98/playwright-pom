@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rcw8xrdk Recycled Concrete Ball",
+    "category": "frozen",
+    "price": 28.74,
+    "stock": 36,
+    "details": {
+      "brand": "Zemlak, Cummings and Windler",
+      "origin": "Iraq"
+    }
+  }
+}

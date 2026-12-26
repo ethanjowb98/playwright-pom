@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-hfuj7ixp Licensed Ceramic Gloves",
+    "category": "bakery",
+    "price": 12.01,
+    "stock": 2,
+    "details": {
+      "brand": "Quigley, Williamson and Bechtelar",
+      "origin": "Netherlands"
+    }
+  }
+}

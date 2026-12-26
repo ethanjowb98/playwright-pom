@@ -1,0 +1,15 @@
+{
+  "id": "fd59c20b-eef7-4707-ad32-b3bd83c91330",
+  "product_name": "QA-3-bw39x59v Unbranded Gold Hat",
+  "category": "dairy-eggs",
+  "price": 45.16,
+  "stock": 18,
+  "details": {
+    "brand": "Dooley, Witting and Runolfsson",
+    "origin": "Sudan"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:15:42.136669+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1d59f4ba-dc87-41d8-9d89-03628f57b0f6",
+  "product_name": "QA-2-fqeemh0r Fresh Ceramic Cheese",
+  "category": "frozen",
+  "price": 30.52,
+  "stock": 41,
+  "details": {
+    "brand": "Brakus, Fay and Howell",
+    "origin": "Argentina"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-16T13:51:37.463406+00:00"
+}

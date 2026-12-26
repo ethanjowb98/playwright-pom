@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zepq31ya Oriental Marble Chicken",
+    "category": "snacks",
+    "price": 39.54,
+    "stock": 34,
+    "details": {
+      "brand": "Effertz - Boyer-Feil",
+      "origin": "Democratic Republic of the Congo"
+    }
+  }
+}

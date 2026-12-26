@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-9tofr2o8 Handmade Silk Chicken",
+    "category": "other",
+    "price": 37.23,
+    "stock": 13,
+    "details": {
+      "brand": "Krajcik, Heller-Jakubowski and Simonis",
+      "origin": "Taiwan"
+    }
+  }
+}

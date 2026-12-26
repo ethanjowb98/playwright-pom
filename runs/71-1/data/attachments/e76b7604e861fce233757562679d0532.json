@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-dj9sgxpc sort Bravo",
+    "category": "bakery",
+    "price": 5.67,
+    "stock": 33,
+    "details": {
+      "brand": "Wehner, Kreiger and Brakus",
+      "origin": "Ukraine"
+    }
+  }
+}

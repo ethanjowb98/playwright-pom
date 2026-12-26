@@ -1,0 +1,15 @@
+{
+  "id": "dbaee211-c75c-4753-be6c-d139b619cdf5",
+  "product_name": "QA-1-lu80i1ms Sleek Plastic Soap",
+  "category": "meat-seafood",
+  "price": 22.5,
+  "stock": 38,
+  "details": {
+    "brand": "Haag - Fritsch",
+    "origin": "Anguilla"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:45:29.910444+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-2s0hw0rf Fantastic Plastic Pants",
+    "category": "meat-seafood",
+    "price": 27.33,
+    "stock": -5,
+    "details": {
+      "brand": "Wisoky and Sons",
+      "origin": "Christmas Island"
+    }
+  }
+}

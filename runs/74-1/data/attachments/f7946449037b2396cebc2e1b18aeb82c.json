@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fwj3walz Practical Metal Chips",
+    "category": "beverages",
+    "price": 48.79,
+    "stock": 15,
+    "details": {
+      "brand": "Langworth and Sons",
+      "origin": "Jamaica"
+    }
+  }
+}

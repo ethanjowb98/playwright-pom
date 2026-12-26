@@ -1,0 +1,15 @@
+{
+  "id": "7267edbd-c076-4515-a9b6-d59f011d32be",
+  "product_name": "QA-3-nhq7krpo Elegant Metal Table",
+  "category": "household",
+  "price": 35.59,
+  "stock": 17,
+  "details": {
+    "brand": "Acme",
+    "origin": "Spain"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:55:01.370413+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-et74jmyp Oriental Granite Pizza",
+    "category": "pantry",
+    "price": 39.53,
+    "stock": 36,
+    "details": {
+      "brand": "Gorczany - Franecki",
+      "origin": "Vanuatu"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-r0i15ejb Practical Steel Chair",
+    "category": "frozen",
+    "price": 48.03,
+    "stock": 23,
+    "details": {
+      "brand": "Wuckert, Schmitt-Thiel and Ankunding",
+      "origin": "Panama"
+    }
+  }
+}

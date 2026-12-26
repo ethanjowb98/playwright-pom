@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-adlc2u6x Modern Aluminum Computer",
+    "category": "beverages",
+    "price": 47.65,
+    "stock": 41,
+    "details": {
+      "brand": "Hand - Vandervort",
+      "origin": "Sweden"
+    },
+    "weighted": true
+  }
+}

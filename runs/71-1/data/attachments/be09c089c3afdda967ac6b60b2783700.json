@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-b7bwb84k sort Bravo",
+    "category": "fresh-produce",
+    "price": 26.53,
+    "stock": 11,
+    "details": {
+      "brand": "Labadie Group",
+      "origin": "Martinique"
+    }
+  }
+}

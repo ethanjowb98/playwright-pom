@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-kvqyztcq Sleek Steel Gloves",
+    "category": "snacks",
+    "price": 16.71,
+    "stock": 10,
+    "details": {
+      "brand": "Harber, Hackett and Cremin",
+      "origin": "Nepal"
+    },
+    "weighted": false
+  }
+}

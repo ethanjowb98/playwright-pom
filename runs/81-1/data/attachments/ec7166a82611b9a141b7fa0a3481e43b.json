@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-sqmfbhcb Modern Plastic Ball",
+    "category": "snacks",
+    "price": 40.73,
+    "stock": 20,
+    "details": {
+      "brand": "Nikolaus, Johnston-Streich and VonRueden",
+      "origin": "Curaçao"
+    }
+  }
+}

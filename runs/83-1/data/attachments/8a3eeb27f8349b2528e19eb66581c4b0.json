@@ -1,0 +1,15 @@
+{
+  "id": "2e8a8fa3-486f-4963-bb46-513457bd321c",
+  "product_name": "QA-2-g0j7ifdq Tasty Plastic Shoes",
+  "category": "bakery",
+  "price": 9.37,
+  "stock": 48,
+  "details": {
+    "brand": "Hartmann LLC",
+    "origin": "Morocco"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:40.343331+00:00"
+}

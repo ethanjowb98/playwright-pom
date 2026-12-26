@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-vfho091w Bespoke Concrete Pizza",
+    "category": "other",
+    "price": 46.92,
+    "stock": 16,
+    "details": {
+      "brand": "Grady Group",
+      "origin": "Liechtenstein"
+    },
+    "temperature_zone": "Dry"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k6slmjsx Unbranded Metal Sausages",
+    "category": "other",
+    "price": 44.22,
+    "stock": 25,
+    "details": {
+      "brand": "Berge Inc",
+      "origin": "Australia"
+    }
+  }
+}

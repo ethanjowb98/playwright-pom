@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z6ifsnf0 Generic Plastic Soap",
+    "category": "beverages",
+    "price": 19.26,
+    "stock": 39,
+    "details": {
+      "brand": "Feeney - Kerluke",
+      "origin": "Dominica"
+    }
+  }
+}

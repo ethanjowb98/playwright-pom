@@ -1,0 +1,15 @@
+{
+  "id": "1840fd83-8617-4e22-abf6-5affe64f5da8",
+  "product_name": "QA-1-29e7kh03 Sleek Wooden Chair",
+  "category": "bakery",
+  "price": 33.22,
+  "stock": 44,
+  "details": {
+    "brand": "Walter and Sons",
+    "origin": "Liberia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:20.471354+00:00"
+}

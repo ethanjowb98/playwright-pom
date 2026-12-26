@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-u4jadpzk Soft Marble Salad",
+    "category": "bakery",
+    "price": 17.74,
+    "stock": 36,
+    "details": {
+      "brand": "Zboncak - Skiles",
+      "origin": "Syrian Arab Republic"
+    }
+  }
+}

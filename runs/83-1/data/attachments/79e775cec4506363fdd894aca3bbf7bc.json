@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c2tee21b Soft Rubber Pizza",
+    "category": "dairy-eggs",
+    "price": 35.58,
+    "stock": 45,
+    "details": {
+      "brand": "Rosenbaum Inc",
+      "origin": "Haiti"
+    }
+  }
+}

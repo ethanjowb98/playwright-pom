@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "meat-seafood",
+    "price": 38.67,
+    "stock": 46,
+    "details": {
+      "brand": "Gleichner-Aufderhar - Kshlerin",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

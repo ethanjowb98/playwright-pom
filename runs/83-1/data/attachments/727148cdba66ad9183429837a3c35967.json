@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pelbuixg Generic Steel Soap",
+    "category": "fresh-produce",
+    "price": 28.19,
+    "stock": 12,
+    "details": {
+      "brand": "Hagenes Inc",
+      "origin": "Guam"
+    }
+  }
+}

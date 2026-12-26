@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-7iq8e4yr Unbranded Ceramic Keyboard",
+    "category": "household",
+    "price": 49.97,
+    "stock": 29,
+    "details": {
+      "brand": "Hickle, Bernhard and Bernier",
+      "origin": "Brunei Darussalam"
+    }
+  }
+}

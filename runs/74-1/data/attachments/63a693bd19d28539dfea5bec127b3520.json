@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-hzz2sua0 Handcrafted Metal Cheese",
+    "category": "pantry",
+    "price": 15.73,
+    "stock": 36,
+    "details": {
+      "brand": "Wunsch - Durgan",
+      "origin": "Liechtenstein"
+    },
+    "temperature_zone": "Room Temperature",
+    "weighted": false
+  }
+}

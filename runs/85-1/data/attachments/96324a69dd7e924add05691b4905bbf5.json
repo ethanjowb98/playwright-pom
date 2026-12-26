@@ -1,0 +1,27 @@
+{
+  "id": "f442a726-220f-4a50-98af-10b111c51a61",
+  "order_number": "O66217",
+  "status": "pending",
+  "total_amount": 108.58,
+  "notes": null,
+  "created_at": "2026-12-26T09:16:58.020665+00:00",
+  "updated_at": "2026-12-26T09:16:58.020665+00:00",
+  "items": [
+    {
+      "product_id": "25feec3e-f9ab-41c4-b93e-3e869dcb2534",
+      "product_name": "QA-1-ewh6ypma Oriental Marble Salad",
+      "category": "other",
+      "quantity": 1,
+      "price": 34.72,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "3dfeefdd-e44e-4f0c-bae0-c8f38034a803",
+      "product_name": "QA-1-uc23lnli Modern Wooden Soap",
+      "category": "household",
+      "quantity": 2,
+      "price": 36.93,
+      "temperature_zone": null
+    }
+  ]
+}

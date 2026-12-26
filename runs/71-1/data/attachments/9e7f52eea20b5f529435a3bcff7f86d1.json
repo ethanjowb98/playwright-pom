@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-i8rpjs15 Recycled Concrete Shirt",
+    "category": "household",
+    "price": "abc",
+    "stock": 50,
+    "details": {
+      "brand": "Lowe, Bahringer and Gleichner",
+      "origin": "Serbia"
+    }
+  }
+}

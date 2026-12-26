@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x3ib4jcr Bespoke Granite Chips",
+    "category": "snacks",
+    "price": 41.56,
+    "stock": 40,
+    "details": {
+      "brand": "Johnson, O'Hara and Ziemann",
+      "origin": "Tunisia"
+    }
+  }
+}

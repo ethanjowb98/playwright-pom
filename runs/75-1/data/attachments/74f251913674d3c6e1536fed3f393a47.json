@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wxv5j2ay Oriental Aluminum Ball",
+    "category": "fresh-produce",
+    "price": 20.41,
+    "stock": 46,
+    "details": {
+      "brand": "Herman-Heathcote, Beahan and Stiedemann",
+      "origin": "Uruguay"
+    }
+  }
+}

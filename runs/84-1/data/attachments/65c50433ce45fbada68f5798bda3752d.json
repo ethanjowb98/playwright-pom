@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-b4lh2mdj Soft Bamboo Cheese",
+    "category": "other",
+    "price": 29.79,
+    "stock": 28,
+    "details": {
+      "brand": "Hoeger, Nitzsche and Bergstrom",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

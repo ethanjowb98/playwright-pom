@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2zbpctd4 Elegant Silk Soap",
+    "category": "meat-seafood",
+    "price": 7.77,
+    "stock": 2,
+    "details": {
+      "brand": "Mosciski - Christiansen",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

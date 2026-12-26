@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-gdmt1ymt Fantastic Bamboo Hat",
+    "category": "bakery",
+    "price": 1.33,
+    "stock": 22,
+    "details": {
+      "brand": "Brekke - Dibbert",
+      "origin": "South Georgia and the South Sandwich Islands"
+    }
+  }
+}

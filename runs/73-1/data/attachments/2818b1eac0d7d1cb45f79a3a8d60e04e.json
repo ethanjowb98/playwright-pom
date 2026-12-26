@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-k5lrj23d Recycled Steel Soap",
+    "category": "household",
+    "price": 23.01,
+    "stock": 15,
+    "details": {
+      "brand": "Mayert - Collier",
+      "origin": "Comoros"
+    }
+  }
+}

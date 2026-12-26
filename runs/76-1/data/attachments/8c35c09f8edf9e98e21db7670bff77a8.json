@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-r37ba77y Practical Steel Keyboard",
+    "category": "beverages",
+    "price": 10.85,
+    "stock": 32,
+    "details": {
+      "brand": "Lockman, Barrows and Kunde",
+      "origin": "Tonga"
+    }
+  }
+}

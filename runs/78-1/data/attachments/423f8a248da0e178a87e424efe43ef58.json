@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-5q1u8o4k sort Alpha",
+    "category": "snacks",
+    "price": 28.97,
+    "stock": 16,
+    "details": {
+      "brand": "O'Reilly - Kemmer",
+      "origin": "Gabon"
+    }
+  }
+}

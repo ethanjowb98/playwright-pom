@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-yl2pzvz0 Refined Ceramic Ball",
+    "category": "meat-seafood",
+    "price": 49.32,
+    "stock": 13,
+    "details": {
+      "brand": "Abbott Inc",
+      "origin": "French Southern Territories"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

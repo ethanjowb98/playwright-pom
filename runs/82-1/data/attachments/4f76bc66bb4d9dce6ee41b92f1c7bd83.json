@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-naeqpuz1 Fantastic Cotton Bacon",
+    "category": "frozen",
+    "price": 20.13,
+    "stock": 19,
+    "details": {
+      "brand": "Turner - Bashirian-Kihn",
+      "origin": "Hungary"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": false
+  }
+}

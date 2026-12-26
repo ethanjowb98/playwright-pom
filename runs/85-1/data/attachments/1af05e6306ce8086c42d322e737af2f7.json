@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-qixdn4oi Recycled Bamboo Bacon",
+    "category": "pantry",
+    "price": 41.3,
+    "stock": 44,
+    "details": {
+      "brand": "Senger LLC",
+      "origin": "Cape Verde"
+    }
+  }
+}

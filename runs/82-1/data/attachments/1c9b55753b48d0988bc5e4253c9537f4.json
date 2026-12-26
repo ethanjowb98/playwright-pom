@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-nwjhbjs8 Sleek Steel Fish",
+    "category": "other",
+    "price": 24.28,
+    "stock": 42,
+    "details": {
+      "brand": "Schowalter, Hoppe and Williamson",
+      "origin": "Republic of Korea"
+    }
+  }
+}

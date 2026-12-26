@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-0d85sb4x Incredible Gold Chair",
+    "price": 7.96,
+    "stock": 41,
+    "details": {
+      "brand": "Torp - Witting",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

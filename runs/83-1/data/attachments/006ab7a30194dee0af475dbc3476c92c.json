@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-kpev1lfo Bespoke Bronze Bacon",
+    "category": "other",
+    "price": 29.08,
+    "stock": 47,
+    "details": {
+      "brand": "Keeling and Sons",
+      "origin": "Holy See (Vatican City State)"
+    },
+    "weighted": true
+  }
+}

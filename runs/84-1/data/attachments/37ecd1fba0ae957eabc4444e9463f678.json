@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "889d747c-c60c-4377-84e1-b71d99348ebb",
+      "order_number": "O25499",
+      "status": "pending",
+      "total_amount": 89.37,
+      "notes": null,
+      "created_at": "2026-12-25T09:43:32.394676+00:00",
+      "updated_at": "2026-12-25T09:43:32.394676+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-b4lh2mdj Soft Bamboo Cheese",
+          "category": "other",
+          "quantity": 3,
+          "price": 29.79,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uc23lnli Modern Wooden Soap",
+    "category": "household",
+    "price": 36.93,
+    "stock": 37,
+    "details": {
+      "brand": "McCullough, Littel and Ortiz",
+      "origin": "Myanmar"
+    }
+  }
+}

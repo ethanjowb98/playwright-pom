@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-nkf1d2gf Fresh Plastic Chair",
+    "category": "frozen",
+    "price": 35.56,
+    "stock": 40,
+    "details": {
+      "brand": "Mohr - Hirthe",
+      "origin": "Bulgaria"
+    }
+  }
+}

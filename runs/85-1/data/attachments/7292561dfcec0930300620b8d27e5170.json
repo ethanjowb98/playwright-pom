@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uaqenwv9 Handcrafted Silk Bacon",
+    "category": "pantry",
+    "price": 30.94,
+    "stock": 16,
+    "details": {
+      "brand": "Ankunding - Heaney",
+      "origin": "Benin"
+    }
+  }
+}

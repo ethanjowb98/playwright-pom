@@ -1,0 +1,15 @@
+{
+  "id": "2b73653b-fd49-4f35-a212-96d355425e01",
+  "product_name": "QA-1-2exbs53l Modern Aluminum Car",
+  "category": "beverages",
+  "price": 21.02,
+  "stock": 2,
+  "details": {
+    "brand": "Carroll LLC",
+    "origin": "Algeria"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:23:00.512643+00:00"
+}

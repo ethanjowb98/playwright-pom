@@ -1,0 +1,15 @@
+{
+  "id": "782910bf-487f-4ce4-90ab-85ec16ab7850",
+  "product_name": "QA-2-29nlkyea Licensed Steel Sausages",
+  "category": "frozen",
+  "price": 18.82,
+  "stock": 29,
+  "details": {
+    "brand": "Rosenbaum LLC",
+    "origin": "Burundi"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:16:06.977416+00:00"
+}

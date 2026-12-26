@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-dcpdz9qm Electronic Cotton Sausages",
+    "category": "pantry",
+    "price": 43.66,
+    "stock": 11,
+    "details": {
+      "brand": "Watsica LLC",
+      "origin": "Curaçao"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "8cb2c966-5b0c-49b5-be13-ff2208fef2fb",
+  "product_name": "QA-1-dneko2gp Bespoke Cotton Pizza",
+  "category": "frozen",
+  "price": 34.26,
+  "stock": 18,
+  "details": {
+    "brand": "Swaniawski Inc",
+    "origin": "Virgin Islands, U.S."
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:42.306267+00:00"
+}

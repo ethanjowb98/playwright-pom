@@ -1,0 +1,15 @@
+{
+  "id": "2dd112ea-5286-4c26-a238-396336491898",
+  "product_name": "QA-3-bel55lgw Luxurious Rubber Car",
+  "category": "pantry",
+  "price": 27.99,
+  "stock": 21,
+  "details": {
+    "brand": "Koss - Quigley",
+    "origin": "Belarus"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:42:06.263524+00:00"
+}

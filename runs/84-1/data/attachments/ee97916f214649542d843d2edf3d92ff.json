@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-27hk4znn Sleek Wooden Pizza",
+    "category": "frozen",
+    "price": 24.42,
+    "stock": 37,
+    "details": {
+      "brand": "Senger LLC",
+      "origin": "Bulgaria"
+    }
+  }
+}

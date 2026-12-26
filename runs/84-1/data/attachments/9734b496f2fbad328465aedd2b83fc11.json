@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-s1d6cjgd Sleek Ceramic Salad",
+    "category": "household",
+    "price": 10.49,
+    "stock": 28,
+    "details": {
+      "brand": "Herman - Huel",
+      "origin": "Jersey"
+    }
+  }
+}

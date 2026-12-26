@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2ffg7pur Incredible Plastic Cheese",
+    "category": "frozen",
+    "price": 8.21,
+    "stock": 38,
+    "details": {
+      "brand": "Haley Group",
+      "origin": "Isle of Man"
+    }
+  }
+}

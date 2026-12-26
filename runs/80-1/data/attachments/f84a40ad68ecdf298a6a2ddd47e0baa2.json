@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "807057af-f0ed-46ea-ae94-93355d425193",
+    "order_number": "O52580",
+    "status": "pending",
+    "total_amount": 114.54,
+    "created_at": "2026-12-21T09:57:26.806257+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-of1ikr1b Gorgeous Wooden Chips",
+        "category": "frozen",
+        "quantity": 3,
+        "price": 33.81,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-z16gj34h Ergonomic Concrete Table",
+        "category": "snacks",
+        "quantity": 3,
+        "price": 4.37,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

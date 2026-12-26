@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-etiqj6bm Recycled Silk Chicken",
+    "category": "household",
+    "price": 43.33,
+    "stock": 32,
+    "details": {
+      "brand": "Sawayn-Jones, Cummings and Deckow",
+      "origin": "Cook Islands"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9bq1hvb8 Small Silk Sausages",
+    "category": "bakery",
+    "price": 3.82,
+    "stock": 32,
+    "details": {
+      "brand": "Fahey LLC",
+      "origin": "Cambodia"
+    }
+  }
+}

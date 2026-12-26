@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-qsl4pykw Tasty Marble Soap",
+    "category": "snacks",
+    "price": 46.07,
+    "stock": 43,
+    "details": {
+      "brand": "Champlin - Hayes-McDermott",
+      "origin": "Italy"
+    },
+    "temperature_zone": "Hot"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-qf5zwz6i Fantastic Metal Salad",
+    "category": "fresh-produce",
+    "price": 18.45,
+    "stock": 35,
+    "details": {
+      "brand": "Pouros - Conn",
+      "origin": "Hungary"
+    }
+  }
+}

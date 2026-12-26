@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qhj3t3wf Small Gold Towels",
+    "category": "dairy-eggs",
+    "price": 22.91,
+    "stock": 37,
+    "details": {
+      "brand": "Barton, Watsica and Murazik",
+      "origin": "Fiji"
+    }
+  }
+}

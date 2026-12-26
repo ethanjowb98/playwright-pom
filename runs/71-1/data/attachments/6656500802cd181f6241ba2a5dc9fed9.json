@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-c2bvbzm8 Handmade Cotton Salad",
+    "category": "other",
+    "price": 24.8,
+    "stock": 26,
+    "details": {
+      "brand": "Friesen Inc",
+      "origin": "Hungary"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

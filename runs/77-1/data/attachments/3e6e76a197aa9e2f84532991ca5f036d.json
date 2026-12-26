@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "541eeaaa-7477-4b6f-8a46-0ffcdbd38282",
+    "order_number": "O47266",
+    "status": "pending",
+    "total_amount": 20.9,
+    "created_at": "2026-12-18T09:01:36.226848+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-q2nwx002 Oriental Bamboo Chair",
+        "category": "snacks",
+        "quantity": 1,
+        "price": 8.65,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-6gjnehvo Tasty Steel Chips",
+        "category": "dairy-eggs",
+        "quantity": 1,
+        "price": 12.25,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

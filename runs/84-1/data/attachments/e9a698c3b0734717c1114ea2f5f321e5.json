@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ve9lf8wn Awesome Steel Table",
+    "category": "dairy-eggs",
+    "price": 48.3,
+    "stock": 28,
+    "details": {
+      "brand": "Moore - Wiza",
+      "origin": "Burkina Faso"
+    }
+  }
+}

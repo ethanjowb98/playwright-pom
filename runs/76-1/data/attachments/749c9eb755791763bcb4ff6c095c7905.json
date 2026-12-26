@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-yxkra82z Fresh Rubber Keyboard",
+    "category": "snacks",
+    "price": 42.75,
+    "stock": 27,
+    "details": {
+      "brand": "Beer - Prosacco",
+      "origin": "Malta"
+    }
+  }
+}

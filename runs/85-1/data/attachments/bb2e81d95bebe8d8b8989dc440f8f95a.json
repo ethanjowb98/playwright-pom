@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-9gjy53ev Fantastic Metal Fish",
+    "category": "beverages",
+    "price": 15.52,
+    "stock": 40,
+    "details": {
+      "brand": "Gleichner, Wilkinson and Kris",
+      "origin": "Luxembourg"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "77607139-9102-4b1f-b4d0-b40ed90957f7",
+  "order_number": "O57906",
+  "status": "delivered",
+  "total_amount": 33.39,
+  "notes": null,
+  "created_at": "2026-12-15T22:25:04.169989+00:00",
+  "updated_at": "2026-12-15T22:25:04.169989+00:00",
+  "items": [
+    {
+      "product_id": "1af5056d-fe5b-4a7b-b08b-42796b117213",
+      "product_name": "QA-1-vtddmv24 Recycled Aluminum Computer",
+      "category": "dairy-eggs",
+      "quantity": 3,
+      "price": 11.13,
+      "temperature_zone": null
+    }
+  ]
+}

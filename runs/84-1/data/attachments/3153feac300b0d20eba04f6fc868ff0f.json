@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-uy5c6r0h Luxurious Bamboo Keyboard",
+    "category": "meat-seafood",
+    "price": 14.35,
+    "stock": 12,
+    "details": {
+      "batch": "QA-6-gj0728w7 batch"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ehgx45s3 Sleek Cotton Towels",
+    "category": "frozen",
+    "price": 26.4,
+    "stock": 24,
+    "details": {
+      "brand": "Grady - Schneider",
+      "origin": "Virgin Islands, British"
+    }
+  }
+}

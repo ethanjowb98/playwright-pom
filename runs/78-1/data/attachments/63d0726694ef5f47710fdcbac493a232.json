@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gvw8nar3 Intelligent Bronze Mouse",
+    "category": "snacks",
+    "price": 41.54,
+    "stock": 25,
+    "details": {
+      "brand": "Gleason - Mraz",
+      "origin": "Niger"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "428afc5e-e5f9-4aa8-8603-c59e909daac9",
+      "order_number": "O20852",
+      "status": "pending",
+      "total_amount": 30.04,
+      "notes": null,
+      "created_at": "2026-12-24T09:42:06.87073+00:00",
+      "updated_at": "2026-12-24T09:42:06.87073+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-2focc0fy Recycled Cotton Cheese",
+          "category": "fresh-produce",
+          "quantity": 2,
+          "price": 15.02,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

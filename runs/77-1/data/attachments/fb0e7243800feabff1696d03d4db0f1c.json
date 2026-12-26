@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-adqvgltc Incredible Cotton Towels",
+    "category": "snacks",
+    "price": 3.72,
+    "stock": 11,
+    "details": {
+      "brand": "Kris - Steuber",
+      "origin": "Austria"
+    },
+    "weighted": false
+  }
+}

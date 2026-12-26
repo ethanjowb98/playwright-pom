@@ -1,0 +1,15 @@
+{
+  "id": "e3a59b41-8028-4e48-bb51-5dc55d965bbb",
+  "product_name": "QA-3-qf5zwz6i Fantastic Metal Salad",
+  "category": "fresh-produce",
+  "price": 18.45,
+  "stock": 35,
+  "details": {
+    "brand": "Pouros - Conn",
+    "origin": "Hungary"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:28.456498+00:00"
+}

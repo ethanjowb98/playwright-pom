@@ -1,0 +1,15 @@
+{
+  "id": "5a8ae8c5-066b-4365-9caf-c5e3928cad47",
+  "product_name": "QA-1-kmbbitqk Unbranded Aluminum Bacon",
+  "category": "beverages",
+  "price": 27.38,
+  "stock": 35,
+  "details": {
+    "brand": "Schmidt and Sons",
+    "origin": "Uruguay"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:36:30.500501+00:00"
+}

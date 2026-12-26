@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-09acvucs Unbranded Gold Sausages",
+    "category": "beverages",
+    "price": 23.36,
+    "stock": 46,
+    "details": {
+      "brand": "Connelly - Stark",
+      "origin": "Comoros"
+    }
+  }
+}

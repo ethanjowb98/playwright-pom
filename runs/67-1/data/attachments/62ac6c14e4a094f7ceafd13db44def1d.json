@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-bb1kw59a Tasty Marble Car",
+    "category": "snacks",
+    "price": 35.76,
+    "stock": 46,
+    "details": {
+      "brand": "Ferry, Spencer and Christiansen",
+      "origin": "Togo"
+    }
+  }
+}

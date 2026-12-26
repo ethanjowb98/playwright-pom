@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-r6m40wi0 Incredible Gold Soap",
+    "category": "other",
+    "price": 49.44,
+    "stock": 23,
+    "details": {
+      "brand": "Hintz, Heathcote and Upton",
+      "origin": "India"
+    }
+  }
+}

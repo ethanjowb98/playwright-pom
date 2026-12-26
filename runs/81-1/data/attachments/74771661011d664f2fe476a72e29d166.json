@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-m42yxqwb Soft Bamboo Chicken",
+    "category": "bakery",
+    "price": 47.94,
+    "stock": 28,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

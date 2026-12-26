@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "cdbe56a4-0b28-47a1-b841-5c307c113f78",
+    "order_number": "O59432",
+    "status": "pending",
+    "total_amount": 11.16,
+    "created_at": "2026-12-21T09:56:17.166279+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-5hp6fy1n Awesome Silk Shirt",
+        "category": "frozen",
+        "quantity": 1,
+        "price": 11.16,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

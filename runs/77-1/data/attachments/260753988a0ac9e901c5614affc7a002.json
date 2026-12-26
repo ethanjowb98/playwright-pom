@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-g29jt453 sort Alpha",
+    "category": "beverages",
+    "price": 26.69,
+    "stock": 18,
+    "details": {
+      "brand": "Ruecker and Sons",
+      "origin": "Bahamas"
+    }
+  }
+}

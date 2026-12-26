@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-v71kzicx Fantastic Concrete Mouse",
+    "category": "snacks",
+    "price": 8.23,
+    "stock": 26,
+    "details": {
+      "brand": "Fay - Fisher",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

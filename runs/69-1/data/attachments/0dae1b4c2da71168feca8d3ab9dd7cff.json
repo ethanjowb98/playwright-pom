@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-te2c13wt Generic Bamboo Tuna",
+    "category": "dairy-eggs",
+    "price": 17.06,
+    "stock": 11,
+    "details": {
+      "brand": "Corwin - Welch",
+      "origin": "Suriname"
+    }
+  }
+}

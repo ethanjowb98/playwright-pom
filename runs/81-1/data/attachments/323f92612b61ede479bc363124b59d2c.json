@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-24u2uab2 Ergonomic Rubber Chicken",
+    "category": "beverages",
+    "price": 10.72,
+    "stock": 1.5,
+    "details": {
+      "brand": "O'Connell and Sons",
+      "origin": "Thailand"
+    }
+  }
+}

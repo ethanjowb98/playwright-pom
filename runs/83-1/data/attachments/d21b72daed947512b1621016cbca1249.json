@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-nz1eufzh Frozen Gold Towels",
+    "category": "snacks",
+    "price": 25.72,
+    "stock": 12,
+    "details": {
+      "brand": "Littel LLC",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

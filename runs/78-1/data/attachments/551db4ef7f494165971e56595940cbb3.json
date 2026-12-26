@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ljnlg82p Practical Cotton Bacon",
+    "category": "fresh-produce",
+    "price": 14.48,
+    "stock": 31,
+    "details": {
+      "brand": "Towne, Thompson and Gleason",
+      "origin": "Northern Mariana Islands"
+    },
+    "temperature_zone": "Hot"
+  }
+}

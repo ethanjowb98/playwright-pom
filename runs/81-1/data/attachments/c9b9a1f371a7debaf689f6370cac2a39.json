@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-m9bdel78 Tasty Cotton Bacon",
+    "category": "other",
+    "price": 14.49,
+    "stock": 30,
+    "details": {
+      "brand": "Fisher LLC",
+      "origin": "Qatar"
+    },
+    "temperature_zone": "Hot"
+  }
+}

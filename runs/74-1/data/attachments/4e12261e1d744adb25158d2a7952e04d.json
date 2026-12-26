@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-nkltcnq2 Modern Silk Ball",
+    "category": "snacks",
+    "price": 7.02,
+    "stock": 32,
+    "details": {
+      "brand": "White, McCullough and Prosacco",
+      "origin": "Argentina"
+    }
+  }
+}

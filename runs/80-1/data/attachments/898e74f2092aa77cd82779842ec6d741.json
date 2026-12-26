@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qf63nt5f sort Charlie",
+    "category": "other",
+    "price": 8.07,
+    "stock": 28,
+    "details": {
+      "brand": "Marks and Sons",
+      "origin": "Saint Barthélemy"
+    }
+  }
+}

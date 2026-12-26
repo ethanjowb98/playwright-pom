@@ -1,0 +1,19 @@
+{
+  "id": "d65ab20c-87e3-4976-8ba4-ffbea74f462b",
+  "order_number": "O11988",
+  "status": "cancelled",
+  "total_amount": 85.56,
+  "notes": null,
+  "created_at": "2026-12-21T09:59:03.497245+00:00",
+  "updated_at": "2026-12-21T09:59:03.497245+00:00",
+  "items": [
+    {
+      "product_id": "b21fae02-014d-4c0a-acf1-140a28561abe",
+      "product_name": "QA-1-b34qexdo Recycled Bamboo Shoes",
+      "category": "pantry",
+      "quantity": 3,
+      "price": 28.52,
+      "temperature_zone": null
+    }
+  ]
+}

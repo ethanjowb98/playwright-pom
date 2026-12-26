@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qidta4ng Unbranded Marble Pants",
+    "category": "snacks",
+    "price": 31.46,
+    "stock": 50,
+    "details": {
+      "brand": "Rosenbaum - Collier",
+      "origin": "Botswana"
+    }
+  }
+}

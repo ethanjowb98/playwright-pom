@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-n041sn6k Practical Bamboo Pants",
+    "category": "other",
+    "price": 40.55,
+    "stock": 14,
+    "details": {
+      "brand": "Blick, Cronin and Konopelski",
+      "origin": "Guernsey"
+    }
+  }
+}

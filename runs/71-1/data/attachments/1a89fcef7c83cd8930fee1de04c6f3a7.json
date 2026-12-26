@@ -1,0 +1,15 @@
+{
+  "id": "4f2b5c5f-f941-4be5-8b65-9c84d4fdab36",
+  "product_name": "QA-1-qh44x2g4 sort Charlie",
+  "category": "meat-seafood",
+  "price": 39.41,
+  "stock": 11,
+  "details": {
+    "brand": "Gleason, Willms and Hansen",
+    "origin": "Madagascar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-12T17:32:25.165979+00:00"
+}

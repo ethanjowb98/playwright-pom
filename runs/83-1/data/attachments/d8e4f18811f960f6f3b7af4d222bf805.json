@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-9wmqku49 Gorgeous Bamboo Shoes",
+    "category": "household",
+    "price": 34.31,
+    "stock": 45,
+    "details": {
+      "brand": "Swaniawski, Rosenbaum and Williamson",
+      "origin": "Puerto Rico"
+    }
+  }
+}

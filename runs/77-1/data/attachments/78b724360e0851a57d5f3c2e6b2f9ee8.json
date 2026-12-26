@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-osdlvif5 Intelligent Cotton Gloves",
+    "category": "snacks",
+    "price": 29.27,
+    "stock": 35,
+    "details": {
+      "brand": "Bins - Hoppe",
+      "origin": "Niue"
+    }
+  }
+}

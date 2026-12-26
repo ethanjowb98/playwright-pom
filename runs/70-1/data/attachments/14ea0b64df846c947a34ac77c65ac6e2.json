@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-3kqpxl9v sort Alpha",
+    "category": "snacks",
+    "price": 17.3,
+    "stock": 36,
+    "details": {
+      "brand": "Mills Group",
+      "origin": "Dominica"
+    }
+  }
+}

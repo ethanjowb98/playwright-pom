@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-46aldetn Luxurious Wooden Chair",
+    "category": "frozen",
+    "price": 49.34,
+    "stock": 31,
+    "details": {
+      "brand": "Grant and Sons",
+      "origin": "Thailand"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

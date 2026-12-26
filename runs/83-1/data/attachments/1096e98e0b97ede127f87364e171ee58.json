@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "29fa64da-3d21-44f0-9014-cf125de272fd",
+      "product_id": "61c1bf65-dd52-4fb5-aaa9-4b1ae8210e8b",
+      "product_name": "QA-1-anvp2toz Fresh Gold Pizza",
+      "price": 26.44,
+      "category": "pantry",
+      "quantity": 3,
+      "created_at": "2026-12-24T09:39:25.053506+00:00",
+      "updated_at": "2026-12-24T09:39:25.053506+00:00"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "c3a32955-bf60-4b4b-a2ce-37e6a6bd69aa",
+    "order_number": "O77494",
+    "status": "pending",
+    "total_amount": 186.27,
+    "created_at": "2026-12-20T08:54:37.74146+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-dtvjkk1h Generic Granite Bike",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 47.15,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-6gk59yh8 Handmade Aluminum Bacon",
+        "category": "household",
+        "quantity": 1,
+        "price": 44.82,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

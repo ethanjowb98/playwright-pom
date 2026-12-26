@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ibtgps3e Handcrafted Ceramic Chicken",
+    "category": "beverages",
+    "price": 15.65,
+    "stock": 48,
+    "details": {
+      "brand": "Lemke LLC",
+      "origin": "Liechtenstein"
+    }
+  }
+}

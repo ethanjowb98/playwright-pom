@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "category": "fresh-produce",
+    "price": 29.97,
+    "stock": 42,
+    "details": {
+      "brand": "Haley, Auer and Ankunding",
+      "origin": "Qatar"
+    }
+  }
+}

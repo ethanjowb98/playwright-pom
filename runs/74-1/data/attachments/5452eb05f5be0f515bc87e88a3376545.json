@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-fbo3tqzn Generic Silk Keyboard",
+    "category": "bakery",
+    "price": 18.26,
+    "stock": 50,
+    "details": {
+      "brand": "Turcotte LLC",
+      "origin": "Jamaica"
+    }
+  }
+}

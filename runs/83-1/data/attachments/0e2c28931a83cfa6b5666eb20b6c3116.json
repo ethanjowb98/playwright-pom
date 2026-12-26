@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cumrdg70 Intelligent Gold Fish",
+    "category": "frozen",
+    "price": 38.47,
+    "stock": 13,
+    "details": {
+      "brand": "Heaney, Ward and Larkin",
+      "origin": "Switzerland"
+    }
+  }
+}

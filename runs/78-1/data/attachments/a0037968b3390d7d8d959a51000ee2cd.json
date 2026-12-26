@@ -1,0 +1,15 @@
+{
+  "id": "500425fe-6f5c-4b60-a435-e25e67b7f537",
+  "product_name": "QA-5-ha1kbfsa Oriental Cotton Soap",
+  "category": "household",
+  "price": 30.03,
+  "stock": 41,
+  "details": {
+    "brand": "Hegmann - Graham",
+    "origin": "Costa Rica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:48:28.786946+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-d312t595 Luxurious Aluminum Mouse",
+    "category": "fresh-produce",
+    "price": 21.52,
+    "stock": 29,
+    "details": {
+      "brand": "Frami, Murazik and Bednar",
+      "origin": "Fiji"
+    },
+    "weighted": true
+  }
+}

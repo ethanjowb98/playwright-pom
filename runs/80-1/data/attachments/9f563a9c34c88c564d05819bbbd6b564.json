@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-rg9v0x1y Fantastic Steel Cheese",
+    "category": "household",
+    "price": 29.01,
+    "stock": 39,
+    "details": {
+      "brand": "Kris - Schimmel",
+      "origin": "Lao People's Democratic Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ugqc9xk0 Handmade Ceramic Car",
+    "category": "household",
+    "price": 42.64,
+    "stock": 27,
+    "details": {
+      "brand": "McDermott and Sons",
+      "origin": "Palestine"
+    }
+  }
+}

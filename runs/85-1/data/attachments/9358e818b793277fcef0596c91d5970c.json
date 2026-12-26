@@ -1,0 +1,15 @@
+{
+  "id": "b0cdd2c4-2427-476a-95bf-0afd578801d0",
+  "product_name": "QA-1-anywrlt2 Awesome Wooden Cheese",
+  "category": "household",
+  "price": 41.88,
+  "stock": 30,
+  "details": {
+    "brand": "Legros and Sons",
+    "origin": "Myanmar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-26T09:18:19.928036+00:00"
+}

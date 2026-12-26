@@ -1,0 +1,19 @@
+{
+  "id": "9394b3ff-7eee-4929-a044-1d806f58f358",
+  "order_number": "O64764",
+  "status": "pending",
+  "total_amount": 49.73,
+  "notes": "updated",
+  "created_at": "2026-12-26T09:18:02.561174+00:00",
+  "updated_at": "2026-12-26T09:18:02.561174+00:00",
+  "items": [
+    {
+      "product_id": "5ac529cd-4c62-4328-846a-b66dfcddd8f8",
+      "product_name": "QA-1-5b9y8r3q Oriental Granite Keyboard",
+      "category": "bakery",
+      "quantity": 1,
+      "price": 49.73,
+      "temperature_zone": null
+    }
+  ]
+}

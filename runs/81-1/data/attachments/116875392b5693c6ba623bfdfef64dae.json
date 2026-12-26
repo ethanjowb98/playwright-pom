@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-l1ikpjs0 Handcrafted Aluminum Towels",
+    "category": "pantry",
+    "price": 38.35,
+    "stock": 29,
+    "details": {
+      "brand": "Hodkiewicz, Block and Grady",
+      "origin": "Falkland Islands (Malvinas)"
+    }
+  }
+}

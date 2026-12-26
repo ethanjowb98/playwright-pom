@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-up7zpatv Ergonomic Bamboo Chicken",
+    "category": "dairy-eggs",
+    "price": 10.81,
+    "stock": 40,
+    "details": {
+      "brand": "Altenwerth - Wolff",
+      "origin": "New Zealand"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "id": "a671792b-f028-4fe9-9d59-b66588d267f8",
+      "order_number": "O85089",
+      "status": "pending",
+      "total_amount": 34.47,
+      "notes": null,
+      "created_at": "2026-12-22T09:46:31.660779+00:00",
+      "updated_at": "2026-12-22T09:46:31.660779+00:00",
+      "items": [
+        {
+          "product_name": "QA-1-uj7xo31v Luxurious Steel Soap",
+          "category": "beverages",
+          "quantity": 1,
+          "price": 34.47,
+          "temperature_zone": null
+        }
+      ]
+    }
+  ]
+}

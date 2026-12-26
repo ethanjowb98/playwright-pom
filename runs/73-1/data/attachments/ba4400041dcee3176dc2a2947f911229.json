@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-mgeeusnx Sleek Cotton Fish",
+    "category": "other",
+    "price": 2.64,
+    "stock": 35,
+    "details": {
+      "brand": "Gislason LLC",
+      "origin": "Gibraltar"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-7562ffhc Intelligent Steel Computer",
+    "category": "beverages",
+    "price": 31.69,
+    "stock": 44,
+    "details": {
+      "brand": "Mosciski - Adams",
+      "origin": "Gibraltar"
+    }
+  }
+}

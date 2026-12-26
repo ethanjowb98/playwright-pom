@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "6d60a7ac-f6fa-4b44-9c45-6a5409a413e3",
+    "order_number": "O40419",
+    "status": "pending",
+    "total_amount": 91.11,
+    "created_at": "2026-12-25T09:44:30.817457+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-lmt7l6cm Modern Wooden Car",
+        "category": "fresh-produce",
+        "quantity": 3,
+        "price": 30.37,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

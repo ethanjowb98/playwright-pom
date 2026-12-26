@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-g9vv9dog sort Bravo",
+    "category": "snacks",
+    "price": 21.73,
+    "stock": 10,
+    "details": {
+      "brand": "Macejkovic, Morissette and Bogisich",
+      "origin": "Liberia"
+    }
+  }
+}

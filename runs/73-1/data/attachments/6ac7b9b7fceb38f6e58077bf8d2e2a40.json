@@ -1,0 +1,15 @@
+{
+  "id": "da5ee670-55d3-4ef1-9892-af1c20982b5f",
+  "product_name": "QA-1-edcx9ri2 Recycled Marble Chair",
+  "category": "fresh-produce",
+  "price": 8.88,
+  "stock": 14,
+  "details": {
+    "brand": "Adams - Carroll",
+    "origin": "Côte d'Ivoire"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-14T18:14:34.079297+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "f6130e03-8c97-4bd4-9296-f09422d70686",
+  "product_name": "QA-7-sfmljxaw Fantastic Metal Ball",
+  "category": "beverages",
+  "price": 48.32,
+  "stock": 27,
+  "details": {
+    "brand": "Frami - Marquardt",
+    "origin": "Armenia"
+  },
+  "temperature_zone": null,
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-07T12:22:06.703659+00:00"
+}

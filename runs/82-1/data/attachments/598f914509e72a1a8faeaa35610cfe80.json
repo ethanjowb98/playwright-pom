@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-s1q10l26 sort Alpha",
+    "category": "dairy-eggs",
+    "price": 8.82,
+    "stock": 17,
+    "details": {
+      "brand": "Schiller - Balistreri",
+      "origin": "Angola"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-oh5p0jfb Soft Ceramic Shoes",
+    "category": "frozen",
+    "price": 22.12,
+    "stock": 30,
+    "details": {
+      "brand": "Greenholt and Sons",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

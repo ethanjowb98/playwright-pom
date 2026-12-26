@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4upx1o45 Tasty Bamboo Sausages",
+    "category": "dairy-eggs",
+    "price": 45,
+    "stock": 48,
+    "details": {
+      "brand": "Aufderhar LLC",
+      "origin": "Bangladesh"
+    }
+  }
+}

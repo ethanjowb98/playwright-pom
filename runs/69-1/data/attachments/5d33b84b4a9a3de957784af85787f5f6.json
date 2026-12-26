@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-afwr6q3y Oriental Steel Gloves",
+    "category": "beverages",
+    "price": 44.65,
+    "stock": 43,
+    "details": {
+      "brand": "Kuhic - Gutmann",
+      "origin": "Barbados"
+    },
+    "weighted": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3m96ni6k Licensed Granite Tuna",
+    "category": "household",
+    "price": 34.96,
+    "stock": 43,
+    "details": {
+      "brand": "Grady, Will and Gislason",
+      "origin": "Comoros"
+    }
+  }
+}

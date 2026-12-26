@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5evkza04 Tasty Silk Computer",
+    "category": "fresh-produce",
+    "price": 27.55,
+    "stock": 46,
+    "details": {
+      "brand": "West Group",
+      "origin": "Bosnia and Herzegovina"
+    }
+  }
+}

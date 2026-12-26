@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-i7iq20dr Frozen Wooden Pizza",
+    "category": "beverages",
+    "price": 38.32,
+    "stock": 34,
+    "details": {
+      "brand": "Beer, Bechtelar and Farrell",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

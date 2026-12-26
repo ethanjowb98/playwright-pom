@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6aqrrwe6 Gorgeous Rubber Bike",
+    "category": "fresh-produce",
+    "price": 3.33,
+    "stock": 26,
+    "details": {
+      "brand": "Bartoletti - Dicki",
+      "origin": "Vanuatu"
+    }
+  }
+}

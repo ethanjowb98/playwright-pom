@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-eixoc7j6 Modern Ceramic Mouse",
+    "category": "meat-seafood",
+    "price": 24.14,
+    "stock": 38,
+    "details": {
+      "brand": "Aufderhar-Ullrich, Kshlerin and Gorczany",
+      "origin": "Afghanistan"
+    },
+    "weighted": true
+  }
+}

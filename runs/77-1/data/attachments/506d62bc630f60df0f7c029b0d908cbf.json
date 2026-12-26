@@ -1,0 +1,15 @@
+{
+  "id": "fd0f51d7-16d2-4df5-aaa7-e44c9a537a80",
+  "product_name": "QA-3-awhmmpno Electronic Concrete Chips",
+  "category": "dairy-eggs",
+  "price": 41.89,
+  "stock": 22,
+  "details": {
+    "brand": "Grady and Sons",
+    "origin": "Palestine"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:02.503969+00:00"
+}

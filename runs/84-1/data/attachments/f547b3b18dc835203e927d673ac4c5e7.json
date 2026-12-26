@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-76rpr2lr Rustic Ceramic Chicken",
+    "category": "household",
+    "price": 17.16,
+    "stock": 23,
+    "details": {
+      "brand": "Koelpin, Smitham and Hansen",
+      "origin": "Palestine"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zfs38wik Modern Rubber Soap",
+    "category": "frozen",
+    "price": 18.5,
+    "stock": 42,
+    "details": {
+      "brand": "Lind Group",
+      "origin": "Papua New Guinea"
+    }
+  }
+}

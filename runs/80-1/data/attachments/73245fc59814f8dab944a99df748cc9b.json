@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2ta5e1cf Generic Concrete Chips",
+    "category": "fresh-produce",
+    "price": 25.38,
+    "stock": 25,
+    "details": {
+      "brand": "Stark LLC",
+      "origin": "Gibraltar"
+    }
+  }
+}

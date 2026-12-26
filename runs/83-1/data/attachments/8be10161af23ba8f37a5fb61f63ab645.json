@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qm4vurub Generic Cotton Mouse",
+    "category": "household",
+    "price": 28.4,
+    "stock": 48,
+    "details": {
+      "brand": "Hartmann, Reilly and Marvin",
+      "origin": "Qatar"
+    }
+  }
+}

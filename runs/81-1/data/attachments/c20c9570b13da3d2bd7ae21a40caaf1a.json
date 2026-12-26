@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-c39tv912 Modern Metal Shirt",
+    "category": "bakery",
+    "price": 30.59,
+    "stock": 36,
+    "details": {
+      "brand": "Casper - Stamm",
+      "origin": "Jamaica"
+    },
+    "weighted": true
+  }
+}

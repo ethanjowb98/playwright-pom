@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "3dc699ca-5cb0-455b-a433-e518d53a3665",
+      "product_id": "3aee998f-12eb-450f-96bb-bdd6caa84ddc",
+      "product_name": "QA-1-p434kyl7 Small Aluminum Sausages",
+      "price": 42.51,
+      "category": "dairy-eggs",
+      "quantity": 2,
+      "created_at": "2026-12-22T09:42:39.545438+00:00",
+      "updated_at": "2026-12-22T09:42:39.545438+00:00"
+    }
+  ]
+}

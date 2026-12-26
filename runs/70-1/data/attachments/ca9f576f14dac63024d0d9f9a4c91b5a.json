@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bum7mke6 Electronic Steel Towels",
+    "category": "beverages",
+    "price": 25.29,
+    "stock": 38,
+    "details": {
+      "brand": "Gislason, Grimes and Johns",
+      "origin": "Samoa"
+    }
+  }
+}

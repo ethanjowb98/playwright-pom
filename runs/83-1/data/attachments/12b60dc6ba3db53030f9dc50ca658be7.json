@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9ateh1fr Tasty Aluminum Chair",
+    "category": "snacks",
+    "price": 27.98,
+    "stock": 11,
+    "details": {
+      "brand": "Daugherty-Waters Group",
+      "origin": "Zimbabwe"
+    }
+  }
+}

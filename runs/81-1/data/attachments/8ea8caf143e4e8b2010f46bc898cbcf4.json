@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-m0prtx95 Small Bronze Cheese",
+    "category": "beverages",
+    "price": 17.82,
+    "stock": 16,
+    "details": {
+      "brand": "Casper, O'Connell and Skiles",
+      "origin": "Pakistan"
+    },
+    "temperature_zone": "Dry"
+  }
+}

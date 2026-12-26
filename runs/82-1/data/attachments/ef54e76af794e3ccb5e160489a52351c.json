@@ -1,0 +1,15 @@
+{
+  "id": "487ef905-8dd5-458a-8287-0b836b64c152",
+  "product_name": "QA-2-y122z2i3 Elegant Bronze Tuna",
+  "category": "bakery",
+  "price": 34.24,
+  "stock": 44,
+  "details": {
+    "brand": "Weissnat, Jacobi and Simonis",
+    "origin": "Andorra"
+  },
+  "temperature_zone": "Chilled",
+  "weighted": true,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:33.445615+00:00"
+}

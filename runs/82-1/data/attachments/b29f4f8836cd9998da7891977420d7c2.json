@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "d4009691-79a2-4257-851b-1ec084e2b134",
+    "order_number": "O23018",
+    "status": "pending",
+    "total_amount": 106.61,
+    "created_at": "2026-12-23T09:23:39.393206+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-phqxtqdd Luxurious Concrete Bike",
+        "category": "fresh-produce",
+        "quantity": 1,
+        "price": 39.5,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-rd24h66k Elegant Cotton Table",
+        "category": "beverages",
+        "quantity": 3,
+        "price": 22.37,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

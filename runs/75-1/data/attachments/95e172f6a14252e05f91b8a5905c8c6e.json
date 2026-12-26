@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-voii9ab9 Fantastic Ceramic Mouse",
+    "category": "frozen",
+    "price": 36.11,
+    "stock": 30,
+    "details": {
+      "brand": "Greenholt - Renner",
+      "origin": "Grenada"
+    }
+  }
+}

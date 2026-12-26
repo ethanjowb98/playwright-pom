@@ -1,0 +1,15 @@
+{
+  "id": "4df57a7b-b457-4d3b-8501-b79d9dd43cfc",
+  "product_name": "QA-2-fbo3tqzn Generic Silk Keyboard",
+  "category": "bakery",
+  "price": 18.26,
+  "stock": 50,
+  "details": {
+    "brand": "Turcotte LLC",
+    "origin": "Jamaica"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:23:12.049621+00:00"
+}

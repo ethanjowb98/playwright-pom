@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-75cxlo1s Unbranded Bronze Table",
+    "category": "fresh-produce",
+    "price": 39.9,
+    "stock": 49,
+    "details": {
+      "brand": "Johns - Upton",
+      "origin": "Serbia"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "f960b411-960c-46ef-9831-8b1dee0e5765",
+  "product_name": "QA-1-fyurval3 Oriental Concrete Sausages",
+  "category": "beverages",
+  "price": 43.45,
+  "stock": 23,
+  "details": {
+    "brand": "Mitchell and Sons",
+    "origin": "Ghana"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-21T09:56:03.816674+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-vxpmyhwe sort Bravo",
+    "category": "bakery",
+    "price": 4.2,
+    "stock": 37,
+    "details": {
+      "brand": "Olson, Haley and Boyer-Nolan",
+      "origin": "Andorra"
+    }
+  }
+}

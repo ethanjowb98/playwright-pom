@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xgvdfjf8 Handmade Cotton Pants",
+    "category": "dairy-eggs",
+    "price": 33.83,
+    "stock": 26,
+    "details": {
+      "brand": "Zulauf-Schroeder - Johns",
+      "origin": "Puerto Rico"
+    }
+  }
+}

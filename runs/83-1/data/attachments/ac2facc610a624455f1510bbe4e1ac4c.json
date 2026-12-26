@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a7c6d44y Frozen Ceramic Fish",
+    "category": "beverages",
+    "price": 1.07,
+    "stock": 48,
+    "details": {
+      "brand": "Gulgowski - Rempel-Hilpert",
+      "origin": "Greece"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "83a1a6f6-10c5-4896-83a6-acb0a0efae05",
+    "order_number": "O46269",
+    "status": "pending",
+    "total_amount": 136.82,
+    "created_at": "2026-12-19T08:50:23.413126+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-475n7lca Rustic Bronze Cheese",
+        "category": "household",
+        "quantity": 2,
+        "price": 44.95,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-3llsh05c Soft Wooden Shirt",
+        "category": "household",
+        "quantity": 2,
+        "price": 23.46,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

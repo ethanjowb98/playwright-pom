@@ -1,0 +1,7 @@
+{
+  "method": "PUT",
+  "path": "/api/orders/f415b42f-dac1-476a-86b5-cf6a8aaa7b51",
+  "body": {
+    "status": "shipped"
+  }
+}

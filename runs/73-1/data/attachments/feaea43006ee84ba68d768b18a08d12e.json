@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-yucb1tqh Handcrafted Wooden Shoes",
+    "category": "snacks",
+    "price": 12.2,
+    "stock": 13,
+    "details": {
+      "brand": "Little LLC",
+      "origin": "Togo"
+    },
+    "weighted": false
+  }
+}

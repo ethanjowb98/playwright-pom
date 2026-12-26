@@ -1,0 +1,15 @@
+{
+  "id": "ae9b59c2-277d-4988-b9ec-a6b5ad6a1a35",
+  "product_name": "QA-1-rd24h66k Elegant Cotton Table",
+  "category": "beverages",
+  "price": 22.37,
+  "stock": 43,
+  "details": {
+    "brand": "Cassin - Schowalter",
+    "origin": "Dominican Republic"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:23:37.264009+00:00"
+}

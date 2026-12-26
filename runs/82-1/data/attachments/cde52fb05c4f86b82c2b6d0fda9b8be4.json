@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-v1gk601o Refined Metal Fish",
+    "category": "beverages",
+    "price": 38.18,
+    "stock": 35,
+    "details": {
+      "brand": "McDermott, O'Conner and Rosenbaum",
+      "origin": "Antarctica"
+    }
+  }
+}

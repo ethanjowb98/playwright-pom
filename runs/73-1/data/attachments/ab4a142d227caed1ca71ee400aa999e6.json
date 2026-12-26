@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-8so34ee0 Handmade Gold Gloves",
+    "category": "bakery",
+    "price": 32.85,
+    "stock": 10,
+    "details": {
+      "brand": "Strosin Inc",
+      "origin": "Sao Tome and Principe"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "fd7d10ee-c60a-400a-b18a-807d52f815db",
+  "product_name": "QA-1-preuhgar Rustic Metal Fish",
+  "category": "household",
+  "price": 7.12,
+  "stock": 43,
+  "details": {
+    "brand": "Parker - O'Kon",
+    "origin": "Marshall Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:43:30.534266+00:00"
+}

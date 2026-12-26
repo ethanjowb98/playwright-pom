@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-x7k97r3y Intelligent Aluminum Keyboard",
+    "category": "pantry",
+    "price": 7.03,
+    "stock": 19,
+    "details": {
+      "brand": "MacGyver - Considine",
+      "origin": "Honduras"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zdtpadm9 Licensed Bronze Hat",
+    "category": "dairy-eggs",
+    "price": 26.25,
+    "stock": 2,
+    "details": {
+      "brand": "Beatty - Beatty",
+      "origin": "Burundi"
+    }
+  }
+}

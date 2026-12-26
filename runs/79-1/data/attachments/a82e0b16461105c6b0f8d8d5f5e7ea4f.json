@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-d7jj3ms5 Awesome Aluminum Sausages",
+    "price": 38.83,
+    "stock": 16,
+    "details": {
+      "brand": "Barton - Bergstrom",
+      "origin": "Cocos (Keeling) Islands"
+    }
+  }
+}

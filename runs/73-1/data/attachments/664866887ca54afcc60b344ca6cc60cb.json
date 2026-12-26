@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-ozs4fmzq Modern Silk Salad",
+    "category": "snacks",
+    "price": 18.09,
+    "stock": 32,
+    "details": {
+      "brand": "Emard, McClure and Muller",
+      "origin": "Burundi"
+    }
+  }
+}

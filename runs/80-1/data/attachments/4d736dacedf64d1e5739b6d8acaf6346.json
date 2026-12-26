@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-ch3ri4q9 sort Bravo",
+    "category": "household",
+    "price": 6.94,
+    "stock": 17,
+    "details": {
+      "brand": "Rempel, Kemmer and Williamson",
+      "origin": "Iraq"
+    }
+  }
+}

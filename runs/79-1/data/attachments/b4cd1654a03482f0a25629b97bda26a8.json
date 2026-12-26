@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-3bo8jjyc sort Alpha",
+    "category": "frozen",
+    "price": 3.89,
+    "stock": 20,
+    "details": {
+      "brand": "Walker - Pollich",
+      "origin": "Luxembourg"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "002f3243-7368-49b1-a582-cbe244d3f2cc",
+    "order_number": "O23346",
+    "status": "pending",
+    "total_amount": 37.18,
+    "created_at": "2026-12-20T08:54:54.074364+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-5ua4ede0 Tasty Gold Salad",
+        "category": "meat-seafood",
+        "quantity": 2,
+        "price": 18.59,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

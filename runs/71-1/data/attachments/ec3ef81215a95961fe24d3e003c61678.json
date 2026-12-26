@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qjmr3l3h Recycled Granite Salad",
+    "category": "meat-seafood",
+    "price": 6.73,
+    "stock": 16,
+    "details": {
+      "brand": "Rolfson Inc",
+      "origin": "United States Minor Outlying Islands"
+    }
+  }
+}

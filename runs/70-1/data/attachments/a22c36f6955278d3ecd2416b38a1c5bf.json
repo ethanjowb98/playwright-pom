@@ -1,0 +1,15 @@
+{
+  "id": "2f699bae-5db4-49be-93fc-5d86786208fa",
+  "product_name": "QA-4-zq0y57j4 Frozen Bronze Chair",
+  "category": "beverages",
+  "price": 15.64,
+  "stock": 37,
+  "details": {
+    "brand": "Gislason - Hermiston",
+    "origin": "Cook Islands"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:52:32.344834+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-szhf7tr2 Soft Rubber Towels",
+    "category": "dairy-eggs",
+    "price": 11.84,
+    "stock": 20,
+    "details": {
+      "brand": "Bayer - Kemmer",
+      "origin": "United States Minor Outlying Islands"
+    },
+    "temperature_zone": "Dry"
+  }
+}

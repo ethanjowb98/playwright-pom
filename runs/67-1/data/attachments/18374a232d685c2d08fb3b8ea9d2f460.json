@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-esv6kxwr sort Charlie",
+    "category": "bakery",
+    "price": 38,
+    "stock": 23,
+    "details": {
+      "brand": "Schmeler - Funk",
+      "origin": "Central African Republic"
+    }
+  }
+}

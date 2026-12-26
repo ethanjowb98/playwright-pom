@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-bh4dnwcj Small Concrete Cheese",
+    "category": "other",
+    "price": 22.53,
+    "stock": 37,
+    "details": {
+      "brand": "Kessler, Grimes and Nikolaus",
+      "origin": "Paraguay"
+    }
+  }
+}

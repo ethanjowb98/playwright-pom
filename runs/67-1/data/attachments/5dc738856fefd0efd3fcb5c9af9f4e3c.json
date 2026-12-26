@@ -1,0 +1,15 @@
+{
+  "id": "ddc5f848-9a39-4bfc-84b8-8cc80ece924c",
+  "product_name": "QA-1-p38pkz20 Small Cotton Fish",
+  "category": "beverages",
+  "price": 4.14,
+  "stock": 31,
+  "details": {
+    "brand": "Mayer - Labadie",
+    "origin": "Ireland"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-08T13:51:23.382938+00:00"
+}

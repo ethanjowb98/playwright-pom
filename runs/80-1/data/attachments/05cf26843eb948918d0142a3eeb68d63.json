@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6jqfk4e7 Incredible Marble Fish",
+    "category": "bakery",
+    "price": 26.76,
+    "stock": 30,
+    "details": {
+      "brand": "Keebler, Simonis and Fahey",
+      "origin": "Tuvalu"
+    }
+  }
+}

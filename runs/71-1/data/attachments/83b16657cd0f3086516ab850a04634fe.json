@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-4osrkgg0 Handcrafted Gold Table",
+    "category": "frozen",
+    "price": 40.18,
+    "stock": 50,
+    "details": {
+      "brand": "Hammes - Considine",
+      "origin": "Seychelles"
+    },
+    "weighted": false
+  }
+}

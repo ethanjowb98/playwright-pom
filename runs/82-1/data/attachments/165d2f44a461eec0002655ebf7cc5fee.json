@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cjzkae3o Elegant Gold Gloves",
+    "category": "beverages",
+    "price": 37.13,
+    "stock": 43,
+    "details": {
+      "brand": "Ziemann - Ebert",
+      "origin": "Anguilla"
+    }
+  }
+}

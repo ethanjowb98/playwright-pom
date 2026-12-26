@@ -1,0 +1,15 @@
+{
+  "id": "dcc13bc6-5373-45d9-bbc8-3d141cc1e309",
+  "product_name": "QA-3-5dqcuc5o Soft Wooden Tuna",
+  "category": "fresh-produce",
+  "price": 44.37,
+  "stock": 18,
+  "details": {
+    "brand": "Friesen and Sons",
+    "origin": "Falkland Islands (Malvinas)"
+  },
+  "temperature_zone": "Frozen",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:03:10.341227+00:00"
+}

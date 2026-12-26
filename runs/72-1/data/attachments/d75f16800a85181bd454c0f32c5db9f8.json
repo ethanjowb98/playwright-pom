@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-iigosgcd Gorgeous Steel Chair",
+    "category": "other",
+    "price": 38.93,
+    "stock": 22,
+    "details": {
+      "brand": "Beatty - Olson",
+      "origin": "Kazakhstan"
+    },
+    "temperature_zone": "Chilled",
+    "weighted": true
+  }
+}

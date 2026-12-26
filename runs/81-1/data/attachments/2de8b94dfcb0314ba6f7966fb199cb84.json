@@ -1,0 +1,15 @@
+{
+  "id": "15492a27-5f25-45b3-985e-e1897196cbae",
+  "product_name": "QA-3-3srrf460 Handmade Plastic Soap",
+  "category": "frozen",
+  "price": 15.05,
+  "stock": 10,
+  "details": {
+    "brand": "Dickinson Group",
+    "origin": "Iran"
+  },
+  "temperature_zone": "Dry",
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-22T09:42:28.815478+00:00"
+}

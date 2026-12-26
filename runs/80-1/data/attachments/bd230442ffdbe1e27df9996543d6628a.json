@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-24mpjayn Recycled Aluminum Gloves",
+    "category": "beverages",
+    "price": 28.82,
+    "stock": 28,
+    "details": {
+      "brand": "Bednar and Sons",
+      "origin": "Japan"
+    }
+  }
+}

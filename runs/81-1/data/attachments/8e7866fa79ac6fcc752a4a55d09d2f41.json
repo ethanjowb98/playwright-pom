@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-vkdbv19c Fantastic Rubber Mouse",
+    "category": "household",
+    "price": 44.5,
+    "stock": 49,
+    "details": {
+      "brand": "Wilkinson and Sons",
+      "origin": "Liberia"
+    }
+  }
+}

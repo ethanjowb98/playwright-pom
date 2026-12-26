@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-qdx4lani Recycled Bamboo Keyboard",
+    "category": "dairy-eggs",
+    "price": 25.37,
+    "stock": 48,
+    "details": {
+      "brand": "Kunde - Schmitt",
+      "origin": "Mali"
+    }
+  }
+}

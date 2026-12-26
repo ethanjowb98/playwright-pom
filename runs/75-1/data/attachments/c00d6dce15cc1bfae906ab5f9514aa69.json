@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pa5g2gqa Rustic Metal Towels",
+    "category": "bakery",
+    "price": 22.1,
+    "stock": 20,
+    "details": {
+      "brand": "Brakus - Cormier",
+      "origin": "Poland"
+    }
+  }
+}

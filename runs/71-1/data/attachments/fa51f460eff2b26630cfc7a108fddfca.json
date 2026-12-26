@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-99wphpis Modern Ceramic Chicken",
+    "category": "beverages",
+    "price": 47.45,
+    "stock": 39,
+    "details": {
+      "brand": "Hauck - Effertz",
+      "origin": "Djibouti"
+    },
+    "temperature_zone": "Dry",
+    "weighted": true
+  }
+}

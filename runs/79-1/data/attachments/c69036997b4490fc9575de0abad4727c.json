@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bm3hcztc Ergonomic Wooden Hat",
+    "category": "pantry",
+    "price": 40.56,
+    "stock": 48,
+    "details": {
+      "brand": "Wehner-Hyatt and Sons",
+      "origin": "Croatia"
+    },
+    "weighted": false
+  }
+}

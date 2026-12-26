@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ts0zgjl9 Oriental Concrete Pants",
+    "category": "beverages",
+    "price": 9.42,
+    "stock": 33,
+    "details": {
+      "brand": "Veum - Feil",
+      "origin": "Libyan Arab Jamahiriya"
+    }
+  }
+}

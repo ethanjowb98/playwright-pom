@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fyurval3 Oriental Concrete Sausages",
+    "category": "beverages",
+    "price": 43.45,
+    "stock": 23,
+    "details": {
+      "brand": "Mitchell and Sons",
+      "origin": "Ghana"
+    }
+  }
+}

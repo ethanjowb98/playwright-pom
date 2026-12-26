@@ -1,0 +1,15 @@
+{
+  "id": "b38f85ee-ace5-4a51-9149-1b19928c0324",
+  "product_name": "QA-1-zmkadsg2 Rustic Concrete Chicken",
+  "category": "bakery",
+  "price": 18.89,
+  "stock": 2,
+  "details": {
+    "brand": "Auer - Prohaska",
+    "origin": "Saint Barthélemy"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:00:40.544702+00:00"
+}

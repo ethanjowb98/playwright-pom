@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-1jynn166 Frozen Wooden Soap",
+    "category": "meat-seafood",
+    "price": 38.44,
+    "stock": 35,
+    "details": {
+      "brand": "Abernathy, Schultz and Hickle",
+      "origin": "Mauritania"
+    },
+    "temperature_zone": "Dry"
+  }
+}

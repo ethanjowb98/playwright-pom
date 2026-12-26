@@ -1,0 +1,15 @@
+{
+  "id": "543fa4c9-634d-4084-8f99-e87255755907",
+  "product_name": "QA-1-2nk5p0al Generic Steel Shoes",
+  "category": "beverages",
+  "price": 23.06,
+  "stock": 28,
+  "details": {
+    "brand": "Davis - Hodkiewicz",
+    "origin": "United States of America"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:57:11.842485+00:00"
+}

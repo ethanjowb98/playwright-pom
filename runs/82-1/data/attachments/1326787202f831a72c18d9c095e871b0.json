@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2wf0q2fr Rustic Aluminum Computer",
+    "category": "household",
+    "price": 39.73,
+    "stock": 11,
+    "details": {
+      "brand": "Beer - Hirthe",
+      "origin": "New Caledonia"
+    }
+  }
+}

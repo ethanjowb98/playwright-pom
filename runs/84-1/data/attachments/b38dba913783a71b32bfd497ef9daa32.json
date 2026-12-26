@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "7cd39cd7-e151-4753-b1fb-cac2a1148801",
+      "product_id": "3d48e99d-0abf-4a1a-b45c-e8b883239562",
+      "product_name": "QA-1-mrsj271e Oriental Marble Chicken",
+      "price": 5.85,
+      "category": "pantry",
+      "quantity": 3,
+      "created_at": "2026-12-25T09:44:25.883363+00:00",
+      "updated_at": "2026-12-25T09:44:25.883363+00:00"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-qibym09q Licensed Metal Towels",
+    "category": "snacks",
+    "price": 13.26,
+    "stock": 30,
+    "details": {
+      "batch": "QA-6-xral2h28 batch"
+    }
+  }
+}

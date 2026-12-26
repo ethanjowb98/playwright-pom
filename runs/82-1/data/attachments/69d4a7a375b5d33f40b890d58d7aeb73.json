@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-s1q10l26 sort Bravo",
+    "category": "snacks",
+    "price": 42.45,
+    "stock": 27,
+    "details": {
+      "brand": "Deckow, Rolfson and Jacobi",
+      "origin": "Seychelles"
+    }
+  }
+}

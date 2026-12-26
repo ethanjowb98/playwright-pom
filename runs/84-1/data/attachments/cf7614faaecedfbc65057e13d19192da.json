@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-z8ah72u8 Practical Steel Gloves",
+    "category": "fresh-produce",
+    "price": 20.21,
+    "stock": 37,
+    "details": {
+      "brand": "Kertzmann LLC",
+      "origin": "Vietnam"
+    }
+  }
+}

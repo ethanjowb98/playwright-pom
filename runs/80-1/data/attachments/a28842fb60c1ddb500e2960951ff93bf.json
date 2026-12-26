@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-h9ocs2yn sort Bravo",
+    "category": "household",
+    "price": 14.2,
+    "stock": 20,
+    "details": {
+      "brand": "Huel Group",
+      "origin": "French Polynesia"
+    }
+  }
+}

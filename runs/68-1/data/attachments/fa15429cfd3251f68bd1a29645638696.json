@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "06f826a6-639b-48ba-914e-7e48d2084f90",
+    "order_number": "O24831",
+    "status": "pending",
+    "total_amount": 35.28,
+    "created_at": "2026-12-09T15:45:21.84146+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-u1pr5c0f Modern Metal Salad",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 11.76,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

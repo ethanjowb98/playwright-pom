@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-5zy7akvm Fresh Granite Pizza",
+    "category": "fresh-produce",
+    "price": 24.31,
+    "stock": 24,
+    "details": {
+      "brand": "Hoppe - Predovic",
+      "origin": "Pitcairn Islands"
+    }
+  }
+}

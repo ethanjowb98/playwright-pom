@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-4k6kl3wy Handmade Concrete Bike",
+    "category": "meat-seafood",
+    "price": 34.24,
+    "stock": 13,
+    "details": {
+      "brand": "Hermiston - Lesch",
+      "origin": "Senegal"
+    }
+  }
+}

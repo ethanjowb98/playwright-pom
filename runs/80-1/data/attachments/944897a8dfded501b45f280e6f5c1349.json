@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-3gipf67j Incredible Bronze Keyboard",
+    "category": "pantry",
+    "price": 16.39,
+    "stock": 35,
+    "details": {
+      "brand": "Gibson - Stamm",
+      "origin": "Sri Lanka"
+    },
+    "temperature_zone": "Chilled"
+  }
+}

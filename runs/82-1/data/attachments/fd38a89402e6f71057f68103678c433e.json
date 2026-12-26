@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ng5wo0df Refined Silk Computer",
+    "category": "beverages",
+    "price": 18.8,
+    "stock": 14,
+    "details": {
+      "brand": "Reynolds - Ledner",
+      "origin": "Eswatini"
+    }
+  }
+}

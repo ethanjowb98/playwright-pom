@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-glwml44g Elegant Granite Salad",
+    "category": "snacks",
+    "price": 12.37,
+    "stock": 34,
+    "details": {
+      "brand": "Beier Inc",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-zjte24sl Oriental Ceramic Pants",
+    "category": "meat-seafood",
+    "price": 2.9,
+    "stock": 33,
+    "details": {
+      "brand": "Braun-Thiel LLC",
+      "origin": "Kyrgyz Republic"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zubaax5n Rustic Aluminum Bike",
+    "category": "beverages",
+    "price": 20.19,
+    "stock": 42,
+    "details": {
+      "brand": "Davis - Sanford",
+      "origin": "Paraguay"
+    }
+  }
+}

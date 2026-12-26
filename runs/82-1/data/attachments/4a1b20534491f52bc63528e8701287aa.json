@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-g7ve8npb Soft Plastic Keyboard",
+    "category": "snacks",
+    "price": 43.84,
+    "stock": 27,
+    "details": {
+      "brand": "Kihn and Sons",
+      "origin": "Svalbard & Jan Mayen Islands"
+    }
+  }
+}

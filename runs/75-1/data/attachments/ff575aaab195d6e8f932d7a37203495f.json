@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-50j3z7ss sort Bravo",
+    "category": "bakery",
+    "price": 12.77,
+    "stock": 44,
+    "details": {
+      "brand": "Langosh Group",
+      "origin": "French Guiana"
+    }
+  }
+}

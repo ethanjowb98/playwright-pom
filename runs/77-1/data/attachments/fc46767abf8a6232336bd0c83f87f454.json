@@ -1,0 +1,15 @@
+{
+  "id": "90fe7139-785a-44dc-b14c-083c58446c4a",
+  "product_name": "QA-1-hx3ylckz Awesome Bamboo Shoes",
+  "category": "pantry",
+  "price": 20.3,
+  "stock": 27,
+  "details": {
+    "brand": "Stoltenberg LLC",
+    "origin": "Palestine"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-18T09:01:19.09246+00:00"
+}

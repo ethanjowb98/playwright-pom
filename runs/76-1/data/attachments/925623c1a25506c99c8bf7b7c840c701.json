@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-1h57zxkh sort Charlie",
+    "category": "other",
+    "price": 9.97,
+    "stock": 19,
+    "details": {
+      "brand": "Robel and Sons",
+      "origin": "Samoa"
+    }
+  }
+}

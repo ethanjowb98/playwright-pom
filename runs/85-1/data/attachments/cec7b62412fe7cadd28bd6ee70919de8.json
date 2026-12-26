@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-5bhbt7t6 Refined Metal Computer",
+    "category": "dairy-eggs",
+    "price": 1.98,
+    "stock": -5,
+    "details": {
+      "brand": "Ruecker, Waelchi-Reichert and Lind",
+      "origin": "Niger"
+    }
+  }
+}

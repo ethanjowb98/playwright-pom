@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-tq2h2g1f Frozen Bamboo Chips",
+    "category": "snacks",
+    "price": 16.08,
+    "stock": 28,
+    "details": {
+      "brand": "Torphy - Schroeder",
+      "origin": "Dominica"
+    }
+  }
+}

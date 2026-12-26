@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-vm5774da Oriental Plastic Fish",
+    "category": "meat-seafood",
+    "price": 2.66,
+    "stock": 13,
+    "details": {
+      "brand": "Parisian, Mann and Herman",
+      "origin": "Australia"
+    }
+  }
+}

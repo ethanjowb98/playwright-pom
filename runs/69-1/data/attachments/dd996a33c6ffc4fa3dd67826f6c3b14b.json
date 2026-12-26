@@ -1,0 +1,15 @@
+{
+  "id": "3bace8c5-520a-4e44-9063-fa02046fdf20",
+  "product_name": "QA-1-ez80o5hr Fantastic Wooden Shirt",
+  "category": "beverages",
+  "price": 12.5,
+  "stock": 46,
+  "details": {
+    "brand": "Wuckert - Gerhold",
+    "origin": "Qatar"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-10T17:32:42.892242+00:00"
+}

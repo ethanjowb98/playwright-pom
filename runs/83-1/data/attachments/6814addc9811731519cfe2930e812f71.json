@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-s1jdcr1k Oriental Aluminum Ball",
+    "category": "pantry",
+    "price": 6.07,
+    "stock": 39,
+    "details": {
+      "brand": "Ebert - Murazik",
+      "origin": "Réunion"
+    }
+  }
+}

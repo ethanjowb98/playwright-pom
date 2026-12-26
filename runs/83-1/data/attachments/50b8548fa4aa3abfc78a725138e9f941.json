@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-vn7fs8y7 Small Rubber Car",
+    "category": "frozen",
+    "price": 44.39,
+    "stock": 18,
+    "details": {
+      "brand": "Murray, Kuhlman and Carter",
+      "origin": "Romania"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

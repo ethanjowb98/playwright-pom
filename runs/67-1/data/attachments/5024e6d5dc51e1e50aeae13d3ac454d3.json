@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-uom7g512 Small Metal Shoes",
+    "category": "meat-seafood",
+    "price": 1.51,
+    "stock": 31,
+    "details": {
+      "origin": "Spain",
+      "brand": "Acme"
+    }
+  }
+}

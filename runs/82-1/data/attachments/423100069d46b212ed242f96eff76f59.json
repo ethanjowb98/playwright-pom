@@ -1,0 +1,15 @@
+{
+  "id": "7532f3fd-4f18-4687-b66c-e3d9cb770c36",
+  "product_name": "QA-1-4c699mru Unbranded Bamboo Table",
+  "category": "snacks",
+  "price": 2.74,
+  "stock": 25,
+  "details": {
+    "brand": "Hammes - Hahn",
+    "origin": "El Salvador"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-23T09:22:31.487447+00:00"
+}

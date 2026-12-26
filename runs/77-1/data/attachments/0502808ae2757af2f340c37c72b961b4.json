@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6gjnehvo Tasty Steel Chips",
+    "category": "dairy-eggs",
+    "price": 12.25,
+    "stock": 27,
+    "details": {
+      "brand": "D'Amore, Champlin and Orn",
+      "origin": "Macao"
+    }
+  }
+}

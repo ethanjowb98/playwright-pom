@@ -1,0 +1,15 @@
+{
+  "id": "c87c0355-b313-4140-959d-66583c3adf05",
+  "product_name": "QA-1-2ywezndf Luxurious Bronze Pizza",
+  "category": "household",
+  "price": 39.99,
+  "stock": 12,
+  "details": {
+    "brand": "Schiller-Kutch Inc",
+    "origin": "Comoros"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-17T09:06:49.350633+00:00"
+}

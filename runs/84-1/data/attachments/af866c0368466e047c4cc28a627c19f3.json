@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-41filkma Fresh Concrete Table",
+    "category": "household",
+    "price": 25.55,
+    "stock": 30,
+    "details": {
+      "brand": "Howe, Smitham and Schamberger",
+      "origin": "South Sudan"
+    }
+  }
+}

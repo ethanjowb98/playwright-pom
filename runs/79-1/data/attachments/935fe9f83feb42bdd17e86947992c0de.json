@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-g1ueul0o Frozen Bamboo Gloves",
+    "category": "dairy-eggs",
+    "price": 2.42,
+    "stock": 25,
+    "details": {
+      "brand": "Reichel, Gottlieb and Haley",
+      "origin": "Canada"
+    }
+  }
+}

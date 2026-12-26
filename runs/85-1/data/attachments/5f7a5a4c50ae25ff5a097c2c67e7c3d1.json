@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-eb75lpzz sort Charlie",
+    "category": "household",
+    "price": 17.88,
+    "stock": 26,
+    "details": {
+      "brand": "Wisozk LLC",
+      "origin": "India"
+    }
+  }
+}

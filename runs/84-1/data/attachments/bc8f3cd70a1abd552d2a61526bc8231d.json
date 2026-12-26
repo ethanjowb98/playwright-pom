@@ -1,0 +1,15 @@
+{
+  "id": "18e393e5-b1d4-4571-9f47-e33a9f82cb18",
+  "product_name": "QA-1-lmt7l6cm Modern Wooden Car",
+  "category": "fresh-produce",
+  "price": 30.37,
+  "stock": 29,
+  "details": {
+    "brand": "Block - Orn",
+    "origin": "American Samoa"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-25T09:44:29.230935+00:00"
+}

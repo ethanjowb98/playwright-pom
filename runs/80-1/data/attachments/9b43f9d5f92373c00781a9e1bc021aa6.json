@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-3hazy4r9 Awesome Silk Chips",
+    "category": "fresh-produce",
+    "price": 5.46,
+    "stock": 49,
+    "details": {
+      "brand": "Koss - Durgan",
+      "origin": "Greenland"
+    }
+  }
+}

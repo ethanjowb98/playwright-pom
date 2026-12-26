@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-le7tuk8h Modern Ceramic Bike",
+    "category": "meat-seafood",
+    "price": 35.97,
+    "stock": 18,
+    "details": {
+      "brand": "Hodkiewicz and Sons",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

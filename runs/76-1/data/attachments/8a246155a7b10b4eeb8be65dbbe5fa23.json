@@ -1,0 +1,26 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "8f24b1ec-6e1f-4c51-8c47-538a8e0e8649",
+    "order_number": "O85624",
+    "status": "pending",
+    "total_amount": 105.57,
+    "created_at": "2026-12-17T09:04:25.698688+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-iycg75py Licensed Marble Bike",
+        "category": "other",
+        "quantity": 1,
+        "price": 19.98,
+        "temperature_zone": null
+      },
+      {
+        "product_name": "QA-1-bz74p62m Frozen Aluminum Pants",
+        "category": "pantry",
+        "quantity": 3,
+        "price": 28.53,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

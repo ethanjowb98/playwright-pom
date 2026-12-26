@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-0wg47o3f Awesome Plastic Fish",
+    "category": "meat-seafood",
+    "price": 9.35,
+    "stock": 25,
+    "details": {
+      "brand": "McCullough, Langosh and Monahan",
+      "origin": "Heard Island and McDonald Islands"
+    }
+  }
+}

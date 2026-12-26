@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ano47uq2 Unbranded Plastic Pants",
+    "category": "frozen",
+    "price": 20.73,
+    "stock": 19,
+    "details": {
+      "brand": "Wiegand - Windler",
+      "origin": "Holy See (Vatican City State)"
+    }
+  }
+}

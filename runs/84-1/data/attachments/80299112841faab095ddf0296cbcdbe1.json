@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xsrjycaj Generic Gold Shirt",
+    "category": "beverages",
+    "price": 18.77,
+    "stock": 38,
+    "details": {
+      "brand": "Corkery, Hodkiewicz and Stoltenberg",
+      "origin": "Guinea-Bissau"
+    }
+  }
+}

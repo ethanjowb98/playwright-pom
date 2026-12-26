@@ -1,0 +1,27 @@
+{
+  "id": "d6fec1db-e82f-4594-8f3e-a9c5cf149eb8",
+  "order_number": "O71484",
+  "status": "pending",
+  "total_amount": 37.76,
+  "notes": null,
+  "created_at": "2026-12-24T09:39:30.954469+00:00",
+  "updated_at": "2026-12-24T09:39:30.954469+00:00",
+  "items": [
+    {
+      "product_id": "b4edd957-3a8f-4ee4-a9d6-30f3b7d12c3f",
+      "product_name": "QA-1-9748p254 Generic Wooden Chair",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 7.79,
+      "temperature_zone": null
+    },
+    {
+      "product_id": "141ad03c-dee1-4c39-8f01-38ebdc79f7ab",
+      "product_name": "QA-1-f8ju0k2a Oriental Granite Hat",
+      "category": "other",
+      "quantity": 3,
+      "price": 9.99,
+      "temperature_zone": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-pl2rr87x Sleek Bronze Ball",
+    "category": "frozen",
+    "price": 8.42,
+    "stock": 0,
+    "details": {
+      "brand": "Schamberger - Mohr",
+      "origin": "Curaçao"
+    }
+  }
+}

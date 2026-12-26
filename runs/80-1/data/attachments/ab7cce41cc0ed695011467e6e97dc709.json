@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-zgetrcuz Ergonomic Steel Shirt",
+    "category": "beverages",
+    "price": 2.27,
+    "stock": 38,
+    "details": {
+      "brand": "Kessler, Yundt and Nader",
+      "origin": "Turkey"
+    }
+  }
+}

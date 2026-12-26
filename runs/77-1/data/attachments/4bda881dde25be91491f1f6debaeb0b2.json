@@ -1,0 +1,19 @@
+{
+  "id": "e6e956f9-3855-42c7-98a2-a3b91cd595d8",
+  "order_number": "O80306",
+  "status": "shipped",
+  "total_amount": 132.66,
+  "notes": null,
+  "created_at": "2026-12-18T09:02:09.211102+00:00",
+  "updated_at": "2026-12-18T09:02:09.211102+00:00",
+  "items": [
+    {
+      "product_id": "5a17f97c-1bce-43d2-aaa3-24d4414e808c",
+      "product_name": "QA-1-k6slmjsx Unbranded Metal Sausages",
+      "category": "other",
+      "quantity": 3,
+      "price": 44.22,
+      "temperature_zone": null
+    }
+  ]
+}

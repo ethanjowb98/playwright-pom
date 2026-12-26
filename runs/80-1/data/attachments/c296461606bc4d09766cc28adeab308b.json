@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-4mp2l1lz Soft Aluminum Bacon",
+    "category": "beverages",
+    "price": 34.48,
+    "stock": 28,
+    "details": {
+      "brand": "Lebsack - Lindgren",
+      "origin": "Russian Federation"
+    }
+  }
+}

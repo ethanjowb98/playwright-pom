@@ -1,0 +1,15 @@
+{
+  "id": "1aea6c54-0af2-4d87-b918-b57d653d32ef",
+  "product_name": "QA-1-gvozk98s Unbranded Marble Tuna",
+  "category": "beverages",
+  "price": 1.4,
+  "stock": 14,
+  "details": {
+    "brand": "Upton, Gottlieb and Kozey",
+    "origin": "Israel"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-11T18:55:24.240915+00:00"
+}

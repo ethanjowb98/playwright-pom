@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-rgnsdaeo Generic Rubber Shirt",
+    "category": "meat-seafood",
+    "price": 23.1,
+    "stock": 27,
+    "details": {
+      "brand": "Schultz, Deckow and Hayes",
+      "origin": "Uruguay"
+    }
+  }
+}

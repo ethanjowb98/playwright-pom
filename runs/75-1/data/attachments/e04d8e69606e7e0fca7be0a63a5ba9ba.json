@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-bi9b8gya Sleek Bamboo Table",
+    "category": "fresh-produce",
+    "price": 12.36,
+    "stock": 33,
+    "details": {
+      "brand": "Considine Group",
+      "origin": "Ghana"
+    }
+  }
+}

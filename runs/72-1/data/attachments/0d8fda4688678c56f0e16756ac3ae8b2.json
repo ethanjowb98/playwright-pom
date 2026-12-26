@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-bimq5xvg Bespoke Wooden Mouse",
+    "category": "frozen",
+    "price": 23.73,
+    "stock": 25,
+    "details": {
+      "brand": "Leuschke - O'Kon",
+      "origin": "French Southern Territories"
+    }
+  }
+}

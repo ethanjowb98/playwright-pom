@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-effar9n3 Handmade Aluminum Sausages",
+    "category": "frozen",
+    "price": 13,
+    "stock": 26,
+    "details": {
+      "brand": "Frami, Christiansen and Kihn",
+      "origin": "India"
+    },
+    "temperature_zone": "Frozen",
+    "weighted": true
+  }
+}

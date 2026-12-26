@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-p2472ock Gorgeous Concrete Fish",
+    "category": "dairy-eggs",
+    "price": 23.89,
+    "stock": 46,
+    "details": {
+      "brand": "Gusikowski Inc",
+      "origin": "French Polynesia"
+    }
+  }
+}

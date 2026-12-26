@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-gcgmbje5 Electronic Wooden Chicken",
+    "category": "pantry",
+    "price": 32.27,
+    "stock": 38,
+    "details": {
+      "brand": "Halvorson LLC",
+      "origin": "Andorra"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ax7t66h5 Rustic Marble Pizza",
+    "category": "other",
+    "price": 38.45,
+    "stock": 47,
+    "details": {
+      "brand": "Beier, Harber and Kemmer",
+      "origin": "United Arab Emirates"
+    }
+  }
+}

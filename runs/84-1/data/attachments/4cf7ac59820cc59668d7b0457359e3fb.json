@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-wuraxu29 Generic Bamboo Shirt",
+    "category": "other",
+    "price": 34.86,
+    "stock": 18,
+    "details": {
+      "brand": "Sporer - Johnson",
+      "origin": "Bouvet Island"
+    }
+  }
+}

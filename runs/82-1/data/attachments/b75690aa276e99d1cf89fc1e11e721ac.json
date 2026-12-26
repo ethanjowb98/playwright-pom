@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a32hzcpy Frozen Granite Bacon",
+    "category": "snacks",
+    "price": 3.45,
+    "stock": 29,
+    "details": {
+      "brand": "Donnelly and Sons",
+      "origin": "Egypt"
+    }
+  }
+}

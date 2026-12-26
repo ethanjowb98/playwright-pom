@@ -1,0 +1,15 @@
+{
+  "id": "48e3d02e-8f08-4963-94da-c8c49dc549c2",
+  "product_name": "QA-1-bm3hcztc Ergonomic Wooden Hat",
+  "category": "pantry",
+  "price": 40.56,
+  "stock": 48,
+  "details": {
+    "brand": "Wehner-Hyatt and Sons",
+    "origin": "Croatia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-20T08:53:01.985372+00:00"
+}

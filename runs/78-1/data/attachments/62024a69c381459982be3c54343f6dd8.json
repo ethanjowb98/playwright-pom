@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-a8uiflx3 Sleek Marble Shirt",
+    "category": "fresh-produce",
+    "price": 15.43,
+    "stock": 24,
+    "details": {
+      "brand": "Klein, Prohaska-Romaguera and Ferry",
+      "origin": "Malta"
+    }
+  }
+}

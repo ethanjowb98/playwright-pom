@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-cr7jyiwu Frozen Aluminum Mouse",
+    "category": "beverages",
+    "price": 42.99,
+    "stock": 25,
+    "details": {
+      "brand": "Heathcote Group",
+      "origin": "Kazakhstan"
+    }
+  }
+}

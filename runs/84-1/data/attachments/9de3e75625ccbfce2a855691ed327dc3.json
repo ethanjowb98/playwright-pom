@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-nwi62xlx Intelligent Concrete Pants",
+    "category": "snacks",
+    "price": 38.14,
+    "stock": 41,
+    "details": {
+      "brand": "Kerluke, Ankunding and Keeling",
+      "origin": "Tajikistan"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1cr0mkxu Ergonomic Marble Soap",
+    "category": "dairy-eggs",
+    "price": 47.33,
+    "stock": 24,
+    "details": {
+      "brand": "Hermann - Barrows",
+      "origin": "Northern Mariana Islands"
+    }
+  }
+}

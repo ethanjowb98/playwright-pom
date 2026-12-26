@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-g8mso234 Oriental Granite Towels",
+    "category": "other",
+    "price": 21,
+    "stock": 39,
+    "details": {
+      "brand": "Bins, Satterfield and Schuster",
+      "origin": "Libyan Arab Jamahiriya"
+    },
+    "temperature_zone": "Room Temperature"
+  }
+}

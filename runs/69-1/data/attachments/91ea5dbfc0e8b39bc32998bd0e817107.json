@@ -1,0 +1,19 @@
+{
+  "id": "516406b0-9704-417e-838c-9cddc24d92ec",
+  "order_number": "O69377",
+  "status": "processing",
+  "total_amount": 12.5,
+  "notes": null,
+  "created_at": "2026-12-10T17:32:44.354132+00:00",
+  "updated_at": "2026-12-10T17:32:44.354132+00:00",
+  "items": [
+    {
+      "product_id": "3bace8c5-520a-4e44-9063-fa02046fdf20",
+      "product_name": "QA-1-ez80o5hr Fantastic Wooden Shirt",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 12.5,
+      "temperature_zone": null
+    }
+  ]
+}

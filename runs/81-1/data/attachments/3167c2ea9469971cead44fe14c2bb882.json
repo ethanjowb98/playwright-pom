@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-4-2rr4wfl9 Electronic Plastic Keyboard",
+    "category": "snacks",
+    "price": 28.1,
+    "stock": 30,
+    "details": {
+      "brand": "Lindgren and Sons",
+      "origin": "Cuba"
+    }
+  }
+}

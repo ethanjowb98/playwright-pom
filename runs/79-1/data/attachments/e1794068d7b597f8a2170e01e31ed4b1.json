@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-c2zvbef7 Intelligent Cotton Mouse",
+    "category": "fresh-produce",
+    "price": 44.41,
+    "stock": 34,
+    "details": {
+      "brand": "Becker LLC",
+      "origin": "Virgin Islands, U.S."
+    }
+  }
+}

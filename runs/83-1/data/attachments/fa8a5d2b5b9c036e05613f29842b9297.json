@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-dx9l852x Small Concrete Keyboard",
+    "category": "fresh-produce",
+    "price": 31.48,
+    "stock": 48,
+    "details": {
+      "brand": "Gleichner, Pfeffer-Kris and Miller",
+      "origin": "Guyana"
+    }
+  }
+}

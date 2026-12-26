@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-7avyeku6 sort Alpha",
+    "category": "other",
+    "price": 34.71,
+    "stock": 11,
+    "details": {
+      "brand": "Blanda - Schmeler",
+      "origin": "Puerto Rico"
+    }
+  }
+}

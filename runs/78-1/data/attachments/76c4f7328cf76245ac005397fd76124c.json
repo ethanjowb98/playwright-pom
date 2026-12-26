@@ -1,0 +1,15 @@
+{
+  "id": "b1d3fa37-c557-4ce3-985a-d7ba8408f944",
+  "product_name": "QA-2-a5ns91mm Licensed Cotton Bacon",
+  "category": "meat-seafood",
+  "price": 38.21,
+  "stock": 12,
+  "details": {
+    "brand": "Block Group",
+    "origin": "Papua New Guinea"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-19T08:47:59.409176+00:00"
+}

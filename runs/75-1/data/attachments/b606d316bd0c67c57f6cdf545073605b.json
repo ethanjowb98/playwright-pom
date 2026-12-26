@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-oj4vjek7 Bespoke Metal Table",
+    "category": "beverages",
+    "price": 27.23,
+    "stock": 22,
+    "details": {
+      "brand": "Bergnaum, Robel-Hirthe and Weimann",
+      "origin": "Palau"
+    }
+  }
+}

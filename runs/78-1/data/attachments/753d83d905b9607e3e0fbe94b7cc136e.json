@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-837gawzb sort Bravo",
+    "category": "fresh-produce",
+    "price": 3.88,
+    "stock": 31,
+    "details": {
+      "brand": "Farrell, Rolfson and Hudson",
+      "origin": "Qatar"
+    }
+  }
+}

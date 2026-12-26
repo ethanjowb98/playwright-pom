@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-9xdocof5 Rustic Metal Gloves",
+    "category": "pantry",
+    "price": 43.01,
+    "stock": 42,
+    "details": {
+      "brand": "Weimann - Nader",
+      "origin": "Cambodia"
+    }
+  }
+}

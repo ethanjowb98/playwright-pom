@@ -1,0 +1,15 @@
+{
+  "id": "f8dcae48-ab86-4f9b-aef5-72e5f04cf988",
+  "product_name": "QA-1-ueumnqip Elegant Plastic Hat",
+  "category": "beverages",
+  "price": 21.5,
+  "stock": 18,
+  "details": {
+    "brand": "Olson - Reinger",
+    "origin": "Serbia"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-24T09:38:33.108323+00:00"
+}

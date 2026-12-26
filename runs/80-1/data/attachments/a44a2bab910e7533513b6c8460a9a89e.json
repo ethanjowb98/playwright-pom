@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-ch3ri4q9 sort Charlie",
+    "category": "frozen",
+    "price": 31.48,
+    "stock": 39,
+    "details": {
+      "brand": "Rau, Hegmann and Tromp",
+      "origin": "French Guiana"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-2-dd88wvfv Recycled Wooden Computer",
+    "category": "household",
+    "price": 4.05,
+    "stock": 46,
+    "details": {
+      "brand": "Kerluke, Spencer and Reinger",
+      "origin": "Venezuela"
+    }
+  }
+}

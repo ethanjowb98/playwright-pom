@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-8-uqhc4qtp Practical Metal Pizza",
+    "category": "fresh-produce",
+    "price": 18.44,
+    "stock": 50,
+    "details": {
+      "brand": "Willms and Sons",
+      "origin": "Niue"
+    },
+    "weighted": false
+  }
+}

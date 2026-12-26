@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-4zc3mb28 Fresh Bamboo Keyboard",
+    "category": "bakery",
+    "price": 12.82,
+    "stock": 15,
+    "details": {
+      "brand": "Zieme - Lynch",
+      "origin": "Cyprus"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

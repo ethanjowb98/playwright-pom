@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-srux8mno Handcrafted Bamboo Pizza",
+    "category": "beverages",
+    "price": 18.43,
+    "stock": 14,
+    "details": {
+      "brand": "Gottlieb - Borer",
+      "origin": "Central African Republic"
+    }
+  }
+}

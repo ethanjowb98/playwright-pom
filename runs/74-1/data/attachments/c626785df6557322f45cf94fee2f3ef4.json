@@ -1,0 +1,15 @@
+{
+  "id": "059f459e-430c-4879-bd92-2416df1a375f",
+  "product_name": "QA-1-bagid01l Practical Metal Chips",
+  "category": "dairy-eggs",
+  "price": 18.17,
+  "stock": 50,
+  "details": {
+    "brand": "Ankunding, Corwin and Pollich",
+    "origin": "Tonga"
+  },
+  "temperature_zone": null,
+  "weighted": false,
+  "owner_id": "5ba9c178-e565-4c58-9137-c78cb98d54ce",
+  "created_at": "2026-12-15T22:24:14.703669+00:00"
+}

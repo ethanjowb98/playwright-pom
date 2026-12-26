@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-3-zwo4yf2l Incredible Bamboo Table",
+    "category": "other",
+    "price": "abc",
+    "stock": 43,
+    "details": {
+      "brand": "Jerde, Stroman and Hudson",
+      "origin": "Ukraine"
+    }
+  }
+}

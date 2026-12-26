@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-brl1prln Licensed Bamboo Fish",
+    "category": "other",
+    "price": 45.55,
+    "stock": 15,
+    "details": {
+      "brand": "Hagenes - Nolan",
+      "origin": "Congo"
+    }
+  }
+}

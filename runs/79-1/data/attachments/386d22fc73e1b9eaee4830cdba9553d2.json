@@ -1,0 +1,19 @@
+{
+  "message": "Order placed successfully",
+  "order": {
+    "id": "1898f269-08fd-40cc-b82e-caf4a3170609",
+    "order_number": "O76365",
+    "status": "pending",
+    "total_amount": 87.46,
+    "created_at": "2026-12-20T08:55:13.695034+00:00",
+    "items": [
+      {
+        "product_name": "QA-1-k1fr0k6m Ergonomic Steel Shoes",
+        "category": "household",
+        "quantity": 2,
+        "price": 43.73,
+        "temperature_zone": null
+      }
+    ]
+  }
+}

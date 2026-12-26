@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-6lw67g7e Frozen Marble Car",
+    "category": "dairy-eggs",
+    "stock": 30,
+    "details": {
+      "brand": "Jerde - Koss",
+      "origin": "Montenegro"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-5-pxj0bpub Unbranded Bronze Bacon",
+    "category": "beverages",
+    "price": 48.33,
+    "stock": 40,
+    "details": {
+      "brand": "Schuster - Feil",
+      "origin": "Angola"
+    },
+    "temperature_zone": "Frozen"
+  }
+}

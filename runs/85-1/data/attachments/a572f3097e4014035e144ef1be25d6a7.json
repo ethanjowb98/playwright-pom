@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-1ilmco9l Frozen Bamboo Chicken",
+    "category": "frozen",
+    "price": 9.89,
+    "stock": 47,
+    "details": {
+      "brand": "Kessler Inc",
+      "origin": "Tonga"
+    }
+  }
+}

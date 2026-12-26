@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ge6euea1 sort Bravo",
+    "category": "other",
+    "price": 47.12,
+    "stock": 50,
+    "details": {
+      "brand": "Koepp - Mosciski",
+      "origin": "Gibraltar"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-2wna2at1 Oriental Ceramic Shoes",
+    "category": "frozen",
+    "price": 31.73,
+    "stock": 37,
+    "details": {
+      "brand": "Hermann - Hyatt",
+      "origin": "Macao"
+    }
+  }
+}

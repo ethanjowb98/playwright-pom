@@ -1,0 +1,19 @@
+{
+  "id": "6206b040-fae2-41a0-bf7b-36edd93cf26f",
+  "order_number": "O64168",
+  "status": "processing",
+  "total_amount": 49.28,
+  "notes": null,
+  "created_at": "2026-12-24T09:42:19.330294+00:00",
+  "updated_at": "2026-12-24T09:42:19.330294+00:00",
+  "items": [
+    {
+      "product_id": "ed3d0cab-df96-443d-ab7e-c729b4c0cdb0",
+      "product_name": "QA-1-fj7d2g79 Ergonomic Wooden Table",
+      "category": "beverages",
+      "quantity": 1,
+      "price": 49.28,
+      "temperature_zone": null
+    }
+  ]
+}

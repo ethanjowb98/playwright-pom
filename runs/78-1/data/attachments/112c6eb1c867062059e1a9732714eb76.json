@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-6-yj7bf2jl Small Aluminum Tuna",
+    "category": "snacks",
+    "price": 27.91,
+    "stock": 16,
+    "details": {
+      "batch": "QA-6-3am9zsxz batch"
+    }
+  }
+}

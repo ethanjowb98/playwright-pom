@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-ghgsm8u3 Fantastic Ceramic Computer",
+    "category": "dairy-eggs",
+    "price": 22.99,
+    "stock": 12,
+    "details": {
+      "brand": "Schuster-Dickinson - Collier",
+      "origin": "Bulgaria"
+    }
+  }
+}

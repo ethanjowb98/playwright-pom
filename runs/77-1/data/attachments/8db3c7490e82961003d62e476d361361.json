@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-86co66nr Soft Metal Shirt",
+    "category": "frozen",
+    "price": 12.28,
+    "stock": 25,
+    "details": {
+      "brand": "Pouros - Hartmann",
+      "origin": "Iceland"
+    }
+  }
+}

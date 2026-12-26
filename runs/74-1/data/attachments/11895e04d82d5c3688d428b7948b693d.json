@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-xv4f0rca Licensed Bronze Car",
+    "category": "fresh-produce",
+    "price": 40.24,
+    "stock": 32,
+    "details": {
+      "brand": "Little, Fritsch and VonRueden",
+      "origin": "Germany"
+    }
+  }
+}

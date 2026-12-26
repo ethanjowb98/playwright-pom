@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-10lebc72 Generic Ceramic Pants",
+    "category": "meat-seafood",
+    "price": 33.51,
+    "stock": 41,
+    "details": {
+      "brand": "Leuschke - Parker",
+      "origin": "Kuwait"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-75fv6ase Small Wooden Bacon",
+    "category": "snacks",
+    "price": 44.29,
+    "stock": 44,
+    "details": {
+      "brand": "Rohan, Quitzon and Baumbach",
+      "origin": "Trinidad and Tobago"
+    }
+  }
+}

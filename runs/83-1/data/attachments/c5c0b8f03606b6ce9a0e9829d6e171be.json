@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-7-7avyeku6 sort Bravo",
+    "category": "household",
+    "price": 8.99,
+    "stock": 46,
+    "details": {
+      "brand": "Kohler and Sons",
+      "origin": "French Southern Territories"
+    }
+  }
+}

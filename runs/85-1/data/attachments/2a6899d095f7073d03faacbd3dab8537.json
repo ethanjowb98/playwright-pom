@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "path": "/api/products",
+  "body": {
+    "product_name": "QA-1-fyzvv4fz Rustic Plastic Bacon",
+    "category": "snacks",
+    "price": 29.4,
+    "stock": 27,
+    "details": {
+      "brand": "Zieme - Beatty",
+      "origin": "Lithuania"
+    }
+  }
+}
